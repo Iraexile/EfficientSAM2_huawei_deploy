@@ -1,0 +1,72 @@
+# device=nnrt nnrt_devices n=2: [NPU_ohos.boot.hardware.kirin9020_v2_0] [HIAI_F]
+image_encoder_000 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/image_encoder.dat status=-1
+image_encoder_003 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/image_encoder.dat status=-1
+image_encoder_007 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/image_encoder.dat status=-1
+image_encoder_011 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/image_encoder.dat status=-1
+image_encoder_015 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/image_encoder.dat status=-1
+image_encoder_019 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/image_encoder.dat status=-1
+image_encoder_023 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/image_encoder.dat status=-1
+image_encoder_027 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/image_encoder.dat status=-1
+image_encoder_031 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/image_encoder.dat status=-1
+image_encoder_035 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/image_encoder.dat status=-1
+image_encoder_039 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/image_encoder.dat status=-1
+image_encoder_043 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/image_encoder.dat status=-1
+image_encoder_047 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/image_encoder.dat status=-1
+image_encoder_051 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/image_encoder.dat status=-1
+image_encoder_055 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/image_encoder.dat status=-1
+image_encoder_059 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/image_encoder.dat status=-1
+image_encoder_063 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/image_encoder.dat status=-1
+image_encoder_067 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/image_encoder.dat status=-1
+memattn_004 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/memattn_k01.dat status=-1
+memattn_008 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/memattn_k02.dat status=-1
+memattn_012 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/memattn_k03.dat status=-1
+memattn_016 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/memattn_k04.dat status=-1
+memattn_020 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/memattn_k05.dat status=-1
+memattn_024 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/memattn_k06.dat status=-1
+memattn_028 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/memattn_k07.dat status=-1
+memattn_032 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/memattn_k08.dat status=-1
+memattn_036 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/memattn_k09.dat status=-1
+memattn_040 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/memattn_k10.dat status=-1
+memattn_044 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/memattn_k11.dat status=-1
+memattn_048 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/memattn_k12.dat status=-1
+memattn_052 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/memattn_k13.dat status=-1
+memattn_056 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/memattn_k14.dat status=-1
+memattn_060 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/memattn_k15.dat status=-1
+memattn_064 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/memattn_steady.dat status=-1
+memattn_068 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/memattn_steady.dat status=-1
+memenc_002 memenc_binarize FAIL maskmem_features etc 1 outs maxdiff=1.196e-02(maskmem_features) [ maskmem_features=1.196e-02!(cos=0.999999,scale=0.9981) ] 261.87ms
+memenc_006 memenc_sigmoid FAIL maskmem_features etc 1 outs maxdiff=1.554e-01(maskmem_features) [ maskmem_features=1.554e-01!(cos=0.999953,scale=0.9838) ] 242.50ms
+memenc_010 memenc_sigmoid FAIL maskmem_features etc 1 outs maxdiff=1.704e-01(maskmem_features) [ maskmem_features=1.704e-01!(cos=0.999955,scale=0.9818) ] 229.66ms
+memenc_014 memenc_sigmoid FAIL maskmem_features etc 1 outs maxdiff=1.694e-01(maskmem_features) [ maskmem_features=1.694e-01!(cos=0.999901,scale=0.9872) ] 237.19ms
+memenc_018 memenc_sigmoid FAIL maskmem_features etc 1 outs maxdiff=1.159e-01(maskmem_features) [ maskmem_features=1.159e-01!(cos=0.999978,scale=0.9877) ] 195.14ms
+memenc_022 memenc_sigmoid FAIL maskmem_features etc 1 outs maxdiff=1.014e-01(maskmem_features) [ maskmem_features=1.014e-01!(cos=0.999981,scale=0.9932) ] 232.83ms
+memenc_026 memenc_sigmoid FAIL maskmem_features etc 1 outs maxdiff=1.308e-01(maskmem_features) [ maskmem_features=1.308e-01!(cos=0.999976,scale=0.9879) ] 235.76ms
+memenc_030 memenc_sigmoid FAIL maskmem_features etc 1 outs maxdiff=1.098e-01(maskmem_features) [ maskmem_features=1.098e-01!(cos=0.999976,scale=0.9938) ] 235.69ms
+memenc_034 memenc_sigmoid FAIL maskmem_features etc 1 outs maxdiff=9.770e-02(maskmem_features) [ maskmem_features=9.770e-02!(cos=0.999978,scale=0.9954) ] 236.41ms
+memenc_038 memenc_sigmoid FAIL maskmem_features etc 1 outs maxdiff=8.954e-02(maskmem_features) [ maskmem_features=8.954e-02!(cos=0.999975,scale=0.9975) ] 221.64ms
+memenc_042 memenc_sigmoid FAIL maskmem_features etc 1 outs maxdiff=7.918e-02(maskmem_features) [ maskmem_features=7.918e-02!(cos=0.999977,scale=0.9961) ] 236.87ms
+memenc_046 memenc_sigmoid FAIL maskmem_features etc 1 outs maxdiff=1.119e-01(maskmem_features) [ maskmem_features=1.119e-01!(cos=0.999974,scale=0.9967) ] 233.50ms
+memenc_050 memenc_sigmoid FAIL maskmem_features etc 1 outs maxdiff=1.038e-01(maskmem_features) [ maskmem_features=1.038e-01!(cos=0.999978,scale=1.0005) ] 217.78ms
+memenc_054 memenc_sigmoid FAIL maskmem_features etc 1 outs maxdiff=1.108e-01(maskmem_features) [ maskmem_features=1.108e-01!(cos=0.999976,scale=0.9950) ] 238.66ms
+memenc_058 memenc_sigmoid FAIL maskmem_features etc 1 outs maxdiff=1.863e-01(maskmem_features) [ maskmem_features=1.863e-01!(cos=0.999828,scale=0.9707) ] 236.15ms
+memenc_062 memenc_sigmoid FAIL maskmem_features etc 1 outs maxdiff=1.742e-01(maskmem_features) [ maskmem_features=1.742e-01!(cos=0.999797,scale=0.9558) ] 210.04ms
+memenc_066 memenc_sigmoid FAIL maskmem_features etc 1 outs maxdiff=1.700e-01(maskmem_features) [ maskmem_features=1.700e-01!(cos=0.999865,scale=1.0125) ] 230.58ms
+memenc_070 memenc_sigmoid FAIL maskmem_features etc 1 outs maxdiff=1.622e-01(maskmem_features) [ maskmem_features=1.622e-01!(cos=0.999844,scale=1.0148) ] 235.48ms
+samheads_001 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/samheads_cond.dat status=-1
+samheads_005 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/samheads_track.dat status=-1
+samheads_009 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/samheads_track.dat status=-1
+samheads_013 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/samheads_track.dat status=-1
+samheads_017 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/samheads_track.dat status=-1
+samheads_021 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/samheads_track.dat status=-1
+samheads_025 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/samheads_track.dat status=-1
+samheads_029 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/samheads_track.dat status=-1
+samheads_033 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/samheads_track.dat status=-1
+samheads_037 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/samheads_track.dat status=-1
+samheads_041 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/samheads_track.dat status=-1
+samheads_045 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/samheads_track.dat status=-1
+samheads_049 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/samheads_track.dat status=-1
+samheads_053 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/samheads_track.dat status=-1
+samheads_057 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/samheads_track.dat status=-1
+samheads_061 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/samheads_track.dat status=-1
+samheads_065 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/samheads_track.dat status=-1
+samheads_069 ERR ModelBuildFromFile /data/storage/el2/base/haps/entry/files/models/samheads_track.dat status=-1

@@ -1,0 +1,16 @@
+sync: up to date
+nnrt_devices n=2: [NPU_ohos.boot.hardware.kirin9020_v2_0] [HIAI_F]
+op_ln.dat/plain: BUILD-FAIL (build 8ms) status=-1
+op_ln.dat/fp16: BUILD-FAIL (build 6ms) status=-1
+op_matmul2d.dat/plain: BUILD-OK (build 228ms)
+op_matmul2d.dat/fp16: BUILD-OK (build 25ms)
+op_matmul4d.dat/plain: BUILD-OK (build 49ms)
+op_matmul4d.dat/fp16: BUILD-OK (build 31ms)
+op_softmax.dat/plain: BUILD-FAIL (build 10ms) status=-1
+op_softmax.dat/fp16: BUILD-FAIL (build 9ms) status=-1
+op_transpose.dat/plain: BUILD-FAIL (build 9ms) status=-1
+op_transpose.dat/fp16: BUILD-FAIL (build 9ms) status=-1
+op_split.dat/plain: BUILD-FAIL (build 8ms) status=-1
+op_split.dat/fp16: BUILD-FAIL (build 6ms) status=-1
+op_reshape.dat/plain: BUILD-OK (build 46ms)
+op_reshape.dat/fp16: BUILD-OK (build 78ms)

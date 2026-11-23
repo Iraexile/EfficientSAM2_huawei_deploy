@@ -1,0 +1,7 @@
+sync: up to date
+encoder: OK maxdiff=3.350e-05(fpn2) [ fpn0=2.438e-06(cos=1.000000,scale=1.0000) fpn1=2.369e-05(cos=1.000000,scale=1.0000) fpn2=3.350e-05(cos=1.000000,scale=1.0000) pos0=5.960e-08(cos=1.000000,scale=1.0000) pos1=5.960e-08(cos=1.000000,scale=1.0000) pos2=5.960e-08(cos=1.000000,scale=1.0000) ] 4840.726407ms
+memattn: OK maxdiff=2.289e-05(pix_feat_with_mem) [ pix_feat_with_mem=2.289e-05(cos=1.000000,scale=1.0000) ] 2163.896094ms
+tinyconv: OK maxdiff=2.384e-07(y) [ y=2.384e-07(cos=1.000000,scale=1.0000) ] 0.841563ms
+enc_cut_conv: OK maxdiff=8.941e-07(/enc/trunk/patch_embed/proj/Conv_output_0) [ /enc/trunk/patch_embed/proj/Conv_output_0=8.941e-07(cos=1.000000,scale=1.0000) ] 57.384687ms
+enc_cut_embed: FAIL /enc/trunk/Add_output_0 etc 1 outs maxdiff=1.476e+00(/enc/trunk/Add_output_0) [ /enc/trunk/Add_output_0=1.476e+00!(cos=0.315252,scale=1.0000) ] 124.856719ms
+enc_cut_blk0: OK maxdiff=8.792e-07(/enc/trunk/blocks.0/Add_2_output_0) [ /enc/trunk/blocks.0/Add_2_output_0=8.792e-07(cos=1.000000,scale=1.0000) ] 305.040312ms

@@ -1,0 +1,55 @@
+# Local SDK/signing configuration (original files remain on disk)
+/build-profile.json5
+/local.properties
+*.p12
+*.p7b
+*.pfx
+*.pem
+*.key
+*.cer
+*.keystore
+*.jks
+.env
+.env.*
+# Build and editor caches
+**/node_modules/
+**/oh_modules/
+**/build/
+**/.hvigor/
+**/.cxx/
+**/.idea/
+**/__pycache__/
+*.pyc
+/.clangd
+# Large data and local dependencies
+/pc/.venv/
+/pc/checkpoints/
+/pc/device_vectors/
+/pc/golden*/
+/pc/outputs/
+/pc/tools/
+/pc/vendor/
+/pc/wheels/
+/third_party_skills/
+/NVIDIA Corporation/
+/dependencies/
+/experiments/artifacts/
+*.onnx
+*.ms
+*.mindir
+*.dat
+*.bin
+*.npy
+*.npz
+*.pt
+*.pth
+*.safetensors
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.zip
+*.tar.gz
+*.hap
+/pc/.push_md5.json

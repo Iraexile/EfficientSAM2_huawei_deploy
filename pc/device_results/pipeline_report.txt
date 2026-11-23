@@ -1,0 +1,42 @@
+f00 enc OK 3.35e-05 4417ms | cond FAIL 3.59e-04 184ms | memencB OK 7.37e-05 300ms in[pix=3.3e-05 mask=3.5e-04 score=9.5e-05]
+f01 enc OK 3.21e-05 3671ms | memattn_k01 FAIL 3.65e-03 2130ms in[curr=3.2e-05 cpos=6.0e-08 mem=1.6e-02 mpos=2.4e-07] | track FAIL 5.66e-03 180ms |  ious[0.814 0.303 0.744] m=0memencS FAIL 9.35e-04 292ms in[pix=3.2e-05 mask=4.9e-03 score=1.5e-04]
+f02 enc OK 3.16e-05 3717ms | memattn_k02 FAIL 2.75e-03 2971ms in[curr=3.2e-05 cpos=6.0e-08 mem=1.6e-02 mpos=2.4e-07] | track FAIL 4.27e-03 85ms |  ious[0.773 0.394 0.711] m=0memencS FAIL 1.38e-03 193ms in[pix=3.2e-05 mask=3.9e-03 score=1.9e-04]
+f03 enc OK 4.26e-05 3698ms | memattn_k03 FAIL 3.29e-03 4153ms in[curr=4.3e-05 cpos=6.0e-08 mem=1.6e-02 mpos=2.4e-07] | track FAIL 5.76e-03 186ms |  ious[0.562 0.323 0.481] m=0memencS FAIL 2.07e-03 265ms in[pix=4.3e-05 mask=5.3e-03 score=1.9e-04]
+f04 enc OK 3.19e-05 3664ms | memattn_k04 FAIL 3.14e-03 4684ms in[curr=3.2e-05 cpos=6.0e-08 mem=1.6e-02 mpos=2.4e-07] | track FAIL 5.89e-03 81ms |  ious[0.091 0.164 0.312] m=2memencS FAIL 8.54e-04 195ms in[pix=3.2e-05 mask=5.3e-03 score=9.3e-05]
+f05 enc OK 3.33e-05 3677ms | memattn_k05 FAIL 3.86e-03 5496ms in[curr=3.3e-05 cpos=6.0e-08 mem=1.6e-02 mpos=2.4e-07] | track FAIL 7.02e-03 230ms |  ious[0.012 0.104 0.344] m=2memencS FAIL 5.56e-04 209ms in[pix=3.3e-05 mask=6.3e-03 score=7.6e-05]
+f06 enc OK 3.28e-05 3685ms | memattn_k06 FAIL 3.80e-03 6269ms in[curr=3.3e-05 cpos=6.0e-08 mem=1.6e-02 mpos=3.6e-07] | track FAIL 7.49e-03 88ms |  ious[0.040 0.084 0.296] m=2memencS FAIL 1.01e-03 197ms in[pix=3.3e-05 mask=6.8e-03 score=1.1e-04]
+f07 enc OK 3.27e-05 3699ms | memattn_k07 FAIL 1.23e-03 7273ms in[curr=3.3e-05 cpos=6.0e-08 mem=1.6e-02 mpos=3.6e-07] | track FAIL 2.50e-03 81ms |  ious[0.211 0.139 0.340] m=2memencS FAIL 7.56e-04 195ms in[pix=3.3e-05 mask=1.4e-03 score=2.2e-04]
+f08 enc OK 3.07e-05 3719ms | memattn_k08 FAIL 1.15e-03 7117ms in[curr=3.1e-05 cpos=6.0e-08 mem=1.6e-02 mpos=4.8e-07] | track FAIL 1.63e-03 211ms |  ious[0.284 0.207 0.514] m=2memencS FAIL 3.86e-04 217ms in[pix=3.1e-05 mask=1.5e-03 score=2.3e-04]
+f09 enc OK 3.11e-05 3760ms | memattn_k09 FAIL 1.38e-03 7122ms in[curr=3.1e-05 cpos=6.0e-08 mem=1.6e-02 mpos=4.8e-07] | track FAIL 1.79e-03 84ms |  ious[0.208 0.102 0.462] m=2memencS FAIL 4.99e-04 194ms in[pix=3.1e-05 mask=1.6e-03 score=2.2e-04]
+f10 enc OK 2.94e-05 3738ms | memattn_k10 FAIL 1.52e-03 7065ms in[curr=2.9e-05 cpos=6.0e-08 mem=1.6e-02 mpos=4.8e-07] | track FAIL 2.44e-03 97ms |  ious[0.387 0.142 0.468] m=2memencS FAIL 3.59e-04 196ms in[pix=2.9e-05 mask=1.6e-03 score=2.3e-04]
+f11 enc OK 3.32e-05 3719ms | memattn_k11 FAIL 1.25e-03 7091ms in[curr=3.3e-05 cpos=6.0e-08 mem=1.6e-02 mpos=4.8e-07] | track FAIL 1.84e-03 84ms |  ious[0.247 0.110 0.402] m=2memencS FAIL 5.00e-04 199ms in[pix=3.3e-05 mask=1.2e-03 score=1.9e-04]
+f12 enc OK 2.83e-05 3717ms | memattn_k12 FAIL 1.78e-03 7029ms in[curr=2.8e-05 cpos=6.0e-08 mem=1.6e-02 mpos=4.8e-07] | track FAIL 2.11e-03 198ms |  ious[0.430 0.116 0.447] m=2memencS FAIL 1.25e-03 195ms in[pix=2.8e-05 mask=1.9e-03 score=2.4e-04]
+f13 enc OK 2.96e-05 3680ms | memattn_k13 FAIL 1.67e-03 7029ms in[curr=3.0e-05 cpos=6.0e-08 mem=1.6e-02 mpos=4.8e-07] | track FAIL 3.09e-03 82ms |  ious[0.494 0.131 0.497] m=2memencS FAIL 1.39e-03 196ms in[pix=3.0e-05 mask=2.7e-03 score=2.6e-04]
+f14 enc OK 3.18e-05 3700ms | memattn_k14 FAIL 1.71e-03 7047ms in[curr=3.2e-05 cpos=6.0e-08 mem=1.6e-02 mpos=4.8e-07] | track FAIL 2.26e-03 208ms |  ious[0.534 0.200 0.533] m=0memencS FAIL 1.11e-03 191ms in[pix=3.2e-05 mask=2.1e-03 score=1.9e-04]
+f15 enc OK 3.12e-05 3700ms | memattn_k15 FAIL 1.45e-03 7097ms in[curr=3.1e-05 cpos=6.0e-08 mem=3.1e-02 mpos=4.8e-07] | track FAIL 2.99e-03 80ms |  ious[0.576 0.203 0.555] m=0memencS FAIL 1.28e-03 209ms in[pix=3.1e-05 mask=2.8e-03 score=2.4e-04]
+f16 enc OK 3.28e-05 3700ms | memattn_steady FAIL 1.91e-03 7112ms in[curr=3.3e-05 cpos=6.0e-08 mem=3.1e-02 mpos=4.8e-07] | track FAIL 3.15e-03 221ms |  ious[0.601 0.239 0.594] m=0memencS FAIL 1.30e-03 210ms in[pix=3.3e-05 mask=3.0e-03 score=3.3e-04]
+f17 enc OK 3.31e-05 3713ms | memattn_steady FAIL 2.05e-03 6572ms in[curr=3.3e-05 cpos=6.0e-08 mem=3.1e-02 mpos=4.8e-07] | track FAIL 3.47e-03 82ms |  ious[0.603 0.245 0.574] m=0memencS FAIL 2.74e-03 197ms in[pix=3.3e-05 mask=3.3e-03 score=2.5e-04]
+
+== timing summary (ms, n/avg/min/max) ==
+encoder            n=18 avg=  3743.0 min=  3664.2 max=  4417.2
+memattn            n=17 avg=  6073.9 min=  2129.6 max=  7272.9
+memattn_memattn_k01 n= 1 avg=  2129.6 min=  2129.6 max=  2129.6
+memattn_memattn_k02 n= 1 avg=  2970.5 min=  2970.5 max=  2970.5
+memattn_memattn_k03 n= 1 avg=  4152.8 min=  4152.8 max=  4152.8
+memattn_memattn_k04 n= 1 avg=  4683.7 min=  4683.7 max=  4683.7
+memattn_memattn_k05 n= 1 avg=  5495.7 min=  5495.7 max=  5495.7
+memattn_memattn_k06 n= 1 avg=  6269.1 min=  6269.1 max=  6269.1
+memattn_memattn_k07 n= 1 avg=  7272.9 min=  7272.9 max=  7272.9
+memattn_memattn_k08 n= 1 avg=  7117.0 min=  7117.0 max=  7117.0
+memattn_memattn_k09 n= 1 avg=  7121.8 min=  7121.8 max=  7121.8
+memattn_memattn_k10 n= 1 avg=  7064.6 min=  7064.6 max=  7064.6
+memattn_memattn_k11 n= 1 avg=  7090.8 min=  7090.8 max=  7090.8
+memattn_memattn_k12 n= 1 avg=  7029.4 min=  7029.4 max=  7029.4
+memattn_memattn_k13 n= 1 avg=  7029.4 min=  7029.4 max=  7029.4
+memattn_memattn_k14 n= 1 avg=  7046.9 min=  7046.9 max=  7046.9
+memattn_memattn_k15 n= 1 avg=  7097.3 min=  7097.3 max=  7097.3
+memattn_memattn_steady n= 2 avg=  6842.0 min=  6571.7 max=  7112.3
+memenc_binarize    n= 1 avg=   299.6 min=   299.6 max=   299.6
+memenc_sigmoid     n=17 avg=   208.8 min=   190.8 max=   292.4
+samheads_cond      n= 1 avg=   183.9 min=   183.9 max=   183.9
+samheads_track     n=17 avg=   133.9 min=    79.8 max=   229.8
