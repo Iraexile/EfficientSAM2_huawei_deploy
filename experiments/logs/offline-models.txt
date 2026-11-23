@@ -1,0 +1,3 @@
+matmul: ORT_CPU_vs_numpy_fp64 maxabs=0
+attention: ORT_CPU_vs_numpy_fp64 maxabs=1.25489434e-08
+model_inventory=42; actual_SAM2_ncnn_conversion=NOT_YET_VALIDATED

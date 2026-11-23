@@ -1,0 +1,3568 @@
+[
+  {
+    "path": "pc\\outputs\\onnx_opprobe\\op_ln.onnx",
+    "sha256": "e966f53d1b7142eb18cd919eeb5033bc2d4ba345cbd6e506f6f277dc7facc4cd",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "LayerNormalization": 1
+    },
+    "inputs": [
+      {
+        "name": "x",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          256,
+          96
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "y",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          256,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx_opprobe\\op_matmul2d.onnx",
+    "sha256": "e4d259350337237396a7eb3b0edf6a69f09481dd04195c8f455d5a04b38d9199",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "MatMul": 1
+    },
+    "inputs": [
+      {
+        "name": "x",
+        "dtype": "FLOAT",
+        "shape": [
+          256,
+          96
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "y",
+        "dtype": "FLOAT",
+        "shape": [
+          256,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx_opprobe\\op_matmul4d.onnx",
+    "sha256": "fdfa7d104d6c521908f292b3384b1c492cf9c170b94817d224e5ab37a2709dbf",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "MatMul": 1
+    },
+    "inputs": [
+      {
+        "name": "x",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          256,
+          64
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "y",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          256,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx_opprobe\\op_reshape.onnx",
+    "sha256": "8afa64765c2355b8ce072ee5ead07920a43ae6a6ed236974e4ff085d5f482713",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Reshape": 1
+    },
+    "inputs": [
+      {
+        "name": "x",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          256,
+          96
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "y",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          384
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx_opprobe\\op_softmax.onnx",
+    "sha256": "7c7ad70cb20b838d2ffa6088e019f9e3c4f1c7af2b97996f52bd5da5e4b39b6b",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Softmax": 1
+    },
+    "inputs": [
+      {
+        "name": "x",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          256,
+          256
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "y",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          256,
+          256
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx_opprobe\\op_split.onnx",
+    "sha256": "6ac8bb414fae3ccce72e6b15c4567f4da7e5789bf977f8d1206779fe85ad2862",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Split": 1
+    },
+    "inputs": [
+      {
+        "name": "x",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          256,
+          288
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "y",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          256,
+          96
+        ]
+      },
+      {
+        "name": "y2",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          256,
+          96
+        ]
+      },
+      {
+        "name": "y3",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          256,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx_opprobe\\op_transpose.onnx",
+    "sha256": "4c812b124899aaef58ac7fd9d632a0df98716fff50439a6df953d241b8982427",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Transpose": 1
+    },
+    "inputs": [
+      {
+        "name": "x",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          256,
+          96
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "y",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          96,
+          256,
+          256
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\enc_cut_blk0.onnx",
+    "sha256": "f1c69aed1a517eb190eada1db249686342bffcee908b6d1910912611604fdaa9",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 61,
+      "Conv": 1,
+      "Transpose": 9,
+      "Add": 6,
+      "LayerNormalization": 1,
+      "Mod": 4,
+      "Sub": 2,
+      "Div": 6,
+      "Cast": 12,
+      "Unsqueeze": 29,
+      "Concat": 6,
+      "Reshape": 6,
+      "Shape": 5,
+      "Gather": 4,
+      "MatMul": 4,
+      "Mul": 4,
+      "Split": 1,
+      "Squeeze": 3,
+      "Slice": 1,
+      "Sqrt": 3,
+      "Softmax": 1
+    },
+    "inputs": [
+      {
+        "name": "image",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          3,
+          1024,
+          1024
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "/enc/trunk/blocks.0/Add_2_output_0",
+        "dtype": "FLOAT",
+        "shape": [
+          "unk__28",
+          256,
+          256,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\enc_cut_blk0_fold.onnx",
+    "sha256": "eb5aecf1925d3a77151e3873863e81157626b3f4dcf9746892107104d16143e0",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Conv": 1,
+      "Transpose": 7,
+      "Add": 4,
+      "LayerNormalization": 1,
+      "Reshape": 6,
+      "MatMul": 4,
+      "Split": 1,
+      "Squeeze": 3,
+      "Mul": 2,
+      "Softmax": 1
+    },
+    "inputs": [
+      {
+        "name": "image",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          3,
+          1024,
+          1024
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "/enc/trunk/blocks.0/Add_2_output_0",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          256,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\enc_cut_conv.onnx",
+    "sha256": "949746b0ad2ac20e84cd761b699c723fad3160771f3f9a001991816dd5081528",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Conv": 1
+    },
+    "inputs": [
+      {
+        "name": "image",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          3,
+          1024,
+          1024
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "/enc/trunk/patch_embed/proj/Conv_output_0",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          96,
+          256,
+          256
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\enc_cut_embed.onnx",
+    "sha256": "428d1456817103cf150310b58acd9bcb28945227d1bdabb5f072a4fa9ef8486a",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Conv": 1,
+      "Transpose": 1,
+      "Constant": 1,
+      "Add": 1
+    },
+    "inputs": [
+      {
+        "name": "image",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          3,
+          1024,
+          1024
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "/enc/trunk/Add_output_0",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          256,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\image_encoder.onnx",
+    "sha256": "314108349086e3cd0fdb46d70491e966bd9e29a150e549acd161a8034026d026",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 994,
+      "Conv": 7,
+      "Transpose": 142,
+      "Add": 125,
+      "LayerNormalization": 24,
+      "Mod": 48,
+      "Sub": 29,
+      "Div": 87,
+      "Cast": 152,
+      "Unsqueeze": 538,
+      "Concat": 109,
+      "Reshape": 88,
+      "Shape": 127,
+      "Gather": 103,
+      "MatMul": 75,
+      "Mul": 83,
+      "Split": 12,
+      "Squeeze": 36,
+      "Slice": 51,
+      "Sqrt": 36,
+      "Softmax": 12,
+      "Erf": 12,
+      "MaxPool": 6,
+      "ConstantOfShape": 11,
+      "Pad": 5,
+      "Resize": 1,
+      "Range": 6,
+      "Expand": 6,
+      "Tile": 6,
+      "Sin": 6,
+      "Cos": 6
+    },
+    "inputs": [
+      {
+        "name": "image",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          3,
+          1024,
+          1024
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "fpn0",
+        "dtype": "FLOAT",
+        "shape": [
+          "Convfpn0_dim_0",
+          32,
+          "Convfpn0_dim_2",
+          "Convfpn0_dim_3"
+        ]
+      },
+      {
+        "name": "fpn1",
+        "dtype": "FLOAT",
+        "shape": [
+          "Convfpn1_dim_0",
+          64,
+          "Convfpn0_dim_2",
+          "Convfpn0_dim_3"
+        ]
+      },
+      {
+        "name": "fpn2",
+        "dtype": "FLOAT",
+        "shape": [
+          "Addfpn2_dim_0",
+          256,
+          "Addfpn2_dim_2",
+          "Addfpn2_dim_3"
+        ]
+      },
+      {
+        "name": "pos0",
+        "dtype": "FLOAT",
+        "shape": [
+          "Castpos0_dim_0",
+          "Castpos0_dim_1",
+          "Castpos0_dim_2",
+          "Castpos0_dim_3"
+        ]
+      },
+      {
+        "name": "pos1",
+        "dtype": "FLOAT",
+        "shape": [
+          "Castpos1_dim_0",
+          "Castpos1_dim_1",
+          "Castpos1_dim_2",
+          "Castpos1_dim_3"
+        ]
+      },
+      {
+        "name": "pos2",
+        "dtype": "FLOAT",
+        "shape": [
+          "Castpos2_dim_0",
+          "Castpos2_dim_1",
+          "Castpos2_dim_2",
+          "Castpos2_dim_3"
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memattn_k01.onnx",
+    "sha256": "f25320c233ab20ad598810e8f84a96d78ece675398f06e6b6e3dc2f9c6089997",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 780,
+      "Mul": 105,
+      "Add": 86,
+      "Transpose": 84,
+      "LayerNormalization": 13,
+      "MatMul": 56,
+      "Unsqueeze": 384,
+      "Concat": 112,
+      "Reshape": 73,
+      "Slice": 48,
+      "Cast": 48,
+      "Gather": 32,
+      "Sub": 16,
+      "Shape": 80,
+      "Expand": 40,
+      "ConstantOfShape": 32,
+      "Equal": 24,
+      "Where": 24,
+      "ScatterND": 8,
+      "Sqrt": 24,
+      "Div": 8,
+      "Softmax": 8,
+      "Tile": 8,
+      "Relu": 4
+    },
+    "inputs": [
+      {
+        "name": "curr",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "curr_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "memory",
+        "dtype": "FLOAT",
+        "shape": [
+          4100,
+          1,
+          64
+        ]
+      },
+      {
+        "name": "memory_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          4100,
+          1,
+          64
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "pix_feat_with_mem",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memattn_k02.onnx",
+    "sha256": "c9d0855b0e4ccd557ba647eb9bb9be84cf52c29a2f2fab5e6abb8e4eee333a1b",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 780,
+      "Mul": 105,
+      "Add": 86,
+      "Transpose": 84,
+      "LayerNormalization": 13,
+      "MatMul": 56,
+      "Unsqueeze": 384,
+      "Concat": 112,
+      "Reshape": 73,
+      "Slice": 48,
+      "Cast": 48,
+      "Gather": 32,
+      "Sub": 16,
+      "Shape": 80,
+      "Expand": 40,
+      "ConstantOfShape": 32,
+      "Equal": 24,
+      "Where": 24,
+      "ScatterND": 8,
+      "Sqrt": 24,
+      "Div": 8,
+      "Softmax": 8,
+      "Tile": 8,
+      "Relu": 4
+    },
+    "inputs": [
+      {
+        "name": "curr",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "curr_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "memory",
+        "dtype": "FLOAT",
+        "shape": [
+          8200,
+          1,
+          64
+        ]
+      },
+      {
+        "name": "memory_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          8200,
+          1,
+          64
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "pix_feat_with_mem",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memattn_k03.onnx",
+    "sha256": "983b7be6645ea0901450d4aef7a79769d5d0c2b1f45d7762567f527b9684cfeb",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 780,
+      "Mul": 105,
+      "Add": 86,
+      "Transpose": 84,
+      "LayerNormalization": 13,
+      "MatMul": 56,
+      "Unsqueeze": 384,
+      "Concat": 112,
+      "Reshape": 73,
+      "Slice": 48,
+      "Cast": 48,
+      "Gather": 32,
+      "Sub": 16,
+      "Shape": 80,
+      "Expand": 40,
+      "ConstantOfShape": 32,
+      "Equal": 24,
+      "Where": 24,
+      "ScatterND": 8,
+      "Sqrt": 24,
+      "Div": 8,
+      "Softmax": 8,
+      "Tile": 8,
+      "Relu": 4
+    },
+    "inputs": [
+      {
+        "name": "curr",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "curr_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "memory",
+        "dtype": "FLOAT",
+        "shape": [
+          12300,
+          1,
+          64
+        ]
+      },
+      {
+        "name": "memory_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          12300,
+          1,
+          64
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "pix_feat_with_mem",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memattn_k04.onnx",
+    "sha256": "b5c13b1ad35d9f052ade7f7714bdc12172fe7700c3fa25ddc4ae54682a4d5c1c",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 780,
+      "Mul": 105,
+      "Add": 86,
+      "Transpose": 84,
+      "LayerNormalization": 13,
+      "MatMul": 56,
+      "Unsqueeze": 384,
+      "Concat": 112,
+      "Reshape": 73,
+      "Slice": 48,
+      "Cast": 48,
+      "Gather": 32,
+      "Sub": 16,
+      "Shape": 80,
+      "Expand": 40,
+      "ConstantOfShape": 32,
+      "Equal": 24,
+      "Where": 24,
+      "ScatterND": 8,
+      "Sqrt": 24,
+      "Div": 8,
+      "Softmax": 8,
+      "Tile": 8,
+      "Relu": 4
+    },
+    "inputs": [
+      {
+        "name": "curr",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "curr_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "memory",
+        "dtype": "FLOAT",
+        "shape": [
+          16400,
+          1,
+          64
+        ]
+      },
+      {
+        "name": "memory_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          16400,
+          1,
+          64
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "pix_feat_with_mem",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memattn_k05.onnx",
+    "sha256": "da5062bb75e40890e03202c5cd32a99a072a21fbe3a694467b07f2289641e787",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 780,
+      "Mul": 105,
+      "Add": 86,
+      "Transpose": 84,
+      "LayerNormalization": 13,
+      "MatMul": 56,
+      "Unsqueeze": 384,
+      "Concat": 112,
+      "Reshape": 73,
+      "Slice": 48,
+      "Cast": 48,
+      "Gather": 32,
+      "Sub": 16,
+      "Shape": 80,
+      "Expand": 40,
+      "ConstantOfShape": 32,
+      "Equal": 24,
+      "Where": 24,
+      "ScatterND": 8,
+      "Sqrt": 24,
+      "Div": 8,
+      "Softmax": 8,
+      "Tile": 8,
+      "Relu": 4
+    },
+    "inputs": [
+      {
+        "name": "curr",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "curr_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "memory",
+        "dtype": "FLOAT",
+        "shape": [
+          20500,
+          1,
+          64
+        ]
+      },
+      {
+        "name": "memory_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          20500,
+          1,
+          64
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "pix_feat_with_mem",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memattn_k06.onnx",
+    "sha256": "ef9523cc31d1314549d02f913b1935dbc963046f82b438826383df58d50b5f5f",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 780,
+      "Mul": 105,
+      "Add": 86,
+      "Transpose": 84,
+      "LayerNormalization": 13,
+      "MatMul": 56,
+      "Unsqueeze": 384,
+      "Concat": 112,
+      "Reshape": 73,
+      "Slice": 48,
+      "Cast": 48,
+      "Gather": 32,
+      "Sub": 16,
+      "Shape": 80,
+      "Expand": 40,
+      "ConstantOfShape": 32,
+      "Equal": 24,
+      "Where": 24,
+      "ScatterND": 8,
+      "Sqrt": 24,
+      "Div": 8,
+      "Softmax": 8,
+      "Tile": 8,
+      "Relu": 4
+    },
+    "inputs": [
+      {
+        "name": "curr",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "curr_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "memory",
+        "dtype": "FLOAT",
+        "shape": [
+          24600,
+          1,
+          64
+        ]
+      },
+      {
+        "name": "memory_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          24600,
+          1,
+          64
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "pix_feat_with_mem",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memattn_k07.onnx",
+    "sha256": "6195c6ae9871368df9362b8879f74f5211eb7288b0d9b65bf0b8cb8805075fc6",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 780,
+      "Mul": 105,
+      "Add": 86,
+      "Transpose": 84,
+      "LayerNormalization": 13,
+      "MatMul": 56,
+      "Unsqueeze": 384,
+      "Concat": 112,
+      "Reshape": 73,
+      "Slice": 48,
+      "Cast": 48,
+      "Gather": 32,
+      "Sub": 16,
+      "Shape": 80,
+      "Expand": 40,
+      "ConstantOfShape": 32,
+      "Equal": 24,
+      "Where": 24,
+      "ScatterND": 8,
+      "Sqrt": 24,
+      "Div": 8,
+      "Softmax": 8,
+      "Tile": 8,
+      "Relu": 4
+    },
+    "inputs": [
+      {
+        "name": "curr",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "curr_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "memory",
+        "dtype": "FLOAT",
+        "shape": [
+          28700,
+          1,
+          64
+        ]
+      },
+      {
+        "name": "memory_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          28700,
+          1,
+          64
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "pix_feat_with_mem",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memattn_k08.onnx",
+    "sha256": "5a8c3aace28ddadde4e9c953c9a94c250c9b8404ab90c0a88322a8f560c514b1",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 780,
+      "Mul": 105,
+      "Add": 86,
+      "Transpose": 84,
+      "LayerNormalization": 13,
+      "MatMul": 56,
+      "Unsqueeze": 384,
+      "Concat": 112,
+      "Reshape": 73,
+      "Slice": 48,
+      "Cast": 48,
+      "Gather": 32,
+      "Sub": 16,
+      "Shape": 80,
+      "Expand": 40,
+      "ConstantOfShape": 32,
+      "Equal": 24,
+      "Where": 24,
+      "ScatterND": 8,
+      "Sqrt": 24,
+      "Div": 8,
+      "Softmax": 8,
+      "Tile": 8,
+      "Relu": 4
+    },
+    "inputs": [
+      {
+        "name": "curr",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "curr_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "memory",
+        "dtype": "FLOAT",
+        "shape": [
+          28704,
+          1,
+          64
+        ]
+      },
+      {
+        "name": "memory_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          28704,
+          1,
+          64
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "pix_feat_with_mem",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memattn_k09.onnx",
+    "sha256": "17b8355d6d41153775ae2dadb875e4b3a0d73fa8a3759914556b196aeb4ef2ed",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 780,
+      "Mul": 105,
+      "Add": 86,
+      "Transpose": 84,
+      "LayerNormalization": 13,
+      "MatMul": 56,
+      "Unsqueeze": 384,
+      "Concat": 112,
+      "Reshape": 73,
+      "Slice": 48,
+      "Cast": 48,
+      "Gather": 32,
+      "Sub": 16,
+      "Shape": 80,
+      "Expand": 40,
+      "ConstantOfShape": 32,
+      "Equal": 24,
+      "Where": 24,
+      "ScatterND": 8,
+      "Sqrt": 24,
+      "Div": 8,
+      "Softmax": 8,
+      "Tile": 8,
+      "Relu": 4
+    },
+    "inputs": [
+      {
+        "name": "curr",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "curr_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "memory",
+        "dtype": "FLOAT",
+        "shape": [
+          28708,
+          1,
+          64
+        ]
+      },
+      {
+        "name": "memory_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          28708,
+          1,
+          64
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "pix_feat_with_mem",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memattn_k10.onnx",
+    "sha256": "01b46a081c758e413543517674fc9d22b2c9bcd6551a95392f0bc86014557e4e",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 780,
+      "Mul": 105,
+      "Add": 86,
+      "Transpose": 84,
+      "LayerNormalization": 13,
+      "MatMul": 56,
+      "Unsqueeze": 384,
+      "Concat": 112,
+      "Reshape": 73,
+      "Slice": 48,
+      "Cast": 48,
+      "Gather": 32,
+      "Sub": 16,
+      "Shape": 80,
+      "Expand": 40,
+      "ConstantOfShape": 32,
+      "Equal": 24,
+      "Where": 24,
+      "ScatterND": 8,
+      "Sqrt": 24,
+      "Div": 8,
+      "Softmax": 8,
+      "Tile": 8,
+      "Relu": 4
+    },
+    "inputs": [
+      {
+        "name": "curr",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "curr_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "memory",
+        "dtype": "FLOAT",
+        "shape": [
+          28712,
+          1,
+          64
+        ]
+      },
+      {
+        "name": "memory_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          28712,
+          1,
+          64
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "pix_feat_with_mem",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memattn_k11.onnx",
+    "sha256": "f4aa235de189db38034a0836e117e18fb5b59cdb95cd1774caa8b0c681a8ff4d",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 780,
+      "Mul": 105,
+      "Add": 86,
+      "Transpose": 84,
+      "LayerNormalization": 13,
+      "MatMul": 56,
+      "Unsqueeze": 384,
+      "Concat": 112,
+      "Reshape": 73,
+      "Slice": 48,
+      "Cast": 48,
+      "Gather": 32,
+      "Sub": 16,
+      "Shape": 80,
+      "Expand": 40,
+      "ConstantOfShape": 32,
+      "Equal": 24,
+      "Where": 24,
+      "ScatterND": 8,
+      "Sqrt": 24,
+      "Div": 8,
+      "Softmax": 8,
+      "Tile": 8,
+      "Relu": 4
+    },
+    "inputs": [
+      {
+        "name": "curr",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "curr_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "memory",
+        "dtype": "FLOAT",
+        "shape": [
+          28716,
+          1,
+          64
+        ]
+      },
+      {
+        "name": "memory_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          28716,
+          1,
+          64
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "pix_feat_with_mem",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memattn_k12.onnx",
+    "sha256": "b6e5765b12d50bd72d3ce35e32e6707c57a8a4b9a740aef8974a4e7da5715dd0",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 780,
+      "Mul": 105,
+      "Add": 86,
+      "Transpose": 84,
+      "LayerNormalization": 13,
+      "MatMul": 56,
+      "Unsqueeze": 384,
+      "Concat": 112,
+      "Reshape": 73,
+      "Slice": 48,
+      "Cast": 48,
+      "Gather": 32,
+      "Sub": 16,
+      "Shape": 80,
+      "Expand": 40,
+      "ConstantOfShape": 32,
+      "Equal": 24,
+      "Where": 24,
+      "ScatterND": 8,
+      "Sqrt": 24,
+      "Div": 8,
+      "Softmax": 8,
+      "Tile": 8,
+      "Relu": 4
+    },
+    "inputs": [
+      {
+        "name": "curr",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "curr_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "memory",
+        "dtype": "FLOAT",
+        "shape": [
+          28720,
+          1,
+          64
+        ]
+      },
+      {
+        "name": "memory_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          28720,
+          1,
+          64
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "pix_feat_with_mem",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memattn_k13.onnx",
+    "sha256": "84a6c5b86342fb589168f84d5391329fef116d306b4c48812597b775cac2caa3",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 780,
+      "Mul": 105,
+      "Add": 86,
+      "Transpose": 84,
+      "LayerNormalization": 13,
+      "MatMul": 56,
+      "Unsqueeze": 384,
+      "Concat": 112,
+      "Reshape": 73,
+      "Slice": 48,
+      "Cast": 48,
+      "Gather": 32,
+      "Sub": 16,
+      "Shape": 80,
+      "Expand": 40,
+      "ConstantOfShape": 32,
+      "Equal": 24,
+      "Where": 24,
+      "ScatterND": 8,
+      "Sqrt": 24,
+      "Div": 8,
+      "Softmax": 8,
+      "Tile": 8,
+      "Relu": 4
+    },
+    "inputs": [
+      {
+        "name": "curr",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "curr_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "memory",
+        "dtype": "FLOAT",
+        "shape": [
+          28724,
+          1,
+          64
+        ]
+      },
+      {
+        "name": "memory_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          28724,
+          1,
+          64
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "pix_feat_with_mem",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memattn_k14.onnx",
+    "sha256": "29a869d0519e9a3f739b0ca3a8a5aa75eaeb4e42062e1126d4be0dc3de768832",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 780,
+      "Mul": 105,
+      "Add": 86,
+      "Transpose": 84,
+      "LayerNormalization": 13,
+      "MatMul": 56,
+      "Unsqueeze": 384,
+      "Concat": 112,
+      "Reshape": 73,
+      "Slice": 48,
+      "Cast": 48,
+      "Gather": 32,
+      "Sub": 16,
+      "Shape": 80,
+      "Expand": 40,
+      "ConstantOfShape": 32,
+      "Equal": 24,
+      "Where": 24,
+      "ScatterND": 8,
+      "Sqrt": 24,
+      "Div": 8,
+      "Softmax": 8,
+      "Tile": 8,
+      "Relu": 4
+    },
+    "inputs": [
+      {
+        "name": "curr",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "curr_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "memory",
+        "dtype": "FLOAT",
+        "shape": [
+          28728,
+          1,
+          64
+        ]
+      },
+      {
+        "name": "memory_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          28728,
+          1,
+          64
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "pix_feat_with_mem",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memattn_k15.onnx",
+    "sha256": "a741cf4c6e94daa07a98b8234556767365da74aecf09be9822fa802f06f825dc",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 780,
+      "Mul": 105,
+      "Add": 86,
+      "Transpose": 84,
+      "LayerNormalization": 13,
+      "MatMul": 56,
+      "Unsqueeze": 384,
+      "Concat": 112,
+      "Reshape": 73,
+      "Slice": 48,
+      "Cast": 48,
+      "Gather": 32,
+      "Sub": 16,
+      "Shape": 80,
+      "Expand": 40,
+      "ConstantOfShape": 32,
+      "Equal": 24,
+      "Where": 24,
+      "ScatterND": 8,
+      "Sqrt": 24,
+      "Div": 8,
+      "Softmax": 8,
+      "Tile": 8,
+      "Relu": 4
+    },
+    "inputs": [
+      {
+        "name": "curr",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "curr_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "memory",
+        "dtype": "FLOAT",
+        "shape": [
+          28732,
+          1,
+          64
+        ]
+      },
+      {
+        "name": "memory_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          28732,
+          1,
+          64
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "pix_feat_with_mem",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memattn_steady.onnx",
+    "sha256": "d58c3761d6f1e5ffd77f845e3cec018e571c2a3fc001008aa8cbf1153c91b8b4",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 780,
+      "Mul": 105,
+      "Add": 86,
+      "Transpose": 84,
+      "LayerNormalization": 13,
+      "MatMul": 56,
+      "Unsqueeze": 384,
+      "Concat": 112,
+      "Reshape": 73,
+      "Slice": 48,
+      "Cast": 48,
+      "Gather": 32,
+      "Sub": 16,
+      "Shape": 80,
+      "Expand": 40,
+      "ConstantOfShape": 32,
+      "Equal": 24,
+      "Where": 24,
+      "ScatterND": 8,
+      "Sqrt": 24,
+      "Div": 8,
+      "Softmax": 8,
+      "Tile": 8,
+      "Relu": 4
+    },
+    "inputs": [
+      {
+        "name": "curr",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "curr_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          4096,
+          1,
+          256
+        ]
+      },
+      {
+        "name": "memory",
+        "dtype": "FLOAT",
+        "shape": [
+          28736,
+          1,
+          64
+        ]
+      },
+      {
+        "name": "memory_pos",
+        "dtype": "FLOAT",
+        "shape": [
+          28736,
+          1,
+          64
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "pix_feat_with_mem",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memenc_binarize.onnx",
+    "sha256": "df1647e66cb2946b5bebfee45ef1c13b4d804e17e6bf371d146cead01e036701",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 137,
+      "Greater": 2,
+      "Cast": 4,
+      "Mul": 25,
+      "Add": 29,
+      "Conv": 9,
+      "ReduceMean": 12,
+      "Sub": 7,
+      "Pow": 6,
+      "Sqrt": 6,
+      "Div": 16,
+      "Unsqueeze": 74,
+      "Erf": 6,
+      "Transpose": 9,
+      "MatMul": 4,
+      "Concat": 10,
+      "Shape": 5,
+      "ConstantOfShape": 3,
+      "Expand": 3,
+      "Tile": 2,
+      "Slice": 8,
+      "Sin": 2,
+      "Cos": 2,
+      "Reshape": 3,
+      "Equal": 1,
+      "Where": 1
+    },
+    "inputs": [
+      {
+        "name": "pix_feat",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      },
+      {
+        "name": "pred_masks_high_res",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "object_score_logits",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "maskmem_features",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ]
+      },
+      {
+        "name": "maskmem_pos_enc",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memenc_binarize_fonly.onnx",
+    "sha256": "d0d402de56d22e38374ed47620fddcfc680987c2e489c5a5a6f2ec68d56e00d1",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 137,
+      "Greater": 2,
+      "Cast": 4,
+      "Mul": 25,
+      "Add": 29,
+      "Conv": 9,
+      "ReduceMean": 12,
+      "Sub": 7,
+      "Pow": 6,
+      "Sqrt": 6,
+      "Div": 16,
+      "Unsqueeze": 74,
+      "Erf": 6,
+      "Transpose": 9,
+      "MatMul": 4,
+      "Concat": 10,
+      "Shape": 5,
+      "ConstantOfShape": 3,
+      "Expand": 3,
+      "Tile": 2,
+      "Slice": 8,
+      "Sin": 2,
+      "Cos": 2,
+      "Reshape": 3,
+      "Equal": 1,
+      "Where": 1
+    },
+    "inputs": [
+      {
+        "name": "pix_feat",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      },
+      {
+        "name": "pred_masks_high_res",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "object_score_logits",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "maskmem_features",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memenc_binarize_identout.onnx",
+    "sha256": "9dc4706d615bba7a07ac55602688a159d475ccc48b018a0641d2ac2292a2dbfb",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 137,
+      "Greater": 2,
+      "Cast": 4,
+      "Mul": 25,
+      "Add": 29,
+      "Conv": 9,
+      "ReduceMean": 12,
+      "Sub": 7,
+      "Pow": 6,
+      "Sqrt": 6,
+      "Div": 16,
+      "Unsqueeze": 74,
+      "Erf": 6,
+      "Transpose": 9,
+      "MatMul": 4,
+      "Concat": 10,
+      "Shape": 5,
+      "ConstantOfShape": 3,
+      "Expand": 3,
+      "Tile": 2,
+      "Slice": 8,
+      "Sin": 2,
+      "Cos": 2,
+      "Reshape": 3,
+      "Equal": 1,
+      "Where": 1,
+      "Identity": 2
+    },
+    "inputs": [
+      {
+        "name": "pix_feat",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      },
+      {
+        "name": "pred_masks_high_res",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "object_score_logits",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "maskmem_features",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ]
+      },
+      {
+        "name": "maskmem_pos_enc",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memenc_sigmoid.onnx",
+    "sha256": "14cb51c82ae3d3c9c282547a6ff82312cad20c6de9c23d68a1f1aa51601b2223",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Sigmoid": 1,
+      "Constant": 136,
+      "Mul": 25,
+      "Add": 29,
+      "Conv": 9,
+      "ReduceMean": 12,
+      "Sub": 7,
+      "Pow": 6,
+      "Sqrt": 6,
+      "Div": 16,
+      "Unsqueeze": 74,
+      "Erf": 6,
+      "Cast": 3,
+      "Transpose": 9,
+      "MatMul": 4,
+      "Concat": 10,
+      "Shape": 5,
+      "ConstantOfShape": 3,
+      "Expand": 3,
+      "Tile": 2,
+      "Slice": 8,
+      "Sin": 2,
+      "Cos": 2,
+      "Reshape": 3,
+      "Greater": 1,
+      "Equal": 1,
+      "Where": 1
+    },
+    "inputs": [
+      {
+        "name": "pix_feat",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      },
+      {
+        "name": "pred_masks_high_res",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "object_score_logits",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "maskmem_features",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ]
+      },
+      {
+        "name": "maskmem_pos_enc",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memenc_sigmoid_fonly.onnx",
+    "sha256": "009720a9ff95c07e4b3e9f022c23e3750cc7c182151d4d1195461faf96ba4cb7",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Sigmoid": 1,
+      "Constant": 136,
+      "Mul": 25,
+      "Add": 29,
+      "Conv": 9,
+      "ReduceMean": 12,
+      "Sub": 7,
+      "Pow": 6,
+      "Sqrt": 6,
+      "Div": 16,
+      "Unsqueeze": 74,
+      "Erf": 6,
+      "Cast": 3,
+      "Transpose": 9,
+      "MatMul": 4,
+      "Concat": 10,
+      "Shape": 5,
+      "ConstantOfShape": 3,
+      "Expand": 3,
+      "Tile": 2,
+      "Slice": 8,
+      "Sin": 2,
+      "Cos": 2,
+      "Reshape": 3,
+      "Greater": 1,
+      "Equal": 1,
+      "Where": 1
+    },
+    "inputs": [
+      {
+        "name": "pix_feat",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      },
+      {
+        "name": "pred_masks_high_res",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "object_score_logits",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "maskmem_features",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\memenc_sigmoid_identout.onnx",
+    "sha256": "4a7a7fcc83e0f7915b9d00d97befbf1b1d8a7c64fbc9c47aa8ad29aef7ae9a72",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Sigmoid": 1,
+      "Constant": 136,
+      "Mul": 25,
+      "Add": 29,
+      "Conv": 9,
+      "ReduceMean": 12,
+      "Sub": 7,
+      "Pow": 6,
+      "Sqrt": 6,
+      "Div": 16,
+      "Unsqueeze": 74,
+      "Erf": 6,
+      "Cast": 3,
+      "Transpose": 9,
+      "MatMul": 4,
+      "Concat": 10,
+      "Shape": 5,
+      "ConstantOfShape": 3,
+      "Expand": 3,
+      "Tile": 2,
+      "Slice": 8,
+      "Sin": 2,
+      "Cos": 2,
+      "Reshape": 3,
+      "Greater": 1,
+      "Equal": 1,
+      "Where": 1,
+      "Identity": 2
+    },
+    "inputs": [
+      {
+        "name": "pix_feat",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      },
+      {
+        "name": "pred_masks_high_res",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "object_score_logits",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "maskmem_features",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ]
+      },
+      {
+        "name": "maskmem_pos_enc",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\samheads_cond.onnx",
+    "sha256": "203a5b8c7c0d206c4bd12067f289c68155d45af71990bc7ada6860c13c528ba2",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 356,
+      "Add": 64,
+      "Concat": 49,
+      "Cast": 14,
+      "Div": 5,
+      "Mul": 27,
+      "Sub": 4,
+      "MatMul": 49,
+      "Sin": 2,
+      "Cos": 2,
+      "Equal": 7,
+      "Unsqueeze": 168,
+      "Reshape": 41,
+      "Shape": 12,
+      "ConstantOfShape": 2,
+      "Where": 6,
+      "Expand": 4,
+      "Transpose": 64,
+      "Slice": 10,
+      "Softmax": 7,
+      "Dropout": 7,
+      "LayerNormalization": 9,
+      "Relu": 16,
+      "Gather": 13,
+      "ConvTranspose": 2,
+      "ReduceMean": 2,
+      "Pow": 1,
+      "Sqrt": 1,
+      "Erf": 2,
+      "Gemm": 21,
+      "Sigmoid": 1,
+      "ArgMax": 1,
+      "Flatten": 2,
+      "Greater": 4,
+      "ReduceSum": 2,
+      "GreaterOrEqual": 1,
+      "Identity": 2,
+      "Resize": 1
+    },
+    "inputs": [
+      {
+        "name": "backbone_features",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      },
+      {
+        "name": "fpn0",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          32,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "fpn1",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          128,
+          128
+        ]
+      },
+      {
+        "name": "point_coords",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "name": "point_labels",
+        "dtype": "INT32",
+        "shape": [
+          1,
+          2
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "low_res_multimasks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "high_res_multimasks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "ious",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "low_res_masks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "high_res_masks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "obj_ptr",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256
+        ]
+      },
+      {
+        "name": "object_score_logits",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\samheads_cond_fix.onnx",
+    "sha256": "69c87a3592ac2589918f19bd0e5744e9c13136acdc6cdc99ef19439de6c15b1d",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 21,
+      "Add": 28,
+      "Concat": 5,
+      "Cast": 10,
+      "Div": 5,
+      "Mul": 20,
+      "Sub": 3,
+      "MatMul": 16,
+      "Sin": 1,
+      "Cos": 1,
+      "Equal": 5,
+      "Unsqueeze": 11,
+      "Reshape": 59,
+      "Transpose": 30,
+      "Gemm": 53,
+      "Softmax": 7,
+      "LayerNormalization": 9,
+      "Relu": 16,
+      "Gather": 9,
+      "Slice": 6,
+      "ConvTranspose": 2,
+      "ReduceMean": 2,
+      "Pow": 1,
+      "Sqrt": 1,
+      "Erf": 2,
+      "Sigmoid": 1,
+      "ArgMax": 1,
+      "Flatten": 1,
+      "Greater": 4,
+      "ReduceSum": 2,
+      "Where": 4,
+      "GreaterOrEqual": 1,
+      "Expand": 1,
+      "Resize": 1
+    },
+    "inputs": [
+      {
+        "name": "backbone_features",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      },
+      {
+        "name": "fpn0",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          32,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "fpn1",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          128,
+          128
+        ]
+      },
+      {
+        "name": "point_coords",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "name": "point_labels",
+        "dtype": "INT32",
+        "shape": [
+          1,
+          2
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "low_res_multimasks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "high_res_multimasks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "ious",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "obj_ptr",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256
+        ]
+      },
+      {
+        "name": "object_score_logits",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\samheads_cond_mslite.onnx",
+    "sha256": "6e3a6c30aed04aed0f3bf466246a29d6805192b60fe225b355526a39b0a57a43",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 356,
+      "Add": 63,
+      "Concat": 49,
+      "Cast": 13,
+      "Div": 5,
+      "Mul": 25,
+      "Sub": 3,
+      "MatMul": 49,
+      "Sin": 2,
+      "Cos": 2,
+      "Equal": 7,
+      "Unsqueeze": 168,
+      "Reshape": 41,
+      "Shape": 12,
+      "ConstantOfShape": 2,
+      "Where": 6,
+      "Expand": 4,
+      "Transpose": 64,
+      "Slice": 10,
+      "Softmax": 7,
+      "Dropout": 7,
+      "LayerNormalization": 9,
+      "Relu": 16,
+      "Gather": 13,
+      "ConvTranspose": 2,
+      "ReduceMean": 2,
+      "Pow": 1,
+      "Sqrt": 1,
+      "Erf": 2,
+      "Gemm": 21,
+      "Sigmoid": 1,
+      "ArgMax": 1,
+      "Flatten": 2,
+      "Greater": 4,
+      "ReduceSum": 2,
+      "GreaterOrEqual": 1,
+      "Identity": 2,
+      "Resize": 1
+    },
+    "inputs": [
+      {
+        "name": "backbone_features",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      },
+      {
+        "name": "fpn0",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          32,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "fpn1",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          128,
+          128
+        ]
+      },
+      {
+        "name": "point_coords",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "name": "point_labels",
+        "dtype": "INT32",
+        "shape": [
+          1,
+          2
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "low_res_multimasks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "high_res_multimasks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "ious",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "low_res_masks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "high_res_masks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "obj_ptr",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256
+        ]
+      },
+      {
+        "name": "object_score_logits",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\samheads_cond_sim.onnx",
+    "sha256": "f653e3ba258cfa71379cfde9b1ff617a619b9a2e3c62e16b456eca17a6f5ef67",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 21,
+      "Add": 28,
+      "Concat": 5,
+      "Cast": 10,
+      "Div": 5,
+      "Mul": 20,
+      "Sub": 3,
+      "MatMul": 16,
+      "Sin": 1,
+      "Cos": 1,
+      "Equal": 5,
+      "Unsqueeze": 11,
+      "Reshape": 58,
+      "Transpose": 30,
+      "Gemm": 53,
+      "Softmax": 7,
+      "Dropout": 7,
+      "LayerNormalization": 9,
+      "Relu": 16,
+      "Gather": 9,
+      "Slice": 6,
+      "ConvTranspose": 2,
+      "ReduceMean": 2,
+      "Pow": 1,
+      "Sqrt": 1,
+      "Erf": 2,
+      "Sigmoid": 1,
+      "ArgMax": 1,
+      "Flatten": 2,
+      "Greater": 4,
+      "ReduceSum": 2,
+      "Where": 4,
+      "GreaterOrEqual": 1,
+      "Expand": 1,
+      "Identity": 2,
+      "Resize": 1
+    },
+    "inputs": [
+      {
+        "name": "backbone_features",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      },
+      {
+        "name": "fpn0",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          32,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "fpn1",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          128,
+          128
+        ]
+      },
+      {
+        "name": "point_coords",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "name": "point_labels",
+        "dtype": "INT32",
+        "shape": [
+          1,
+          2
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "low_res_multimasks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "high_res_multimasks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "ious",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "low_res_masks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "high_res_masks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "obj_ptr",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256
+        ]
+      },
+      {
+        "name": "object_score_logits",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\samheads_track.onnx",
+    "sha256": "cfd77ebdecc9c306c776cff530da753f20cfbf4a5d337011bdcea16f56de498e",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 335,
+      "Div": 4,
+      "Cast": 4,
+      "Mul": 28,
+      "Sub": 3,
+      "MatMul": 49,
+      "Sin": 2,
+      "Cos": 2,
+      "Concat": 48,
+      "Add": 64,
+      "Reshape": 42,
+      "Unsqueeze": 153,
+      "Shape": 11,
+      "ConstantOfShape": 2,
+      "Equal": 2,
+      "Where": 3,
+      "Expand": 2,
+      "Transpose": 64,
+      "Slice": 7,
+      "Softmax": 7,
+      "Dropout": 7,
+      "LayerNormalization": 9,
+      "Relu": 16,
+      "Gather": 17,
+      "ConvTranspose": 2,
+      "ReduceMean": 2,
+      "Pow": 1,
+      "Sqrt": 1,
+      "Erf": 2,
+      "Gemm": 21,
+      "Sigmoid": 1,
+      "Greater": 1,
+      "Resize": 1,
+      "ArgMax": 1,
+      "Flatten": 3
+    },
+    "inputs": [
+      {
+        "name": "backbone_features",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      },
+      {
+        "name": "fpn0",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          32,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "fpn1",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          128,
+          128
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "low_res_multimasks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          3,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "high_res_multimasks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          3,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "ious",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          3
+        ]
+      },
+      {
+        "name": "low_res_masks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "high_res_masks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "obj_ptr",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256
+        ]
+      },
+      {
+        "name": "object_score_logits",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\samheads_track_fix.onnx",
+    "sha256": "d96c24e2bc79167220805385c95eaa2a5191cc8e451f8ff592c6f45227395614",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 14,
+      "Add": 23,
+      "Reshape": 54,
+      "Transpose": 27,
+      "MatMul": 14,
+      "Gemm": 50,
+      "LayerNormalization": 9,
+      "Mul": 13,
+      "Softmax": 6,
+      "Relu": 16,
+      "Gather": 9,
+      "Slice": 4,
+      "ConvTranspose": 2,
+      "ReduceMean": 2,
+      "Sub": 2,
+      "Pow": 1,
+      "Sqrt": 1,
+      "Div": 3,
+      "Erf": 2,
+      "Unsqueeze": 5,
+      "Concat": 1,
+      "Sigmoid": 1,
+      "Greater": 1,
+      "Where": 1,
+      "Resize": 1,
+      "ArgMax": 1,
+      "Flatten": 3,
+      "Cast": 1
+    },
+    "inputs": [
+      {
+        "name": "backbone_features",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      },
+      {
+        "name": "fpn0",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          32,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "fpn1",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          128,
+          128
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "low_res_multimasks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          3,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "high_res_multimasks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          3,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "ious",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          3
+        ]
+      },
+      {
+        "name": "low_res_masks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "high_res_masks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "obj_ptr",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256
+        ]
+      },
+      {
+        "name": "object_score_logits",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\samheads_track_sim.onnx",
+    "sha256": "420c83b1aa74d74a06613756954e9cd2146028706a3e8f76a518d51e1a647c2d",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 17
+      }
+    ],
+    "ops": {
+      "Constant": 14,
+      "Add": 23,
+      "Reshape": 54,
+      "Transpose": 27,
+      "Dropout": 7,
+      "MatMul": 14,
+      "Gemm": 50,
+      "LayerNormalization": 9,
+      "Mul": 13,
+      "Softmax": 6,
+      "Relu": 16,
+      "Gather": 9,
+      "Slice": 4,
+      "ConvTranspose": 2,
+      "ReduceMean": 2,
+      "Sub": 2,
+      "Pow": 1,
+      "Sqrt": 1,
+      "Div": 3,
+      "Erf": 2,
+      "Unsqueeze": 5,
+      "Concat": 1,
+      "Sigmoid": 1,
+      "Greater": 1,
+      "Where": 1,
+      "Resize": 1,
+      "ArgMax": 1,
+      "Flatten": 3,
+      "Cast": 1
+    },
+    "inputs": [
+      {
+        "name": "backbone_features",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256,
+          64,
+          64
+        ]
+      },
+      {
+        "name": "fpn0",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          32,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "fpn1",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          64,
+          128,
+          128
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "low_res_multimasks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          3,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "high_res_multimasks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          3,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "ious",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          3
+        ]
+      },
+      {
+        "name": "low_res_masks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          256,
+          256
+        ]
+      },
+      {
+        "name": "high_res_masks",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "obj_ptr",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          256
+        ]
+      },
+      {
+        "name": "object_score_logits",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "path": "pc\\outputs\\onnx\\tinyconv.onnx",
+    "sha256": "86edf4cc0cdf8460dc658ab47f7bfc1c6e15d14d9d76158a2efe6543305f2b4d",
+    "opsets": [
+      {
+        "domain": "",
+        "version": 13
+      }
+    ],
+    "ops": {
+      "Conv": 1
+    },
+    "inputs": [
+      {
+        "name": "x",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          3,
+          8,
+          8
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "y",
+        "dtype": "FLOAT",
+        "shape": [
+          1,
+          8,
+          8,
+          8
+        ]
+      }
+    ]
+  }
+]

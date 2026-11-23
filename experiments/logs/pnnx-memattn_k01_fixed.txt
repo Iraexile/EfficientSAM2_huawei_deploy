@@ -1,0 +1,69 @@
+pnnxparam = C:\Users\hp\EfficientSAM2\experiments/artifacts/models/memattn_k01_fixed.pnnx.param
+pnnxbin = C:\Users\hp\EfficientSAM2\experiments/artifacts/models/memattn_k01_fixed.pnnx.bin
+pnnxpy = C:\Users\hp\EfficientSAM2\experiments/artifacts/models/memattn_k01_fixed_pnnx.py
+pnnxonnx = C:\Users\hp\EfficientSAM2\experiments/artifacts/models/memattn_k01_fixed.pnnx.onnx
+ncnnparam = C:\Users\hp\EfficientSAM2\experiments/artifacts/models/memattn_k01_fixed.ncnn.param
+ncnnbin = C:\Users\hp\EfficientSAM2\experiments/artifacts/models/memattn_k01_fixed.ncnn.bin
+ncnnpy = C:\Users\hp\EfficientSAM2\experiments/artifacts/models/memattn_k01_fixed_ncnn.py
+fp16 = 0
+optlevel = 2
+device = cpu
+inputshape = [4096,1,256]f32,[4096,1,256]f32,[4100,1,64]f32,[4100,1,64]f32
+inputshape2 = 
+input = 
+input2 = 
+customop = 
+moduleop = 
+get inputshape from traced inputs
+inputshape = [4096,1,256]f32,[4096,1,256]f32,[4100,1,64]f32,[4100,1,64]f32
+inputshape2 = 
+############# pass_level0 onnx 
+inline_containers ...                 0.00ms
+eliminate_noop ...                    0.55ms
+fold_constants ...                    0.29ms
+canonicalize ...                      0.34ms
+shape_inference ...               2026-11-24 00:33:24.7569215 [W:onnxruntime:pnnx, cpuid_info.cc:105 onnxruntime::CPUIDInfo::LogEarlyWarning] Unknown CPU vendor. cpuinfo_vendor value: 0
+ 1378.42ms
+fold_constants_dynamic_shape ...      0.30ms
+inline_if_graph ...                   0.04ms
+fuse_constant_as_attribute ...        0.31ms
+eliminate_noop_with_shape ...         0.25ms
+┌────────────────────┬──────────┬──────────┐
+│                    │ orig     │ opt      │
+├────────────────────┼──────────┼──────────┤
+│ node               │ 465      │ 461      │
+│ initializer        │ 294      │ 165      │
+│ functions          │ 0        │ 0        │
+├────────────────────┼──────────┼──────────┤
+│ nn module op       │ 0        │ 0        │
+│ custom module op   │ 0        │ 0        │
+│ aten op            │ 0        │ 0        │
+│ prims op           │ 0        │ 0        │
+│ onnx native op     │ 465      │ 461      │
+├────────────────────┼──────────┼──────────┤
+│ Add                │ 30       │ 30       │
+│ Concat             │ 20       │ 20       │
+│ Gather             │ 32       │ 32       │
+│ Gemm               │ 40       │ 40       │
+│ Identity           │ 4        │ 0        │
+│ LayerNormalization │ 13       │ 13       │
+│ MatMul             │ 16       │ 16       │
+│ Mul                │ 81       │ 81       │
+│ Relu               │ 4        │ 4        │
+│ Reshape            │ 113      │ 113      │
+│ Slice              │ 12       │ 12       │
+│ Softmax            │ 8        │ 8        │
+│ Sub                │ 16       │ 16       │
+│ Transpose          │ 44       │ 44       │
+│ Unsqueeze          │ 32       │ 32       │
+└────────────────────┴──────────┴──────────┘
+############# pass_level1 onnx
+############# pass_level2
+############# pass_level3
+############# pass_level4
+############# pass_level5
+############# pass_ncnn
+model inputshape = [4096,1,256]f32,[4096,1,256]f32,[4100,1,64]f32,[4100,1,64]f32
+FLOPS = 186.79G
+memory OPS = 571.984M
+exit_code=0

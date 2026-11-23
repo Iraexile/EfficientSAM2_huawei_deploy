@@ -1,0 +1,55 @@
+pnnxparam = C:\Users\hp\EfficientSAM2\experiments/artifacts/models/matmul.pnnx.param
+pnnxbin = C:\Users\hp\EfficientSAM2\experiments/artifacts/models/matmul.pnnx.bin
+pnnxpy = C:\Users\hp\EfficientSAM2\experiments/artifacts/models/matmul_pnnx.py
+pnnxonnx = C:\Users\hp\EfficientSAM2\experiments/artifacts/models/matmul.pnnx.onnx
+ncnnparam = C:\Users\hp\EfficientSAM2\experiments/artifacts/models/matmul.ncnn.param
+ncnnbin = C:\Users\hp\EfficientSAM2\experiments/artifacts/models/matmul.ncnn.bin
+ncnnpy = C:\Users\hp\EfficientSAM2\experiments/artifacts/models/matmul_ncnn.py
+fp16 = 0
+optlevel = 2
+device = cpu
+inputshape = [16,16]f32,[16,16]f32
+inputshape2 = 
+input = 
+input2 = 
+customop = 
+moduleop = 
+get inputshape from traced inputs
+inputshape = [16,16]f32,[16,16]f32
+inputshape2 = 
+############# pass_level0 onnx 
+inline_containers ...                 0.00ms
+eliminate_noop ...                    0.00ms
+fold_constants ...                    0.00ms
+canonicalize ...                      0.00ms
+shape_inference ...               2026-11-24 00:33:20.8834280 [W:onnxruntime:pnnx, cpuid_info.cc:105 onnxruntime::CPUIDInfo::LogEarlyWarning] Unknown CPU vendor. cpuinfo_vendor value: 0
+   31.78ms
+fold_constants_dynamic_shape ...      0.00ms
+inline_if_graph ...                   0.00ms
+fuse_constant_as_attribute ...        0.00ms
+eliminate_noop_with_shape ...         0.00ms
+┌──────────────────┬──────────┬──────────┐
+│                  │ orig     │ opt      │
+├──────────────────┼──────────┼──────────┤
+│ node             │ 1        │ 1        │
+│ initializer      │ 0        │ 0        │
+│ functions        │ 0        │ 0        │
+├──────────────────┼──────────┼──────────┤
+│ nn module op     │ 0        │ 0        │
+│ custom module op │ 0        │ 0        │
+│ aten op          │ 0        │ 0        │
+│ prims op         │ 0        │ 0        │
+│ onnx native op   │ 1        │ 1        │
+├──────────────────┼──────────┼──────────┤
+│ MatMul           │ 1        │ 1        │
+└──────────────────┴──────────┴──────────┘
+############# pass_level1 onnx
+############# pass_level2
+############# pass_level3
+############# pass_level4
+############# pass_level5
+############# pass_ncnn
+model inputshape = [16,16]f32,[16,16]f32
+FLOPS = 8.192K
+memory OPS = 768
+exit_code=0

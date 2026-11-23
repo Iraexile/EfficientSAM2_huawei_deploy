@@ -1,0 +1,32 @@
+ScatterND_51 ['15', '39', '38'] ['40']
+producer input: "14"
+output: "15"
+name: "Tensor.permute_28"
+op_type: "Tensor.permute"
+attribute {
+  name: "dims"
+  ints: 0
+  ints: 2
+  ints: 1
+  ints: 3
+  type: INTS
+}
+
+producer input: "/ma/layers.0/self_attn/Concat_9_output_0.data"
+output: "39"
+name: "/ma/layers.0/self_attn/Concat_9_output_0"
+op_type: "pnnx.Attribute"
+
+producer input: "37"
+output: "38"
+name: "Tensor.expand_16"
+op_type: "Tensor.expand"
+attribute {
+  name: "sizes"
+  ints: -1
+  ints: -1
+  ints: 4096
+  ints: 256
+  type: INTS
+}
+

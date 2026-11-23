@@ -1,0 +1,4 @@
+matmul: NCNN_PC_CPU maxabs=0 shape=(16, 16) vulkan=OFF
+attention: NCNN_PC_CPU maxabs=1.11758709e-08 shape=(16, 16) vulkan=OFF
+memattn_ncnn_layout dims=3 w=64 h=64 d=1 c=256 elempack=1
+memattn_k01_fixed: NCNN_PC_CPU_vs_ORT maxabs=2.95639038e-05 violations=0/1048576 shape=(1, 256, 64, 64) vulkan=OFF
