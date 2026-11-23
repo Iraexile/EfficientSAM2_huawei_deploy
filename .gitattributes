@@ -1,0 +1,4 @@
+experiments/** text eol=lf
+# Preserve captured tool output and upstream reference files byte for byte.
+experiments/logs/** -text -whitespace
+experiments/evidence/** -text -whitespace
