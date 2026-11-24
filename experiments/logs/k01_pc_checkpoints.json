@@ -1,0 +1,191 @@
+[
+  {
+    "layer": "ln_40",
+    "type": "LayerNorm",
+    "blob": "185",
+    "onnx_node": "/ma/layers.0/norm1/LayerNormalization",
+    "maxabs": 1.0728836059570312e-06,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "sdpa_227",
+    "type": "SDPA",
+    "blob": "237",
+    "onnx_node": "/ma/layers.0/self_attn/MatMul_1",
+    "maxabs": 1.3113021850585938e-06,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "ln_41",
+    "type": "LayerNorm",
+    "blob": "245",
+    "onnx_node": "/ma/layers.0/norm2/LayerNormalization",
+    "maxabs": 3.337860107421875e-06,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "sdpa_228",
+    "type": "SDPA",
+    "blob": "278",
+    "onnx_node": "/ma/layers.0/cross_attn_image/MatMul_1",
+    "maxabs": 1.6570091247558594e-05,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "ln_42",
+    "type": "LayerNorm",
+    "blob": "286",
+    "onnx_node": "/ma/layers.0/norm3/LayerNormalization",
+    "maxabs": 1.6450881958007812e-05,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "ln_43",
+    "type": "LayerNorm",
+    "blob": "297",
+    "onnx_node": "/ma/layers.1/norm1/LayerNormalization",
+    "maxabs": 3.844499588012695e-05,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "sdpa_229",
+    "type": "SDPA",
+    "blob": "349",
+    "onnx_node": "/ma/layers.1/self_attn/MatMul_1",
+    "maxabs": 5.2638351917266846e-06,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "ln_44",
+    "type": "LayerNorm",
+    "blob": "357",
+    "onnx_node": "/ma/layers.1/norm2/LayerNormalization",
+    "maxabs": 5.745887756347656e-05,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "sdpa_230",
+    "type": "SDPA",
+    "blob": "384",
+    "onnx_node": "/ma/layers.1/cross_attn_image/MatMul_1",
+    "maxabs": 1.2159347534179688e-05,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "ln_45",
+    "type": "LayerNorm",
+    "blob": "392",
+    "onnx_node": "/ma/layers.1/norm3/LayerNormalization",
+    "maxabs": 5.0224363803863525e-05,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "ln_46",
+    "type": "LayerNorm",
+    "blob": "403",
+    "onnx_node": "/ma/layers.2/norm1/LayerNormalization",
+    "maxabs": 3.9577484130859375e-05,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "sdpa_231",
+    "type": "SDPA",
+    "blob": "455",
+    "onnx_node": "/ma/layers.2/self_attn/MatMul_1",
+    "maxabs": 2.9921531677246094e-05,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "ln_47",
+    "type": "LayerNorm",
+    "blob": "463",
+    "onnx_node": "/ma/layers.2/norm2/LayerNormalization",
+    "maxabs": 3.9711594581604004e-05,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "sdpa_232",
+    "type": "SDPA",
+    "blob": "490",
+    "onnx_node": "/ma/layers.2/cross_attn_image/MatMul_1",
+    "maxabs": 2.205371856689453e-06,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "ln_48",
+    "type": "LayerNorm",
+    "blob": "498",
+    "onnx_node": "/ma/layers.2/norm3/LayerNormalization",
+    "maxabs": 4.087388515472412e-05,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "ln_49",
+    "type": "LayerNorm",
+    "blob": "509",
+    "onnx_node": "/ma/layers.3/norm1/LayerNormalization",
+    "maxabs": 2.9265880584716797e-05,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "sdpa_233",
+    "type": "SDPA",
+    "blob": "561",
+    "onnx_node": "/ma/layers.3/self_attn/MatMul_1",
+    "maxabs": 1.0371208190917969e-05,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "ln_50",
+    "type": "LayerNorm",
+    "blob": "569",
+    "onnx_node": "/ma/layers.3/norm2/LayerNormalization",
+    "maxabs": 3.269314765930176e-05,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "sdpa_234",
+    "type": "SDPA",
+    "blob": "596",
+    "onnx_node": "/ma/layers.3/cross_attn_image/MatMul_1",
+    "maxabs": 2.5331974029541016e-06,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "ln_51",
+    "type": "LayerNorm",
+    "blob": "604",
+    "onnx_node": "/ma/layers.3/norm3/LayerNormalization",
+    "maxabs": 3.477931022644043e-05,
+    "violations": 0,
+    "elements": 1048576
+  },
+  {
+    "layer": "ln_52",
+    "type": "LayerNorm",
+    "blob": "613",
+    "onnx_node": "/ma/norm/LayerNormalization",
+    "maxabs": 2.9325485229492188e-05,
+    "violations": 0,
+    "elements": 1048576
+  }
+]

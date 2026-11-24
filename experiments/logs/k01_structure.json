@@ -1,0 +1,84 @@
+{
+  "inputs": {
+    "curr": {
+      "shape": [
+        4096,
+        1,
+        256
+      ],
+      "dtype": "float32"
+    },
+    "curr_pos": {
+      "shape": [
+        4096,
+        1,
+        256
+      ],
+      "dtype": "float32"
+    },
+    "memory": {
+      "shape": [
+        4100,
+        1,
+        64
+      ],
+      "dtype": "float32"
+    },
+    "memory_pos": {
+      "shape": [
+        4100,
+        1,
+        64
+      ],
+      "dtype": "float32"
+    }
+  },
+  "output": [
+    1,
+    256,
+    64,
+    64
+  ],
+  "ncnn_counts": {
+    "Input": 4,
+    "Split": 53,
+    "BinaryOp": 109,
+    "Permute": 35,
+    "Reshape": 134,
+    "Gemm": 40,
+    "Slice": 20,
+    "MemoryData": 2,
+    "ExpandDims": 32,
+    "Concat": 20,
+    "Eltwise": 1,
+    "LayerNorm": 13,
+    "SDPA": 8,
+    "ReLU": 4
+  },
+  "onnx_counts": {
+    "Constant": 780,
+    "Mul": 105,
+    "Add": 86,
+    "Transpose": 84,
+    "LayerNormalization": 13,
+    "MatMul": 56,
+    "Unsqueeze": 384,
+    "Concat": 112,
+    "Reshape": 73,
+    "Slice": 48,
+    "Cast": 48,
+    "Gather": 32,
+    "Sub": 16,
+    "Shape": 80,
+    "Expand": 40,
+    "ConstantOfShape": 32,
+    "Equal": 24,
+    "Where": 24,
+    "ScatterND": 8,
+    "Sqrt": 24,
+    "Div": 8,
+    "Softmax": 8,
+    "Tile": 8,
+    "Relu": 4
+  }
+}

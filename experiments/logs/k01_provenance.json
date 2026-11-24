@@ -1,0 +1,57 @@
+[
+  {
+    "path": "pc/outputs/onnx/memattn_k01.onnx",
+    "sha256": "F25320C233AB20AD598810E8F84A96D78ECE675398F06E6B6E3DC2F9C6089997",
+    "bytes": 129406062
+  },
+  {
+    "path": "experiments/artifacts/models/memattn_k01.repaired.onnx",
+    "sha256": "6F5A355DFCB34A4C35ABD1099EAD592287D557035B3507B04F288A58B79EAC00",
+    "bytes": 129476976
+  },
+  {
+    "path": "experiments/artifacts/k01-strict/k01.param",
+    "sha256": "BA37C3844F1E17859E50998523376B3C5DD20BDF47212A91EE76D5D81BD3E8DE",
+    "bytes": 36484
+  },
+  {
+    "path": "experiments/artifacts/k01-strict/k01.bin",
+    "sha256": "FFD260C42E4B4BBFEE502105BEBD21D4DBBE8CB82FABF97B8F79144F76B00AEB",
+    "bytes": 27883840
+  },
+  {
+    "path": "experiments/artifacts/k01-strict/refs-full.txt",
+    "sha256": "D88982F4C42F5C39864849C066C1D338A0A387C9194654149B09546741952623",
+    "bytes": 31180
+  },
+  {
+    "path": "pc/device_vectors/memattn_004/case.txt",
+    "sha256": "839B90015B09C8A4133FF238CD034F82AC697EA60D957832E50912170E99812E",
+    "bytes": 319
+  },
+  {
+    "path": "pc/device_vectors/memattn_004/in_curr.bin",
+    "sha256": "91803DEA5D1B5A33B4B3838261593F67E51B072BD1C50C1DD9297B0E79635895",
+    "bytes": 4194304
+  },
+  {
+    "path": "pc/device_vectors/memattn_004/in_curr_pos.bin",
+    "sha256": "42D482F9D0C8AA2190B662DBF758881B7DED28D95727655A892CDA2C3174E04D",
+    "bytes": 4194304
+  },
+  {
+    "path": "pc/device_vectors/memattn_004/in_memory.bin",
+    "sha256": "1BA037AAE48B7CCD30733FC663C1E9E4BCD8A777677B68869CFA12C6C5FA50F9",
+    "bytes": 1049600
+  },
+  {
+    "path": "pc/device_vectors/memattn_004/in_memory_pos.bin",
+    "sha256": "FE59846EE3598C403FA42F7A398B541CD1D3417E9503D46C3DEFC4A77BE13443",
+    "bytes": 1049600
+  },
+  {
+    "path": "pc/device_vectors/memattn_004/out_pix_feat_with_mem.bin",
+    "sha256": "8C78730BE4C97F50E7812F4B9CF667CE6D393754C5F2635BC72403406FDD7522",
+    "bytes": 4194304
+  }
+]

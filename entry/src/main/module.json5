@@ -12,6 +12,13 @@
     "pages": "$profile:main_pages",
     "abilities": [
       {
+        "name": "MemattnK01Ability",
+        "srcEntry": "./ets/gpuprobe/MemattnK01Ability.ets",
+        "startWindowIcon": "$media:startIcon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true
+      },
+      {
         "name": "GpuProbeAbility",
         "srcEntry": "./ets/gpuprobe/GpuProbeAbility.ets",
         "startWindowIcon": "$media:startIcon",

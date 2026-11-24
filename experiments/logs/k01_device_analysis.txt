@@ -1,0 +1,52 @@
+{
+  "pytorch_final": {
+    "maxabs": 4.00543212890625e-05,
+    "violations": 0,
+    "total": 1048576
+  },
+  "trials": [
+    {
+      "layers": "475",
+      "checkpoints": "612",
+      "encode_ms": "56.567817",
+      "submit_wait_ms": "9552.894694",
+      "readback_ms": "4329.364703",
+      "compare_save_ms": "62235.092496",
+      "diagnostic_wall_ms": "83724.287188",
+      "peak_requested_bytes": "120605696",
+      "cpu_forward_calls": "0",
+      "result": "0",
+      "trial": "fulltrial1.txt"
+    },
+    {
+      "layers": "475",
+      "checkpoints": "612",
+      "encode_ms": "58.504068",
+      "submit_wait_ms": "9722.640627",
+      "readback_ms": "4553.274997",
+      "compare_save_ms": "68281.575620",
+      "diagnostic_wall_ms": "90449.643437",
+      "peak_requested_bytes": "120605696",
+      "cpu_forward_calls": "0",
+      "result": "0",
+      "trial": "fulltrial2.txt"
+    },
+    {
+      "layers": "475",
+      "checkpoints": "34",
+      "encode_ms": "62.114058",
+      "submit_wait_ms": "9245.556404",
+      "readback_ms": "999.623591",
+      "compare_save_ms": "6239.257343",
+      "diagnostic_wall_ms": "16997.995000",
+      "peak_requested_bytes": "120605696",
+      "cpu_forward_calls": "0",
+      "result": "0",
+      "trial": "trial1.txt"
+    }
+  ],
+  "paths": {
+    "GPU_BUFFER_METADATA_ALIAS": 219,
+    "VULKAN_FORWARD": 252
+  }
+}

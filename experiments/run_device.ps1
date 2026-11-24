@@ -48,10 +48,7 @@ if($Stage -eq 'gpu') {
     }
     HdcCall -Arguments @('shell','hilog -x') | Set-Content "$logs/hilog.txt"
 } else {
-    # Run only after explicit Vulkan smoke is reviewed. This Net path may mix CPU/GPU.
-    foreach($ext in @('param','bin')) {Push "$PSScriptRoot/artifacts/models/memattn_k01_fixed.ncnn.$ext" "$remote/memattn.$ext"}
-    Push "$root/pc/device_vectors/memattn_004" "$remote/memattn_004"
-    foreach($mode in @('cpu','vulkan')) {RunProbe "memattn-$mode" "./ncnn_case $mode memattn.param memattn.bin memattn_004 out/memattn-$mode.bin"}
+    throw 'Legacy Net execution cannot prove absence of CPU fallback. Use experiments/run_k01_strict.ps1 and MemattnK01Ability for k01 validation.'
 }
 # Keep all outputs, including predictions, to enable offline parity/mask analysis.
 HdcCall -Arguments @('file','recv',"$remote/out","$logs/raw-out")

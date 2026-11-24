@@ -37,6 +37,8 @@
 
 ## 本轮离线结果
 
+2026-11-24 k01更新：独立MemattnK01Ability完成475层显式路径映射、612个非输入张量与PC逐点比较、21个关键中间结果和最终输出ONNX对照、最终PyTorch golden对照。两次完整运行635项比较均符合原容差；具体PC独立复核、计时边界和风险见experiments/K01_STRICT_GPU_REPORT.md及logs/k01_device_audit.json。禁止把旧Net入口的Vulkan选项当作无回退证明；该入口现在拒绝k01执行。本轮仅k01，等待审核再扩展。
+
 2026-11-24 真机第一阶段更新：Maleoon 920显式Vulkan Gemm/Softmax/Gemm提交、读回和PC对齐已成功，详见experiments/GPU_DEVICE_RESULT.md。原shell入口退出126；改用独立签名GpuProbeAbility。真实memattn、NPU及完整模型仍待用户审核后验证。
 
 - 已完成：Git 基线；71 例审计（58 OK/13 FAIL）；42 个原始 ONNX 的 Shape/dtype/opset/hash 清单；原 HAP 构建；3 个独立 ARM64 程序构建。
