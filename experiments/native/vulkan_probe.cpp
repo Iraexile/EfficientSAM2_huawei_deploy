@@ -53,9 +53,10 @@ int main() {
                 kt.row(j)[i]=float((i*5+j*2)%17-8)/32;
                 v.row(i)[j]=float((i*3+j*7)%23-11)/32;
             }
-            ncnn::ParamDict mp; mp.set(0,0); mp.set(1,0);
-            ncnn::ParamDict sp; sp.set(0,1); // 2D ncnn axis 1 = row width
-            auto* mm=layer("MatMul",dev,opt,mp);
+            ncnn::ParamDict mp; mp.set(0,1.f); mp.set(1,1.f); mp.set(2,0); mp.set(3,0);
+            ncnn::ParamDict sp; sp.set(0,1); sp.set(1,1); // modern Softmax axis convention
+            printf("matrix_backend=Gemm_vulkan alpha=1 beta=1 transA=0 transB=0\n");
+            auto* mm=layer("Gemm",dev,opt,mp);
             auto* sm=layer("Softmax",dev,opt,sp);
             ncnn::VkMat a,b,c;
             std::vector<ncnn::VkMat> scores(1), output(1);
@@ -67,6 +68,7 @@ int main() {
             cmd.record_download(scores[0],score_cpu,opt);
             // Submit separately so MatMul has an independent numerical check.
             check(cmd.submit_and_wait(),"matmul_submit_and_wait");
+            for(int i=0;i<N;i++) {printf("GPU_MATMUL_ROW %d",i);for(int j=0;j<N;j++)printf(" %.9g",score_cpu.row(i)[j]);printf("\n");}
             if(score_cpu.dims!=2 || score_cpu.w!=N || score_cpu.h!=N || score_cpu.elempack!=1)
                 throw std::runtime_error("MatMul shape/packing mismatch");
             double mmerr=0;
@@ -82,6 +84,7 @@ int main() {
             check(mm->forward({scores[0],c},output,attn,opt),"attention_av_dispatch");
             attn.record_download(output[0],out_cpu,opt);
             check(attn.submit_and_wait(),"attention_submit_and_wait");
+            for(int i=0;i<N;i++) {printf("GPU_ATTENTION_ROW %d",i);for(int j=0;j<D;j++)printf(" %.9g",out_cpu.row(i)[j]);printf("\n");}
             if(out_cpu.dims!=2 || out_cpu.w!=D || out_cpu.h!=N || out_cpu.elempack!=1)
                 throw std::runtime_error("Attention shape/packing mismatch");
             double err=0;

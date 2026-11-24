@@ -53,3 +53,6 @@
 *.tar.gz
 *.hap
 /pc/.push_md5.json
+# Raw device logs may include unrelated application/system information.
+/experiments/logs/gpu-*.txt
+/experiments/logs/device-*/

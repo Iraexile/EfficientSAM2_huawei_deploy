@@ -24,9 +24,13 @@ HdcCall -Arguments @('shell',"chmod 755 $remote/vulkan_probe $remote/nnrt_probe 
 HdcCall -Arguments @('shell','uname -a') | Set-Content "$logs/uname.txt"
 HdcCall -Arguments @('shell','param get const.product.software.version') | Set-Content "$logs/system-version.txt"
 function RunProbe([string]$Name,[string]$Command) {
-    HdcCall -Arguments @('shell',"cd $remote && LD_LIBRARY_PATH=$remote $Command > $remote/out/$Name.txt 2>&1; echo REMOTE_EXIT=`$?") | Set-Content "$logs/$Name-exit.txt"
+    $remoteResult=HdcCall -Arguments @('shell',"cd $remote && LD_LIBRARY_PATH=$remote $Command > $remote/out/$Name.txt 2>&1; echo REMOTE_EXIT=`$?")
+    $remoteResult | Set-Content "$logs/$Name-exit.txt"
     HdcCall -Arguments @('file','recv',"$remote/out/$Name.txt","$logs/$Name.txt")
     Get-Content "$logs/$Name.txt"
+    if($Stage -eq 'gpu' -and "$remoteResult" -notmatch 'REMOTE_EXIT=0\s*$') {
+        throw "GPU shell probe did not succeed: $remoteResult. See GPU_DEVICE_RESULT.md for the signed GpuProbeAbility path."
+    }
 }
 if($Stage -eq 'gpu') {
     RunProbe 'vulkan' './vulkan_probe'

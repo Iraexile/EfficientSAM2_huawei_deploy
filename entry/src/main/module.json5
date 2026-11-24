@@ -12,6 +12,13 @@
     "pages": "$profile:main_pages",
     "abilities": [
       {
+        "name": "GpuProbeAbility",
+        "srcEntry": "./ets/gpuprobe/GpuProbeAbility.ets",
+        "startWindowIcon": "$media:startIcon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true
+      },
+      {
         "name": "EntryAbility",
         "srcEntry": "./ets/entryability/EntryAbility.ets",
         "description": "$string:EntryAbility_desc",

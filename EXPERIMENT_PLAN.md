@@ -37,6 +37,8 @@
 
 ## 本轮离线结果
 
+2026-11-24 真机第一阶段更新：Maleoon 920显式Vulkan Gemm/Softmax/Gemm提交、读回和PC对齐已成功，详见experiments/GPU_DEVICE_RESULT.md。原shell入口退出126；改用独立签名GpuProbeAbility。真实memattn、NPU及完整模型仍待用户审核后验证。
+
 - 已完成：Git 基线；71 例审计（58 OK/13 FAIL）；42 个原始 ONNX 的 Shape/dtype/opset/hash 清单；原 HAP 构建；3 个独立 ARM64 程序构建。
 - 已完成：ncnn/pnnx 20261020 的最小模型转换和 PC CPU 验证；最小 Attention 对照 maxabs=1.1176e-8。
 - 已完成局部修复：原 memattn_k01 转换残留 8 个 ScatterND，尽管转换器 exit=0。按固定索引语义替换为 Identity 或 Slice+Concat，保留 4 个 pointer token。原图/改写图在两组输入逐位一致；改写后 ncnn PC CPU 对照 ORT maxabs=2.9564e-5，0/1048576 超限。
