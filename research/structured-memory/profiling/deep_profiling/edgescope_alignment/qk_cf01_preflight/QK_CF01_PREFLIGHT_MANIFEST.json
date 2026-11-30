@@ -1,0 +1,261 @@
+{
+  "experiment": "QK-CF-01 Preflight & Hash Audit",
+  "run": "qk-cf01-preflight-20261130-130047",
+  "overall_status": "FAIL",
+  "scope": {
+    "correctness_smoke_only": true,
+    "warmup_samples": 0,
+    "formal_measured_samples": 0,
+    "wave1_started": false,
+    "wave2_started": false,
+    "slm1_or_gemm_executed": false,
+    "new_kernel_developed": false,
+    "remote_push": false
+  },
+  "implementation": {
+    "repository_shader_source_path": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\gpu_fine_profile\\ncnn_source_20261020\\src\\src\\layer\\vulkan\\shader\\sdpa_cross.comp",
+    "repository_shader_source_bytes": 13013,
+    "repository_shader_source_sha256": "57a100d3efaf7e7fd1fc076883dddd8dbec04b562507e5adb6b06ac9094097dd",
+    "embedded_header_path": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\gpu_fine_profile\\ncnn_source_20261020\\build-ohos-arm64\\src\\layer\\vulkan\\shader\\sdpa_cross.comp.hex.h",
+    "embedded_source_bytes": 10361,
+    "embedded_source_sha256": "0964955d0c6324775ff7e47695f3d8430ddecfc21786a1219908b9a5a9336bda",
+    "shader_source_sha256": "0964955d0c6324775ff7e47695f3d8430ddecfc21786a1219908b9a5a9336bda",
+    "source_matches_embedded_registry_bytes": false,
+    "source_tokens_ignore_comments_whitespace_match": true,
+    "implementation": "QK_CURRENT",
+    "shader_type": "sdpa_cross",
+    "shader_type_index": 301,
+    "precision": "FP32",
+    "transB": 1,
+    "scale": 0.0625,
+    "local_size_requested": [
+      8,
+      8,
+      1
+    ],
+    "options": {
+      "use_shader_local_memory": false,
+      "use_packing_layout": false,
+      "use_fp16_packed": false,
+      "use_fp16_storage": false,
+      "use_fp16_arithmetic": false,
+      "use_fp16_uniform": false,
+      "use_cooperative_matrix": false
+    },
+    "original_slm0_deduplication": "Original and SLM0 are the same sdpa_cross implementation with use_shader_local_memory=false; not separate variants.",
+    "model_path_evidence": [
+      "pc/p4/native/p4_graph.cpp",
+      "pc/structured_memory/gpu_fine_profile/ncnn_source_20261020/src/src/layer/vulkan/sdpa_vulkan.cpp"
+    ],
+    "dispatch": "groups=((N+3)/4,(M+3)/4,1); one QK dispatch per case"
+  },
+  "device_capabilities_file": "QK_CF01_DEVICE_CAPABILITIES.json",
+  "build": {
+    "signed_hap": "artifacts/qk-cf01-preflight-signed.hap",
+    "runner_from_hap": "artifacts/libqk_cf01_preflight_probe.from_hap.so",
+    "build_manifest": "artifacts/build_manifest.json",
+    "build_config": {
+      "product": "default",
+      "architecture": "arm64-v8a",
+      "build_command": "hvigorw.bat --mode module -p product=default assembleHap --no-daemon",
+      "CXX_STANDARD": 17,
+      "compile_options": [
+        "-O2"
+      ],
+      "CXX_VISIBILITY_PRESET": "hidden",
+      "link_options": [
+        "-Wl,--exclude-libs,ALL",
+        "-Wl,-Bsymbolic"
+      ],
+      "DEVECO_SDK_HOME": "D:\\DevEco Studio\\sdk",
+      "JAVA_HOME": "D:\\DevEco Studio\\jbr"
+    },
+    "ncnn_version": "1.0.20261127",
+    "install_log": "install.log",
+    "build_log": "build.log"
+  },
+  "hashes": {
+    "QK_CURRENT": {
+      "shader_sha256": "2d1aefcded67274d7b7f1668c383b78ed48b882ab260d8f0f8371387f86b52f3",
+      "shader_file": "device_results/<run>/<case>/qk_current_loaded.spv",
+      "shader_hash_note": "Device-returned post-local-size-injection SPIR-V; identical in both cases; not repository GLSL or ncnn FNV source hash",
+      "shader_source_sha256": "0964955d0c6324775ff7e47695f3d8430ddecfc21786a1219908b9a5a9336bda",
+      "shader_source_file": "device_results/<run>/<case>/qk_current_shader_source.comp",
+      "build_sha256": "7d17f175d97672a93262d66e6e0249dc8807b9a58a81f8a46ef84d49bdd853e6",
+      "build_file": "artifacts/qk-cf01-preflight-signed.hap",
+      "build_composite_sha256": "8f856519412e9160ae3f9fa4676ff2100127bbec446cf870ce005cae42224ae6",
+      "build_composite_file": "artifacts/build_composite_manifest.json",
+      "runner_sha256": "1b4bd5526ec841f0cf32a1ed0f8f1bb9ebcd38e7d54c109f8d5d92c8b2343303",
+      "runner_file": "artifacts/libqk_cf01_preflight_probe.from_hap.so",
+      "ncnn_version": "1.0.20261127"
+    },
+    "cases": {
+      "dynamic_topk_f007_l0_qk": {
+        "input_sha256": "a112acf0b5808e6a4c08772d3f0cf8643f1744fed7382d3082cc605caa7acf05",
+        "reference_sha256": "c3eb4a57a15d6d91adcb0cfd519c57d3c22fc899132f3bd20ed78a8f6221ec38",
+        "shader_sha256": "2d1aefcded67274d7b7f1668c383b78ed48b882ab260d8f0f8371387f86b52f3",
+        "shader_source_sha256": "0964955d0c6324775ff7e47695f3d8430ddecfc21786a1219908b9a5a9336bda",
+        "shader_pre_local_sha256": "855fe7b237e7154eee9407728d21635b3c7fc4dfa157749c734d8f72ba787040"
+      },
+      "dynamic_mtp_f007_l1_qk": {
+        "input_sha256": "3be8eecb7809a0711d0a32eb9b92fef82a22da2a76c18a7d1b97e769dbb87934",
+        "reference_sha256": "29116a08a764b51e89e28268617956206ecdf0da493b061e98e16faabab7be6b",
+        "shader_sha256": "2d1aefcded67274d7b7f1668c383b78ed48b882ab260d8f0f8371387f86b52f3",
+        "shader_source_sha256": "0964955d0c6324775ff7e47695f3d8430ddecfc21786a1219908b9a5a9336bda",
+        "shader_pre_local_sha256": "855fe7b237e7154eee9407728d21635b3c7fc4dfa157749c734d8f72ba787040"
+      }
+    },
+    "composite_definition": "SHA-256 of canonical UTF-8 JSON: kind, case, and ordered members with name, bytes, sha256",
+    "input_reference_composite_recheck": {
+      "dynamic_topk_f007_l0_qk": {
+        "input": {
+          "sha256": "a112acf0b5808e6a4c08772d3f0cf8643f1744fed7382d3082cc605caa7acf05",
+          "match": true
+        },
+        "reference": {
+          "sha256": "c3eb4a57a15d6d91adcb0cfd519c57d3c22fc899132f3bd20ed78a8f6221ec38",
+          "match": true
+        }
+      },
+      "dynamic_mtp_f007_l1_qk": {
+        "input": {
+          "sha256": "3be8eecb7809a0711d0a32eb9b92fef82a22da2a76c18a7d1b97e769dbb87934",
+          "match": true
+        },
+        "reference": {
+          "sha256": "29116a08a764b51e89e28268617956206ecdf0da493b061e98e16faabab7be6b",
+          "match": true
+        }
+      }
+    }
+  },
+  "cases": {
+    "dynamic_topk_f007_l0_qk": {
+      "shape": {
+        "M": 4096,
+        "N": 9240,
+        "K": 256,
+        "transB": 1,
+        "scale": 0.0625
+      },
+      "expected_output_elements": 37847040,
+      "expected_output_bytes": 151388160,
+      "input_sha256": "a112acf0b5808e6a4c08772d3f0cf8643f1744fed7382d3082cc605caa7acf05",
+      "reference_sha256": "c3eb4a57a15d6d91adcb0cfd519c57d3c22fc899132f3bd20ed78a8f6221ec38",
+      "shader_source_sha256": "0964955d0c6324775ff7e47695f3d8430ddecfc21786a1219908b9a5a9336bda",
+      "shader_pre_local_sha256": "855fe7b237e7154eee9407728d21635b3c7fc4dfa157749c734d8f72ba787040",
+      "shader_sha256": "2d1aefcded67274d7b7f1668c383b78ed48b882ab260d8f0f8371387f86b52f3",
+      "shader_spirv_magic_pass": true,
+      "input_readback": {
+        "pass": true,
+        "rows": [
+          {
+            "tag": "input_A",
+            "elements": "1048576",
+            "maxabs": "0",
+            "maxrel": "0",
+            "violations": "0",
+            "nonfinite": "0",
+            "pass": "1"
+          },
+          {
+            "tag": "input_B",
+            "elements": "2365440",
+            "maxabs": "0",
+            "maxrel": "0",
+            "violations": "0",
+            "nonfinite": "0",
+            "pass": "1"
+          }
+        ],
+        "mapping": "A row-major MxK; B row-major NxK; float32"
+      },
+      "expected_output_mapping": "float32 row-major MxN; linear_index=m*N+n; chunks concatenated in numeric order",
+      "output_parts": [],
+      "output_shape_and_mapping_verified": false,
+      "correctness_csv_present": false,
+      "smoke_status_present": false,
+      "timestamp_csv_present": false,
+      "timestamp_ok_marker_count": 0,
+      "actual_dispatch_confirmed": false,
+      "exit_code": 21,
+      "failure": "unknown_exception",
+      "failure_region": "after successful input A/B readback and before QK timestamp/output markers; exact failing Vulkan/native call not identified",
+      "pc_independent_full_output_comparison_performed": false,
+      "maxabs": null,
+      "maxrel": null,
+      "violations": null,
+      "nonfinite": null,
+      "tolerance": "abs(gpu-ref) <= 1e-4 + 1e-4*abs(ref); violations=0; nonfinite=0",
+      "formal_measured_samples": 0,
+      "status": "FAIL"
+    },
+    "dynamic_mtp_f007_l1_qk": {
+      "shape": {
+        "M": 4096,
+        "N": 14767,
+        "K": 256,
+        "transB": 1,
+        "scale": 0.0625
+      },
+      "expected_output_elements": 60485632,
+      "expected_output_bytes": 241942528,
+      "input_sha256": "3be8eecb7809a0711d0a32eb9b92fef82a22da2a76c18a7d1b97e769dbb87934",
+      "reference_sha256": "29116a08a764b51e89e28268617956206ecdf0da493b061e98e16faabab7be6b",
+      "shader_source_sha256": "0964955d0c6324775ff7e47695f3d8430ddecfc21786a1219908b9a5a9336bda",
+      "shader_pre_local_sha256": "855fe7b237e7154eee9407728d21635b3c7fc4dfa157749c734d8f72ba787040",
+      "shader_sha256": "2d1aefcded67274d7b7f1668c383b78ed48b882ab260d8f0f8371387f86b52f3",
+      "shader_spirv_magic_pass": true,
+      "input_readback": {
+        "pass": true,
+        "rows": [
+          {
+            "tag": "input_A",
+            "elements": "1048576",
+            "maxabs": "0",
+            "maxrel": "0",
+            "violations": "0",
+            "nonfinite": "0",
+            "pass": "1"
+          },
+          {
+            "tag": "input_B",
+            "elements": "3780352",
+            "maxabs": "0",
+            "maxrel": "0",
+            "violations": "0",
+            "nonfinite": "0",
+            "pass": "1"
+          }
+        ],
+        "mapping": "A row-major MxK; B row-major NxK; float32"
+      },
+      "expected_output_mapping": "float32 row-major MxN; linear_index=m*N+n; chunks concatenated in numeric order",
+      "output_parts": [],
+      "output_shape_and_mapping_verified": false,
+      "correctness_csv_present": false,
+      "smoke_status_present": false,
+      "timestamp_csv_present": false,
+      "timestamp_ok_marker_count": 0,
+      "actual_dispatch_confirmed": false,
+      "exit_code": 21,
+      "failure": "unknown_exception",
+      "failure_region": "after successful input A/B readback and before QK timestamp/output markers; exact failing Vulkan/native call not identified",
+      "pc_independent_full_output_comparison_performed": false,
+      "maxabs": null,
+      "maxrel": null,
+      "violations": null,
+      "nonfinite": null,
+      "tolerance": "abs(gpu-ref) <= 1e-4 + 1e-4*abs(ref); violations=0; nonfinite=0",
+      "formal_measured_samples": 0,
+      "status": "FAIL"
+    }
+  },
+  "stop_conditions_triggered": [
+    "Top-K F7 L0 returned APP_QK_CF01_PREFLIGHT_EXIT=21 with unknown_exception before correctness output",
+    "MTP F7 L1 returned APP_QK_CF01_PREFLIGHT_EXIT=21 with unknown_exception before correctness output",
+    "Actual Vulkan Timestamp Query round trip was not verified"
+  ],
+  "wave1_all_prerequisites_satisfied": false,
+  "action_taken": "Application force-stopped; file service stopped; no retry and no performance sampling"
+}

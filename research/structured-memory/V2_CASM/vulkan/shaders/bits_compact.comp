@@ -1,0 +1,10 @@
+#version 450
+layout(local_size_x=64) in;
+layout(set=0,binding=0,std430) buffer Arena {uint a[];};
+layout(set=0,binding=1,std430) readonly buffer Indices {uint idx[];};
+layout(push_constant,std430) uniform P {uint src_base_words;uint dst_base_words;uint index_base_words;uint count;uint src_rows;uint dst_rows;uint age;uint id_base_words;} p;
+void main(){uint h=p.index_base_words-24u;if(idx.length()<24||idx[h+0]!=idx[h+16]||idx[h+1]!=idx[h+17]||idx[h+4]!=idx[h+18]||idx[h+5]!=idx[h+19]||idx[h+9]!=0||idx[h+8]/4u!=p.src_base_words||idx[h+12]!=p.src_rows||(idx[h+13]!=256u&&idx[h+13]!=128u)||idx[h+21]!=p.index_base_words||idx[h+22]!=p.count)return;uint width=idx[h+13]/4u;uint i=gl_GlobalInvocationID.x;if(i>=p.count*width)return;
+ uint r=i/width,c=i%width;if(p.index_base_words+r>=idx.length())return;
+ uint src=idx[p.index_base_words+r];if(src>=p.src_rows||r>=p.dst_rows)return;
+ uint si=p.src_base_words+src*width+c,di=p.dst_base_words+i;
+ if(si<a.length()&&di<a.length())a[di]=a[si];}

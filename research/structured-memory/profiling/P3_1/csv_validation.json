@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "csv_files": [
+    {
+      "file": "evidence_hashes.csv",
+      "columns": 10,
+      "data_rows": 447,
+      "csv_parse": "PASS"
+    },
+    {
+      "file": "baseline_correctness.csv",
+      "columns": 48,
+      "data_rows": 27,
+      "csv_parse": "PASS"
+    },
+    {
+      "file": "model_semantics.csv",
+      "columns": 7,
+      "data_rows": 29,
+      "csv_parse": "PASS"
+    },
+    {
+      "file": "controlled_comparison_precheck.csv",
+      "columns": 5,
+      "data_rows": 14,
+      "csv_parse": "PASS"
+    },
+    {
+      "file": "flash_feasibility.csv",
+      "columns": 4,
+      "data_rows": 16,
+      "csv_parse": "PASS"
+    }
+  ],
+  "hash_claim": {
+    "computed": 447,
+    "prior_hash_comparisons": 148,
+    "matched": 148,
+    "computed_only": 299,
+    "mismatches": 0
+  },
+  "saved_outputs_recomputed": 27,
+  "historical_measured_device_records_reused": 270,
+  "new_device_inferences": 0,
+  "strict_fail_diagnostic_only": [
+    "memattn_k07",
+    "memattn_steady"
+  ]
+}

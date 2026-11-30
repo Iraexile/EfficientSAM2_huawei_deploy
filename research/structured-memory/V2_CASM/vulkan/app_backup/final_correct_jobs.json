@@ -1,0 +1,229 @@
+{
+  "run": "life-20261129-175206-correct",
+  "jobs": [
+    {
+      "name": "final_life_topk_correct_b0_d1",
+      "kind": "life",
+      "policy": "topk",
+      "config": "0 0 1 33554432",
+      "files": [
+        "job.txt",
+        "life_config.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "final_life_topk_correct_b0_d2",
+      "kind": "life",
+      "policy": "topk",
+      "config": "0 0 2 33554432",
+      "files": [
+        "job.txt",
+        "life_config.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "final_life_topk_correct_b1_d1",
+      "kind": "life",
+      "policy": "topk",
+      "config": "0 1 1 33554432",
+      "files": [
+        "job.txt",
+        "life_config.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "final_life_topk_correct_b1_d2",
+      "kind": "life",
+      "policy": "topk",
+      "config": "0 1 2 33554432",
+      "files": [
+        "job.txt",
+        "life_config.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "final_life_topk_correct_b2_d1",
+      "kind": "life",
+      "policy": "topk",
+      "config": "0 2 1 33554432",
+      "files": [
+        "job.txt",
+        "life_config.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "final_life_topk_correct_b2_d2",
+      "kind": "life",
+      "policy": "topk",
+      "config": "0 2 2 33554432",
+      "files": [
+        "job.txt",
+        "life_config.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "final_life_topk_correct_b3_d1",
+      "kind": "life",
+      "policy": "topk",
+      "config": "0 3 1 33554432",
+      "files": [
+        "job.txt",
+        "life_config.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "final_life_topk_correct_b3_d2",
+      "kind": "life",
+      "policy": "topk",
+      "config": "0 3 2 33554432",
+      "files": [
+        "job.txt",
+        "life_config.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "final_life_mtp_correct_b0_d1",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "0 0 1 33554432",
+      "files": [
+        "job.txt",
+        "life_config.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "final_life_mtp_correct_b0_d2",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "0 0 2 33554432",
+      "files": [
+        "job.txt",
+        "life_config.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "final_life_mtp_correct_b1_d1",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "0 1 1 33554432",
+      "files": [
+        "job.txt",
+        "life_config.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "final_life_mtp_correct_b1_d2",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "0 1 2 33554432",
+      "files": [
+        "job.txt",
+        "life_config.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "final_life_mtp_correct_b2_d1",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "0 2 1 33554432",
+      "files": [
+        "job.txt",
+        "life_config.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "final_life_mtp_correct_b2_d2",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "0 2 2 33554432",
+      "files": [
+        "job.txt",
+        "life_config.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "final_life_mtp_correct_b3_d1",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "0 3 1 33554432",
+      "files": [
+        "job.txt",
+        "life_config.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "final_life_mtp_correct_b3_d2",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "0 3 2 33554432",
+      "files": [
+        "job.txt",
+        "life_config.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    }
+  ]
+}

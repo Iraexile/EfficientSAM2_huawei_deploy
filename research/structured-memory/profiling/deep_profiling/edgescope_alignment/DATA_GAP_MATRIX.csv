@@ -1,0 +1,39 @@
+area,experiment,metric,existing_evidence,sample_count,status,can_recompute,recomputed_asset,must_recapture,priority,reason
+schema,all,official 10-file bundle,历史实验为各自 CSV/JSON，非统一 PERF_LOG,multiple,QK_CF01_output_required,no,EDGESCOPE_METHOD_MAPPING.md,yes_as_run_metadata,P0,未来批次需统一导出，历史文件保持原样
+schema,all,Run/Stage/Op provenance,已有 Case/Run/Variant 等异构字段,multiple,QK_CF01_output_required,yes,analysis/UNIFIED_STATS.csv,yes_as_run_metadata,P0,需官方字段与项目 sidecar 关联
+timing,P3.1,GPU/Encode/SubmitWait,Vulkan Timestamp 与 Host 原始序列,60/variant,retain,yes,analysis/UNIFIED_STATS.csv,no,done,统一线性分位数与总体 Std 已完成
+correctness,P3.1,raw/final outputs,严格对拍,72/72 PASS,retain,yes,analysis/CORRECTNESS_AUDIT.csv,no,done,正确性证据完整
+performance,P3.1,paired Baseline/C0,ABBA 可恢复,60 pairs/case,recomputed,yes,analysis/PAIRED_COMPARISONS.csv,no,done,C0 稳定更慢，分支归档
+thermal,P3.1,temperature/frequency,5 份有效温度，缺逐 Run 频率,5 thermal records,partial,yes,analysis/P31_THERMAL_TIMELINE.csv,yes,P2,不能判断热降频
+timing,P4-A/B,QK/Softmax/PV,逐 Dispatch GPU 时间,10/dispatch,QK_CF01_planned,yes,analysis/P4_CASE_COMPONENTS_RECOMPUTED.csv,yes_QK_only,P0,两个真实 QK 工作负载各 60 Measured；Softmax/PV 不在本轮新增范围
+correctness,P4-A/B,saved outputs,保存输出与独立复核,50/50 + 25/25 PASS,retain,yes,analysis/CORRECTNESS_AUDIT.csv,no,done,不是重新设备推理
+kernel,P4 Deep,QK/PV equal-FLOPs,真实 Shape 与实现对照,12/config,QK_CF01_wave2_planned,yes,analysis/P4DEEP_MATRIX_RECOMPUTED.csv,yes_QK_only,P1,两个既有 Shape 各 60 Measured，独立统计，不与真实负载混池
+kernel,P4 Deep,SLM0/SLM1/GEMM,整分支消融,12 pairs/case,deferred_out_of_scope,yes,analysis/PAIRED_COMPARISONS.csv,not_in_QK_CF01,deferred,SLM1/GEMM 留作后续独立对照；Original/SLM0 同路径去重
+schedule,P4 Deep,per-layer/batched,两重图提交模式对照,12 pairs/mode,diagnostic,yes,analysis/PAIRED_COMPARISONS.csv,no,pause,结果小且方向不一，无新假设不重复
+schedule,P4 Deep,Dispatch gap,同 CommandBuffer GPU tick 差,24 gaps/group,retain,yes,analysis/P4DEEP_DISPATCH_GAPS_RECOMPUTED.csv,no,done,两重图 gap 远低于 QK
+micro,P4 Deep,stride memory,逻辑读取带宽,12/config,diagnostic,yes,analysis/P4DEEP_MICRO_RECOMPUTED.csv,no,pause,支持局部性敏感，不等于 QK/DRAM
+micro,P4 Deep,FMA reference,未形成可靠计算上限,12/config,invalid_as_ceiling,yes,analysis/P4DEEP_MICRO_RECOMPUTED.csv,yes,P2,需独立可信 GPU 吞吐参考
+counter,QK,DRAM traffic/saturation,无真实 GPU Counter,0,deferred_out_of_scope,no,DATA_GAP_MATRIX.csv,not_in_QK_CF01,deferred,本轮只做当前 QK 实现确认性 Profiling，不启动 Counter/Roofline 新批次
+counter,QK,Cache hit/miss,无真实 GPU Counter,0,deferred_out_of_scope,no,DATA_GAP_MATRIX.csv,not_in_QK_CF01,deferred,本轮只做当前 QK 实现确认性 Profiling，不启动 Counter/Roofline 新批次
+counter,QK,ALU utilization,无真实 GPU Counter,0,deferred_out_of_scope,no,DATA_GAP_MATRIX.csv,not_in_QK_CF01,deferred,本轮只做当前 QK 实现确认性 Profiling，不启动 Counter/Roofline 新批次
+counter,QK,Occupancy/register spill,通用 Vulkan 未提供,0,deferred_out_of_scope,no,DATA_GAP_MATRIX.csv,not_in_QK_CF01,deferred,本轮只做当前 QK 实现确认性 Profiling，不启动 Counter/Roofline 新批次
+counter,QK,GPU stall/frequency,未取得可对齐数据,0,deferred_out_of_scope,no,DATA_GAP_MATRIX.csv,not_in_QK_CF01,deferred,本轮只做当前 QK 实现确认性 Profiling，不启动 Counter/Roofline 新批次
+roofline,all,device ceilings/ridge,仅逻辑估算和微基准,multiple,deferred_out_of_scope,yes,analysis/P4DEEP_MICRO_RECOMPUTED.csv,not_in_QK_CF01,deferred,本轮只做当前 QK 实现确认性 Profiling，不启动 Counter/Roofline 新批次
+lifecycle,SM4-B,B0/B1/B2 wall/components,正式公平生命周期,60/config,deferred_out_of_scope,yes,analysis/UNIFIED_STATS.csv,not_in_QK_CF01,deferred,当前批准范围仅 QK-CF-01；保留历史证据，不启动本项
+lifecycle,SM4-B,paired B0/B1/B2,轮转顺序可按 round/repeat 对齐,60 pairs/comparison,deferred_out_of_scope,yes,analysis/PAIRED_COMPARISONS.csv,not_in_QK_CF01,deferred,当前批准范围仅 QK-CF-01；保留历史证据，不启动本项
+lifecycle,SM4-B,B3 performance,只有正确性,0 performance,deferred_out_of_scope,no,analysis/CORRECTNESS_AUDIT.csv,not_in_QK_CF01,deferred,当前批准范围仅 QK-CF-01；保留历史证据，不启动本项
+lifecycle,SM4-B,four-way same environment,B3 与旧三路不同采样环境,0 four-way,deferred_out_of_scope,no,EXPERIMENT_PROTOCOL_V2.md,not_in_QK_CF01,deferred,当前批准范围仅 QK-CF-01；保留历史证据，不启动本项
+storage,SM4-B,BF16Bits,FP32/BF16Bits 补充对照,12/config,deferred_out_of_scope,yes,analysis/PAIRED_COMPARISONS.csv,not_in_QK_CF01,deferred,当前批准范围仅 QK-CF-01；保留历史证据，不启动本项
+index,SM4-B,CPU/GPU index-ready,独立微实验,960 pairs/policy,deferred_out_of_scope,yes,analysis/PAIRED_COMPARISONS.csv,not_in_QK_CF01,deferred,当前批准范围仅 QK-CF-01；保留历史证据，不启动本项
+memory,SM4-B,pool/capacity,Peak 与页粒度 OOM 边界,60 + 2 trials/search,deferred_out_of_scope,yes,analysis/SM4_MEMORY_REVIEW.csv,not_in_QK_CF01,deferred,当前批准范围仅 QK-CF-01；保留历史证据，不启动本项
+trace,SM4-B,lifecycle semantics,状态/时间线审计,360 epochs,deferred_out_of_scope,yes,analysis/SM4_TRACE_AUDIT.csv,not_in_QK_CF01,deferred,当前批准范围仅 QK-CF-01；保留历史证据，不启动本项
+end_to_end,video,full G0/E0/candidate,无本轮统一协议完整视频结果,0,deferred_out_of_scope,no,EXPERIMENT_PROTOCOL_V2.md,not_in_QK_CF01,deferred,当前批准范围仅 QK-CF-01；保留历史证据，不启动本项
+end_to_end,video,app decode/render/total,未统一采集,0,deferred_out_of_scope,no,KIMI_TESTER_HANDOFF.md,not_in_QK_CF01,deferred,当前批准范围仅 QK-CF-01；保留历史证据，不启动本项
+end_to_end,video,H2D/D2H/memory stages,历史重放不覆盖完整在线链路,0 unified,deferred_out_of_scope,no,EXPERIMENT_PROTOCOL_V2.md,not_in_QK_CF01,deferred,当前批准范围仅 QK-CF-01；保留历史证据，不启动本项
+quality,video,mask/IoU/error accumulation,历史保存输出仅局部正确性,partial,deferred_out_of_scope,no,analysis/CORRECTNESS_AUDIT.csv,not_in_QK_CF01,deferred,当前批准范围仅 QK-CF-01；保留历史证据，不启动本项
+source,all,history immutability,119 个源文件前后哈希一致,119,PASS,yes,SOURCE_HASHES.csv,no,done,历史数据未修改
+identity,QK-CF-01,input/shader/build hashes,执行前必须现场计算并冻结实际输入、加载 Shader 与 Build,0 new runs,preflight_required,no,QK_CF01_SAMPLE_MATRIX.csv,yes_before_execution,P0,任一缺失或跨批变化即停止
+sampling,QK-CF-01,per-case order,4 Case×3批×(3 Warmup+20 Measured),240 Measured planned,planned_not_executed,no,QK_CF01_EXECUTION_ORDER.csv,yes_after_approval,P0,每配置9 Warmup+60 Measured=69 Run
+timing,QK-CF-01,GPU/Encode/SubmitWait/PairWall,四类边界分别记录，重叠区间不相加,240 Measured planned,planned_not_executed,no,EXPERIMENT_PROTOCOL_V2.md,yes_after_approval,P0,原始Tick与ms均保留
+thermal,QK-CF-01,per-run/per-batch thermal,逐Run尽力采集，每批前后必采,0 new runs,planned_not_executed,no,KIMI_TESTER_HANDOFF.md,yes_after_approval,P0,severe及以上立即停止
+correctness,QK-CF-01,atol=rtol=1e-4 and timestamp,数值、nonfinite、Shape/映射及Timestamp分别验收,0 new runs,planned_not_executed,no,KIMI_TESTER_HANDOFF.md,yes_after_approval,P0,正确性读回不混入性能样本

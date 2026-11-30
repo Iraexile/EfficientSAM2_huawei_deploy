@@ -1,0 +1,6 @@
+factor,metric_percent,scope
+SLM whole branch (largest measured case),79.76227918134965,"shape_m4096_n8192_k256_t1; branch combines reuse, unroll and barriers"
+QK-to-GEMM kernel implementation gap,69.53501043476473,"dynamic_topk_f007_l0_qk; diagnostic upper gap, not guaranteed recoverable"
+QK-to-GEMM kernel implementation gap,69.521632771968,"dynamic_mtp_f007_l1_qk; diagnostic upper gap, not guaranteed recoverable"
+Batching vs per-layer submit+wait,0.47609084382648215,"schedule_dynamic_mtp_f007_l1; pair wall, same graph work"
+Batching vs per-layer submit+wait,-0.08326019067357304,"schedule_dynamic_topk_f007_l0; pair wall, same graph work"

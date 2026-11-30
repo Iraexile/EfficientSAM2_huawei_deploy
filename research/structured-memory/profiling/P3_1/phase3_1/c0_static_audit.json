@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "shared_memory_declaration_bytes": 6352,
+  "shared_memory_note": "tmp_q,tmp_k,tmp_s,tmp_scratch,row_max,row_sum,correction; source declaration accounting",
+  "register_count": "N/A",
+  "occupancy": "N/A",
+  "spill": "N/A",
+  "runtime_spirv": "N/A",
+  "baseline_mapping": {
+    "local_size": [
+      8,
+      8,
+      1
+    ],
+    "outputs_per_thread": [
+      4,
+      4
+    ],
+    "K_unroll": 8,
+    "QK_dispatch_workgroups": "ceil(Nk/4)*ceil(Nq/4)*heads",
+    "QKV_dispatch_workgroups": "ceil(256/4)*ceil(Nq/4)*heads",
+    "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\flash_attention\\phase3\\ncnn_src\\src\\layer\\vulkan\\shader\\sdpa_cross.comp"
+  },
+  "cases": {
+    "dynamic_topk_f007_l0": {
+      "Nk_valid": 9240,
+      "Nk_padded": 9248,
+      "kv_tiles_per_workgroup": 289,
+      "dot_tiles_per_kv_tile": 8,
+      "query_workgroups": 1024,
+      "shader_barriers_per_kv_tile": 33,
+      "static_shader_barrier_executions_per_workgroup": 9537,
+      "logical_Q_float_load_addresses": 303038464,
+      "logical_K_float_load_addresses": 2424307712,
+      "logical_V_float_load_addresses": 9697230848,
+      "logical_QKV_load_address_bytes": 49698308096,
+      "theoretical_QK_plus_PV_flops_valid_Nk": 38755368960,
+      "traffic_caveat": "logical instruction address counts, not cache/DRAM traffic; padded tails included in loads"
+    },
+    "dynamic_mtp_f007_l1": {
+      "Nk_valid": 14767,
+      "Nk_padded": 14784,
+      "kv_tiles_per_workgroup": 462,
+      "dot_tiles_per_kv_tile": 8,
+      "query_workgroups": 1024,
+      "shader_barriers_per_kv_tile": 33,
+      "static_shader_barrier_executions_per_workgroup": 15246,
+      "logical_Q_float_load_addresses": 484442112,
+      "logical_K_float_load_addresses": 3875536896,
+      "logical_V_float_load_addresses": 15502147584,
+      "logical_QKV_load_address_bytes": 79448506368,
+      "theoretical_QK_plus_PV_flops_valid_Nk": 61937287168,
+      "traffic_caveat": "logical instruction address counts, not cache/DRAM traffic; padded tails included in loads"
+    }
+  },
+  "frozen_assets": {
+    "frozen_libncnn": {
+      "path": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\flash_attention\\phase3\\ncnn_build\\src\\libncnn.a",
+      "sha256": "84ca1b65e053bde33a1febbbe043f371ba76a56ed2315a51d157854236ea8d83"
+    },
+    "c0_glsl_source": {
+      "path": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\flash_attention\\phase3\\ncnn_src\\src\\layer\\vulkan\\shader\\sdpa_fa_fp32.comp",
+      "sha256": "96342ddd52919727633e138276f54286a6a41615693be0d3043a4d5a10b38bb5"
+    },
+    "isolated_sdpa_vulkan": {
+      "path": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\flash_attention\\phase3\\ncnn_src\\src\\layer\\vulkan\\sdpa_vulkan.cpp",
+      "sha256": "d07c084d3a57bc9ab159df741b7db4892a7e882b4ff8240ba51deb5de6451e1c"
+    },
+    "historical_sdpa_vulkan": {
+      "path": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\gpu_fine_profile\\ncnn_source_20261020\\src\\src\\layer\\vulkan\\sdpa_vulkan.cpp",
+      "sha256": "4ccd1e935aa90717a80885497d6e4b57e7c2774f1f89400c5f65b705e5edfe88"
+    },
+    "hap": {
+      "path": "C:\\Users\\hp\\EfficientSAM2\\entry\\build\\default\\outputs\\default\\entry-default-signed.hap",
+      "sha256": "75594cf958804a1291ed5d03f676240c8be07bbf641a89329e55606ebde71bb1"
+    },
+    "p31_runner": {
+      "path": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\flash_attention\\phase3_1\\gpu_fa_perf_graph.cpp",
+      "sha256": "40703d82574c7a06496438ed428693fb99393c30baa15ab20481a3badb59bdb5"
+    }
+  }
+}

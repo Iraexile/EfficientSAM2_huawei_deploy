@@ -1,0 +1,106 @@
+# P3.1 · FP32 FlashAttention C0 受控性能复核与瓶颈诊断
+
+Phase 3 Smoke 报告已审核。
+
+**批准 Phase 3 最小原型阶段验收通过，但暂不批准直接进入 24 Case 正式性能 A/B。**
+
+当前 C0 已证明数值正确性和完整 Score Buffer 消除，但两个 Case 的 Cold/Warmup GPU 时间均高于 Baseline。
+
+因此，本轮优先验证该负面现象是否具有稳定性，并分析潜在原因。
+
+## 1. 补齐控制变量证据
+
+正式测量前必须完成：
+
+- 对 Baseline/Flash 的 `model.param` 做逐行 diff，证明除 SDPA Kernel 切换参数 `19=0/1` 外没有其他变化。
+- 检查隔离 ncnn 副本的 Baseline 分支与历史非融合实现之间的源码差异。
+- 确认构建选项、精度、Tensor Layout、输入输出和外围图保持一致。
+- 核查 P0/P1 的实际模型类型、Checkpoint SHA-256、启动脚本、Predictor 类及 `disable_WB` 状态，明确 24 个动态 Replay 的来源。
+- 保留原始 Shader、构建产物和相关 Hash。
+- 如果可以获得运行时生成的 SPIR-V，则保存；否则继续明确标记 N/A。
+
+不得修改历史实验结果。
+
+## 2. 固定 C0，进行两个 Case 的正式 A/B
+
+保持：
+
+- Top-K F7 L0，Nk=9240。
+- MTP F7 L1，Nk=14767。
+- Nq=4096。
+- FP32、D=256、Scale=0.0625。
+- C0：Bq=4、Bkv=32、Bd=32。
+
+不改变 Tile、Workgroup、Shader 或其他 Kernel 实现。
+
+每个 Case 至少执行 3 轮独立重复，每个 Variant 每轮至少 3 次 Warmup、10 次 Measured。
+
+采用平衡的 ABBA 或随机平衡运行顺序。记录设备热状态、实际测量顺序以及可获取的频率信息。
+
+正式计时中不得包含额外诊断读回；正确性验证另行执行，并记录同一冻结配置的输入输出对拍结果。
+
+记录：
+
+- SDPA GPU Timestamp P50/P90。
+- Mean、Std、全部原始样本。
+- Host Encode、Submit/Wait。
+- Dispatch、外部 Barrier、Queue Submit。
+- Buffer 分配与峰值。
+- 每轮数值验收结果。
+- 跨轮重复性及热漂移情况。
+
+禁止只选最快一轮。
+
+## 3. C0 源码瓶颈审计
+
+结合实际 `sdpa_fa_fp32.comp`，调查：
+
+1. 每个 Workgroup 的 Q/K/V 加载次数及数据复用。
+2. 289/462 个 KV Tile 的串行循环与依赖关系。
+3. 每个 Tile 内部 `barrier()` 的次数及位置。
+4. Q 是否被重复加载。
+5. V 的直接读取方式及跨 Query 复用情况。
+6. Online Softmax 指数、归约和累积的操作成本。
+7. 256 维输出累积的寄存器分配设计。
+8. C0 与 Baseline GEMM 的线程映射、Tile、Unroll 和并行度差异。
+
+必须区分 Vulkan 命令级 Barrier 与 Shader 内部 Barrier。
+
+可以估算逻辑加载量和理论计算量，但禁止称为实际 DRAM 流量。
+
+寄存器、Occupancy、Spill 若无法获取，应保留未知状态。
+
+## 4. 后续优化方案只做设计
+
+如果正式 A/B 确认 C0 稳定慢于 Baseline，请提出少量具有明确机制依据的优化候选，例如：
+
+- 提高 Query Tile 大小和 K/V 复用。
+- 改善 V Tile 缓存。
+- 减少 Shader 内部同步。
+- 优化 Subgroup 归约。
+- 改善矩阵乘法的线程映射。
+- 必要时评估分块并行与二级归约。
+
+每个候选必须说明改变的变量、预期改善机制、资源预算和数值风险。
+
+本轮不实施新的 C1/C2/C3，不进行无限参数搜索，不擅自切换 FP16。
+
+## 5. 交付与停止条件
+
+提交：
+
+- `P3_1_CONTROLLED_PERFORMANCE_REPORT.md`
+- Baseline/Flash param diff。
+- 模型来源与运行配置证明。
+- 正式 GPU Timestamp 原始数据及统计表。
+- C0 Shader 瓶颈分析。
+- 具有明确机制依据的下一步优化候选。
+- 全部正确性结果、失败数据和证据哈希。
+
+若 C0 确认稳定减速，不要求继续执行 24 Case。
+
+若 C0 表现出稳定加速，也先提交结果等待批准，再决定是否扩大实验范围。
+
+当前 SMR 最近帧 Score 统计仍不属于本轮 Replay，禁止外推完整动态 SMR 或视频端到端性能。
+
+完成后暂停，等待审核。

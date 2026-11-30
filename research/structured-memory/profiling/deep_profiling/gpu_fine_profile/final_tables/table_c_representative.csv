@@ -1,0 +1,16 @@
+case,stage,layer_type,dispatch_count,gpu_p50_ms,gpu_p90_ms,host_submit_wait_ms,n,scope,correctness,graph_correctness
+memattn_k01,sdpa_227,SDPA,6,859.441568,872.3473024,860.5834375,10.0,VULKAN_FORWARD_PLUS_UNPACK,see fine_correctness.csv; graph-level checkpoint,PASS
+memattn_k07,sdpa_227,SDPA,6,857.223584,860.8962304,858.584922,10.0,VULKAN_FORWARD_PLUS_UNPACK,see fine_correctness.csv; graph-level checkpoint,DIAGNOSTIC_PRECISION_FAIL max_violations=2543
+memattn_steady,sdpa_227,SDPA,6,849.546784,854.9966144,850.9757810000001,10.0,VULKAN_FORWARD_PLUS_UNPACK,see fine_correctness.csv; graph-level checkpoint,DIAGNOSTIC_PRECISION_FAIL max_violations=5221
+dynamic_topk_f007_l0,sdpa_3,SDPA,6,1874.085504,1899.4369664,1876.7480465,10.0,VULKAN_FORWARD_PLUS_UNPACK,see fine_correctness.csv; graph-level checkpoint,PASS
+dynamic_topk_f007_l0,permute_1,Permute,2,1.11234375,1.118109375,4.0811720000000005,10.0,VULKAN_FORWARD_PLUS_UNPACK,see fine_correctness.csv; graph-level checkpoint,PASS
+dynamic_topk_f007_l0,reshape_2,Reshape,0,0.0,0.0,0.0,10.0,GPU_BUFFER_METADATA_ALIAS,see fine_correctness.csv; graph-level checkpoint,PASS
+dynamic_topk_f007_l0,gemm_0,Gemm,3,13.7471875,14.6073906,17.087343500000003,10.0,VULKAN_FORWARD_PLUS_UNPACK,see fine_correctness.csv; graph-level checkpoint,PASS
+dynamic_mtp_f007_l1,sdpa_3,SDPA,6,3122.931072,3158.983808,3126.032422,10.0,VULKAN_FORWARD_PLUS_UNPACK,see fine_correctness.csv; graph-level checkpoint,PASS
+dynamic_mtp_f007_l1,permute_1,Permute,2,1.123828125,1.58003125,4.454922,10.0,VULKAN_FORWARD_PLUS_UNPACK,see fine_correctness.csv; graph-level checkpoint,PASS
+dynamic_mtp_f007_l1,reshape_2,Reshape,0,0.0,0.0,0.0,10.0,GPU_BUFFER_METADATA_ALIAS,see fine_correctness.csv; graph-level checkpoint,PASS
+dynamic_mtp_f007_l1,gemm_0,Gemm,3,14.614219,15.2095623,18.369375,10.0,VULKAN_FORWARD_PLUS_UNPACK,see fine_correctness.csv; graph-level checkpoint,PASS
+dynamic_mtp_f017_l2,sdpa_3,SDPA,6,1787.971264,1802.889536,1791.698047,10.0,VULKAN_FORWARD_PLUS_UNPACK,see fine_correctness.csv; graph-level checkpoint,PASS
+dynamic_mtp_f017_l2,permute_1,Permute,2,1.1165625,1.247546875,4.2019535,10.0,VULKAN_FORWARD_PLUS_UNPACK,see fine_correctness.csv; graph-level checkpoint,PASS
+dynamic_mtp_f017_l2,reshape_2,Reshape,0,0.0,0.0,0.0,10.0,GPU_BUFFER_METADATA_ALIAS,see fine_correctness.csv; graph-level checkpoint,PASS
+dynamic_mtp_f017_l2,gemm_0,Gemm,3,14.6109375,15.2886096,18.4621095,10.0,VULKAN_FORWARD_PLUS_UNPACK,see fine_correctness.csv; graph-level checkpoint,PASS

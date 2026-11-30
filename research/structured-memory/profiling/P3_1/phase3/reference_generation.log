@@ -1,0 +1,176 @@
+C:\Users\hp\EfficientSAM2\pc\.venv\Lib\site-packages\torch\profiler\profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+{
+  "case": "dynamic_topk_f007_l0",
+  "backend_ops": [
+    {
+      "name": "aten::scaled_dot_product_attention",
+      "input_shapes": [
+        [
+          1,
+          1,
+          4096,
+          256
+        ],
+        [
+          1,
+          1,
+          9240,
+          256
+        ],
+        [
+          1,
+          1,
+          9240,
+          256
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::_scaled_dot_product_efficient_attention",
+      "input_shapes": [
+        [
+          1,
+          1,
+          4096,
+          256
+        ],
+        [
+          1,
+          1,
+          9240,
+          256
+        ],
+        [
+          1,
+          1,
+          9240,
+          256
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  ],
+  "b_vs_a": {
+    "elements": 1048576,
+    "shape": [
+      4096,
+      256
+    ],
+    "dtype": "float32",
+    "atol": 0.0001,
+    "rtol": 0.0001,
+    "maxabs": 2.2649765014648438e-06,
+    "maxabs_index": {
+      "query": 1010,
+      "dim": 107
+    },
+    "maxrel": 0.24240019917488098,
+    "relative_l2": 8.947212713034969e-07,
+    "rmse": 1.2050826114773372e-07,
+    "violations": 0,
+    "violation_ratio": 0.0,
+    "nonfinite": 0,
+    "first_violation": null,
+    "pass": true
+  }
+}
+{
+  "case": "dynamic_mtp_f007_l1",
+  "backend_ops": [
+    {
+      "name": "aten::scaled_dot_product_attention",
+      "input_shapes": [
+        [
+          1,
+          1,
+          4096,
+          256
+        ],
+        [
+          1,
+          1,
+          14767,
+          256
+        ],
+        [
+          1,
+          1,
+          14767,
+          256
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::_scaled_dot_product_efficient_attention",
+      "input_shapes": [
+        [
+          1,
+          1,
+          4096,
+          256
+        ],
+        [
+          1,
+          1,
+          14767,
+          256
+        ],
+        [
+          1,
+          1,
+          14767,
+          256
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    }
+  ],
+  "b_vs_a": {
+    "elements": 1048576,
+    "shape": [
+      4096,
+      256
+    ],
+    "dtype": "float32",
+    "atol": 0.0001,
+    "rtol": 0.0001,
+    "maxabs": 4.0531158447265625e-06,
+    "maxabs_index": {
+      "query": 1807,
+      "dim": 32
+    },
+    "maxrel": 0.6064206957817078,
+    "relative_l2": 1.1625279527886561e-06,
+    "rmse": 1.6819313941596192e-07,
+    "violations": 0,
+    "violation_ratio": 0.0,
+    "nonfinite": 0,
+    "first_violation": null,
+    "pass": true
+  }
+}
+{
+  "cases": 2,
+  "all_a_b_within_strict_tolerance": true,
+  "device_phase_allowed": true,
+  "note": "A/B PASS is only a reference-consistency gate, not a device result."
+}

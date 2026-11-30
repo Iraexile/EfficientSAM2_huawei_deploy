@@ -1,0 +1,17 @@
+{
+  "python": "3.12.16",
+  "torch": "2.11.0+cu128",
+  "cuda_runtime": "12.8",
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "device_capability": [
+    12,
+    0
+  ],
+  "tf32_matmul": false,
+  "tf32_cudnn": false,
+  "float32_matmul_precision": "highest",
+  "scale": 0.0625,
+  "layout": "[1,1,N,256] contiguous FP32; saved raw files are [N,256] row-major",
+  "reference_a": "torch.matmul(Q, K.transpose(-2,-1)) * 0.0625; torch.softmax(dim=-1); torch.matmul(P,V)",
+  "reference_b": "F.scaled_dot_product_attention(Q,K,V,dropout_p=0.0,is_causal=False,scale=0.0625)"
+}

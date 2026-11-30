@@ -1,0 +1,70 @@
+The Zen of Python, by Tim Peters
+
+Beautiful is better than ugly.
+Explicit is better than implicit.
+Simple is better than complex.
+Complex is better than complicated.
+Flat is better than nested.
+Sparse is better than dense.
+Readability counts.
+Special cases aren't special enough to break the rules.
+Although practicality beats purity.
+Errors should never pass silently.
+Unless explicitly silenced.
+In the face of ambiguity, refuse the temptation to guess.
+There should be one-- and preferably only one --obvious way to do it.
+Although that way may not be obvious at first unless you're Dutch.
+Now is better than never.
+Although never is often better than *right* now.
+If the implementation is hard to explain, it's a bad idea.
+If the implementation is easy to explain, it may be a good idea.
+Namespaces are one honking great idea -- let's do more of those!
+
+frame loading (JPEG):   0%|          | 0/18 [00:00<?, ?it/s]
+frame loading (JPEG):  33%|��������      | 6/18 [00:00<00:00, 51.46it/s]
+frame loading (JPEG):  67%|��������������   | 12/18 [00:00<00:00, 52.36it/s]
+frame loading (JPEG): 100%|��������������������| 18/18 [00:00<00:00, 52.05it/s]
+frame loading (JPEG): 100%|��������������������| 18/18 [00:00<00:00, 52.04it/s]
+C:\Users\hp\EfficientSAM2\pc\vendor\Efficient-SAM2\sam2\sam2_video_predictor_with_bypass.py:2207: UserWarning: cannot import name '_C' from 'sam2' (C:\Users\hp\EfficientSAM2\pc\vendor\Efficient-SAM2\sam2\__init__.py)
+
+Skipping the post-processing step due to the error above. You can still use SAM 2 and it's OK to ignore the error above, although some post-processing functionality may be limited (which doesn't affect the results in most cases; see https://github.com/facebookresearch/sam2/blob/main/INSTALL.md).
+  pred_masks_gpu = fill_holes_in_mask_scores(
+
+topk E_gray strict frame 0 dense_predictor_bytes 524288
+topk E_gray strict frame 1 dense_predictor_bytes 0
+propagate in video:   0%|          | 0/18 [00:00<?, ?it/s]
+topk E_gray strict frame 2 dense_predictor_bytes 0
+propagate in video:  11%|��         | 2/18 [00:00<00:01,  8.94it/s]
+topk E_gray strict frame 3 dense_predictor_bytes 0
+propagate in video:  17%|����        | 3/18 [00:00<00:03,  4.54it/s]
+topk E_gray strict frame 4 dense_predictor_bytes 0
+propagate in video:  22%|������       | 4/18 [00:00<00:03,  4.00it/s]
+topk E_gray strict frame 5 dense_predictor_bytes 0
+propagate in video:  28%|������       | 5/18 [00:01<00:03,  3.50it/s]
+topk E_gray strict frame 6 dense_predictor_bytes 0
+propagate in video:  33%|��������      | 6/18 [00:01<00:03,  3.11it/s]
+topk E_gray strict frame 7 dense_predictor_bytes 0
+propagate in video:  39%|��������      | 7/18 [00:02<00:04,  2.73it/s]
+topk E_gray strict frame 8 dense_predictor_bytes 0
+propagate in video:  44%|����������     | 8/18 [00:02<00:03,  2.94it/s]
+topk E_gray strict frame 9 dense_predictor_bytes 0
+propagate in video:  50%|����������     | 9/18 [00:02<00:02,  3.09it/s]
+topk E_gray strict frame 10 dense_predictor_bytes 0
+propagate in video:  56%|������������    | 10/18 [00:02<00:02,  3.25it/s]
+topk E_gray strict frame 11 dense_predictor_bytes 0
+propagate in video:  61%|������������    | 11/18 [00:03<00:02,  3.33it/s]
+topk E_gray strict frame 12 dense_predictor_bytes 0
+propagate in video:  67%|��������������   | 12/18 [00:03<00:01,  3.29it/s]
+topk E_gray strict frame 13 dense_predictor_bytes 0
+propagate in video:  72%|����������������  | 13/18 [00:03<00:01,  3.37it/s]
+topk E_gray strict frame 14 dense_predictor_bytes 0
+propagate in video:  78%|����������������  | 14/18 [00:04<00:01,  3.42it/s]
+topk E_gray strict frame 15 dense_predictor_bytes 0
+propagate in video:  83%|������������������ | 15/18 [00:04<00:00,  3.48it/s]
+topk E_gray strict frame 16 dense_predictor_bytes 0
+propagate in video:  89%|������������������ | 16/18 [00:04<00:00,  3.53it/s]
+topk E_gray strict frame 17 dense_predictor_bytes 0
+propagate in video:  94%|��������������������| 17/18 [00:04<00:00,  3.53it/s]
+propagate in video: 100%|��������������������| 18/18 [00:05<00:00,  3.56it/s]
+propagate in video: 100%|��������������������| 18/18 [00:05<00:00,  3.45it/s]
+{'policy': 'topk', 'layout': 'E_gray', 'mode': 'strict', 'frames': 18, 'violations': 0, 'mask_changes': 0, 'first_divergence': None, 'wall_with_validation_ns': 6668888700, 'gpu_peak_allocated': 2839982080, 'torch': '2.11.0+cu128', 'cuda': '12.8', 'reference': 'fresh online original SMR', 'memory_storage': 'original Predictor bf16; CASM bf16-rounded feature in FP32 pages'}

@@ -1,0 +1,11 @@
+#version 450
+layout(local_size_x=64) in;
+layout(set=0,binding=0,std430) readonly buffer Arena {uint a[];};
+layout(set=0,binding=1,std430) readonly buffer Indices {uint idx[];};
+layout(set=0,binding=2,std430) buffer Result {uint outdata[];};
+layout(push_constant,std430) uniform P {uint src_base_words;uint dst_base_words;uint index_base_words;uint count;uint src_rows;uint dst_rows;uint age;uint id_base_words;} p;
+void main(){uint h=p.index_base_words-24u;if(idx.length()<24||idx[h+0]!=idx[h+16]||idx[h+1]!=idx[h+17]||idx[h+4]!=idx[h+18]||idx[h+5]!=idx[h+19]||idx[h+9]!=0||idx[h+8]/4u!=p.src_base_words||idx[h+12]!=p.src_rows||(idx[h+13]!=256u&&idx[h+13]!=128u)||idx[h+21]!=p.index_base_words||idx[h+22]!=p.count||idx[h+23]!=p.id_base_words)return;uint i=gl_GlobalInvocationID.x;if(i>=p.count*64u)return;
+ uint r=i/64u,c=i%64u;if(p.index_base_words+r>=idx.length())return;
+ uint src=idx[p.index_base_words+r];if(src>=p.src_rows)return;
+ bool packed=idx[h+13]==128u;uint si=p.src_base_words+src*(packed?32u:64u)+(packed?c/2u:c);if(si>=a.length()||p.dst_base_words+i>=outdata.length())return;uint word=a[si];outdata[p.dst_base_words+i]=packed?((word>>((c&1u)*16u))&65535u)<<16u:word;
+ if(c==0&&p.id_base_words+src<idx.length()&&p.dst_base_words+p.count*64u+r<outdata.length())outdata[p.dst_base_words+p.count*64u+r]=idx[p.id_base_words+src];}

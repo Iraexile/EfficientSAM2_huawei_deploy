@@ -1,0 +1,609 @@
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61741)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Users\hp\EfficientSAM2\pc\structured_memory_v2\vulkan\app_server.py", line 17, in do_GET
+    else:data=(HERE/'spv'/(('life_' if job['kind']=='life' else '')+filename)).read_bytes()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory_v2\\vulkan\\spv\\life_compact.spv'
+----------------------------------------
+SAVED life-20261129-171730-correct life_topk_correct_b0_d1/app-error.txt
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61746)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Users\hp\EfficientSAM2\pc\structured_memory_v2\vulkan\app_server.py", line 17, in do_GET
+    else:data=(HERE/'spv'/(('life_' if job['kind']=='life' else '')+filename)).read_bytes()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory_v2\\vulkan\\spv\\life_compact.spv'
+----------------------------------------
+SAVED life-20261129-171730-correct life_topk_correct_b0_d2/app-error.txt
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61751)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Users\hp\EfficientSAM2\pc\structured_memory_v2\vulkan\app_server.py", line 17, in do_GET
+    else:data=(HERE/'spv'/(('life_' if job['kind']=='life' else '')+filename)).read_bytes()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory_v2\\vulkan\\spv\\life_compact.spv'
+----------------------------------------
+SAVED life-20261129-171730-correct life_topk_correct_b1_d1/app-error.txt
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61779)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Users\hp\EfficientSAM2\pc\structured_memory_v2\vulkan\app_server.py", line 17, in do_GET
+    else:data=(HERE/'spv'/(('life_' if job['kind']=='life' else '')+filename)).read_bytes()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory_v2\\vulkan\\spv\\life_compact.spv'
+----------------------------------------
+SAVED life-20261129-171730-correct life_topk_correct_b1_d2/app-error.txt
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61785)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Users\hp\EfficientSAM2\pc\structured_memory_v2\vulkan\app_server.py", line 17, in do_GET
+    else:data=(HERE/'spv'/(('life_' if job['kind']=='life' else '')+filename)).read_bytes()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory_v2\\vulkan\\spv\\life_compact.spv'
+----------------------------------------
+SAVED life-20261129-171730-correct life_topk_correct_b2_d1/app-error.txt
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61790)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Users\hp\EfficientSAM2\pc\structured_memory_v2\vulkan\app_server.py", line 17, in do_GET
+    else:data=(HERE/'spv'/(('life_' if job['kind']=='life' else '')+filename)).read_bytes()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory_v2\\vulkan\\spv\\life_compact.spv'
+----------------------------------------
+SAVED life-20261129-171730-correct life_topk_correct_b2_d2/app-error.txt
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61808)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Users\hp\EfficientSAM2\pc\structured_memory_v2\vulkan\app_server.py", line 17, in do_GET
+    else:data=(HERE/'spv'/(('life_' if job['kind']=='life' else '')+filename)).read_bytes()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory_v2\\vulkan\\spv\\life_compact.spv'
+----------------------------------------
+SAVED life-20261129-171730-correct life_topk_correct_b3_d1/app-error.txt
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61817)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Users\hp\EfficientSAM2\pc\structured_memory_v2\vulkan\app_server.py", line 17, in do_GET
+    else:data=(HERE/'spv'/(('life_' if job['kind']=='life' else '')+filename)).read_bytes()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory_v2\\vulkan\\spv\\life_compact.spv'
+----------------------------------------
+SAVED life-20261129-171730-correct life_topk_correct_b3_d2/app-error.txt
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61822)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Users\hp\EfficientSAM2\pc\structured_memory_v2\vulkan\app_server.py", line 17, in do_GET
+    else:data=(HERE/'spv'/(('life_' if job['kind']=='life' else '')+filename)).read_bytes()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory_v2\\vulkan\\spv\\life_compact.spv'
+----------------------------------------
+SAVED life-20261129-171730-correct life_mtp_correct_b0_d1/app-error.txt
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61829)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Users\hp\EfficientSAM2\pc\structured_memory_v2\vulkan\app_server.py", line 17, in do_GET
+    else:data=(HERE/'spv'/(('life_' if job['kind']=='life' else '')+filename)).read_bytes()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory_v2\\vulkan\\spv\\life_compact.spv'
+----------------------------------------
+SAVED life-20261129-171730-correct life_mtp_correct_b0_d2/app-error.txt
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61848)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Users\hp\EfficientSAM2\pc\structured_memory_v2\vulkan\app_server.py", line 17, in do_GET
+    else:data=(HERE/'spv'/(('life_' if job['kind']=='life' else '')+filename)).read_bytes()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory_v2\\vulkan\\spv\\life_compact.spv'
+----------------------------------------
+SAVED life-20261129-171730-correct life_mtp_correct_b1_d1/app-error.txt
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61856)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Users\hp\EfficientSAM2\pc\structured_memory_v2\vulkan\app_server.py", line 17, in do_GET
+    else:data=(HERE/'spv'/(('life_' if job['kind']=='life' else '')+filename)).read_bytes()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory_v2\\vulkan\\spv\\life_compact.spv'
+----------------------------------------
+SAVED life-20261129-171730-correct life_mtp_correct_b1_d2/app-error.txt
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61862)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Users\hp\EfficientSAM2\pc\structured_memory_v2\vulkan\app_server.py", line 17, in do_GET
+    else:data=(HERE/'spv'/(('life_' if job['kind']=='life' else '')+filename)).read_bytes()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory_v2\\vulkan\\spv\\life_compact.spv'
+----------------------------------------
+SAVED life-20261129-171730-correct life_mtp_correct_b2_d1/app-error.txt
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61867)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Users\hp\EfficientSAM2\pc\structured_memory_v2\vulkan\app_server.py", line 17, in do_GET
+    else:data=(HERE/'spv'/(('life_' if job['kind']=='life' else '')+filename)).read_bytes()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory_v2\\vulkan\\spv\\life_compact.spv'
+----------------------------------------
+SAVED life-20261129-171730-correct life_mtp_correct_b2_d2/app-error.txt
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61885)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Users\hp\EfficientSAM2\pc\structured_memory_v2\vulkan\app_server.py", line 17, in do_GET
+    else:data=(HERE/'spv'/(('life_' if job['kind']=='life' else '')+filename)).read_bytes()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory_v2\\vulkan\\spv\\life_compact.spv'
+----------------------------------------
+SAVED life-20261129-171730-correct life_mtp_correct_b3_d1/app-error.txt
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 64942)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Users\hp\EfficientSAM2\pc\structured_memory_v2\vulkan\app_server.py", line 17, in do_GET
+    else:data=(HERE/'spv'/(('life_' if job['kind']=='life' else '')+filename)).read_bytes()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory_v2\\vulkan\\spv\\life_compact.spv'
+----------------------------------------
+SAVED life-20261129-171730-correct life_mtp_correct_b3_d2/app-error.txt
+SAVED life-20261129-171730-correct SUITE_COMPLETE.txt
+SAVED life-20261129-171918-correct life_topk_correct_b0_d1/fine-probe.txt
+SAVED life-20261129-171918-correct life_topk_correct_b0_d1/fine-probe.txt.stderr
+SAVED life-20261129-171918-correct life_topk_correct_b0_d1/fine_lifecycle.csv
+SAVED life-20261129-171918-correct life_topk_correct_b0_d1/fine_operators.csv
+SAVED life-20261129-171918-correct life_topk_correct_b0_d1/fine_samples.csv
+SAVED life-20261129-171918-correct life_topk_correct_b0_d2/fine-probe.txt
+SAVED life-20261129-171918-correct life_topk_correct_b0_d2/fine-probe.txt.stderr
+SAVED life-20261129-171918-correct life_topk_correct_b0_d2/fine_lifecycle.csv
+SAVED life-20261129-171918-correct life_topk_correct_b0_d2/fine_operators.csv
+SAVED life-20261129-171918-correct life_topk_correct_b0_d2/fine_samples.csv
+SAVED life-20261129-171918-correct life_topk_correct_b1_d1/fine-probe.txt
+SAVED life-20261129-171918-correct life_topk_correct_b1_d1/fine-probe.txt.stderr
+SAVED life-20261129-171918-correct life_topk_correct_b1_d1/fine_lifecycle.csv
+SAVED life-20261129-171918-correct life_topk_correct_b1_d1/fine_operators.csv
+SAVED life-20261129-171918-correct life_topk_correct_b1_d1/fine_samples.csv
+SAVED life-20261129-171918-correct life_topk_correct_b1_d2/fine-probe.txt
+SAVED life-20261129-171918-correct life_topk_correct_b1_d2/fine-probe.txt.stderr
+SAVED life-20261129-171918-correct life_topk_correct_b1_d2/fine_lifecycle.csv
+SAVED life-20261129-171918-correct life_topk_correct_b1_d2/fine_operators.csv
+SAVED life-20261129-171918-correct life_topk_correct_b1_d2/fine_samples.csv
+SAVED life-20261129-171918-correct life_topk_correct_b2_d1/fine-probe.txt
+SAVED life-20261129-171918-correct life_topk_correct_b2_d1/fine-probe.txt.stderr
+SAVED life-20261129-171918-correct life_topk_correct_b2_d1/fine_lifecycle.csv
+SAVED life-20261129-171918-correct life_topk_correct_b2_d1/fine_operators.csv
+SAVED life-20261129-171918-correct life_topk_correct_b2_d1/fine_samples.csv
+SAVED life-20261129-171918-correct life_topk_correct_b2_d2/fine-probe.txt
+SAVED life-20261129-171918-correct life_topk_correct_b2_d2/fine-probe.txt.stderr
+SAVED life-20261129-171918-correct life_topk_correct_b2_d2/fine_lifecycle.csv
+SAVED life-20261129-171918-correct life_topk_correct_b2_d2/fine_operators.csv
+SAVED life-20261129-171918-correct life_topk_correct_b2_d2/fine_samples.csv
+SAVED life-20261129-171918-correct life_topk_correct_b3_d1/fine-probe.txt
+SAVED life-20261129-171918-correct life_topk_correct_b3_d1/fine-probe.txt.stderr
+SAVED life-20261129-171918-correct life_topk_correct_b3_d1/fine_lifecycle.csv
+SAVED life-20261129-171918-correct life_topk_correct_b3_d1/fine_operators.csv
+SAVED life-20261129-171918-correct life_topk_correct_b3_d1/fine_samples.csv
+SAVED life-20261129-171918-correct life_topk_correct_b3_d2/fine-probe.txt
+SAVED life-20261129-171918-correct life_topk_correct_b3_d2/fine-probe.txt.stderr
+SAVED life-20261129-171918-correct life_topk_correct_b3_d2/fine_lifecycle.csv
+SAVED life-20261129-171918-correct life_topk_correct_b3_d2/fine_operators.csv
+SAVED life-20261129-171918-correct life_topk_correct_b3_d2/fine_samples.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b0_d1/fine-probe.txt
+SAVED life-20261129-171918-correct life_mtp_correct_b0_d1/fine-probe.txt.stderr
+SAVED life-20261129-171918-correct life_mtp_correct_b0_d1/fine_lifecycle.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b0_d1/fine_operators.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b0_d1/fine_samples.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b0_d2/fine-probe.txt
+SAVED life-20261129-171918-correct life_mtp_correct_b0_d2/fine-probe.txt.stderr
+SAVED life-20261129-171918-correct life_mtp_correct_b0_d2/fine_lifecycle.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b0_d2/fine_operators.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b0_d2/fine_samples.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b1_d1/fine-probe.txt
+SAVED life-20261129-171918-correct life_mtp_correct_b1_d1/fine-probe.txt.stderr
+SAVED life-20261129-171918-correct life_mtp_correct_b1_d1/fine_lifecycle.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b1_d1/fine_operators.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b1_d1/fine_samples.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b1_d2/fine-probe.txt
+SAVED life-20261129-171918-correct life_mtp_correct_b1_d2/fine-probe.txt.stderr
+SAVED life-20261129-171918-correct life_mtp_correct_b1_d2/fine_lifecycle.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b1_d2/fine_operators.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b1_d2/fine_samples.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b2_d1/fine-probe.txt
+SAVED life-20261129-171918-correct life_mtp_correct_b2_d1/fine-probe.txt.stderr
+SAVED life-20261129-171918-correct life_mtp_correct_b2_d1/fine_lifecycle.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b2_d1/fine_operators.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b2_d1/fine_samples.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b2_d2/fine-probe.txt
+SAVED life-20261129-171918-correct life_mtp_correct_b2_d2/fine-probe.txt.stderr
+SAVED life-20261129-171918-correct life_mtp_correct_b2_d2/fine_lifecycle.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b2_d2/fine_operators.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b2_d2/fine_samples.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b3_d1/fine-probe.txt
+SAVED life-20261129-171918-correct life_mtp_correct_b3_d1/fine-probe.txt.stderr
+SAVED life-20261129-171918-correct life_mtp_correct_b3_d1/fine_lifecycle.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b3_d1/fine_operators.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b3_d1/fine_samples.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b3_d2/fine-probe.txt
+SAVED life-20261129-171918-correct life_mtp_correct_b3_d2/fine-probe.txt.stderr
+SAVED life-20261129-171918-correct life_mtp_correct_b3_d2/fine_lifecycle.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b3_d2/fine_operators.csv
+SAVED life-20261129-171918-correct life_mtp_correct_b3_d2/fine_samples.csv
+SAVED life-20261129-171918-correct SUITE_COMPLETE.txt
+SAVED life-20261129-172214-correct life_topk_correct_b0_d1/fine-probe.txt
+SAVED life-20261129-172214-correct life_topk_correct_b0_d1/fine-probe.txt.stderr
+SAVED life-20261129-172214-correct life_topk_correct_b0_d1/fine_lifecycle.csv
+SAVED life-20261129-172214-correct life_topk_correct_b0_d1/fine_operators.csv
+SAVED life-20261129-172214-correct life_topk_correct_b0_d1/fine_samples.csv
+SAVED life-20261129-172214-correct life_topk_correct_b0_d2/fine-probe.txt
+SAVED life-20261129-172214-correct life_topk_correct_b0_d2/fine-probe.txt.stderr
+SAVED life-20261129-172214-correct life_topk_correct_b0_d2/fine_lifecycle.csv
+SAVED life-20261129-172214-correct life_topk_correct_b0_d2/fine_operators.csv
+SAVED life-20261129-172214-correct life_topk_correct_b0_d2/fine_samples.csv
+SAVED life-20261129-172214-correct life_topk_correct_b1_d1/fine-probe.txt
+SAVED life-20261129-172214-correct life_topk_correct_b1_d1/fine-probe.txt.stderr
+SAVED life-20261129-172214-correct life_topk_correct_b1_d1/fine_lifecycle.csv
+SAVED life-20261129-172214-correct life_topk_correct_b1_d1/fine_operators.csv
+SAVED life-20261129-172214-correct life_topk_correct_b1_d1/fine_samples.csv
+SAVED life-20261129-172214-correct life_topk_correct_b1_d2/fine-probe.txt
+SAVED life-20261129-172214-correct life_topk_correct_b1_d2/fine-probe.txt.stderr
+SAVED life-20261129-172214-correct life_topk_correct_b1_d2/fine_lifecycle.csv
+SAVED life-20261129-172214-correct life_topk_correct_b1_d2/fine_operators.csv
+SAVED life-20261129-172214-correct life_topk_correct_b1_d2/fine_samples.csv
+SAVED life-20261129-172214-correct life_topk_correct_b2_d1/fine-probe.txt
+SAVED life-20261129-172214-correct life_topk_correct_b2_d1/fine-probe.txt.stderr
+SAVED life-20261129-172214-correct life_topk_correct_b2_d1/fine_lifecycle.csv
+SAVED life-20261129-172214-correct life_topk_correct_b2_d1/fine_operators.csv
+SAVED life-20261129-172214-correct life_topk_correct_b2_d1/fine_samples.csv
+SAVED life-20261129-172214-correct life_topk_correct_b2_d2/fine-probe.txt
+SAVED life-20261129-172214-correct life_topk_correct_b2_d2/fine-probe.txt.stderr
+SAVED life-20261129-172214-correct life_topk_correct_b2_d2/fine_lifecycle.csv
+SAVED life-20261129-172214-correct life_topk_correct_b2_d2/fine_operators.csv
+SAVED life-20261129-172214-correct life_topk_correct_b2_d2/fine_samples.csv
+SAVED life-20261129-172214-correct life_topk_correct_b3_d1/fine-probe.txt
+SAVED life-20261129-172214-correct life_topk_correct_b3_d1/fine-probe.txt.stderr
+SAVED life-20261129-172214-correct life_topk_correct_b3_d1/fine_lifecycle.csv
+SAVED life-20261129-172214-correct life_topk_correct_b3_d1/fine_operators.csv
+SAVED life-20261129-172214-correct life_topk_correct_b3_d1/fine_samples.csv
+SAVED life-20261129-172320-correct life_topk_correct_b0_d1/fine-probe.txt
+SAVED life-20261129-172320-correct life_topk_correct_b0_d1/fine-probe.txt.stderr
+SAVED life-20261129-172320-correct life_topk_correct_b0_d1/fine_lifecycle.csv
+SAVED life-20261129-172320-correct life_topk_correct_b0_d1/fine_operators.csv
+SAVED life-20261129-172320-correct life_topk_correct_b0_d1/fine_samples.csv
+SAVED life-20261129-172320-correct life_topk_correct_b0_d2/fine-probe.txt
+SAVED life-20261129-172320-correct life_topk_correct_b0_d2/fine-probe.txt.stderr
+SAVED life-20261129-172320-correct life_topk_correct_b0_d2/fine_lifecycle.csv
+SAVED life-20261129-172320-correct life_topk_correct_b0_d2/fine_operators.csv
+SAVED life-20261129-172320-correct life_topk_correct_b0_d2/fine_samples.csv
+SAVED life-20261129-172320-correct life_topk_correct_b1_d1/fine-probe.txt
+SAVED life-20261129-172320-correct life_topk_correct_b1_d1/fine-probe.txt.stderr
+SAVED life-20261129-172320-correct life_topk_correct_b1_d1/fine_lifecycle.csv
+SAVED life-20261129-172320-correct life_topk_correct_b1_d1/fine_operators.csv
+SAVED life-20261129-172320-correct life_topk_correct_b1_d1/fine_samples.csv
+SAVED life-20261129-172320-correct life_topk_correct_b1_d2/fine-probe.txt
+SAVED life-20261129-172320-correct life_topk_correct_b1_d2/fine-probe.txt.stderr
+SAVED life-20261129-172320-correct life_topk_correct_b1_d2/fine_lifecycle.csv
+SAVED life-20261129-172320-correct life_topk_correct_b1_d2/fine_operators.csv
+SAVED life-20261129-172320-correct life_topk_correct_b1_d2/fine_samples.csv
+SAVED life-20261129-172320-correct life_topk_correct_b2_d1/fine-probe.txt
+SAVED life-20261129-172320-correct life_topk_correct_b2_d1/fine-probe.txt.stderr
+SAVED life-20261129-172320-correct life_topk_correct_b2_d1/fine_lifecycle.csv
+SAVED life-20261129-172320-correct life_topk_correct_b2_d1/fine_operators.csv
+SAVED life-20261129-172320-correct life_topk_correct_b2_d1/fine_samples.csv
+SAVED life-20261129-172320-correct life_topk_correct_b2_d2/fine-probe.txt
+SAVED life-20261129-172320-correct life_topk_correct_b2_d2/fine-probe.txt.stderr
+SAVED life-20261129-172320-correct life_topk_correct_b2_d2/fine_lifecycle.csv
+SAVED life-20261129-172320-correct life_topk_correct_b2_d2/fine_operators.csv
+SAVED life-20261129-172320-correct life_topk_correct_b2_d2/fine_samples.csv
+SAVED life-20261129-172320-correct life_topk_correct_b3_d1/fine-probe.txt
+SAVED life-20261129-172320-correct life_topk_correct_b3_d1/fine-probe.txt.stderr
+SAVED life-20261129-172320-correct life_topk_correct_b3_d1/fine_lifecycle.csv
+SAVED life-20261129-172320-correct life_topk_correct_b3_d1/fine_operators.csv
+SAVED life-20261129-172320-correct life_topk_correct_b3_d1/fine_samples.csv
+SAVED life-20261129-172320-correct life_topk_correct_b3_d2/fine-probe.txt
+SAVED life-20261129-172320-correct life_topk_correct_b3_d2/fine-probe.txt.stderr
+SAVED life-20261129-172320-correct life_topk_correct_b3_d2/fine_lifecycle.csv
+SAVED life-20261129-172320-correct life_topk_correct_b3_d2/fine_operators.csv
+SAVED life-20261129-172320-correct life_topk_correct_b3_d2/fine_samples.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b0_d1/fine-probe.txt
+SAVED life-20261129-172320-correct life_mtp_correct_b0_d1/fine-probe.txt.stderr
+SAVED life-20261129-172320-correct life_mtp_correct_b0_d1/fine_lifecycle.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b0_d1/fine_operators.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b0_d1/fine_samples.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b0_d2/fine-probe.txt
+SAVED life-20261129-172320-correct life_mtp_correct_b0_d2/fine-probe.txt.stderr
+SAVED life-20261129-172320-correct life_mtp_correct_b0_d2/fine_lifecycle.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b0_d2/fine_operators.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b0_d2/fine_samples.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b1_d1/fine-probe.txt
+SAVED life-20261129-172320-correct life_mtp_correct_b1_d1/fine-probe.txt.stderr
+SAVED life-20261129-172320-correct life_mtp_correct_b1_d1/fine_lifecycle.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b1_d1/fine_operators.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b1_d1/fine_samples.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b1_d2/fine-probe.txt
+SAVED life-20261129-172320-correct life_mtp_correct_b1_d2/fine-probe.txt.stderr
+SAVED life-20261129-172320-correct life_mtp_correct_b1_d2/fine_lifecycle.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b1_d2/fine_operators.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b1_d2/fine_samples.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b2_d1/fine-probe.txt
+SAVED life-20261129-172320-correct life_mtp_correct_b2_d1/fine-probe.txt.stderr
+SAVED life-20261129-172320-correct life_mtp_correct_b2_d1/fine_lifecycle.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b2_d1/fine_operators.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b2_d1/fine_samples.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b2_d2/fine-probe.txt
+SAVED life-20261129-172320-correct life_mtp_correct_b2_d2/fine-probe.txt.stderr
+SAVED life-20261129-172320-correct life_mtp_correct_b2_d2/fine_lifecycle.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b2_d2/fine_operators.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b2_d2/fine_samples.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b3_d1/fine-probe.txt
+SAVED life-20261129-172320-correct life_mtp_correct_b3_d1/fine-probe.txt.stderr
+SAVED life-20261129-172320-correct life_mtp_correct_b3_d1/fine_lifecycle.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b3_d1/fine_operators.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b3_d1/fine_samples.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b3_d2/fine-probe.txt
+SAVED life-20261129-172320-correct life_mtp_correct_b3_d2/fine-probe.txt.stderr
+SAVED life-20261129-172320-correct life_mtp_correct_b3_d2/fine_lifecycle.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b3_d2/fine_operators.csv
+SAVED life-20261129-172320-correct life_mtp_correct_b3_d2/fine_samples.csv
+SAVED life-20261129-172320-correct SUITE_COMPLETE.txt
+SAVED life-20261129-172641-profile life_topk_profile_b0_d1/fine-probe.txt
+SAVED life-20261129-172641-profile life_topk_profile_b0_d1/fine-probe.txt.stderr
+SAVED life-20261129-172641-profile life_topk_profile_b0_d1/fine_lifecycle.csv
+SAVED life-20261129-172641-profile life_topk_profile_b0_d1/fine_operators.csv
+SAVED life-20261129-172641-profile life_topk_profile_b0_d1/fine_samples.csv
+SAVED life-20261129-172641-profile life_mtp_profile_b0_d1/fine-probe.txt
+SAVED life-20261129-172641-profile life_mtp_profile_b0_d1/fine-probe.txt.stderr
+SAVED life-20261129-172641-profile life_mtp_profile_b0_d1/fine_lifecycle.csv
+SAVED life-20261129-172641-profile life_mtp_profile_b0_d1/fine_operators.csv
+SAVED life-20261129-172641-profile life_mtp_profile_b0_d1/fine_samples.csv
+SAVED life-20261129-172641-profile SUITE_COMPLETE.txt

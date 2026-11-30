@@ -1,0 +1,19 @@
+
+-------------------------------[ability]-------------------------------
+
+
+----------------------------------ThermalService----------------------------------
+Thermal manager dump options:
+  [-h] 
+  description of the cmd option:
+    -h: show this help.
+    -t: show thermal zone data.
+  only for engineer:
+    -st: switch temperature report, 0: stop, 1: start.
+    -te: temperature emulation.
+    -d: show thermal level dialog.
+    -s: show thermal scene data.
+    -l: show thermal level data.
+    -a: show thermal action data.
+    -p: show thermal policy data.
+    -i: show thermal charging idle state data.

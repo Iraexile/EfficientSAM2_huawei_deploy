@@ -1,0 +1,54 @@
+{
+  "experiment": "QK-CF-01",
+  "run": "qk-cf01-preflight-20261130-130047",
+  "overall_status": "FAIL",
+  "standard_csv_parser_validation": {
+    "QK_CF01_HASH_AUDIT.csv": {
+      "rows": 54,
+      "parse_pass": true
+    },
+    "device_results/qk-cf01-preflight-20261130-130047/dynamic_topk_f007_l0_qk/qk_input_checks.csv": {
+      "rows": 2,
+      "parse_pass": true
+    },
+    "device_results/qk-cf01-preflight-20261130-130047/dynamic_mtp_f007_l1_qk/qk_input_checks.csv": {
+      "rows": 2,
+      "parse_pass": true
+    }
+  },
+  "hash_audit_csv_parse_pass": true,
+  "input_reference_composite_hash_recheck_pass": true,
+  "device_shader_spirv_magic_and_size_pass": true,
+  "same_shader_across_cases": true,
+  "cases": {
+    "dynamic_topk_f007_l0_qk": {
+      "status": "FAIL",
+      "input_readback_pass": true,
+      "output_present": false,
+      "pc_independent_full_output_comparison_performed": false,
+      "violations": null,
+      "nonfinite": null,
+      "timestamp_actual_query_verified": false,
+      "exit_code": 21,
+      "failure": "unknown_exception"
+    },
+    "dynamic_mtp_f007_l1_qk": {
+      "status": "FAIL",
+      "input_readback_pass": true,
+      "output_present": false,
+      "pc_independent_full_output_comparison_performed": false,
+      "violations": null,
+      "nonfinite": null,
+      "timestamp_actual_query_verified": false,
+      "exit_code": 21,
+      "failure": "unknown_exception"
+    }
+  },
+  "scope_guard": {
+    "formal_measured_samples": 0,
+    "wave1_started": false,
+    "wave2_started": false,
+    "note": "execution_count=1 is the intended smoke attempt; no QK dispatch was confirmed because both attempts failed before instrumentation/timestamp results"
+  },
+  "wave1_prerequisites_satisfied": false
+}

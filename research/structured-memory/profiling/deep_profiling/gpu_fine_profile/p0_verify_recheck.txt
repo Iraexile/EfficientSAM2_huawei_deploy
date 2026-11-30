@@ -1,0 +1,11 @@
+== encoder isolation (max|diff| of ma inputs, full vs smr) ==
+full vs topk: worst max|dcurr| over frames 1..6 = 0.0
+full vs mtp: worst max|dcurr| over frames 1..6 = 0.0
+
+== consumed mask == concat(generated masks of previous 5 frames) ==
+topk: checked 11 frames x 4 layers, mismatches=0
+mtp: checked 11 frames x 4 layers, mismatches=0
+
+== num_k_exclude_rope == num_obj_ptr_tokens ==
+topk: mismatches=0
+mtp: mismatches=0

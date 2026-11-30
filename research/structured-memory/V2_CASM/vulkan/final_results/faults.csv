@@ -1,0 +1,9 @@
+test,status,policy,job
+wrong_epoch,PASS,topk,fair_final_lifecycle_faults
+migration_rollback_deferred_target,PASS,topk,fair_final_lifecycle_faults
+rollback_target_stale,PASS,topk,fair_final_lifecycle_faults
+rollback_old_gpu_data_preserved,PASS,topk,fair_final_lifecycle_faults
+oom_does_not_publish,PASS,topk,fair_final_lifecycle_faults
+cancel_recorded_reference,PASS,topk,fair_final_lifecycle_faults
+stale_generation,PASS,topk,fair_final_lifecycle_faults
+epoch_close_two_submitted_references,PASS,topk,fair_final_lifecycle_faults

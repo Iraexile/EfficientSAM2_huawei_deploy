@@ -1,0 +1,200 @@
+# EfficientSAM2 · Mate 80 深度 Profiling 与性能瓶颈独立审计
+
+## 一、任务目标
+
+你现在作为独立性能分析研究员，接管 EfficientSAM2 项目的 P4 第二检查点。
+
+项目根目录：
+`C:/Users/hp/EfficientSAM2`
+
+本轮不是设计新的优化方案，而是查明 EfficientSAM2 在 Mate 80 Maleoon 920 GPU 上执行缓慢的具体原因。
+
+我们此前已经进行了 Structured Memory v1、v2（CASM）及 FlashAttention C0 实验，但均未获得预期的性能收益。
+
+请独立审视此前研究，不预设任何已有优化方向正确。
+
+## 二、已有实验资料
+
+首先阅读并审计：
+
+- `pc/p4/P4_EXECUTIVE_SUMMARY.md`
+- `pc/p4/P4_SDPA_DISPATCH_PROFILING_REPORT.md`
+- `pc/p4/results/dispatch_table.csv`
+- `GPU_FINE_PROFILING_VALIDATION_REPORT.md`
+- `HISTORICAL_RESULTS_ERRATA.md`
+- `P3_1_CONTROLLED_PERFORMANCE_REPORT.md`
+- `pc/structured_memory_v2/vulkan/SM4B_PERFORMANCE_REPORT.md`
+- `pc/structured_memory_v2/vulkan/SM4B_MEMORY_CAPACITY_REPORT.md`
+
+其余报告、原始数据和源码通过本地项目检索定位。
+
+已有发现：
+
+- SDPA 占固定形状 Memory Attention GPU 时间约81%～93%。
+- QK 占动态 Cross SDPA 时间约74%～76%。
+- QK 和 PV 理论 FLOPs 相同，但 QK 实际耗时约为 PV 的4.5倍。
+- 原始 ncnn Vulkan 实际运行路径 `slm=0`，未启用 Shared Memory 分支。
+- 当前诊断执行器采用逐层 `submit_and_wait()`。
+- Structured Memory v1/v2 均未取得已验证的系统级净加速。
+
+上述结果只是已知现象，不是底层瓶颈归因的最终答案。
+
+## 三、核心任务：真正的性能瓶颈归因
+
+必须分别研究以下七个方面。
+
+### 1. 算子调度
+
+在相同计算图、输入、Shader 和精度下，比较：
+
+- 逐算子提交并等待。
+- 批量 Command Buffer 提交。
+- 合理的异步提交。
+- 减少非必要同步后的执行路径。
+
+记录实际提交次数、Fence 等待、GPU 执行间隙、CPU Encode、GPU Timestamp 和总墙钟时间。
+
+判断算子调度是否为重要瓶颈，以及其实际优化上限。
+
+### 2. GPU 内部线程调度
+
+分析 QK/PV 的：
+
+- Workgroup 数量及映射。
+- Subgroup 执行方式。
+- 每线程工作量。
+- Occupancy。
+- 寄存器压力。
+- 数据依赖和并行效率。
+- GPU Stall。
+
+特别解释相同 FLOPs 下 QK/PV 约4.5倍的耗时差距。
+
+### 3. 计算效率
+
+建立同设备 FP32 计算能力微基准。
+
+对比原始 QK/PV Shader、相同数学 Shape 的独立 GEMM 和高算术强度 FMA 微基准。
+
+判断当前 QK 吞吐是否接近设备可达计算能力，还是明显受限于现有 Kernel 实现。
+
+### 4. 访存效率
+
+研究：
+
+- DRAM 带宽。
+- Cache 命中率。
+- Memory Stall。
+- Q/K/P/V 重复读取。
+- 访存合并与 stride。
+- 数据复用。
+- Score 矩阵读写。
+
+构建同设备、真实 Shape、不同工作集大小的受控访存实验。
+
+没有硬件计数器时，必须区分逻辑访问量与实际 DRAM 流量。
+
+### 5. Shared Memory
+
+审查 ncnn 的设备策略，解释为什么 Maleoon 920 当前使用 `slm=0`。
+
+在独立实验路径下，对比原始 SLM 关闭和启用分支。
+
+保证相同输入、数学语义和 FP32 精度，完成严格数值验证。
+
+注意 SLM 分支同时改变数据复用、循环展开和同步方式，不得将全部性能差异直接归因于 Shared Memory。
+
+### 6. 同步与流水线
+
+区分：
+
+- CPU/GPU 同步。
+- Vulkan Pipeline Barrier。
+- Shader 内部 Barrier。
+- Workgroup 内部依赖。
+- GPU 流水线空闲。
+
+通过真实时间线或受控实验量化这些因素，不能只统计 Barrier 和 Dispatch 次数。
+
+### 7. 硬件级性能计数器
+
+重点尝试 DevEco Graphics Profiler、Performance Counter Viewer、Vulkan Performance Query 及其他设备实际支持的接口。
+
+目标获取：
+
+- GPU Busy/Idle。
+- GPU Frequency。
+- ALU Utilization。
+- Memory Bandwidth。
+- Cache Hit/Miss。
+- DRAM Read/Write。
+- Memory/Execution Stall。
+- Occupancy。
+- Register Spill。
+
+尽可能使硬件指标与具体 Dispatch 对齐。
+
+若无法获取，保留失败证据，采用受控微基准和消融实验间接验证，不得编造硬件指标。
+
+## 四、建立性能归因模型
+
+建立基于实测设备能力的参考 Roofline Model，并结合真实 Kernel 时间、理论算量、逻辑字节及可获取的硬件 Counter 进行分析。
+
+最终必须提交如下表格：
+
+| 瓶颈因素 | 支持证据 | 反对证据 | 可量化影响 | 置信度 | 优化潜力 |
+|---|---|---|---|---|---|
+| 计算量 | | | | | |
+| 计算单元利用率 | | | | | |
+| 内存带宽 | | | | | |
+| Cache与数据复用 | | | | | |
+| 算子调度 | | | | | |
+| GPU线程调度 | | | | | |
+| 同步等待 | | | | | |
+
+明确区分已证实、间接支持和尚未确定的瓶颈。
+
+不能仅以“QK 计算量大”“QK 占75%耗时”作为任务完成结论。
+
+## 五、可视化要求
+
+从真实实验数据自动生成：
+
+- GPU 执行 Timeline。
+- CPU/GPU 调度关系图。
+- 不同提交策略性能对照图。
+- QK/PV 与独立 GEMM 吞吐对照图。
+- SLM 启用前后性能对照图。
+- 访存工作集与有效带宽曲线。
+- Roofline 参考图。
+- 性能瓶颈及优化潜力排序图。
+
+## 六、实验纪律
+
+- 保持原始 CPU/K01 基线、模型权重及历史实验不变。
+- 在独立目录中开展实验。
+- 先验证正确性，再进行性能采样。
+- 采用多轮交替测试，保留原始样本及 P50/P90。
+- 不混用不同测量边界。
+- 不预设 CASM 或其他方案有效。
+- 不修改正式模型执行路径。
+- 不推送远程。
+- 不启动 SM4-C、Structured Memory v3 或新的全面优化实现。
+
+## 七、交付及停止条件
+
+交付：
+
+1. 深度 Profiling 主报告。
+2. 算子调度专题报告。
+3. QK/PV 性能差异归因报告。
+4. 硬件计数器审计报告。
+5. Roofline 分析报告。
+6. 最终性能瓶颈证据矩阵。
+7. 原始数据、源码差异、复现方法及可视化图表。
+
+完成后暂停，等待审核。
+
+本轮的最终目的不是证明某个优化方案有效，而是回答：
+
+EfficientSAM2 在 Mate 80 上为什么慢？时间究竟浪费在计算、访存、数据复用、线程调度、算子调度还是同步等待上？哪几个因素最值得优先优化？

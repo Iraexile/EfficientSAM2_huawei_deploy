@@ -1,0 +1,52 @@
+{
+  "config": "topk",
+  "policy": {
+    "topk_mask": true,
+    "set_drop_ratio": 0.95,
+    "MTP_theta": 0.5,
+    "random_mask": false,
+    "uniform_mask": false,
+    "Mem_Frame_Prune": false,
+    "num_frame_to_prune": 0,
+    "memory_temporal_stride_for_eval": 1,
+    "disable_WB": true,
+    "selected_layers": []
+  },
+  "ckpt": "C:\\Users\\hp\\EfficientSAM2\\pc\\checkpoints\\sam2.1_hiera_tiny.pt",
+  "ckpt_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+  "frame_dir": "C:\\Users\\hp\\EfficientSAM2\\pc\\golden\\video18",
+  "frame_sha256": {
+    "00000.jpg": "376b034cca151817aeee7b27b581baa4aec9c9aef3807223d2deeb8dcc8d3032",
+    "00001.jpg": "71d4ecceceeb0e53cb9d1c0332c89123946cf71cbd807e4fc6afacc244055b47",
+    "00002.jpg": "f643d5f97fab2ee9b02d310850fb33392a3135cb7f3e997f1746c18cd8fa8b95",
+    "00003.jpg": "0ad258da8d7f3f1ac8f6bde25f0cc78fd6c82d57bc8a7862382e4d43465463c6",
+    "00004.jpg": "87ccc6c23c287e39e622d3ae2319d7c52e8dbad7fd16003979585461130c1e99",
+    "00005.jpg": "e5bc58632793d2cee08b3ce3aca8e77fcb41e07306c226e44fa2ab16fbcea0db",
+    "00006.jpg": "28d5d374ce9a72dc2995e48e8b3d783b2d1c937b188b95b33db3660e3108a586",
+    "00007.jpg": "52715597733352744331baeb95593136f479788112f147135f0d4f26e70c355c",
+    "00008.jpg": "14288fea237adf4f68bf3c9d6a809426edcc429d8537932a1891c9250cb4a383",
+    "00009.jpg": "1263d0323b9ff3b946291c6ae35c1911eb7ba23c8f9dad4bc168b96f2fe5d36c",
+    "00010.jpg": "c042566166ad619b56407d9bf85cb6d35833eb30805352317aa4866137aefe7e",
+    "00011.jpg": "b7c27593008a7ad549de85791ffd33955a047fd595147df6ad53faa0430a6c1b",
+    "00012.jpg": "912f76bed2ea2d718f2b20496563a87236ecb7ac059f917214ccc3f055dbfe6e",
+    "00013.jpg": "82301a9ea1960b0b76231e5f9d0330fd1cf8e32507decc53f7abc49f6d652cc5",
+    "00014.jpg": "0ae68b7afc3588c594efdfd1047d46c57bcb44189678cbeb83d528f6ba0e2a8b",
+    "00015.jpg": "44eb3e326554c35669eb06007d2e496bf63ee62ef5e655540874774d896bf5d3",
+    "00016.jpg": "1cb5e641f361f06127fdebe0193a5e6410fcd57c1cb0d5c18ad61c60b3cd9b75",
+    "00017.jpg": "47ab018d4233eb8d23671d6d8a7c8b974f69765b8c1317133a1d71ff25129ed2"
+  },
+  "box_prompt": [
+    210.0,
+    350.0,
+    400.0,
+    550.0
+  ],
+  "obj_id": 1,
+  "num_frames_run": 9,
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "tf32": false,
+  "inference_mode": true,
+  "wall_time_s": 18.94
+}

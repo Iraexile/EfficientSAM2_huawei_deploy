@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "included_original_files": 3347,
+  "excluded_original_files": 25366,
+  "total_scanned_original_files": 28713,
+  "experiments": 15,
+  "archive_files_including_manifests": 3364,
+  "archive_bytes_including_manifests": 105080882,
+  "csv_files_standard_parser_checked": 1434,
+  "historical_csv_shape_defects_preserved": [
+    "profiling/P4_B/device_results/c2-20261129-221808-smoke/c2_dynamic_topk_f007_l0_pv/fine_input_checks.csv:2",
+    "profiling/P4_B/device_results/c2-20261129-221808-smoke/c2_dynamic_topk_f007_l0_qk/fine_input_checks.csv:2"
+  ],
+  "source_and_archive_sha256_matches": 3347,
+  "sha256sum_entries": 3363,
+  "oversize_files": [],
+  "sensitive_hits": [],
+  "errors": []
+}

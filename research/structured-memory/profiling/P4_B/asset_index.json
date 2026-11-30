@@ -1,0 +1,312 @@
+[
+  {
+    "name": "dynamic_topk_f007_l0_qk",
+    "M": 4096,
+    "N": 9240,
+    "K": 256,
+    "transB": 1,
+    "scale": 0.0625,
+    "origin": "dynamic_topk_f007_l0",
+    "reference_device": "cuda",
+    "TF32": false,
+    "files": [
+      "calibration.txt",
+      "a_0.bin",
+      "b_0.bin",
+      "ref_0.bin",
+      "ref_1.bin",
+      "ref_2.bin",
+      "ref_3.bin",
+      "ref_4.bin"
+    ]
+  },
+  {
+    "name": "dynamic_topk_f007_l0_pv",
+    "M": 4096,
+    "N": 256,
+    "K": 9240,
+    "transB": 0,
+    "scale": 1.0,
+    "origin": "dynamic_topk_f007_l0",
+    "reference_device": "cuda",
+    "TF32": false,
+    "files": [
+      "calibration.txt",
+      "a_0.bin",
+      "a_1.bin",
+      "a_2.bin",
+      "a_3.bin",
+      "a_4.bin",
+      "b_0.bin",
+      "ref_0.bin"
+    ]
+  },
+  {
+    "name": "dynamic_mtp_f007_l1_qk",
+    "M": 4096,
+    "N": 14767,
+    "K": 256,
+    "transB": 1,
+    "scale": 0.0625,
+    "origin": "dynamic_mtp_f007_l1",
+    "reference_device": "cuda",
+    "TF32": false,
+    "files": [
+      "calibration.txt",
+      "a_0.bin",
+      "b_0.bin",
+      "ref_0.bin",
+      "ref_1.bin",
+      "ref_2.bin",
+      "ref_3.bin",
+      "ref_4.bin",
+      "ref_5.bin",
+      "ref_6.bin",
+      "ref_7.bin"
+    ]
+  },
+  {
+    "name": "dynamic_mtp_f007_l1_pv",
+    "M": 4096,
+    "N": 256,
+    "K": 14767,
+    "transB": 0,
+    "scale": 1.0,
+    "origin": "dynamic_mtp_f007_l1",
+    "reference_device": "cuda",
+    "TF32": false,
+    "files": [
+      "calibration.txt",
+      "a_0.bin",
+      "a_1.bin",
+      "a_2.bin",
+      "a_3.bin",
+      "a_4.bin",
+      "a_5.bin",
+      "a_6.bin",
+      "a_7.bin",
+      "b_0.bin",
+      "ref_0.bin"
+    ]
+  },
+  {
+    "name": "shape_m4096_n8192_k256_t0",
+    "M": 4096,
+    "N": 8192,
+    "K": 256,
+    "transB": 0,
+    "scale": 1.0,
+    "origin": "synthetic_equal_FLOPs",
+    "reference_device": "cuda",
+    "TF32": false,
+    "files": [
+      "calibration.txt",
+      "a_0.bin",
+      "b_0.bin",
+      "ref_0.bin",
+      "ref_1.bin",
+      "ref_2.bin",
+      "ref_3.bin"
+    ]
+  },
+  {
+    "name": "shape_m4096_n8192_k256_t1",
+    "M": 4096,
+    "N": 8192,
+    "K": 256,
+    "transB": 1,
+    "scale": 1.0,
+    "origin": "synthetic_equal_FLOPs",
+    "reference_device": "cuda",
+    "TF32": false,
+    "files": [
+      "calibration.txt",
+      "a_0.bin",
+      "b_0.bin",
+      "ref_0.bin",
+      "ref_1.bin",
+      "ref_2.bin",
+      "ref_3.bin"
+    ]
+  },
+  {
+    "name": "shape_m4096_n4096_k512_t0",
+    "M": 4096,
+    "N": 4096,
+    "K": 512,
+    "transB": 0,
+    "scale": 1.0,
+    "origin": "synthetic_equal_FLOPs",
+    "reference_device": "cuda",
+    "TF32": false,
+    "files": [
+      "calibration.txt",
+      "a_0.bin",
+      "b_0.bin",
+      "ref_0.bin",
+      "ref_1.bin"
+    ]
+  },
+  {
+    "name": "shape_m4096_n4096_k512_t1",
+    "M": 4096,
+    "N": 4096,
+    "K": 512,
+    "transB": 1,
+    "scale": 1.0,
+    "origin": "synthetic_equal_FLOPs",
+    "reference_device": "cuda",
+    "TF32": false,
+    "files": [
+      "calibration.txt",
+      "a_0.bin",
+      "b_0.bin",
+      "ref_0.bin",
+      "ref_1.bin"
+    ]
+  },
+  {
+    "name": "shape_m4096_n2048_k1024_t0",
+    "M": 4096,
+    "N": 2048,
+    "K": 1024,
+    "transB": 0,
+    "scale": 1.0,
+    "origin": "synthetic_equal_FLOPs",
+    "reference_device": "cuda",
+    "TF32": false,
+    "files": [
+      "calibration.txt",
+      "a_0.bin",
+      "b_0.bin",
+      "ref_0.bin"
+    ]
+  },
+  {
+    "name": "shape_m4096_n2048_k1024_t1",
+    "M": 4096,
+    "N": 2048,
+    "K": 1024,
+    "transB": 1,
+    "scale": 1.0,
+    "origin": "synthetic_equal_FLOPs",
+    "reference_device": "cuda",
+    "TF32": false,
+    "files": [
+      "calibration.txt",
+      "a_0.bin",
+      "b_0.bin",
+      "ref_0.bin"
+    ]
+  },
+  {
+    "name": "shape_m4096_n1024_k2048_t0",
+    "M": 4096,
+    "N": 1024,
+    "K": 2048,
+    "transB": 0,
+    "scale": 1.0,
+    "origin": "synthetic_equal_FLOPs",
+    "reference_device": "cuda",
+    "TF32": false,
+    "files": [
+      "calibration.txt",
+      "a_0.bin",
+      "b_0.bin",
+      "ref_0.bin"
+    ]
+  },
+  {
+    "name": "shape_m4096_n1024_k2048_t1",
+    "M": 4096,
+    "N": 1024,
+    "K": 2048,
+    "transB": 1,
+    "scale": 1.0,
+    "origin": "synthetic_equal_FLOPs",
+    "reference_device": "cuda",
+    "TF32": false,
+    "files": [
+      "calibration.txt",
+      "a_0.bin",
+      "b_0.bin",
+      "ref_0.bin"
+    ]
+  },
+  {
+    "name": "shape_m4096_n512_k4096_t0",
+    "M": 4096,
+    "N": 512,
+    "K": 4096,
+    "transB": 0,
+    "scale": 1.0,
+    "origin": "synthetic_equal_FLOPs",
+    "reference_device": "cuda",
+    "TF32": false,
+    "files": [
+      "calibration.txt",
+      "a_0.bin",
+      "a_1.bin",
+      "b_0.bin",
+      "ref_0.bin"
+    ]
+  },
+  {
+    "name": "shape_m4096_n512_k4096_t1",
+    "M": 4096,
+    "N": 512,
+    "K": 4096,
+    "transB": 1,
+    "scale": 1.0,
+    "origin": "synthetic_equal_FLOPs",
+    "reference_device": "cuda",
+    "TF32": false,
+    "files": [
+      "calibration.txt",
+      "a_0.bin",
+      "a_1.bin",
+      "b_0.bin",
+      "ref_0.bin"
+    ]
+  },
+  {
+    "name": "shape_m4096_n256_k8192_t0",
+    "M": 4096,
+    "N": 256,
+    "K": 8192,
+    "transB": 0,
+    "scale": 1.0,
+    "origin": "synthetic_equal_FLOPs",
+    "reference_device": "cuda",
+    "TF32": false,
+    "files": [
+      "calibration.txt",
+      "a_0.bin",
+      "a_1.bin",
+      "a_2.bin",
+      "a_3.bin",
+      "b_0.bin",
+      "ref_0.bin"
+    ]
+  },
+  {
+    "name": "shape_m4096_n256_k8192_t1",
+    "M": 4096,
+    "N": 256,
+    "K": 8192,
+    "transB": 1,
+    "scale": 1.0,
+    "origin": "synthetic_equal_FLOPs",
+    "reference_device": "cuda",
+    "TF32": false,
+    "files": [
+      "calibration.txt",
+      "a_0.bin",
+      "a_1.bin",
+      "a_2.bin",
+      "a_3.bin",
+      "b_0.bin",
+      "ref_0.bin"
+    ]
+  }
+]

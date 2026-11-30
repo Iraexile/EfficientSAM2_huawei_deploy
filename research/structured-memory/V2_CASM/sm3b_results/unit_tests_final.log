@@ -1,0 +1,19 @@
+test_empty_full_reuse_stale (__main__.AllocatorTests.test_empty_full_reuse_stale) ... ok
+test_fragmentation (__main__.AllocatorTests.test_fragmentation) ... ok
+test_pin_retain_delay_duplicate_release (__main__.AllocatorTests.test_pin_retain_delay_duplicate_release) ... ok
+test_zero_payload (__main__.AllocatorTests.test_zero_payload) ... ok
+test_all_layouts_and_empty_masks (__main__.LifecycleTests.test_all_layouts_and_empty_masks) ... ok
+test_contract_and_early_recent_prompt (__main__.LifecycleTests.test_contract_and_early_recent_prompt) ... ok
+test_destroy_rebuild_with_pending_fence (__main__.LifecycleTests.test_destroy_rebuild_with_pending_fence) ... ok
+test_full_compact_pool (__main__.LifecycleTests.test_full_compact_pool) ... ok
+test_full_fence_and_deferred_old_snapshot (__main__.LifecycleTests.test_full_fence_and_deferred_old_snapshot) ... ok
+test_mask_stale_generation (__main__.LifecycleTests.test_mask_stale_generation) ... ok
+test_mask_wrong_identity_and_frozen (__main__.LifecycleTests.test_mask_wrong_identity_and_frozen) ... ok
+test_migration_and_stale_selection (__main__.LifecycleTests.test_migration_and_stale_selection) ... ok
+test_rollback_all_stages (__main__.LifecycleTests.test_rollback_all_stages) ... ok
+test_zero_and_one_reuse_boundaries (__main__.LifecycleTests.test_zero_and_one_reuse_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.063s
+
+OK

@@ -1,0 +1,25 @@
+[H[J[?25l[H[JThreads: 27 total,   0 running,  27 sleeping,   0 stopped,   0 zombie
+  Mem:    15642M total,    14727M used,      915M free,        0M buffers
+ Swap:    16384M total,     5260M used,    11123M free,     6098M cached
+1200%cpu   28%user    0%nice  107%sys 1062%idle    0%iow    3%irq    0%sirq    0
+[7m  TID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ THREAD          [0m
+63375 20020266     10 -10    0 233M    0 S  0.0   1.4   0:00.01 OS_FFRT_3_30   
+63080 20020266     10 -10    0 233M    0 S  0.0   1.4   0:00.02 OS_FFRT_3_28   
+61103 20020266      0 -20    0 233M    0 S  0.0   1.4   0:00.01 OS_IPC_5_61103 
+57502 20020266     10 -10    0 233M    0 S  0.0   1.4   0:00.43 OS_BiShengGPU  
+57491 20020266     10 -10    0 233M    0 S  0.0   1.4   0:00.05 gpu-boost-scwc 
+57489 20020266     10 -10    0 233M    0 S  0.0   1.4   0:00.01 OS_TaskWorker  
+57482 20020266     10 -10    0 233M    0 S  0.0   1.4   0:00.24 gpu-mem-pool   
+57480 20020266     RT -10    0 233M    0 S  0.0   1.4   0:03.00 gpu-work-server
+57473 20020266     10 -10    0 233M    0 S  0.0   1.4   0:00.36 gpu-mem-report 
+57474 20020266     10 -10    0 233M    0 S  0.0   1.4   0:00.88 gpu-mem-pool   
+57384 20020266     10 -10    0 233M    0 S  0.0   1.4   0:02.33 OS_NET_HttpWork
+57374 20020266     10 -10    0 233M    0 S  0.0   1.4   0:00.10 OS_TaskManager 
+57368 20020266     10 -10    0 233M    0 S  0.0   1.4   0:21.33 OS_TaskWorker  
+57346 20020266      0 -20    0 233M    0 S  0.0   1.4   0:00.02 e.efficientsam2
+57337 20020266      0 -20    0 233M    0 S  0.0   1.4   0:00.02 OS_MainDisplayS
+57325 20020266      0 -20    0 233M    0 S  0.0   1.4   0:00.01 sandbox_thread 
+57329 20020266     RT -20    0 233M    0 S  0.0   1.4   0:00.02 OS_EVENT_POLL  
+57308 20020266     10 -10    0 233M    0 S  0.0   1.4   0:00.04 OS_GC_Thread   
+57307 20020266     10 -10    0 233M    0 S  0.0   1.4   0:00.05 OS_GC_Thread   
+57305 20020266     10 -10    0 233M    0 S  0.0   1.4   0:00.01 OS_GC_Thread   [?25h[0m[999H[K[?25h[?25h[0m[999H[K

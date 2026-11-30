@@ -1,0 +1,83 @@
+{
+  "scopes": [
+    {
+      "scope": "18_completed_gpu_output_runs",
+      "graphs": 18,
+      "timing": "HOST_SUBMIT_WAIT_SINGLE_DIAGNOSTIC_RUN",
+      "sdpa_ms": 374672.995938,
+      "gemm_ms": 25643.574362,
+      "total_ms": 413267.058435,
+      "sdpa_pct": 90.66122941345682,
+      "gemm_pct": 6.2050855103500355,
+      "other_pct": 3.133685076193154,
+      "sdpa_gemm_ratio": 14.610794526881953,
+      "pass_graphs": 2,
+      "numeric_fail_graphs": 16
+    },
+    {
+      "scope": "16_memory_attention_graphs",
+      "graphs": 16,
+      "timing": "HOST_SUBMIT_WAIT_SINGLE_DIAGNOSTIC_RUN",
+      "sdpa_ms": 374672.995938,
+      "gemm_ms": 25170.862018,
+      "total_ms": 411916.06265,
+      "sdpa_pct": 90.95857867925754,
+      "gemm_pct": 6.110677465711594,
+      "other_pct": 2.930743855030874,
+      "sdpa_gemm_ratio": 14.885187311823751,
+      "pass_graphs": 2,
+      "numeric_fail_graphs": 14
+    },
+    {
+      "scope": "memattn_k01",
+      "graphs": 1,
+      "timing": "HOST_SUBMIT_WAIT_SINGLE_DIAGNOSTIC_RUN",
+      "sdpa_ms": 6937.847034,
+      "gemm_ms": 1323.942812,
+      "total_ms": 8771.830315000001,
+      "sdpa_pct": 79.09235341837548,
+      "gemm_pct": 15.093119274503428,
+      "other_pct": 5.814527307121087,
+      "sdpa_gemm_ratio": 5.24029208143773,
+      "pass_graphs": 1,
+      "numeric_fail_graphs": 0
+    },
+    {
+      "scope": "memattn_k07",
+      "graphs": 1,
+      "timing": "HOST_SUBMIT_WAIT_SINGLE_DIAGNOSTIC_RUN",
+      "sdpa_ms": 27911.213436,
+      "gemm_ms": 1629.6353089999998,
+      "total_ms": 30327.414526999997,
+      "sdpa_pct": 92.03294732279636,
+      "gemm_pct": 5.373472597043056,
+      "other_pct": 2.593580080160584,
+      "sdpa_gemm_ratio": 17.12727582782143,
+      "pass_graphs": 0,
+      "numeric_fail_graphs": 1
+    },
+    {
+      "scope": "memattn_steady",
+      "graphs": 1,
+      "timing": "HOST_SUBMIT_WAIT_SINGLE_DIAGNOSTIC_RUN",
+      "sdpa_ms": 27831.199531,
+      "gemm_ms": 1638.543434,
+      "total_ms": 30262.040164,
+      "sdpa_pct": 91.96736036358928,
+      "gemm_pct": 5.414517412309915,
+      "other_pct": 2.618122224100819,
+      "sdpa_gemm_ratio": 16.985329136536027,
+      "pass_graphs": 0,
+      "numeric_fail_graphs": 1
+    }
+  ],
+  "max_abs_graph_sum_minus_summary_ms": 7.275957614183426e-12,
+  "generated_csv_differences": [],
+  "notes": [
+    "Submit/wait intervals are per-layer blocking host wall times, not GPU kernel timestamps.",
+    "Readback, comparison/save, upload, model load and pipeline creation are excluded from operator percentages.",
+    "Split and Reshape rows are metadata aliases with zero timing; no numerical GPU work is double counted.",
+    "All 18 output-complete runs are included, including strict numerical failures; scopes report pass/fail counts.",
+    "16 memattn graphs are 16 memory/object-pointer shape configurations, not 16 layers in one frame."
+  ]
+}

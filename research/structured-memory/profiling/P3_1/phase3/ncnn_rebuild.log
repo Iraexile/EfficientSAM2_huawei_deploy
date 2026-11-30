@@ -1,0 +1,972 @@
+[1/626] Preprocessing shader source absval.comp
+[2/626] Preprocessing shader source batchnorm.comp
+[3/626] Preprocessing shader source batchnorm_pack4.comp
+[4/626] Preprocessing shader source binaryop.comp
+[5/626] Preprocessing shader source binaryop_broadcast.comp
+[6/626] Preprocessing shader source binaryop_broadcast_pack1to4.comp
+[7/626] Preprocessing shader source binaryop_broadcast_pack4.comp
+[8/626] Preprocessing shader source binaryop_pack4.comp
+[9/626] Preprocessing shader source cast_fp16_to_fp32.comp
+[10/626] Preprocessing shader source cast_fp16_to_fp32_pack4.comp
+[11/626] Preprocessing shader source cast_fp32_to_fp16.comp
+[12/626] Preprocessing shader source cast_fp32_to_fp16_pack4.comp
+[13/626] Preprocessing shader source celu.comp
+[14/626] Preprocessing shader source clip.comp
+[15/626] Preprocessing shader source concat.comp
+[16/626] Preprocessing shader source concat_pack4.comp
+[17/626] Preprocessing shader source concat_pack4to1.comp
+[18/626] Preprocessing shader source convert_ycbcr.comp
+[19/626] Preprocessing shader source convolution1d_packed_1x1s1d1.comp
+[20/626] Preprocessing shader source convolution1d_packed.comp
+[21/626] Preprocessing shader source convolution1d_1x1s1d1_cm.comp
+[22/626] Preprocessing shader source convolution1d_packed_gemm.comp
+[23/626] Preprocessing shader source convolution1d_gemm_cm.comp
+[24/626] Preprocessing shader source convolution_3x3s1d1_winograd23_transform_input.comp
+[25/626] Preprocessing shader source convolution_3x3s1d1_winograd23_transform_input_int8.comp
+[26/626] Preprocessing shader source convolution_1x1s1d1_cm.comp
+[27/626] Preprocessing shader source convolution_1x1s1d1_int8_cm.comp
+[28/626] Preprocessing shader source convolution_3x3s1d1_winograd23_transform_input_int8_cm.comp
+[29/626] Preprocessing shader source convolution_3x3s1d1_winograd23_transform_output.comp
+[30/626] Preprocessing shader source convolution_3x3s1d1_winograd23_transform_output_int8.comp
+[31/626] Preprocessing shader source convolution_3x3s1d1_winograd43_transform_input.comp
+[32/626] Preprocessing shader source convolution_3x3s1d1_winograd43_transform_input_int8.comp
+[33/626] Preprocessing shader source convolution_3x3s1d1_winograd43_transform_output.comp
+[34/626] Preprocessing shader source convolution_3x3s1d1_winograd43_transform_input_int8_cm.comp
+[35/626] Preprocessing shader source convolution_3x3s1d1_winograd_gemm.comp
+[36/626] Preprocessing shader source convolution_3x3s1d1_winograd43_transform_output_int8.comp
+[37/626] Preprocessing shader source convolution_3x3s1d1_winograd_gemm_int8.comp
+[38/626] Preprocessing shader source convolution_pack1to4_3x3s1d1_winograd_gemm.comp
+[39/626] Preprocessing shader source convolution_3x3s1d1_winograd_gemm_int8_cm.comp
+[40/626] Preprocessing shader source convolution_pack4_3x3s1d1_winograd23_transform_input_int8.comp
+[41/626] Preprocessing shader source convolution_pack4_3x3s1d1_winograd23_transform_input.comp
+[42/626] Preprocessing shader source convolution_pack4_3x3s1d1_winograd23_transform_input_int8_cm.comp
+[43/626] Preprocessing shader source convolution_pack4_3x3s1d1_winograd23_transform_output.comp
+[44/626] Preprocessing shader source convolution_gemm_int8_cm.comp
+[45/626] Preprocessing shader source convolution_gemm_cm.comp
+[46/626] Preprocessing shader source convolution_pack4_3x3s1d1_winograd23_transform_output_int8.comp
+[47/626] Preprocessing shader source convolution_pack4_3x3s1d1_winograd43_transform_input.comp
+[48/626] Preprocessing shader source convolution_pack4_3x3s1d1_winograd43_transform_input_int8.comp
+[49/626] Preprocessing shader source convolution_pack4_3x3s1d1_winograd_gemm.comp
+[50/626] Preprocessing shader source convolution_pack4_3x3s1d1_winograd43_transform_output.comp
+[51/626] Preprocessing shader source convolution_pack4_3x3s1d1_winograd43_transform_input_int8_cm.comp
+[52/626] Preprocessing shader source convolution_pack4to1_3x3s1d1_winograd_gemm.comp
+[53/626] Preprocessing shader source convolution_pack4_3x3s1d1_winograd43_transform_output_int8.comp
+[54/626] Preprocessing shader source convolution_packed.comp
+[55/626] Preprocessing shader source convolution_packed_1x1s1d1.comp
+[56/626] Preprocessing shader source convolution_packed_1x1s1d1_int8.comp
+[57/626] Preprocessing shader source convolution_packed_gemm.comp
+[58/626] Preprocessing shader source convolutiondepthwise.comp
+[59/626] Preprocessing shader source convolutiondepthwise_group.comp
+[60/626] Preprocessing shader source convolution_packed_gemm_int8.comp
+[61/626] Preprocessing shader source convolution_packed_int8.comp
+[62/626] Preprocessing shader source convolutiondepthwise_group_pack1to4.comp
+[63/626] Preprocessing shader source convolution_winograd_gemm_cm.comp
+[64/626] Preprocessing shader source convolutiondepthwise_group_pack4.comp
+[65/626] Preprocessing shader source convolutiondepthwise_group_pack4to1.comp
+[66/626] Preprocessing shader source convolutiondepthwise_group_packed_int8.comp
+[67/626] Preprocessing shader source convolutiondepthwise_int8.comp
+[68/626] Preprocessing shader source convolutiondepthwise_pack4.comp
+[69/626] Preprocessing shader source convolutiondepthwise_pack4_int8.comp
+[70/626] Preprocessing shader source crop.comp
+[71/626] Preprocessing shader source crop_pack4.comp
+[72/626] Preprocessing shader source crop_pack1to4.comp
+[73/626] Preprocessing shader source crop_pack4to1.comp
+[74/626] Preprocessing shader source deconvolution_col2im.comp
+[75/626] Preprocessing shader source deconvolution_gemm_packed.comp
+[76/626] Preprocessing shader source deconvolution_pack4_col2im.comp
+[77/626] Preprocessing shader source deconvolutiondepthwise.comp
+[78/626] Preprocessing shader source deconvolution_packed.comp
+[79/626] Preprocessing shader source deconvolutiondepthwise_group.comp
+[80/626] Preprocessing shader source deconvolution_gemm_cm.comp
+[81/626] Preprocessing shader source deconvolutiondepthwise_group_pack4.comp
+[82/626] Preprocessing shader source deconvolutiondepthwise_group_pack1to4.comp
+[83/626] Preprocessing shader source deconvolutiondepthwise_group_pack4to1.comp
+[84/626] Preprocessing shader source deconvolutiondepthwise_pack4.comp
+[85/626] Preprocessing shader source deepcopy.comp
+[86/626] Preprocessing shader source dequantize.comp
+[87/626] Preprocessing shader source deepcopy_pack4.comp
+[88/626] Preprocessing shader source dropout.comp
+[89/626] Preprocessing shader source dequantize_pack4.comp
+[90/626] Preprocessing shader source elu.comp
+[91/626] Preprocessing shader source eltwise.comp
+[92/626] Preprocessing shader source erf.comp
+[93/626] Preprocessing shader source flatten.comp
+[94/626] Preprocessing shader source flatten_int8.comp
+[95/626] Preprocessing shader source flatten_pack1to4.comp
+[96/626] Preprocessing shader source flatten_pack1to4_int8.comp
+[97/626] Preprocessing shader source flatten_pack4.comp
+[98/626] Preprocessing shader source flatten_pack4_int8.comp
+[99/626] Preprocessing shader source gelu.comp
+[100/626] Preprocessing shader source gemm.comp
+[101/626] Preprocessing shader source gemm_quantize_A_int8.comp
+[102/626] Preprocessing shader source gemm_int8.comp
+[103/626] Preprocessing shader source gemm_quantize_A_packed_int8.comp
+[104/626] Preprocessing shader source gemm_quantize_B_absmax_int8.comp
+[105/626] Preprocessing shader source gemm_int8_cm.comp
+[106/626] Preprocessing shader source gemm_quantize_B_descale_int8.comp
+[107/626] Preprocessing shader source gemm_quantize_B_int8.comp
+[108/626] Preprocessing shader source gemm_quantize_B_packed_int8.comp
+[109/626] Preprocessing shader source groupnorm_coeffs.comp
+[110/626] Preprocessing shader source groupnorm_coeffs_pack4.comp
+[111/626] Preprocessing shader source gemm_sg.comp
+[112/626] Preprocessing shader source groupnorm_norm.comp
+[113/626] Preprocessing shader source groupnorm_reduce_mean.comp
+[114/626] Preprocessing shader source groupnorm_norm_pack4.comp
+[115/626] Preprocessing shader source groupnorm_reduce_mean_pack4.comp
+[116/626] Preprocessing shader source groupnorm_reduce_subgroup.comp
+[117/626] Preprocessing shader source gemm_cm.comp
+[118/626] Preprocessing shader source groupnorm_reduce_sum4_fp16_to_fp32.comp
+[119/626] Preprocessing shader source groupnorm_reduce_subgroup_pack4.comp
+[120/626] Preprocessing shader source groupnorm_reduce_sum4_fp16_to_fp32_pack4.comp
+[121/626] Preprocessing shader source groupnorm_reduce_sum4_fp32.comp
+[122/626] Preprocessing shader source groupnorm_reduce_sum4_fp32_pack4.comp
+[123/626] Preprocessing shader source groupnorm_sub_mean_square.comp
+[124/626] Preprocessing shader source groupnorm_sub_mean_square_pack4.comp
+[125/626] Preprocessing shader source hardswish.comp
+[126/626] Preprocessing shader source hardsigmoid.comp
+[127/626] Preprocessing shader source innerproduct.comp
+[128/626] Preprocessing shader source innerproduct_gemm.comp
+[129/626] Preprocessing shader source innerproduct_gemm_wp1to4.comp
+[130/626] Preprocessing shader source innerproduct_gemm_wp4.comp
+[131/626] Preprocessing shader source innerproduct_gemm_int8.comp
+[132/626] Preprocessing shader source innerproduct_gemm_wp4to1.comp
+[133/626] Preprocessing shader source innerproduct_int8.comp
+[134/626] Preprocessing shader source innerproduct_pack1to4.comp
+[135/626] Preprocessing shader source innerproduct_pack4.comp
+[136/626] Preprocessing shader source innerproduct_reduce_sum8.comp
+[137/626] Preprocessing shader source innerproduct_pack4to1.comp
+[138/626] Preprocessing shader source innerproduct_reduce_sum8_int8.comp
+[139/626] Preprocessing shader source innerproduct_reduce_sum8_pack4.comp
+[140/626] Preprocessing shader source innerproduct_sum8.comp
+[141/626] Preprocessing shader source innerproduct_sum8_int8.comp
+[142/626] Preprocessing shader source innerproduct_sum8_pack1to4.comp
+[143/626] Preprocessing shader source innerproduct_sum8_pack4.comp
+[144/626] Preprocessing shader source innerproduct_sum8_pack4to1.comp
+[145/626] Preprocessing shader source instancenorm_coeffs.comp
+[146/626] Preprocessing shader source instancenorm_coeffs_pack4.comp
+[147/626] Preprocessing shader source instancenorm_norm.comp
+[148/626] Preprocessing shader source instancenorm_norm_pack4.comp
+[149/626] Preprocessing shader source instancenorm_reduce_mean_pack4.comp
+[150/626] Preprocessing shader source instancenorm_reduce_mean.comp
+[151/626] Preprocessing shader source instancenorm_reduce_subgroup_pack4.comp
+[152/626] Preprocessing shader source instancenorm_reduce_subgroup.comp
+[153/626] Preprocessing shader source instancenorm_reduce_sum4_fp16_to_fp32.comp
+[154/626] Preprocessing shader source instancenorm_reduce_sum4_fp16_to_fp32_pack4.comp
+[155/626] Preprocessing shader source instancenorm_reduce_sum4_fp32.comp
+[156/626] Preprocessing shader source instancenorm_reduce_sum4_fp32_pack4.comp
+[157/626] Preprocessing shader source instancenorm_sub_mean_square.comp
+[158/626] Preprocessing shader source instancenorm_sub_mean_square_pack4.comp
+[159/626] Preprocessing shader source interp.comp
+[160/626] Preprocessing shader source interp_bicubic.comp
+[161/626] Preprocessing shader source interp_bicubic_coeffs.comp
+[162/626] Preprocessing shader source interp_bicubic_pack4.comp
+[163/626] Preprocessing shader source layernorm_coeffs.comp
+[164/626] Preprocessing shader source interp_pack4.comp
+[165/626] Preprocessing shader source layernorm_coeffs_pack4.comp
+[166/626] Preprocessing shader source layernorm_norm_pack4.comp
+[167/626] Preprocessing shader source layernorm_norm.comp
+[168/626] Preprocessing shader source layernorm_reduce_mean.comp
+[169/626] Preprocessing shader source layernorm_reduce_mean_pack4.comp
+[170/626] Preprocessing shader source layernorm_reduce_subgroup.comp
+[171/626] Preprocessing shader source layernorm_reduce_subgroup_pack4.comp
+[172/626] Preprocessing shader source layernorm_reduce_sum4_fp16_to_fp32.comp
+[173/626] Preprocessing shader source layernorm_reduce_sum4_fp16_to_fp32_pack4.comp
+[174/626] Preprocessing shader source layernorm_reduce_sum4_fp32.comp
+[175/626] Preprocessing shader source layernorm_sub_mean_square.comp
+[176/626] Preprocessing shader source layernorm_reduce_sum4_fp32_pack4.comp
+[177/626] Preprocessing shader source layernorm_sub_mean_square_pack4.comp
+[178/626] Preprocessing shader source lrn_norm.comp
+[179/626] Preprocessing shader source lrn_norm_across_channel_pack4.comp
+[180/626] Preprocessing shader source lrn_norm_within_channel_pack4.comp
+[181/626] Preprocessing shader source lrn_square_pad.comp
+[182/626] Preprocessing shader source lrn_square_pad_across_channel_pack4.comp
+[183/626] Preprocessing shader source lrn_square_pad_within_channel_pack4.comp
+[184/626] Preprocessing shader source mish.comp
+[185/626] Preprocessing shader source multiheadattention_kvcache_copy.comp
+[186/626] Preprocessing shader source multiheadattention_kvcache_append.comp
+[187/626] Preprocessing shader source multiheadattention_kvcache_qk.comp
+[188/626] Preprocessing shader source multiheadattention_kvcache_qkv.comp
+[189/626] Preprocessing shader source multiheadattention_qk_cross.comp
+[190/626] Preprocessing shader source multiheadattention_qk_cross_pack1to4.comp
+[191/626] Preprocessing shader source multiheadattention_qk_cross_pack4.comp
+[192/626] Preprocessing shader source multiheadattention_qk_cross_pack4to1.comp
+[193/626] Preprocessing shader source multiheadattention_qkv_cross.comp
+[194/626] Preprocessing shader source multiheadattention_qkv_cross_pack1to4.comp
+[195/626] Preprocessing shader source multiheadattention_qkv_cross_pack4.comp
+[196/626] Preprocessing shader source multiheadattention_qkv_cross_pack4to1.comp
+[197/626] Preprocessing shader source normalize_coeffs_pack4.comp
+[198/626] Preprocessing shader source normalize_coeffs.comp
+[199/626] Preprocessing shader source normalize_norm.comp
+[200/626] Preprocessing shader source ncnn_glsl_ext.comp
+[201/626] Preprocessing shader source normalize_norm_pack4.comp
+[202/626] Preprocessing shader source normalize_reduce_sum4_fp16_to_fp32.comp
+[203/626] Preprocessing shader source normalize_reduce_sum4_fp16_to_fp32_pack4.comp
+[204/626] Preprocessing shader source normalize_reduce_sum4_fp32.comp
+[205/626] Preprocessing shader source normalize_reduce_sum4_fp32_pack4.comp
+[206/626] Preprocessing shader source packing.comp
+[207/626] Preprocessing shader source packing_int8.comp
+[208/626] Preprocessing shader source packing_pack1to4_int8.comp
+[209/626] Preprocessing shader source packing_pack1to4.comp
+[210/626] Preprocessing shader source packing_pack4to1.comp
+[211/626] Preprocessing shader source packing_pack4to1_int8.comp
+[212/626] Preprocessing shader source padding.comp
+[213/626] Preprocessing shader source padding_3d.comp
+[214/626] Preprocessing shader source padding_3d_int8.comp
+[215/626] Preprocessing shader source padding_3d_pack4.comp
+[216/626] Preprocessing shader source padding_3d_pack4_int8.comp
+[217/626] Preprocessing shader source padding_int8.comp
+[218/626] Preprocessing shader source padding_pack1to4.comp
+[219/626] Preprocessing shader source padding_pack1to4_int8.comp
+[220/626] Preprocessing shader source padding_pack4.comp
+[221/626] Preprocessing shader source padding_pack4_int8.comp
+[222/626] Preprocessing shader source padding_pack4to1.comp
+[223/626] Preprocessing shader source padding_pack4to1_int8.comp
+[224/626] Preprocessing shader source permute.comp
+[225/626] Preprocessing shader source permute_pack1to4.comp
+[226/626] Preprocessing shader source permute_pack4.comp
+[227/626] Preprocessing shader source pixelshuffle.comp
+[228/626] Preprocessing shader source permute_pack4to1.comp
+[229/626] Preprocessing shader source pixelshuffle_pack4.comp
+[230/626] Preprocessing shader source pixelshuffle_pack4to1.comp
+[231/626] Preprocessing shader source pooling.comp
+[232/626] Preprocessing shader source pooling_adaptive.comp
+[233/626] Preprocessing shader source pooling_adaptive_pack4.comp
+[234/626] Preprocessing shader source pooling_global_reduce_max_first.comp
+[235/626] Preprocessing shader source pooling_global_reduce_max.comp
+[236/626] Preprocessing shader source pooling_global_reduce_max_first_pack4.comp
+[237/626] Preprocessing shader source pooling_global_reduce_max_last.comp
+[238/626] Preprocessing shader source pooling_global_reduce_max_last_pack4.comp
+[239/626] Preprocessing shader source pooling_global_reduce_max_pack4.comp
+[240/626] Preprocessing shader source pooling_global_reduce_sum.comp
+[241/626] Preprocessing shader source pooling_global_reduce_sum_first_pack4.comp
+[242/626] Preprocessing shader source pooling_global_reduce_sum_first.comp
+[243/626] Preprocessing shader source pooling_global_reduce_sum_last.comp
+[244/626] Preprocessing shader source pooling_global_reduce_sum_last_pack4.comp
+[245/626] Preprocessing shader source pooling_global_reduce_sum_pack4.comp
+[246/626] Preprocessing shader source pooling_pack4.comp
+[247/626] Preprocessing shader source prelu.comp
+[248/626] Preprocessing shader source prelu_pack4.comp
+[249/626] Preprocessing shader source quantize.comp
+[250/626] Preprocessing shader source priorbox.comp
+[251/626] Preprocessing shader source priorbox_mxnet.comp
+[252/626] Preprocessing shader source quantize_pack4.comp
+[253/626] Preprocessing shader source reduction.comp
+[254/626] Preprocessing shader source relu.comp
+[255/626] Preprocessing shader source reorg.comp
+[256/626] Preprocessing shader source reorg_pack1to4.comp
+[257/626] Preprocessing shader source requantize.comp
+[258/626] Preprocessing shader source reorg_pack4.comp
+[259/626] Preprocessing shader source requantize_pack4.comp
+[260/626] Preprocessing shader source reshape.comp
+[261/626] Preprocessing shader source reshape_batch_reorder.comp
+[262/626] Preprocessing shader source reshape_batch_reorder_pack1to4.comp
+[263/626] Preprocessing shader source reshape_batch_reorder_pack4to1.comp
+[264/626] Preprocessing shader source reshape_batch_reorder_pack4.comp
+[265/626] Preprocessing shader source reshape_pack1to4.comp
+[266/626] Preprocessing shader source reshape_pack4.comp
+[267/626] Preprocessing shader source reshape_pack4to1.comp
+[268/626] Preprocessing shader source rmsnorm_coeffs.comp
+[269/626] Preprocessing shader source rmsnorm_coeffs_pack4.comp
+[270/626] Preprocessing shader source rmsnorm_norm.comp
+[271/626] Preprocessing shader source rmsnorm_norm_pack4.comp
+[272/626] Preprocessing shader source rmsnorm_reduce_subgroup_pack4.comp
+[273/626] Preprocessing shader source rmsnorm_reduce_subgroup.comp
+[274/626] Preprocessing shader source rmsnorm_square.comp
+[275/626] Preprocessing shader source rmsnorm_square_pack4.comp
+[276/626] Preprocessing shader source rotaryembed.comp
+[277/626] Preprocessing shader source rotaryembed_pack4.comp
+[278/626] Preprocessing shader source scale.comp
+[279/626] Preprocessing shader source scale_pack4.comp
+[280/626] Preprocessing shader source sdpa_cross.comp
+[281/626] Preprocessing shader source sdpa_fa.comp
+[282/626] Preprocessing shader source sdpa_kvcache_append.comp
+[283/626] Preprocessing shader source sdpa_kvcache_copy.comp
+[284/626] Preprocessing shader source sdpa_fa_fp32.comp
+[285/626] Preprocessing shader source selu.comp
+[286/626] Preprocessing shader source shrink.comp
+[287/626] Preprocessing shader source sdpa_fa_cm.comp
+[288/626] Preprocessing shader source shufflechannel.comp
+[289/626] Preprocessing shader source shufflechannel_pack4.comp
+[290/626] Preprocessing shader source sigmoid.comp
+[291/626] Preprocessing shader source slice.comp
+[292/626] Preprocessing shader source slice_pack1to4.comp
+[293/626] Preprocessing shader source sdpa_cross_cm.comp
+[294/626] Preprocessing shader source slice_pack4.comp
+[295/626] Preprocessing shader source softmax_div_sum.comp
+[296/626] Preprocessing shader source softmax_div_sum_pack4.comp
+[297/626] Preprocessing shader source softmax_exp_sub_max.comp
+[298/626] Preprocessing shader source softmax_exp_sub_max_pack4.comp
+[299/626] Preprocessing shader source softmax_reduce_max_pack4.comp
+[300/626] Preprocessing shader source softmax_reduce_max.comp
+[301/626] Preprocessing shader source softmax_reduce_sum_pack4.comp
+[302/626] Preprocessing shader source softmax_reduce_sum.comp
+[303/626] Preprocessing shader source softplus.comp
+[304/626] Preprocessing shader source swish.comp
+[305/626] Preprocessing shader source tanh.comp
+[306/626] Preprocessing shader source tile_pack4.comp
+[307/626] Preprocessing shader source tile.comp
+[308/626] Preprocessing shader source unaryop.comp
+[309/626] Preprocessing shader source unfold_im2col.comp
+[310/626] Preprocessing shader source unfold_im2col_pack1to4.comp
+[311/626] Preprocessing shader source unfold_im2col_pack4.comp
+[312/626] Preprocessing shader source unfold_im2col_pack4to1.comp
+[313/626] Preprocessing shader source vulkan_activation.comp
+[314/626] Building CXX object src/CMakeFiles/ncnn.dir/datareader.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[315/626] Building CXX object src/CMakeFiles/ncnn.dir/blob.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[316/626] Building CXX object src/CMakeFiles/ncnn.dir/benchmark.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[317/626] Building CXX object src/CMakeFiles/ncnn.dir/cpu.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[318/626] Building CXX object src/CMakeFiles/ncnn.dir/expression.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[319/626] Building CXX object src/CMakeFiles/ncnn.dir/c_api.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[320/626] Building CXX object src/CMakeFiles/ncnn.dir/allocator.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[321/626] Building CXX object src/CMakeFiles/ncnn.dir/command.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[322/626] Building CXX object src/CMakeFiles/ncnn.dir/mat.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[323/626] Building CXX object src/CMakeFiles/ncnn.dir/layer.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+In file included from C:/Users/hp/EfficientSAM2/pc/structured_memory/flash_attention/phase3/ncnn_src/src/layer.cpp:10:
+In file included from C:/Users/hp/EfficientSAM2/pc/structured_memory/flash_attention/phase3/ncnn_build/src/layer_declaration.h:313:
+C:/Users/hp/EfficientSAM2/pc/structured_memory/flash_attention/phase3/ncnn_src/src/layer/vulkan/noop_vulkan.h:17:17: warning: 'ncnn::Noop_vulkan::forward_inplace' hides overloaded virtual function [-Woverloaded-virtual]
+    virtual int forward_inplace(std::vector<VkMat>& bottom_top_blobs, VkCompute& cmd, const Option& opt) const;
+                ^
+C:/Users/hp/EfficientSAM2/pc/structured_memory/flash_attention/phase3/ncnn_src/src/layer/noop.h:16:17: note: hidden overloaded virtual function 'ncnn::Noop::forward_inplace' declared here: different number of parameters (2 vs 3)
+    virtual int forward_inplace(std::vector<Mat>& bottom_top_blobs, const Option& opt) const;
+                ^
+1 warning generated.
+[324/626] Building CXX object src/CMakeFiles/ncnn.dir/mat_pixel_affine.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[325/626] Building CXX object src/CMakeFiles/ncnn.dir/mat_pixel.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[326/626] Building CXX object src/CMakeFiles/ncnn.dir/mat_pixel_drawing.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[327/626] Building CXX object src/CMakeFiles/ncnn.dir/mat_pixel_resize.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[328/626] Building CXX object src/CMakeFiles/ncnn.dir/option.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[329/626] Building CXX object src/CMakeFiles/ncnn.dir/modelbin.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[330/626] Building CXX object src/CMakeFiles/ncnn.dir/pipeline.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[331/626] Building CXX object src/CMakeFiles/ncnn.dir/paramdict.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[332/626] Building CXX object src/CMakeFiles/ncnn.dir/mat_pixel_rotate.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[333/626] Building CXX object src/CMakeFiles/ncnn.dir/simpleocv.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[334/626] Building CXX object src/CMakeFiles/ncnn.dir/simplestl.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[335/626] Building CXX object src/CMakeFiles/ncnn.dir/simpleomp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[336/626] Building CXX object src/CMakeFiles/ncnn.dir/pipelinecache.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[337/626] Building CXX object src/CMakeFiles/ncnn.dir/simplemath.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[338/626] Building CXX object src/CMakeFiles/ncnn.dir/simplevk.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[339/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/absval.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[340/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/absval_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[341/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/absval_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[342/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/batchnorm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[343/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/batchnorm_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[344/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/batchnorm_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[345/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/batchnorm_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[346/626] Building CXX object src/CMakeFiles/ncnn.dir/net.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[347/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/bias.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[348/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/bias_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[349/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/bnll.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[350/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/concat.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[351/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/convolution.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[352/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/concat_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[353/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/concat_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[354/626] Building CXX object src/CMakeFiles/ncnn.dir/gpu.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[355/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/crop.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[356/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/convolution_arm_asimddp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[357/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/convolution_arm_bf16.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+In file included from C:/Users/hp/EfficientSAM2/pc/structured_memory/flash_attention/phase3/ncnn_src/src/layer/arm/convolution_arm_bf16.cpp:12:
+C:/Users/hp/EfficientSAM2/pc/structured_memory/flash_attention/phase3/ncnn_src/src/layer/arm/convolution_im2col_gemm_bf16s.h:1809:219: warning: unused parameter 'use_a53_a55_optimized_kernel' [-Wunused-parameter]
+static void convolution_gemm_transB_packed_tile_bf16s(const Mat& AT_tile, const Mat& BT_tile, const Mat& CT_tile, Mat& topT_tile, Mat& top_blob, int i, int max_ii, int j, int max_jj, int k, int max_kk, bool k_end, int use_a53_a55_optimized_kernel)
+                                                                                                                                                                                                                          ^
+1 warning generated.
+[358/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/crop_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+C:/Users/hp/EfficientSAM2/pc/structured_memory/flash_attention/phase3/ncnn_src/src/layer/arm/crop_arm.cpp:460:9: warning: unused variable 'ref_elempack' [-Wunused-variable]
+    int ref_elempack = reference_blob.elempack;
+        ^
+1 warning generated.
+[359/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/convolution_arm_i8mm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[360/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/crop_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[361/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/deconvolution.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[362/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/convolution_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[363/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/dropout.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[364/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/dropout_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[365/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/deconvolution_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[366/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/dropout_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[367/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/deconvolution_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[368/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/deconvolution_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[369/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/convolution_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[370/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/eltwise.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[371/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/eltwise_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[372/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/elu.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[373/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/eltwise_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[374/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/elu_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[375/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/elu_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[376/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/elu_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[377/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/eltwise_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[378/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/embed.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[379/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/exp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[380/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/flatten.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[381/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/flatten_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[382/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/flatten_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[383/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/innerproduct.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[384/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/innerproduct_arm_vfpv4.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[385/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/innerproduct_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[386/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/input.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[387/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/innerproduct_arm_bf16.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[388/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/innerproduct_arm_asimdfhm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[389/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/innerproduct_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[390/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/innerproduct_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[391/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/log.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[392/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/lrn.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[393/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/lrn_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[394/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/memorydata.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[395/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/memorydata_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[396/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/lrn_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[397/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/mvn.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[398/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/pooling.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[399/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/power.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[400/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/prelu.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[401/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/pooling_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[402/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/prelu_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[403/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/pooling_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[404/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/pooling_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[405/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/prelu_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[406/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/prelu_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[407/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/relu.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[408/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/reduction_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[409/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/proposal.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[410/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/relu_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[411/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/relu_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[412/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/reduction.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[413/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/relu_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[414/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/roipooling.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[415/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/convolution_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[416/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/scale.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[417/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/reshape.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[418/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/reshape_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[419/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/reshape_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[420/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/scale_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[421/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/scale_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[422/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/sigmoid.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[423/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/sigmoid_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[424/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/sigmoid_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[425/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/sigmoid_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[426/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/slice.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[427/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/slice_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[428/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/softmax.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[429/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/slice_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[430/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/split.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[431/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/softmax_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[432/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/split_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[433/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/softmax_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[434/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/softmax_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[435/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/tanh.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[436/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/tanh_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[437/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/tanh_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[438/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/threshold.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[439/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/tanh_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[440/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/tile.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[441/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/tile_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[442/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/rnn_arm_vfpv4.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[443/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/rnn.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[444/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/rnn_arm_asimddp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[445/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/rnn_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[446/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/lstm_arm_vfpv4.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[447/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/rnn_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[448/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/lstm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[449/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/lstm_arm_asimddp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[450/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/lstm_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[451/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/lstm_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[452/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/binaryop_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[453/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/unaryop.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[454/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/binaryop.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[455/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/unaryop_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[456/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/convolutiondepthwise.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[457/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/unaryop_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[458/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/unaryop_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[459/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/convolutiondepthwise_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[460/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/binaryop_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[461/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/binaryop_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[462/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/convolutiondepthwise_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[463/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/padding.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[464/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/padding_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[465/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/convolutiondepthwise_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[466/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/squeeze.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[467/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/padding_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[468/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/expanddims.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[469/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/normalize.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[470/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/normalize_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[471/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/permute_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[472/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/priorbox.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[473/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/permute.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[474/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/priorbox_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[475/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/interp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[476/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/detectionoutput.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[477/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/interp_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[478/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/deconvolutiondepthwise.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[479/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/interp_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[480/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/deconvolutiondepthwise_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[481/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/deconvolutiondepthwise_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[482/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/shufflechannel.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[483/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/shufflechannel_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[484/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/interp_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[485/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/deconvolutiondepthwise_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[486/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/shufflechannel_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[487/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/instancenorm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[488/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/instancenorm_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[489/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/instancenorm_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[490/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/clip.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[491/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/clip_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[492/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/clip_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[493/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/instancenorm_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[494/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/reorg.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[495/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/clip_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[496/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/reorg_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[497/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/quantize.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[498/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/dequantize.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[499/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/quantize_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[500/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/dequantize_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[501/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/yolodetectionoutput.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[502/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/quantize_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[503/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/quantize_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[504/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/dequantize_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[505/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/dequantize_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[506/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/psroipooling.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[507/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/roialign.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[508/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/packing.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[509/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/yolov3detectionoutput.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[510/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/packing_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[511/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/requantize.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[512/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/packing_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[513/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/requantize_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[514/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/requantize_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[515/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/cast.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[516/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/cast_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[517/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/cast_arm_vfpv4.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[518/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/cast_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[519/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/cast_arm_bf16.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[520/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/hardsigmoid.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[521/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/hardsigmoid_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[522/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/hardsigmoid_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[523/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/hardsigmoid_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[524/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/selu.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[525/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/selu_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[526/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/selu_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[527/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/selu_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[528/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/hardswish.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[529/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/hardswish_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[530/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/noop.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[531/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/hardswish_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[532/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/hardswish_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[533/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/noop_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+In file included from C:/Users/hp/EfficientSAM2/pc/structured_memory/flash_attention/phase3/ncnn_src/src/layer/vulkan/noop_vulkan.cpp:4:
+C:/Users/hp/EfficientSAM2/pc/structured_memory/flash_attention/phase3/ncnn_src/src/layer/vulkan/noop_vulkan.h:17:17: warning: 'ncnn::Noop_vulkan::forward_inplace' hides overloaded virtual function [-Woverloaded-virtual]
+    virtual int forward_inplace(std::vector<VkMat>& bottom_top_blobs, VkCompute& cmd, const Option& opt) const;
+                ^
+C:/Users/hp/EfficientSAM2/pc/structured_memory/flash_attention/phase3/ncnn_src/src/layer/noop.h:16:17: note: hidden overloaded virtual function 'ncnn::Noop::forward_inplace' declared here: different number of parameters (2 vs 3)
+    virtual int forward_inplace(std::vector<Mat>& bottom_top_blobs, const Option& opt) const;
+                ^
+1 warning generated.
+[534/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/pixelshuffle.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[535/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/pixelshuffle_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[536/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/deepcopy.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[537/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/pixelshuffle_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[538/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/mish.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[539/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/deepcopy_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[540/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/mish_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[541/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/mish_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[542/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/mish_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[543/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/statisticspooling.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[544/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/swish.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[545/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/swish_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[546/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/swish_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[547/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/swish_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[548/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/gemm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[549/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/gemm_arm_asimdfhm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[550/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/gemm_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[551/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/groupnorm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[552/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/gemm_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[553/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/groupnorm_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[554/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/gemm_arm_bf16.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[555/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/groupnorm_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[556/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/groupnorm_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[557/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/layernorm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[558/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/layernorm_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[559/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/softplus.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[560/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/layernorm_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[561/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/layernorm_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[562/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/softplus_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[563/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/gemm_arm_vfpv4.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[564/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/gru_arm_vfpv4.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[565/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/gru.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[566/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/gru_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[567/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/gru_arm_asimddp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[568/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/gru_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[569/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/gelu.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[570/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/multiheadattention.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[571/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/multiheadattention_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[572/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/multiheadattention_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[573/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/gelu_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[574/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/gemm_arm_i8mm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+In file included from C:/Users/hp/EfficientSAM2/pc/structured_memory/flash_attention/phase3/ncnn_src/src/layer/arm/gemm_arm_i8mm.cpp:12:
+C:/Users/hp/EfficientSAM2/pc/structured_memory/flash_attention/phase3/ncnn_src/src/layer/arm/gemm_int8.h:9859:102: warning: unused parameter 'i' [-Wunused-parameter]
+static void gemm_transB_packed_tile_int8(const Mat& AT_tile, const Mat& BT_tile, Mat& topT_tile, int i, int max_ii, int j, int max_jj, int k, int max_kk)
+                                                                                                     ^
+C:/Users/hp/EfficientSAM2/pc/structured_memory/flash_attention/phase3/ncnn_src/src/layer/arm/gemm_int8.h:9859:121: warning: unused parameter 'j' [-Wunused-parameter]
+static void gemm_transB_packed_tile_int8(const Mat& AT_tile, const Mat& BT_tile, Mat& topT_tile, int i, int max_ii, int j, int max_jj, int k, int max_kk)
+                                                                                                                        ^
+2 warnings generated.
+[575/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/gelu_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[576/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/gelu_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[577/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/convolution1d.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[578/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/gemm_arm_asimddp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[579/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/pooling1d.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[580/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/convolution1d_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[581/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/convolutiondepthwise1d.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[582/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/convolution3d.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[583/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/convolution1d_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[584/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/convolution1d_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[585/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/convolutiondepthwise3d.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[586/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/pooling3d.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[587/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/deconvolution1d.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[588/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/matmul.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[589/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/gemm_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[590/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/matmul_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[591/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/deconvolutiondepthwise1d.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[592/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/deconvolution3d.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[593/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/deconvolutiondepthwise3d.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[594/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/einsum.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[595/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/fold.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[596/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/unfold.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[597/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/deformableconv2d.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[598/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/glu.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[599/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/unfold_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[600/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/gridsample.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[601/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/cumulativesum.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[602/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/erf.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[603/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/erf_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[604/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/copyto.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[605/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/erf_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[606/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/erf_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[607/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/diag.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[608/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/celu.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[609/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/shrink.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[610/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/celu_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[611/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/shrink_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[612/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/rmsnorm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[613/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/rmsnorm_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[614/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/rmsnorm_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[615/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/rmsnorm_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[616/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/spectrogram.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[617/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/flip.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[618/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/inversespectrogram.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[619/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/rotaryembed.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[620/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/sdpa.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[621/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/sdpa_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[622/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/rotaryembed_arm.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[623/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/rotaryembed_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[624/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/vulkan/sdpa_vulkan.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[625/626] Building CXX object src/CMakeFiles/ncnn.dir/layer/arm/rotaryembed_arm_asimdhp.cpp.o
+clang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/openharmony/native/llvm' [-Wunused-command-line-argument]
+[626/626] Linking CXX static library src\libncnn.a

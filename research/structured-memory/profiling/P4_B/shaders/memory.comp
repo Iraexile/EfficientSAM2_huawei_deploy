@@ -1,0 +1,10 @@
+#version 450
+layout(local_size_x=64) in;
+layout(binding=0,std430) readonly buffer A {uint a[];};
+layout(binding=1,std430) readonly buffer I {uint idx[];};
+layout(binding=2,std430) buffer O {uint o[];};
+layout(push_constant) uniform P {uint stride;uint width;uint kind;uint count;uint words;uint loops;uint extra;uint unused;}p;
+void main(){uint i=gl_GlobalInvocationID.x+gl_GlobalInvocationID.y*gl_NumWorkGroups.x*64u;if(i>=p.count)return;
+ uint s=i%p.words;if(p.kind==1u)s=(i*p.stride)%p.words;if(p.kind==2u)s=idx[i/p.width]*p.width+i%p.width;
+ if(p.kind==4u){uint rows=p.words/p.width;uint row=((i%8u)*4u+((i/64u)%(rows/32u))*32u);uint v=0u;for(uint k=0u;k<p.width;++k)for(uint c=0u;c<4u;++c)v^=a[(row+c)*p.width+k];o[i]=v;}
+ else o[i]=p.kind==3u?(i&65535u):a[s];}

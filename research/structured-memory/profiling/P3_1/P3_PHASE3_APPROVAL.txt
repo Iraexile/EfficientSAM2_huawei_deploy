@@ -1,0 +1,321 @@
+# P3 · EfficientSAM2 FP32 FlashAttention 最小原型实施任务书
+
+## 0. 任务授权
+
+此前你已完成：
+
+- FlashAttention Phase 0–2 模型语义与可行性审计。
+- 447 项 SHA-256 计算，其中 148 项与历史记录匹配。
+- 27 份保存输出独立复算，25 例严格 PASS。
+- 审计 CSV 修复与自动验证。
+- `PHASE3_MINIMAL_FP32_CROSS_ATTENTION_PLAN.md` 实施方案。
+
+上述审计及实施方案现已审核。
+
+**决定：有条件批准 Phase 3 最小 FP32 Cross Attention 原型开发。**
+
+本轮允许：
+
+1. 查询 Mate 80 / Maleoon 920 的 Vulkan 能力。
+2. 构建可靠的 FP32 SDPA 原始输出 Reference。
+3. 在隔离实验工程中实现 FP32 Online Softmax Kernel。
+4. 完成两个真实动态 Cross Replay 的设备端正确性 Smoke。
+5. 保存源码、编译、实际执行路径、数值和资源证据。
+
+**本轮不批准正式 24 Case 性能 A/B，不批准改动原始 EfficientSAM2 模型，不批准 Query 稀疏化实现。**
+
+Smoke 完成后必须暂停，等待下一次验收。
+
+---
+
+## 1. 核心目标
+
+当前 FP32 ncnn Vulkan SDPA 采用非融合实现，需要物化完整 Attention Score。
+
+我们需要验证：
+
+**在保持完全相同的 Q/K/V、FP32、Scale、Head、RoPE 后输入、Token 顺序及数学语义的情况下，能否在 Maleoon 920 上正确执行不物化完整 Score 的 Online Softmax Cross Attention？**
+
+这是 Kernel 实现优化，不是模型架构优化。
+
+当前实验范围仅为：
+
+`Q/K/V → Cross SDPA → 原始 Output Projection`
+
+不包含完整 Memory Attention、Memory Token Selection、Self Attention、FFN 或视频流水线。
+
+---
+
+## 2. 前置工作：确认真实执行环境
+
+先核查本地 ncnn 源码和设备实际运行的二进制。
+
+必须记录：
+
+- ncnn 源码目录、Commit/版本、相关源码 SHA-256。
+- 实际构建的 ncnn 库及 GPU Runner SHA-256。
+- 当前设备 Vulkan 驱动版本。
+- 实际启用的 FP32 选项。
+- `sdpa_vulkan.cpp` 中的 Pipeline 选择分支。
+- 当前非融合 SDPA 的 Shader/Dispatch 路径。
+
+这项要求非常重要：Cursor 的工作区目前没有完整 ncnn 源码。我们需要可追溯证据，确保 Kimi 分析的源码与真机二进制是对应的。
+
+不允许仅凭源码文件存在就声称实际执行了某种 Kernel。
+
+### Vulkan 能力查询
+
+补齐：
+
+- `maxComputeSharedMemorySize`
+- `subgroupSize`
+- `supportedSubgroupOperations`
+- `maxComputeWorkGroupInvocations`
+- `maxComputeWorkGroupSize`
+- 相关 Descriptor/Push Constant 限制
+- Timestamp 能力
+- 如可获取，实际编译的寄存器和 Spill 信息
+
+保存原始查询结果，不根据设备型号猜测支持情况。
+
+---
+
+## 3. 建立直接 SDPA 数值基线
+
+正式输入使用已经保存的 24 个动态 Cross Replay。
+
+其中优先选择两个 Smoke：
+
+- Top-K Frame 7 Layer 0：`Nq=4096, Nk=9240`
+- MTP Frame 7 Layer 1：`Nq=4096, Nk=14767`
+
+共同条件：
+
+- 单 Head。
+- Head Dimension=256。
+- FP32。
+- Scale=0.0625。
+- Q/K 已执行原始 RoPE。
+- 无额外 SDPA Mask，SMR Token Selection 已经完成。
+- K/V 顺序保持原始 Trace。
+- 使用完全相同的保存输入二进制。
+
+### 必须建立两种 PyTorch Reference
+
+**Reference A：原始 WB Attention 实现**
+
+按真实 `WB_RoPEAttention_ca` 的 QKᵀ、Scale、Softmax 和 PV 运算得到直接 SDPA 输出。
+
+**Reference B：PyTorch `F.scaled_dot_product_attention`**
+
+使用同一 Q/K/V、FP32、Scale、无 Dropout、无 Causal Mask。
+
+记录两者之间的数值误差。必要时确认实际 PyTorch SDPA Backend。
+
+不能预先假定两种浮点实现逐元素完全一致。
+
+如果两种参考的差异已经超过规定严格容差，先分析原因并暂停正式验收，不允许只选对 Flash 更有利的参考。
+
+### 设备端直接读回
+
+在 Output Projection 之前捕获：
+
+1. Baseline SDPA 原始输出。
+2. Flash SDPA 原始输出。
+
+输出 Shape 为 `[4096,256]`。
+
+分别与冻结 Reference 直接对拍。
+
+同时检查整个 Cross Replay 的最终输出，防止外围 Permute/Reshape/Gemm 发生非预期变化。
+
+统一严格容差：
+
+`abs(gpu-ref) <= 1e-4 + 1e-4*abs(ref)`
+
+记录 MaxAbs、Relative L2、RMSE、超差位置、Violations、Nonfinite、SHA-256。
+
+**两级正确性必须分别通过：原始 SDPA 输出，以及最终 Replay 输出。**
+
+不允许因为最终投影掩盖了部分误差，就认为 Attention Kernel 正确。
+
+---
+
+## 4. 实现 C0 FP32 Online Softmax Kernel
+
+采用已审核的初始候选：
+
+- `Bq=4`
+- `Bkv=32`
+- `Bd=32`
+- `Head Dimension=256`
+- FP32 输入、FP32 计算、FP32 输出
+- 非 Cooperative Matrix
+
+C0 是正确性优先的工程候选，不预先认为它一定具有性能优势。
+
+### Online Softmax
+
+必须正确维护每个 Query 行的：
+
+- Running Maximum
+- Running Sum
+- FP32 Output Accumulator
+
+特别注意 256 维 Value 分块计算。
+
+在同一个 K/V Tile 内：
+
+1. 计算 Score。
+2. 更新该 Query 行的 Softmax 统计。
+3. 使各个 Value Block 使用相同的有效概率权重。
+4. 正确缩放原有 Output Accumulator。
+5. 保证每个维度最终使用一致的归一化分母。
+
+不能因为分 8 个 32 维 Value Block 就重复更新 Softmax 分母或重复缩放累积值。
+
+### 资源约束
+
+此前 Shared Memory 约 9–10 KiB 只是静态预算。
+
+实际实现必须验证：
+
+- 设备 Shared Memory 上限。
+- Workgroup/Subgroup 合法性。
+- 可能的寄存器压力。
+- K/V Tile 的共享与重复加载。
+- Barrier 生命周期。
+- 输出累积是否发生 Spill。
+- K/V 的非整 Tile。
+- `cstep`、Padding 和真实布局。
+- 数据越界和并发写入。
+
+不要假定 C0 的 `Bq=4` 一定高效。
+
+在 `Nk≈9240–14767` 时，每个 Workgroup 需要循环很多 K/V Tile，重复读取和较长的串行依赖可能成为瓶颈。
+
+只有 C0 确因资源或数值问题不可用时，才测试已预先声明的 C1/C2：
+
+- C1：`Bq=2, Bkv=32`
+- C2：`Bq=4, Bkv=16`
+
+不得无限搜索 Tile 配置，也不得修改原始模型维度、精度或数学语义。
+
+---
+
+## 5. 新增问题：FlashAttention 与原始 SMR 的 Score 依赖
+
+Cursor 独立阅读 EfficientSAM2 源码后，发现一个非常重要的接口问题。
+
+在原始动态 WB 路径中，`WB_RoPEAttention_ca` 不仅输出 Cross-Attention 结果，还返回最近一帧相关的 **pre-softmax Attention Score 切片**。
+
+后续 SMR 使用该 Score：
+
+1. 对最近一帧的 Score 在 K 维执行局部 Softmax。
+2. 在 Q 维求平均。
+3. 根据结果生成 Top-K/MTP Memory Mask。
+4. 将 Memory Mask 保存并用于后续帧。
+
+因此，原始动态模型并不只依赖 Attention Output。
+
+**本轮不要求实现这一完整动态 SMR 接口，但必须对未来的 FlashAttention 集成进行技术分析。**
+
+请明确回答：
+
+- 当前 24 个 Cross Replay 是否绕过了这项 Score 统计生成？其真实性能范围是什么？
+- 原始 SMR 消费的到底是哪个 Score 切片？
+- 是否可以通过分块计算和归约，在不物化完整 `[Nq,Nk]` Score 的情况下得到同样的统计量？
+- 对最近一帧单独归一化的 Softmax 与全历史 K/V 的 Softmax 有什么区别？
+- 该统计量是否需要另一个 Kernel 或额外 Buffer？
+- 如果增加统计计算，会不会抵消 FlashAttention 消除完整 Score 物化的收益？
+- 将来如何验证连续视频中的 Memory Mask 状态等价？
+
+**不能把整个 K/V 上归一化的 Attention Probability 直接当成原始 SMR 的最近帧局部 Softmax。**
+
+此项只要求形成实现分析与后续方案，不要扩展本次 Shader 开发范围。
+
+---
+
+## 6. 最小设备 Smoke
+
+完成能力查询与 Reference 基线后：
+
+1. 在独立 ncnn 实验副本中实现 FP32 Online Softmax。
+2. 编译并确认 Maleoon 920 真正执行新 Shader。
+3. 保存实际 Shader、SPIR-V、Pipeline 和二进制哈希。
+4. 验证两个真实 Smoke Case。
+5. 检查中间 Score 是否不再完整物化。
+6. 保存全部正确性输出及异常记录。
+
+必须从以下三个角度证明新路径实际生效：
+
+- Shader/Pipeline 源码与执行证据。
+- 实际 Dispatch 路径。
+- Buffer 分配与中间 Score 存储证据。
+
+初始阶段可以进行正确性诊断和资源测试，但**不形成正式 Speedup 结论**。
+
+---
+
+## 7. 严格停止条件
+
+以下任一情况发生时暂停对应阶段：
+
+- Baseline 的 SDPA 原始输出无法可靠对拍。
+- Flash 的 SDPA 原始输出严格 FAIL。
+- Flash 最终 Replay 严格 FAIL。
+- 设备资源无法容纳合法 FP32 实现。
+- 出现越界、数据竞争、NaN/Inf 或不稳定输出。
+- 为了运行必须改变 Scale、Head、RoPE、精度、Token 顺序或原始权重。
+- 实际执行回退到非融合 SDPA。
+- 发现 Timestamp 或执行配置不可比。
+
+G0 K07、Steady 保持历史严格 FAIL／仅诊断。
+
+不修改原始 EfficientSAM2、Checkpoint、历史 ONNX/PNNX、历史 GPU Profiling 结果。
+
+不推送远程仓库。
+
+---
+
+## 8. 本轮交付物
+
+请在独立实验目录中提交：
+
+**报告 A：设备能力与真实构建证据**
+
+Vulkan Limits、Subgroup、Shared Memory、源码及二进制可追溯关系。
+
+**报告 B：C0 Kernel 设计与实际资源**
+
+Tile、Workgroup、Buffer、Barrier、Online Softmax 状态、编译结果及资源限制。
+
+**报告 C：直接 SDPA 数值对拍**
+
+原始 WB Reference、PyTorch SDPA Reference、Baseline GPU SDPA 输出、Flash GPU SDPA 输出及最终 Replay 输出。
+
+**报告 D：两个 Smoke 的结果**
+
+每个 Case 的直接 SDPA 和最终 Replay PASS/FAIL，所有原始误差和证据。
+
+**报告 E：未来动态 SMR 接入兼容性**
+
+重点分析原始 Attention Score 统计如何在融合 Attention 中保持，及其潜在额外成本。
+
+另保留原始日志、Hash、输入输出及所有失败样本。
+
+### 验收边界
+
+本次成功不要求 FlashAttention 必须加速。
+
+只需要证明：
+
+1. 自定义 FP32 融合 SDPA 在 Maleoon 920 上真实运行。
+2. 两个真实动态 Cross Replay 严格数值正确。
+3. 没有改变原始 Attention 数学语义。
+4. 不再物化完整 `[Nq,Nk]` Score。
+5. 对后续完整动态 SMR 的 Score 依赖已有明确的分析与风险说明。
+
+**完成两个 Smoke 后暂停。**
+
+等待 ChatGPT 审核，再决定是否批准冻结配置和 24 Case 正式 A/B 性能实验。

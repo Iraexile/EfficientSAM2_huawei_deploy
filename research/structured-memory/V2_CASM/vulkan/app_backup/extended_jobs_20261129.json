@@ -1,0 +1,461 @@
+{
+  "run": "life-20261129-174320-extended",
+  "jobs": [
+    {
+      "name": "life_fault_injection",
+      "kind": "faults",
+      "policy": null,
+      "config": null,
+      "shader_prefix": "life_",
+      "files": [
+        "job.txt"
+      ]
+    },
+    {
+      "name": "life_topk_capacity_b0_d1_s4",
+      "kind": "life",
+      "policy": "topk",
+      "config": "2 0 1 17825792 1",
+      "shader_prefix": "life_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_topk_capacity_b0_d2_s4",
+      "kind": "life",
+      "policy": "topk",
+      "config": "2 0 2 17825792 1",
+      "shader_prefix": "life_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_topk_capacity_b1_d1_s4",
+      "kind": "life",
+      "policy": "topk",
+      "config": "2 1 1 8388608 1",
+      "shader_prefix": "life_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_topk_capacity_b1_d2_s4",
+      "kind": "life",
+      "policy": "topk",
+      "config": "2 1 2 8388608 1",
+      "shader_prefix": "life_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_topk_capacity_b2_d1_s4",
+      "kind": "life",
+      "policy": "topk",
+      "config": "2 2 1 7983104 1",
+      "shader_prefix": "life_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_topk_capacity_b2_d2_s4",
+      "kind": "life",
+      "policy": "topk",
+      "config": "2 2 2 7983104 1",
+      "shader_prefix": "life_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_mtp_capacity_b0_d1_s4",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "2 0 1 17825792 1",
+      "shader_prefix": "life_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_mtp_capacity_b0_d2_s4",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "2 0 2 17825792 1",
+      "shader_prefix": "life_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_mtp_capacity_b1_d1_s4",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "2 1 1 8388608 1",
+      "shader_prefix": "life_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_mtp_capacity_b1_d2_s4",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "2 1 2 8388608 1",
+      "shader_prefix": "life_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_mtp_capacity_b2_d1_s4",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "2 2 1 9424896 1",
+      "shader_prefix": "life_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_mtp_capacity_b2_d2_s4",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "2 2 2 9424896 1",
+      "shader_prefix": "life_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_topk_operators",
+      "kind": "operators",
+      "policy": "topk",
+      "config": null,
+      "shader_prefix": "life_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "life_mtp_operators",
+      "kind": "operators",
+      "policy": "mtp",
+      "config": null,
+      "shader_prefix": "life_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "life_topk_index_bits_oracle",
+      "kind": "extra",
+      "policy": "topk",
+      "config": null,
+      "shader_prefix": "extra_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "life_mtp_index_bits_oracle",
+      "kind": "extra",
+      "policy": "mtp",
+      "config": null,
+      "shader_prefix": "extra_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "life_topk_storage_compare",
+      "kind": "life",
+      "policy": "topk",
+      "config": "4 0 1 33554432",
+      "shader_prefix": "bits_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_mtp_storage_compare",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "4 0 1 33554432",
+      "shader_prefix": "bits_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_topk_capacity_b0_d1_s2",
+      "kind": "life",
+      "policy": "topk",
+      "config": "2 0 1 8912896 1",
+      "shader_prefix": "bits_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_topk_capacity_b0_d2_s2",
+      "kind": "life",
+      "policy": "topk",
+      "config": "2 0 2 8912896 1",
+      "shader_prefix": "bits_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_topk_capacity_b1_d1_s2",
+      "kind": "life",
+      "policy": "topk",
+      "config": "2 1 1 4194304 1",
+      "shader_prefix": "bits_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_topk_capacity_b1_d2_s2",
+      "kind": "life",
+      "policy": "topk",
+      "config": "2 1 2 4194304 1",
+      "shader_prefix": "bits_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_topk_capacity_b2_d1_s2",
+      "kind": "life",
+      "policy": "topk",
+      "config": "2 2 1 3997696 1",
+      "shader_prefix": "bits_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_topk_capacity_b2_d2_s2",
+      "kind": "life",
+      "policy": "topk",
+      "config": "2 2 2 3997696 1",
+      "shader_prefix": "bits_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_mtp_capacity_b0_d1_s2",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "2 0 1 8912896 1",
+      "shader_prefix": "bits_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_mtp_capacity_b0_d2_s2",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "2 0 2 8912896 1",
+      "shader_prefix": "bits_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_mtp_capacity_b1_d1_s2",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "2 1 1 4194304 1",
+      "shader_prefix": "bits_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_mtp_capacity_b1_d2_s2",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "2 1 2 4194304 1",
+      "shader_prefix": "bits_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_mtp_capacity_b2_d1_s2",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "2 2 1 4714496 1",
+      "shader_prefix": "bits_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    },
+    {
+      "name": "life_mtp_capacity_b2_d2_s2",
+      "kind": "life",
+      "policy": "mtp",
+      "config": "2 2 2 4714496 1",
+      "shader_prefix": "bits_",
+      "files": [
+        "job.txt",
+        "trace.bin",
+        "compact.spv",
+        "gather.spv",
+        "position.spv",
+        "life_config.txt"
+      ]
+    }
+  ]
+}

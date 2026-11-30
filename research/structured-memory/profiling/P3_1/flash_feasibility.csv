@@ -1,0 +1,17 @@
+审查项,本地代码或设备证据,当前判断,对 Phase 3 的影响
+ncnn 是否已有 FlashAttention/Online Softmax,有 sdpa_fa.comp 与 sdpa_fa_cm.comp；逐 KV Tile 更新 row max、row sum、correction、输出累积,确认存在；此前“ncnn 没有 FA”的表述需修正,可复用算法结构和构建经验但不能直接作为 FP32 正式对照
+当前 FP32 是否走 FA,use_flash_attention 由 fp16_storage/fp16_packed/bf16_storage/bf16_packed 任一开启才为真；历史四项全关,当前未走 FA；走 FP32_NONFUSED_QK_SOFTMAX_QKV,FP32 基线路径判断成立
+现成 FA 是否支持 FP32 存储输入,Q/K/V/输出用 uvec4 并进行 Half/BFloat unpack/pack,不满足本任务 FP32 存储单变量要求,不能直接启用现成 FA 作为正式 A/B
+现成 FA 的 Head Dimension=256,非 Cooperative 路径 N=32；forward 要求 out_embed_dim<=N*8；256 恰好达到上限,静态条件满足,仍需 Maleoon 实际编译与数值验证
+动态 Nk,dst_seqlen 是 push constant；按 KV Tile 循环并有边界保护,源码设计上支持,可复用接口设计；实际 Case 尚未运行
+RoPE 后 Q/K,SDPA 接口只接收投影和 RoPE 后的 Q/K/V,接口兼容,不得在 Flash 内再次施加 RoPE
+Mask,Shader 支持浮点加法 Mask；当前 Replay 无 Mask,当前无 Mask Case 可接入,Bool SMR 选择不是 Padding Mask；不得混用
+非 Cooperative Matrix 路径,M=4、N=32、K=32、UNROLL_WG_M=4；依赖 subgroup_size、Shared Memory 和普通 Compute Pipeline,源码路径存在,Maleoon 的编译、寄存器/共享内存和性能未验证
+Cooperative Matrix 路径,要求设备扩展、FP16/BF16 条件以及 subgroup basic/arithmetic/shuffle,不适合当前 FP32 首轮；Maleoon 支持情况未确认,不作为首轮方案
+Maleoon 920 Vulkan,Maleoon 920；vendor=0x19e5；API 1.3.309；driver=3104880233,已确认,可作为后续自定义 Compute Shader 的目标环境
+Storage Buffer,minStorageBufferOffsetAlignment=256；maxStorageBufferRange=1073741824,已确认,满足现有 Buffer 接口的基础条件；不代表 Kernel 性能可预测
+Compute 限制,maxComputeWorkGroupSize=512/512/512；maxComputeWorkGroupInvocations=512；maxPushConstantsSize=256,已确认,后续需结合具体本地工作组和寄存器占用验证
+Timestamp,timestampValidBits=64；timestampPeriod=156.25ns；稳定性 200/200,已确认,可做后续同区间 GPU Kernel A/B；本轮未执行 Flash 计时
+Shared Memory/subgroup/FP16/BF16/CoopMat,历史 p2a_report.txt 未记录完整能力,无法确认,Phase 3 前必须补充只读能力查询；不得猜测
+自定义 FP32 Online Softmax,数学上可保持 QK×0.0625→Softmax(Key)→PV；动态 Nk 和 RoPE 后输入接口明确,条件可行；没有设备实现和实测证据,只有审核批准后才做最小 Cross Attention 原型；先验证编译与严格数值再考虑性能
+性能收益,未运行 FP32 Flash,无法判断,不得给出 Speedup、Buffer 节省或机制归因数字

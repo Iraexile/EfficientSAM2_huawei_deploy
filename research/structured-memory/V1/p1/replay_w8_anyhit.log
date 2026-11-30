@@ -1,0 +1,112 @@
+The Zen of Python, by Tim Peters
+
+Beautiful is better than ugly.
+Explicit is better than implicit.
+Simple is better than complex.
+Complex is better than complicated.
+Flat is better than nested.
+Sparse is better than dense.
+Readability counts.
+Special cases aren't special enough to break the rules.
+Although practicality beats purity.
+Errors should never pass silently.
+Unless explicitly silenced.
+In the face of ambiguity, refuse the temptation to guess.
+There should be one-- and preferably only one --obvious way to do it.
+Although that way may not be obvious at first unless you're Dutch.
+Now is better than never.
+Although never is often better than *right* now.
+If the implementation is hard to explain, it's a bad idea.
+If the implementation is easy to explain, it may be a good idea.
+Namespaces are one honking great idea -- let's do more of those!
+topk f7 l0: det=0.00e+00 relL2=0.0304 cos=0.99959 n_orig=1020 n_struct=4992 t=4.60/6.86ms
+topk f8 l0: det=0.00e+00 relL2=0.0325 cos=0.99952 n_orig=1020 n_struct=5120 t=74.11/7.07ms
+topk f9 l0: det=0.00e+00 relL2=0.0324 cos=0.99952 n_orig=1020 n_struct=5184 t=4.89/7.29ms
+topk f10 l0: det=0.00e+00 relL2=0.0341 cos=0.99945 n_orig=1020 n_struct=5120 t=5.00/7.12ms
+topk f11 l0: det=0.00e+00 relL2=0.0319 cos=0.99953 n_orig=1020 n_struct=4928 t=4.99/7.20ms
+topk f12 l0: det=0.00e+00 relL2=0.0302 cos=0.99959 n_orig=1020 n_struct=4800 t=5.04/6.72ms
+topk f13 l0: det=0.00e+00 relL2=0.0295 cos=0.99960 n_orig=1020 n_struct=4480 t=5.06/6.89ms
+topk f14 l0: det=0.00e+00 relL2=0.0308 cos=0.99955 n_orig=1020 n_struct=4352 t=5.03/6.77ms
+topk f15 l0: det=0.00e+00 relL2=0.0334 cos=0.99947 n_orig=1020 n_struct=4480 t=5.17/6.89ms
+topk f16 l0: det=0.00e+00 relL2=0.0336 cos=0.99946 n_orig=1020 n_struct=4800 t=5.39/8.88ms
+topk f17 l0: det=0.00e+00 relL2=0.0320 cos=0.99951 n_orig=1020 n_struct=5376 t=6.76/9.80ms
+topk f7 l1: det=0.00e+00 relL2=0.0588 cos=0.99827 n_orig=1020 n_struct=15680 t=5.68/13.04ms
+topk f8 l1: det=0.00e+00 relL2=0.0591 cos=0.99825 n_orig=1020 n_struct=15744 t=5.22/12.45ms
+topk f9 l1: det=0.00e+00 relL2=0.0682 cos=0.99767 n_orig=1020 n_struct=15936 t=4.75/12.76ms
+topk f10 l1: det=0.00e+00 relL2=0.0726 cos=0.99736 n_orig=1020 n_struct=16128 t=5.45/14.05ms
+topk f11 l1: det=0.00e+00 relL2=0.0756 cos=0.99714 n_orig=1020 n_struct=16128 t=5.13/12.39ms
+topk f12 l1: det=0.00e+00 relL2=0.0748 cos=0.99720 n_orig=1020 n_struct=15936 t=5.06/12.46ms
+topk f13 l1: det=0.00e+00 relL2=0.0719 cos=0.99741 n_orig=1020 n_struct=15744 t=5.06/12.13ms
+topk f14 l1: det=0.00e+00 relL2=0.0696 cos=0.99758 n_orig=1020 n_struct=16000 t=4.99/12.64ms
+topk f15 l1: det=0.00e+00 relL2=0.0785 cos=0.99695 n_orig=1020 n_struct=16000 t=5.46/14.44ms
+topk f16 l1: det=0.00e+00 relL2=0.0737 cos=0.99730 n_orig=1020 n_struct=15936 t=5.55/13.48ms
+topk f17 l1: det=0.00e+00 relL2=0.0716 cos=0.99744 n_orig=1020 n_struct=16448 t=5.45/13.25ms
+topk f7 l2: det=0.00e+00 relL2=0.0972 cos=0.99532 n_orig=1020 n_struct=3328 t=5.07/6.01ms
+topk f8 l2: det=0.00e+00 relL2=0.0888 cos=0.99613 n_orig=1020 n_struct=3392 t=5.17/6.14ms
+topk f9 l2: det=0.00e+00 relL2=0.0838 cos=0.99662 n_orig=1020 n_struct=3584 t=5.03/6.33ms
+topk f10 l2: det=0.00e+00 relL2=0.0756 cos=0.99736 n_orig=1020 n_struct=3648 t=4.85/6.24ms
+topk f11 l2: det=0.00e+00 relL2=0.0706 cos=0.99776 n_orig=1020 n_struct=3520 t=4.83/6.20ms
+topk f12 l2: det=0.00e+00 relL2=0.0693 cos=0.99784 n_orig=1020 n_struct=3456 t=4.91/6.21ms
+topk f13 l2: det=0.00e+00 relL2=0.0684 cos=0.99792 n_orig=1020 n_struct=3456 t=5.13/5.98ms
+topk f14 l2: det=0.00e+00 relL2=0.0647 cos=0.99817 n_orig=1020 n_struct=3392 t=5.03/6.14ms
+topk f15 l2: det=0.00e+00 relL2=0.0627 cos=0.99827 n_orig=1020 n_struct=3392 t=5.08/6.18ms
+topk f16 l2: det=0.00e+00 relL2=0.0651 cos=0.99815 n_orig=1020 n_struct=4032 t=5.27/6.48ms
+topk f17 l2: det=0.00e+00 relL2=0.0719 cos=0.99771 n_orig=1020 n_struct=4608 t=4.92/6.85ms
+topk f7 l3: det=0.00e+00 relL2=0.1296 cos=0.99170 n_orig=1020 n_struct=5248 t=4.85/7.00ms
+topk f8 l3: det=0.00e+00 relL2=0.1246 cos=0.99235 n_orig=1020 n_struct=5184 t=5.10/7.11ms
+topk f9 l3: det=0.00e+00 relL2=0.1203 cos=0.99287 n_orig=1020 n_struct=4992 t=5.57/7.88ms
+topk f10 l3: det=0.00e+00 relL2=0.1159 cos=0.99333 n_orig=1020 n_struct=4864 t=5.10/6.96ms
+topk f11 l3: det=0.00e+00 relL2=0.1079 cos=0.99424 n_orig=1020 n_struct=4736 t=4.78/6.76ms
+topk f12 l3: det=0.00e+00 relL2=0.1021 cos=0.99485 n_orig=1020 n_struct=4672 t=4.98/6.44ms
+topk f13 l3: det=0.00e+00 relL2=0.1007 cos=0.99499 n_orig=1020 n_struct=4544 t=5.12/6.54ms
+topk f14 l3: det=0.00e+00 relL2=0.1019 cos=0.99487 n_orig=1020 n_struct=4544 t=4.96/6.60ms
+topk f15 l3: det=0.00e+00 relL2=0.1021 cos=0.99484 n_orig=1020 n_struct=4544 t=4.95/6.65ms
+topk f16 l3: det=0.00e+00 relL2=0.1179 cos=0.99311 n_orig=1020 n_struct=5120 t=5.17/7.34ms
+topk f17 l3: det=0.00e+00 relL2=0.1290 cos=0.99172 n_orig=1020 n_struct=5568 t=4.92/7.02ms
+mtp f7 l0: det=0.00e+00 relL2=0.0295 cos=0.99957 n_orig=2868 n_struct=12416 t=5.70/10.37ms
+mtp f8 l0: det=0.00e+00 relL2=0.0321 cos=0.99949 n_orig=2890 n_struct=12800 t=5.85/10.59ms
+mtp f9 l0: det=0.00e+00 relL2=0.0330 cos=0.99946 n_orig=2900 n_struct=12992 t=5.99/10.93ms
+mtp f10 l0: det=0.00e+00 relL2=0.0341 cos=0.99942 n_orig=2865 n_struct=12800 t=6.16/10.60ms
+mtp f11 l0: det=0.00e+00 relL2=0.0344 cos=0.99942 n_orig=2794 n_struct=12544 t=6.01/10.43ms
+mtp f12 l0: det=0.00e+00 relL2=0.0358 cos=0.99936 n_orig=2748 n_struct=12480 t=5.92/10.36ms
+mtp f13 l0: det=0.00e+00 relL2=0.0341 cos=0.99942 n_orig=2686 n_struct=11968 t=6.02/10.37ms
+mtp f14 l0: det=0.00e+00 relL2=0.0352 cos=0.99939 n_orig=2670 n_struct=11776 t=5.93/9.73ms
+mtp f15 l0: det=0.00e+00 relL2=0.0365 cos=0.99933 n_orig=2736 n_struct=12096 t=5.58/10.12ms
+mtp f16 l0: det=0.00e+00 relL2=0.0373 cos=0.99930 n_orig=2860 n_struct=12864 t=6.07/10.55ms
+mtp f17 l0: det=0.00e+00 relL2=0.0371 cos=0.99931 n_orig=3020 n_struct=13696 t=6.07/10.78ms
+mtp f7 l1: det=0.00e+00 relL2=0.0394 cos=0.99924 n_orig=6547 n_struct=20480 t=7.63/14.80ms
+mtp f8 l1: det=0.00e+00 relL2=0.0393 cos=0.99924 n_orig=6527 n_struct=20480 t=7.72/14.81ms
+mtp f9 l1: det=0.00e+00 relL2=0.0396 cos=0.99923 n_orig=6522 n_struct=20480 t=7.75/14.77ms
+mtp f10 l1: det=0.00e+00 relL2=0.0407 cos=0.99919 n_orig=6518 n_struct=20480 t=7.90/15.62ms
+mtp f11 l1: det=0.00e+00 relL2=0.0403 cos=0.99920 n_orig=6512 n_struct=20480 t=8.55/14.71ms
+mtp f12 l1: det=0.00e+00 relL2=0.0417 cos=0.99915 n_orig=6485 n_struct=20480 t=7.85/14.92ms
+mtp f13 l1: det=0.00e+00 relL2=0.0415 cos=0.99916 n_orig=6466 n_struct=20480 t=7.45/15.19ms
+mtp f14 l1: det=0.00e+00 relL2=0.0419 cos=0.99914 n_orig=6461 n_struct=20480 t=7.96/14.81ms
+mtp f15 l1: det=0.00e+00 relL2=0.0445 cos=0.99904 n_orig=6493 n_struct=20480 t=7.67/14.63ms
+mtp f16 l1: det=0.00e+00 relL2=0.0429 cos=0.99910 n_orig=6468 n_struct=20480 t=7.59/14.97ms
+mtp f17 l1: det=0.00e+00 relL2=0.0412 cos=0.99917 n_orig=6457 n_struct=20480 t=8.16/15.40ms
+mtp f7 l2: det=0.00e+00 relL2=0.1376 cos=0.99058 n_orig=516 n_struct=2752 t=4.69/5.67ms
+mtp f8 l2: det=0.00e+00 relL2=0.1283 cos=0.99191 n_orig=493 n_struct=2624 t=4.78/5.71ms
+mtp f9 l2: det=0.00e+00 relL2=0.1175 cos=0.99336 n_orig=484 n_struct=2560 t=5.07/5.63ms
+mtp f10 l2: det=0.00e+00 relL2=0.1089 cos=0.99452 n_orig=440 n_struct=2496 t=4.80/5.53ms
+mtp f11 l2: det=0.00e+00 relL2=0.1092 cos=0.99470 n_orig=410 n_struct=2432 t=4.43/5.31ms
+mtp f12 l2: det=0.00e+00 relL2=0.1090 cos=0.99480 n_orig=402 n_struct=2432 t=4.52/5.46ms
+mtp f13 l2: det=0.00e+00 relL2=0.1132 cos=0.99441 n_orig=387 n_struct=2560 t=4.41/5.53ms
+mtp f14 l2: det=0.00e+00 relL2=0.1132 cos=0.99448 n_orig=366 n_struct=2624 t=4.66/5.38ms
+mtp f15 l2: det=0.00e+00 relL2=0.1126 cos=0.99448 n_orig=357 n_struct=2688 t=4.60/5.47ms
+mtp f16 l2: det=0.00e+00 relL2=0.1165 cos=0.99400 n_orig=366 n_struct=2816 t=4.39/5.63ms
+mtp f17 l2: det=0.00e+00 relL2=0.1206 cos=0.99343 n_orig=383 n_struct=2944 t=4.81/5.52ms
+mtp f7 l3: det=0.00e+00 relL2=0.1838 cos=0.98306 n_orig=2370 n_struct=10048 t=5.34/8.94ms
+mtp f8 l3: det=0.00e+00 relL2=0.1834 cos=0.98312 n_orig=2356 n_struct=10432 t=5.40/9.24ms
+mtp f9 l3: det=0.00e+00 relL2=0.1888 cos=0.98209 n_orig=2315 n_struct=10944 t=5.37/9.99ms
+mtp f10 l3: det=0.00e+00 relL2=0.1835 cos=0.98307 n_orig=2294 n_struct=11008 t=5.55/9.60ms
+mtp f11 l3: det=0.00e+00 relL2=0.1753 cos=0.98455 n_orig=2263 n_struct=10816 t=5.57/9.42ms
+mtp f12 l3: det=0.00e+00 relL2=0.1643 cos=0.98641 n_orig=2217 n_struct=10432 t=5.73/9.83ms
+mtp f13 l3: det=0.00e+00 relL2=0.1596 cos=0.98717 n_orig=2132 n_struct=9984 t=5.55/9.34ms
+mtp f14 l3: det=0.00e+00 relL2=0.1489 cos=0.98885 n_orig=2100 n_struct=9536 t=5.82/8.95ms
+mtp f15 l3: det=0.00e+00 relL2=0.1461 cos=0.98927 n_orig=2051 n_struct=9344 t=5.68/8.89ms
+mtp f16 l3: det=0.00e+00 relL2=0.1489 cos=0.98886 n_orig=2101 n_struct=9792 t=5.69/8.45ms
+mtp f17 l3: det=0.00e+00 relL2=0.1545 cos=0.98801 n_orig=2157 n_struct=10432 t=5.48/9.21ms
+
+[w8_anyhit] n=88 det_max=0.00e+00 relL2 mean=0.0813 max=0.1888
+written pc/structured_memory/p1\replay_w8_anyhit.json

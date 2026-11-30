@@ -1,0 +1,22 @@
+{
+  "policy": "mtp",
+  "layout": "D_binary",
+  "mode": "segment",
+  "frames": 18,
+  "violations": 12590,
+  "mask_changes": 2,
+  "first_divergence": {
+    "frame": 8,
+    "layer": 0,
+    "test": "memory_feature",
+    "maxabs": 0.0078125,
+    "violations": 35,
+    "elements": 709248
+  },
+  "wall_with_validation_ns": 7307063400,
+  "gpu_peak_allocated": 2839982080,
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "reference": "fresh online original SMR",
+  "memory_storage": "original Predictor bf16; CASM bf16-rounded feature in FP32 pages"
+}

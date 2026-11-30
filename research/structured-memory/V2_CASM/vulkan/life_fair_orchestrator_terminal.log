@@ -1,0 +1,179 @@
++2026-11-29T19:47:21.0810404+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:47:36.2616476+08:00
+capacity: 96 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:47:51.4426488+08:00
+capacity: 96 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:48:06.6083512+08:00
+capacity: 96 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:48:21.7880295+08:00
+capacity: 96 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:48:36.9678611+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:48:52.1725906+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:49:07.3557774+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:49:22.5466015+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:49:37.7476246+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:49:52.9278288+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:50:08.1342915+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:50:23.3101500+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:50:38.4485193+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:50:53.6128156+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:51:08.8483488+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:51:24.3735681+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:51:39.5258470+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:51:54.7084032+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:52:09.8894502+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:52:25.5976294+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:52:41.7715190+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:52:56.9591153+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:53:12.1572081+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:53:27.3747609+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:53:42.5454197+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:53:57.7416571+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:54:12.9230708+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 300 
+2026-11-29T19:54:28.1257569+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 310 
+2026-11-29T19:54:43.3276084+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 310 
+2026-11-29T19:54:58.5259861+08:00
+capacity: 97 
+chargingStatus: 1 
+pluggedType: 2 
+temperature: 310 
+{
+  "correctness": {
+    "jobs": 16,
+    "validated_reads": 6272,
+    "frame_range": "write0..16 / prediction1..17",
+    "status": "PASS"
+  },
+  "profile": {
+    "samples": 360,
+    "per_configuration_per_policy": 60,
+    "status": "PASS"
+  }
+}
+C:\Users\hp\EfficientSAM2\pc\structured_memory_v2\vulkan\summarize_sm4b_final.py:34: SyntaxWarning: invalid escape sequence '\d'
+  m=re.search('_b(\d)_d(\d)_s(\d)',job.name);trials=read(job/'fine_capacity.csv');assert len(trials)==2 and [x['status'] for x in trials]==['PASS','OOM'];assert int(trials[0]['pages'])==int(trials[1]['pages'])+1
+{
+  "lifecycle_samples": 360,
+  "single_operator_samples": 4320,
+  "index_samples": 3840,
+  "storage_samples": 96,
+  "capacity_trials": 48,
+  "jobs": 33,
+  "status": "PASS"
+}

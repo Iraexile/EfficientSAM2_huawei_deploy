@@ -1,0 +1,37 @@
+{
+  "run": "c2-20261129-231626-schedule",
+  "jobs": [
+    {
+      "name": "schedule_dynamic_topk_f007_l0",
+      "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\p4\\checkpoint2\\assets\\schedule_dynamic_topk_f007_l0",
+      "files": [
+        "model.param",
+        "model.bin",
+        "inputs.txt",
+        "shapes.txt",
+        "refs.txt",
+        "input_0.bin",
+        "input_1.bin",
+        "input_2.bin",
+        "ref_0.bin",
+        "schedule.flag"
+      ]
+    },
+    {
+      "name": "schedule_dynamic_mtp_f007_l1",
+      "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\p4\\checkpoint2\\assets\\schedule_dynamic_mtp_f007_l1",
+      "files": [
+        "model.param",
+        "model.bin",
+        "inputs.txt",
+        "shapes.txt",
+        "refs.txt",
+        "input_0.bin",
+        "input_1.bin",
+        "input_2.bin",
+        "ref_0.bin",
+        "schedule.flag"
+      ]
+    }
+  ]
+}

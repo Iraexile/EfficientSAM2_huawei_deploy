@@ -1,0 +1,15 @@
+﻿对照项目,必须锁定的条件,当前证据,当前状态,不一致时的影响
+权重,同一 Checkpoint、同一导出权重和 Output Projection,Checkpoint 与 447 项证据哈希已核对；无 Flash 权重,设计已锁定；Flash 未实现,若权重不同则停止 A/B
+输入 Q/K/V,同一二进制输入、Shape、顺序和哈希,24 组 Replay 输入与 Reference 已独立哈希,Baseline 可复用；Flash 待测,不同输入只能做诊断不能算 Speedup
+计算范围,同一 Replay 图仅替换 SDPA；或同一完整 G0 图仅替换 8 个 SDPA,Replay=SDPA+Output Projection；不含 Selection/QKV Projection/RoPE/FFN,范围已明确,不得把 Replay 与完整动态模型混比
+Nq/Nk,Nq=4096；Nk 为每个 Case 的实际 N_k_p,baseline_correctness.csv 已逐例记录,已锁定,Nk 不同不得称为严格 A/B
+Head/维度,1 Head；投影后 Q/K/V=256；区分原始 Memory 64 维,原始配置和动态 status 一致,已锁定,改维度会改变数学与工作量
+Scale,0.0625,PyTorch 默认和 ncnn 缺省 Scale 一致,已锁定；Flash 待静态检查,改 Scale 属语义变化
+RoPE,Flash 接收同一 RoPE 后 Q/K；对象指针后缀不旋转,Replay 输入已施加 RoPE；F7/F12/F17 指针对象数已记录,已锁定,重复 RoPE 或错位置属语义变化
+Mask,首轮无 Mask；SMR Bool 选择已在 Replay 前消费,SDPA 参数 5=0；无 Padding Mask,已锁定,新增或改变 Mask 属语义变化
+精度,FP32 输入/存储/输出；不得同时切 FP16,历史 Baseline FP16 选项全关；现成 FA 为 FP16/BF16,现成 FA 不合格；自定义 FP32 待实现,混合精度收益不能归因于融合算法
+Token 顺序与输出 Layout,"保持原始 Memory 顺序和 [1,256,64,64] 最终输出",PC 重建及设备输出对拍存在,已锁定；Flash 待验证,顺序不同即使 Shape 相同也不合格
+调度与计时,相同命令编码/提交策略、相同 GPU Timestamp 起止点、1 cold+3 warmup+10 measured,历史 Baseline 口径已有；Flash 未运行,Phase 3/4 必须逐项复核,Submit/Wait 不得冒充 GPU Kernel 时间
+正确性阈值,abs(gpu-ref)<=1e-4+1e-4*abs(ref),25 PASS；K07/steady FAIL,阈值固定不得事后放宽,严格 FAIL 不进入正式性能集合
+正式样本,G0 K01、24 个动态 Replay；K07/steady 仅诊断,audit_summary.json,已锁定,失败整图不能作为正确性通过的正式结果
+性能归因,Dispatch/Barrier/Buffer 与 GPU/Host 分别记录,只有 Baseline 历史数据；Flash 无数据,未执行,不得预填收益或制作空性能图

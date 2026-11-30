@@ -1,0 +1,10 @@
+机制,是否支持/采用,代码位置,运行时证据,性能影响证据
+单 Kernel 融合,否,sdpa_vulkan.cpp:355–391；sdpa_cross.comp,每层 SDPA 6 dispatch,QK、Softmax、QKV 分开；未做单 Kernel 消融，不能单独量化收益
+FlashAttention / Online Softmax,否,sdpa_vulkan.cpp:143–155；383–391,use_flash_attention=0,独立 Softmax；不是在线 Softmax 路径
+Score 矩阵物化,是,sdpa_cross.comp；独立 Softmax pipeline,FP32_NONFUSED_QK_SOFTMAX_QKV,理论 Score 字节见表 B；不是 DRAM 实测流量
+分块与 Shared Memory,是,"sdpa_cross.comp:6,42–46,72–145",QK/QKV local size=8×8×1,K 维 unroll=8、4×4 输出 tile、PAD=1；有优化，不是完全朴素实现
+Cooperative Matrix,否,sdpa_vulkan.cpp:61–139,use_cooperative_matrix=0,当前 FP32 配置未进入该分支
+实际 Shader / Pipeline,sdpa_cross + Softmax,"sdpa_vulkan.cpp:355–379,383–391",fine_runtime.csv,实际路径可追溯；未与替代 Kernel 做对照
+执行精度,FP32,构建配置与 sdpa 分支条件,FP32_NONFUSED_QK_SOFTMAX_QKV,fp16 packed/storage/arithmetic/uniform 均关闭
+SDPA 内部 Barrier,存在,"sdpa_cross.comp:130,144 等",每层 SDPA 16 barrier,Timestamp 包含内部 GPU barrier；不等于 CPU Fence 次数
+边界与 Padding,有边界保护；额外量未测,sdpa_cross.comp:55–57 及尾部处理,8×8 local size、4×4 tile,不能仅由 tile 推断真实冗余比例，需要替代实现或硬件计数器

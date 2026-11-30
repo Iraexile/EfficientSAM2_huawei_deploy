@@ -1,0 +1,14 @@
+#version 450
+// Single-workgroup stable inclusive scan in 16 tiles. Five scans: union + 4 layers.
+layout(local_size_x=256) in;
+layout(set=0,binding=1,std430) readonly buffer Mask {uint mask[];};
+layout(set=0,binding=2,std430) buffer Index {uint idx[];};
+shared uint scan[256];shared uint inverse[4096];shared uint carry;
+void main(){uint lane=gl_LocalInvocationID.x;
+ for(uint pass=0u;pass<5u;++pass){if(lane==0u)carry=0u;barrier();
+  for(uint tile=0u;tile<16u;++tile){uint id=tile*256u+lane;uint hit=pass==0u?(mask[id]|mask[4096u+id]|mask[8192u+id]|mask[12288u+id]):mask[(pass-1u)*4096u+id];scan[lane]=hit;barrier();
+   for(uint stride=1u;stride<256u;stride*=2u){uint v=lane>=stride?scan[lane-stride]:0u;barrier();scan[lane]+=v;barrier();}
+   uint rank=carry+scan[lane]-1u;if(hit!=0u){if(pass==0u){idx[5u+rank]=id;inverse[id]=rank;}else idx[5u+pass*4096u+rank]=inverse[id];}barrier();if(lane==0u)carry+=scan[255];barrier();
+  }if(lane==0u)idx[pass]=carry;barrier();
+ }
+}

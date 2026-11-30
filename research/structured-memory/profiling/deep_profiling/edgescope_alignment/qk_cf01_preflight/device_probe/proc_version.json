@@ -1,0 +1,12 @@
+{
+  "name": "proc_version",
+  "argv": [
+    "D:\\DevEco Studio\\sdk\\default\\openharmony\\toolchains\\hdc.exe",
+    "shell",
+    "cat /proc/version"
+  ],
+  "started_utc": "2026-11-30T05:01:49.854190+00:00",
+  "exit_code": 0,
+  "stdout": "/bin/sh: cat: /proc/version: Permission denied\r\n",
+  "stderr": ""
+}

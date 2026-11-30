@@ -1,0 +1,709 @@
+{
+  "status": "PASS",
+  "experiment_id": "QK-CF-01",
+  "checks_passed": 138,
+  "cases": 4,
+  "batches": 12,
+  "warmup_runs_planned": 36,
+  "measured_runs_planned": 240,
+  "timed_runs_planned": 276,
+  "execution_order_rows": 276,
+  "implementation_ids": [
+    "QK_CURRENT"
+  ],
+  "slm1_gemm_in_scope": false,
+  "device_experiments_run": 0,
+  "historical_sources_verified_unchanged": 119,
+  "checks": [
+    {
+      "check": "exists:EXPERIMENT_PROTOCOL_V2.md",
+      "status": "PASS",
+      "detail": "8882 bytes"
+    },
+    {
+      "check": "exists:KIMI_TESTER_HANDOFF.md",
+      "status": "PASS",
+      "detail": "6647 bytes"
+    },
+    {
+      "check": "exists:DATA_GAP_MATRIX.csv",
+      "status": "PASS",
+      "detail": "7850 bytes"
+    },
+    {
+      "check": "exists:QK_CF01_SAMPLE_MATRIX.csv",
+      "status": "PASS",
+      "detail": "1331 bytes"
+    },
+    {
+      "check": "exists:QK_CF01_EXECUTION_ORDER.csv",
+      "status": "PASS",
+      "detail": "30572 bytes"
+    },
+    {
+      "check": "encoding:DATA_GAP_MATRIX.csv",
+      "status": "PASS",
+      "detail": "UTF-8 no BOM, LF"
+    },
+    {
+      "check": "csv_rectangular:DATA_GAP_MATRIX.csv",
+      "status": "PASS",
+      "detail": "38 rows, 11 columns"
+    },
+    {
+      "check": "encoding:QK_CF01_SAMPLE_MATRIX.csv",
+      "status": "PASS",
+      "detail": "UTF-8 no BOM, LF"
+    },
+    {
+      "check": "csv_rectangular:QK_CF01_SAMPLE_MATRIX.csv",
+      "status": "PASS",
+      "detail": "4 rows, 19 columns"
+    },
+    {
+      "check": "encoding:QK_CF01_EXECUTION_ORDER.csv",
+      "status": "PASS",
+      "detail": "UTF-8 no BOM, LF"
+    },
+    {
+      "check": "csv_rectangular:QK_CF01_EXECUTION_ORDER.csv",
+      "status": "PASS",
+      "detail": "276 rows, 13 columns"
+    },
+    {
+      "check": "matrix:four_cases",
+      "status": "PASS",
+      "detail": "exactly four approved cases"
+    },
+    {
+      "check": "matrix:one_experiment",
+      "status": "PASS",
+      "detail": "QK-CF-01 only"
+    },
+    {
+      "check": "matrix:one_implementation",
+      "status": "PASS",
+      "detail": "current QK implementation only"
+    },
+    {
+      "check": "matrix:shape:dynamic_topk_f007_l0_qk",
+      "status": "PASS",
+      "detail": "(1, 4096, 9240, 256, 1, 'real_dynamic')"
+    },
+    {
+      "check": "matrix:counts:dynamic_topk_f007_l0_qk",
+      "status": "PASS",
+      "detail": "3 batches; 9 warmup; 60 measured; 69 timed runs"
+    },
+    {
+      "check": "matrix:pool:dynamic_topk_f007_l0_qk",
+      "status": "PASS",
+      "detail": "independent case pool"
+    },
+    {
+      "check": "matrix:hash:dynamic_topk_f007_l0_qk:input_hash_requirement",
+      "status": "PASS",
+      "detail": "preflight_sha256_required_same_for_69_runs"
+    },
+    {
+      "check": "matrix:hash:dynamic_topk_f007_l0_qk:shader_hash_requirement",
+      "status": "PASS",
+      "detail": "loaded_compiled_shader_sha256_required_same_for_69_runs"
+    },
+    {
+      "check": "matrix:hash:dynamic_topk_f007_l0_qk:build_hash_requirement",
+      "status": "PASS",
+      "detail": "actual_build_sha256_required_same_for_69_runs"
+    },
+    {
+      "check": "matrix:shape:dynamic_mtp_f007_l1_qk",
+      "status": "PASS",
+      "detail": "(1, 4096, 14767, 256, 1, 'real_dynamic')"
+    },
+    {
+      "check": "matrix:counts:dynamic_mtp_f007_l1_qk",
+      "status": "PASS",
+      "detail": "3 batches; 9 warmup; 60 measured; 69 timed runs"
+    },
+    {
+      "check": "matrix:pool:dynamic_mtp_f007_l1_qk",
+      "status": "PASS",
+      "detail": "independent case pool"
+    },
+    {
+      "check": "matrix:hash:dynamic_mtp_f007_l1_qk:input_hash_requirement",
+      "status": "PASS",
+      "detail": "preflight_sha256_required_same_for_69_runs"
+    },
+    {
+      "check": "matrix:hash:dynamic_mtp_f007_l1_qk:shader_hash_requirement",
+      "status": "PASS",
+      "detail": "loaded_compiled_shader_sha256_required_same_for_69_runs"
+    },
+    {
+      "check": "matrix:hash:dynamic_mtp_f007_l1_qk:build_hash_requirement",
+      "status": "PASS",
+      "detail": "actual_build_sha256_required_same_for_69_runs"
+    },
+    {
+      "check": "matrix:shape:shape_m4096_n256_k8192_t0",
+      "status": "PASS",
+      "detail": "(2, 4096, 256, 8192, 0, 'equal_flops_shape')"
+    },
+    {
+      "check": "matrix:counts:shape_m4096_n256_k8192_t0",
+      "status": "PASS",
+      "detail": "3 batches; 9 warmup; 60 measured; 69 timed runs"
+    },
+    {
+      "check": "matrix:pool:shape_m4096_n256_k8192_t0",
+      "status": "PASS",
+      "detail": "independent case pool"
+    },
+    {
+      "check": "matrix:hash:shape_m4096_n256_k8192_t0:input_hash_requirement",
+      "status": "PASS",
+      "detail": "preflight_sha256_required_same_for_69_runs"
+    },
+    {
+      "check": "matrix:hash:shape_m4096_n256_k8192_t0:shader_hash_requirement",
+      "status": "PASS",
+      "detail": "loaded_compiled_shader_sha256_required_same_for_69_runs"
+    },
+    {
+      "check": "matrix:hash:shape_m4096_n256_k8192_t0:build_hash_requirement",
+      "status": "PASS",
+      "detail": "actual_build_sha256_required_same_for_69_runs"
+    },
+    {
+      "check": "matrix:shape:shape_m4096_n8192_k256_t1",
+      "status": "PASS",
+      "detail": "(2, 4096, 8192, 256, 1, 'equal_flops_shape')"
+    },
+    {
+      "check": "matrix:counts:shape_m4096_n8192_k256_t1",
+      "status": "PASS",
+      "detail": "3 batches; 9 warmup; 60 measured; 69 timed runs"
+    },
+    {
+      "check": "matrix:pool:shape_m4096_n8192_k256_t1",
+      "status": "PASS",
+      "detail": "independent case pool"
+    },
+    {
+      "check": "matrix:hash:shape_m4096_n8192_k256_t1:input_hash_requirement",
+      "status": "PASS",
+      "detail": "preflight_sha256_required_same_for_69_runs"
+    },
+    {
+      "check": "matrix:hash:shape_m4096_n8192_k256_t1:shader_hash_requirement",
+      "status": "PASS",
+      "detail": "loaded_compiled_shader_sha256_required_same_for_69_runs"
+    },
+    {
+      "check": "matrix:hash:shape_m4096_n8192_k256_t1:build_hash_requirement",
+      "status": "PASS",
+      "detail": "actual_build_sha256_required_same_for_69_runs"
+    },
+    {
+      "check": "matrix:totals",
+      "status": "PASS",
+      "detail": "36 warmup + 240 measured = 276 timed runs"
+    },
+    {
+      "check": "matrix:no_deferred_impl",
+      "status": "PASS",
+      "detail": "SLM1/GEMM absent from sample matrix"
+    },
+    {
+      "check": "order:row_count",
+      "status": "PASS",
+      "detail": "276 explicit timed runs"
+    },
+    {
+      "check": "order:identity",
+      "status": "PASS",
+      "detail": "single experiment and implementation"
+    },
+    {
+      "check": "order:kind_span",
+      "status": "PASS",
+      "detail": "micro.kernel/qk.current only"
+    },
+    {
+      "check": "order:case_count:dynamic_topk_f007_l0_qk",
+      "status": "PASS",
+      "detail": "run indices 1..69"
+    },
+    {
+      "check": "order:case_phases:dynamic_topk_f007_l0_qk",
+      "status": "PASS",
+      "detail": "9 warmup and 60 measured"
+    },
+    {
+      "check": "order:batch_count:dynamic_topk_f007_l0_qk:B1",
+      "status": "PASS",
+      "detail": "exact sequence 1..23"
+    },
+    {
+      "check": "order:warmup:dynamic_topk_f007_l0_qk:B1",
+      "status": "PASS",
+      "detail": "three leading warmup runs"
+    },
+    {
+      "check": "order:measured:dynamic_topk_f007_l0_qk:B1",
+      "status": "PASS",
+      "detail": "twenty measured runs at positions 4..23"
+    },
+    {
+      "check": "order:warmup_excluded:dynamic_topk_f007_l0_qk:B1",
+      "status": "PASS",
+      "detail": "warmup excluded from measured statistics"
+    },
+    {
+      "check": "order:batch_count:dynamic_topk_f007_l0_qk:B2",
+      "status": "PASS",
+      "detail": "exact sequence 1..23"
+    },
+    {
+      "check": "order:warmup:dynamic_topk_f007_l0_qk:B2",
+      "status": "PASS",
+      "detail": "three leading warmup runs"
+    },
+    {
+      "check": "order:measured:dynamic_topk_f007_l0_qk:B2",
+      "status": "PASS",
+      "detail": "twenty measured runs at positions 4..23"
+    },
+    {
+      "check": "order:warmup_excluded:dynamic_topk_f007_l0_qk:B2",
+      "status": "PASS",
+      "detail": "warmup excluded from measured statistics"
+    },
+    {
+      "check": "order:batch_count:dynamic_topk_f007_l0_qk:B3",
+      "status": "PASS",
+      "detail": "exact sequence 1..23"
+    },
+    {
+      "check": "order:warmup:dynamic_topk_f007_l0_qk:B3",
+      "status": "PASS",
+      "detail": "three leading warmup runs"
+    },
+    {
+      "check": "order:measured:dynamic_topk_f007_l0_qk:B3",
+      "status": "PASS",
+      "detail": "twenty measured runs at positions 4..23"
+    },
+    {
+      "check": "order:warmup_excluded:dynamic_topk_f007_l0_qk:B3",
+      "status": "PASS",
+      "detail": "warmup excluded from measured statistics"
+    },
+    {
+      "check": "order:case_count:dynamic_mtp_f007_l1_qk",
+      "status": "PASS",
+      "detail": "run indices 1..69"
+    },
+    {
+      "check": "order:case_phases:dynamic_mtp_f007_l1_qk",
+      "status": "PASS",
+      "detail": "9 warmup and 60 measured"
+    },
+    {
+      "check": "order:batch_count:dynamic_mtp_f007_l1_qk:B1",
+      "status": "PASS",
+      "detail": "exact sequence 1..23"
+    },
+    {
+      "check": "order:warmup:dynamic_mtp_f007_l1_qk:B1",
+      "status": "PASS",
+      "detail": "three leading warmup runs"
+    },
+    {
+      "check": "order:measured:dynamic_mtp_f007_l1_qk:B1",
+      "status": "PASS",
+      "detail": "twenty measured runs at positions 4..23"
+    },
+    {
+      "check": "order:warmup_excluded:dynamic_mtp_f007_l1_qk:B1",
+      "status": "PASS",
+      "detail": "warmup excluded from measured statistics"
+    },
+    {
+      "check": "order:batch_count:dynamic_mtp_f007_l1_qk:B2",
+      "status": "PASS",
+      "detail": "exact sequence 1..23"
+    },
+    {
+      "check": "order:warmup:dynamic_mtp_f007_l1_qk:B2",
+      "status": "PASS",
+      "detail": "three leading warmup runs"
+    },
+    {
+      "check": "order:measured:dynamic_mtp_f007_l1_qk:B2",
+      "status": "PASS",
+      "detail": "twenty measured runs at positions 4..23"
+    },
+    {
+      "check": "order:warmup_excluded:dynamic_mtp_f007_l1_qk:B2",
+      "status": "PASS",
+      "detail": "warmup excluded from measured statistics"
+    },
+    {
+      "check": "order:batch_count:dynamic_mtp_f007_l1_qk:B3",
+      "status": "PASS",
+      "detail": "exact sequence 1..23"
+    },
+    {
+      "check": "order:warmup:dynamic_mtp_f007_l1_qk:B3",
+      "status": "PASS",
+      "detail": "three leading warmup runs"
+    },
+    {
+      "check": "order:measured:dynamic_mtp_f007_l1_qk:B3",
+      "status": "PASS",
+      "detail": "twenty measured runs at positions 4..23"
+    },
+    {
+      "check": "order:warmup_excluded:dynamic_mtp_f007_l1_qk:B3",
+      "status": "PASS",
+      "detail": "warmup excluded from measured statistics"
+    },
+    {
+      "check": "order:case_count:shape_m4096_n256_k8192_t0",
+      "status": "PASS",
+      "detail": "run indices 1..69"
+    },
+    {
+      "check": "order:case_phases:shape_m4096_n256_k8192_t0",
+      "status": "PASS",
+      "detail": "9 warmup and 60 measured"
+    },
+    {
+      "check": "order:batch_count:shape_m4096_n256_k8192_t0:B1",
+      "status": "PASS",
+      "detail": "exact sequence 1..23"
+    },
+    {
+      "check": "order:warmup:shape_m4096_n256_k8192_t0:B1",
+      "status": "PASS",
+      "detail": "three leading warmup runs"
+    },
+    {
+      "check": "order:measured:shape_m4096_n256_k8192_t0:B1",
+      "status": "PASS",
+      "detail": "twenty measured runs at positions 4..23"
+    },
+    {
+      "check": "order:warmup_excluded:shape_m4096_n256_k8192_t0:B1",
+      "status": "PASS",
+      "detail": "warmup excluded from measured statistics"
+    },
+    {
+      "check": "order:batch_count:shape_m4096_n256_k8192_t0:B2",
+      "status": "PASS",
+      "detail": "exact sequence 1..23"
+    },
+    {
+      "check": "order:warmup:shape_m4096_n256_k8192_t0:B2",
+      "status": "PASS",
+      "detail": "three leading warmup runs"
+    },
+    {
+      "check": "order:measured:shape_m4096_n256_k8192_t0:B2",
+      "status": "PASS",
+      "detail": "twenty measured runs at positions 4..23"
+    },
+    {
+      "check": "order:warmup_excluded:shape_m4096_n256_k8192_t0:B2",
+      "status": "PASS",
+      "detail": "warmup excluded from measured statistics"
+    },
+    {
+      "check": "order:batch_count:shape_m4096_n256_k8192_t0:B3",
+      "status": "PASS",
+      "detail": "exact sequence 1..23"
+    },
+    {
+      "check": "order:warmup:shape_m4096_n256_k8192_t0:B3",
+      "status": "PASS",
+      "detail": "three leading warmup runs"
+    },
+    {
+      "check": "order:measured:shape_m4096_n256_k8192_t0:B3",
+      "status": "PASS",
+      "detail": "twenty measured runs at positions 4..23"
+    },
+    {
+      "check": "order:warmup_excluded:shape_m4096_n256_k8192_t0:B3",
+      "status": "PASS",
+      "detail": "warmup excluded from measured statistics"
+    },
+    {
+      "check": "order:case_count:shape_m4096_n8192_k256_t1",
+      "status": "PASS",
+      "detail": "run indices 1..69"
+    },
+    {
+      "check": "order:case_phases:shape_m4096_n8192_k256_t1",
+      "status": "PASS",
+      "detail": "9 warmup and 60 measured"
+    },
+    {
+      "check": "order:batch_count:shape_m4096_n8192_k256_t1:B1",
+      "status": "PASS",
+      "detail": "exact sequence 1..23"
+    },
+    {
+      "check": "order:warmup:shape_m4096_n8192_k256_t1:B1",
+      "status": "PASS",
+      "detail": "three leading warmup runs"
+    },
+    {
+      "check": "order:measured:shape_m4096_n8192_k256_t1:B1",
+      "status": "PASS",
+      "detail": "twenty measured runs at positions 4..23"
+    },
+    {
+      "check": "order:warmup_excluded:shape_m4096_n8192_k256_t1:B1",
+      "status": "PASS",
+      "detail": "warmup excluded from measured statistics"
+    },
+    {
+      "check": "order:batch_count:shape_m4096_n8192_k256_t1:B2",
+      "status": "PASS",
+      "detail": "exact sequence 1..23"
+    },
+    {
+      "check": "order:warmup:shape_m4096_n8192_k256_t1:B2",
+      "status": "PASS",
+      "detail": "three leading warmup runs"
+    },
+    {
+      "check": "order:measured:shape_m4096_n8192_k256_t1:B2",
+      "status": "PASS",
+      "detail": "twenty measured runs at positions 4..23"
+    },
+    {
+      "check": "order:warmup_excluded:shape_m4096_n8192_k256_t1:B2",
+      "status": "PASS",
+      "detail": "warmup excluded from measured statistics"
+    },
+    {
+      "check": "order:batch_count:shape_m4096_n8192_k256_t1:B3",
+      "status": "PASS",
+      "detail": "exact sequence 1..23"
+    },
+    {
+      "check": "order:warmup:shape_m4096_n8192_k256_t1:B3",
+      "status": "PASS",
+      "detail": "three leading warmup runs"
+    },
+    {
+      "check": "order:measured:shape_m4096_n8192_k256_t1:B3",
+      "status": "PASS",
+      "detail": "twenty measured runs at positions 4..23"
+    },
+    {
+      "check": "order:warmup_excluded:shape_m4096_n8192_k256_t1:B3",
+      "status": "PASS",
+      "detail": "warmup excluded from measured statistics"
+    },
+    {
+      "check": "order:wave:dynamic_topk_f007_l0_qk",
+      "status": "PASS",
+      "detail": "execution wave 1 only"
+    },
+    {
+      "check": "order:wave:dynamic_mtp_f007_l1_qk",
+      "status": "PASS",
+      "detail": "execution wave 1 only"
+    },
+    {
+      "check": "order:wave:shape_m4096_n256_k8192_t0",
+      "status": "PASS",
+      "detail": "execution wave 2 only"
+    },
+    {
+      "check": "order:wave:shape_m4096_n8192_k256_t1",
+      "status": "PASS",
+      "detail": "execution wave 2 only"
+    },
+    {
+      "check": "order:wave_separation",
+      "status": "PASS",
+      "detail": "real workloads in wave 1; equal-FLOPs shapes in wave 2"
+    },
+    {
+      "check": "protocol:required_text:QK-CF-01",
+      "status": "PASS",
+      "detail": "QK-CF-01"
+    },
+    {
+      "check": "protocol:required_text:(A B B A) × 10",
+      "status": "PASS",
+      "detail": "(A B B A) × 10"
+    },
+    {
+      "check": "protocol:required_text:ABBA × 5",
+      "status": "PASS",
+      "detail": "ABBA × 5"
+    },
+    {
+      "check": "protocol:required_text:shader_sha256",
+      "status": "PASS",
+      "detail": "shader_sha256"
+    },
+    {
+      "check": "protocol:required_text:build_sha256",
+      "status": "PASS",
+      "detail": "build_sha256"
+    },
+    {
+      "check": "protocol:required_text:input_sha256",
+      "status": "PASS",
+      "detail": "input_sha256"
+    },
+    {
+      "check": "protocol:required_text:GPU Timestamp",
+      "status": "PASS",
+      "detail": "GPU Timestamp"
+    },
+    {
+      "check": "protocol:required_text:CPU Encode",
+      "status": "PASS",
+      "detail": "CPU Encode"
+    },
+    {
+      "check": "protocol:required_text:Submit/Wait",
+      "status": "PASS",
+      "detail": "Submit/Wait"
+    },
+    {
+      "check": "protocol:required_text:Pair Wall",
+      "status": "PASS",
+      "detail": "Pair Wall"
+    },
+    {
+      "check": "protocol:required_text:禁止相加",
+      "status": "PASS",
+      "detail": "禁止相加"
+    },
+    {
+      "check": "protocol:required_text:timestampValidBits > 0",
+      "status": "PASS",
+      "detail": "timestampValidBits > 0"
+    },
+    {
+      "check": "protocol:required_text:severe/critical/emergency/shutdown",
+      "status": "PASS",
+      "detail": "severe/critical/emergency/shutdown"
+    },
+    {
+      "check": "protocol:required_text:abs(gpu-ref) <= 1e-4 + 1e-4*abs(ref)",
+      "status": "PASS",
+      "detail": "abs(gpu-ref) <= 1e-4 + 1e-4*abs(ref)"
+    },
+    {
+      "check": "protocol:required_text:perf_manifest.json",
+      "status": "PASS",
+      "detail": "perf_manifest.json"
+    },
+    {
+      "check": "protocol:required_text:ops_summary.csv",
+      "status": "PASS",
+      "detail": "ops_summary.csv"
+    },
+    {
+      "check": "protocol:required_text:尚未执行",
+      "status": "PASS",
+      "detail": "尚未执行"
+    },
+    {
+      "check": "handoff:required_text:QK-CF-01",
+      "status": "PASS",
+      "detail": "QK-CF-01"
+    },
+    {
+      "check": "handoff:required_text:(A B B A) × 10",
+      "status": "PASS",
+      "detail": "(A B B A) × 10"
+    },
+    {
+      "check": "handoff:required_text:shader_sha256",
+      "status": "PASS",
+      "detail": "shader_sha256"
+    },
+    {
+      "check": "handoff:required_text:build_sha256",
+      "status": "PASS",
+      "detail": "build_sha256"
+    },
+    {
+      "check": "handoff:required_text:input_sha256",
+      "status": "PASS",
+      "detail": "input_sha256"
+    },
+    {
+      "check": "handoff:required_text:当前禁止启动手机实验",
+      "status": "PASS",
+      "detail": "当前禁止启动手机实验"
+    },
+    {
+      "check": "handoff:required_text:禁止相加",
+      "status": "PASS",
+      "detail": "禁止相加"
+    },
+    {
+      "check": "handoff:required_text:SUITE_COMPLETE.txt",
+      "status": "PASS",
+      "detail": "SUITE_COMPLETE.txt"
+    },
+    {
+      "check": "gap:deferred:SM4-B",
+      "status": "PASS",
+      "detail": "all deferred outside QK-CF-01"
+    },
+    {
+      "check": "gap:deferred:video",
+      "status": "PASS",
+      "detail": "all deferred outside QK-CF-01"
+    },
+    {
+      "check": "gap:slm_gemm_deferred",
+      "status": "PASS",
+      "detail": "future independent comparison only"
+    },
+    {
+      "check": "gap:qk_cf01:input/shader/build hashes",
+      "status": "PASS",
+      "detail": "input/shader/build hashes"
+    },
+    {
+      "check": "gap:qk_cf01:per-case order",
+      "status": "PASS",
+      "detail": "per-case order"
+    },
+    {
+      "check": "gap:qk_cf01:GPU/Encode/SubmitWait/PairWall",
+      "status": "PASS",
+      "detail": "GPU/Encode/SubmitWait/PairWall"
+    },
+    {
+      "check": "gap:qk_cf01:per-run/per-batch thermal",
+      "status": "PASS",
+      "detail": "per-run/per-batch thermal"
+    },
+    {
+      "check": "gap:qk_cf01:atol=rtol=1e-4 and timestamp",
+      "status": "PASS",
+      "detail": "atol=rtol=1e-4 and timestamp"
+    },
+    {
+      "check": "history:immutable",
+      "status": "PASS",
+      "detail": "119/119 historical source hashes and sizes match"
+    }
+  ]
+}

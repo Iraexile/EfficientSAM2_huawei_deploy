@@ -1,0 +1,15 @@
+path,scope,limitation,bytes,sha256,title
+GPU_FINE_PROFILING_VALIDATION_REPORT.md,fixed_attention_and_dynamic_cross_replay,scope-qualified GPU timestamps,38856,4a17638d088c74de79fe01461b5ae7031de42b9aae34e4686211933c8f0a7e95,# EfficientSAM2 · Mate 80 GPU Profiling 可信性复核与精细性能归因报告
+HISTORICAL_RESULTS_ERRATA.md,errata,scope and logical bytes corrections,6891,20b195adb16945c13d3a3c1e22660c07cb0ca1c7269dcff2cd2d3eac358b5f0c,# EfficientSAM2 P0–P2-B 历史结果 Errata
+experiments/GPU_21_GRAPH_REPORT.md,fixed_graphs,"18 execution outputs, not18 numerical passes",8436,40fc495cf2babe04403666943652448097dac699fba670c8f90edb3ece751ab2,# Mate 80 GPU 21-graph execution and profiling baseline
+pc/structured_memory/P0_ACCEPTANCE_REPORT.md,PC_full_model,PC18frame trace; not phone performance,7202,7870b2a6120877ffbf31d768434b95c34fe89819124427397678c962722792b6,# P0 验收报告：原始动态 SMR Trace（EfficientSAM2 / PC / RTX 5070 Ti Laptop）
+pc/structured_memory/P1_ACCEPTANCE_REPORT.md,PC_full_model_and_attention,changed selection quality; not GPU pipeline,8392,a7f480d3cd5d3a093a19c7dc4e386c50c5bfd7978620dc72a308552840e15b2a,# P1 验收报告：PC Structured Window 原型（EfficientSAM2 动态 SMR）
+pc/structured_memory/P2A_ACCEPTANCE_REPORT.md,synthetic_microbenchmark,256D not raw64D; confounded mapping,14122,12bb4e81b01ec95bb4142a5d48ee6e6650fc633dbcaa80bd93d74cd7d106b75c,# P2-A 验收报告：Mate 80 Vulkan 设备能力与访存/调度微基准
+pc/structured_memory/P2B_PATH_REVIEW_REPORT.md,theoretical,FLOPs growth not latency,12067,899d994856702ed1f4c9f80c1bc6b61ffdf9a85fe0074b4e8090530c76f61b1a,# P2-B 执行路径审查报告（v2，按审核意见修正计算口径）
+pc/structured_memory/flash_attention/phase3_1/P3_1_CONTROLLED_PERFORMANCE_REPORT.md,dynamic_cross_replay,two cases C0 negative; no single-factor attribution,6827,24ea02fe838c21aba64515bf5187da1f364f71af5c87ae971840b312852b5e3d,# P3.1 FP32 FlashAttention C0 受控性能复核与瓶颈诊断
+pc/structured_memory_v2/SM3A_ACCEPTANCE_REPORT.md,PC_theory_and_replay,not GPU,6154,708ea8ea682739e411dbaffdd81a35c411f9cba6e5101b80d59d578534df7856,# CASM SM3-A 验收报告
+pc/structured_memory_v2/SM3B_IMPLEMENTATION_REPORT.md,PC_memory_lifecycle,simulated fence,9899,d128482f80474c3c2c1f487cf61736d710c0d31cd9d7862c66991a354155ad16,# CASM SM3-B 核心数据结构与生命周期实现报告
+pc/structured_memory_v2/SM3C_ACCEPTANCE_REPORT.md,PC_full_model,Strict semantic passes; Segment negative,7484,13efec06bb26eeb4f930351bd8194e4059bc727409e6727ca4d2d131d80ca589,# CASM SM3-C 在线闭环验收报告
+pc/structured_memory_v2/SM4A_NATIVE_IMPLEMENTATION_REPORT.md,PC_native,not device speed,8147,1f722e9b7314addeeb67b826eeb435c5d453f1d42459465a3d2ee7083b1aa6c3,# CASM SM4-A Native核心移植与前置验证
+pc/structured_memory_v2/vulkan/SM4B_VULKAN_ACCEPTANCE_REPORT.md,GPU_memory_trace,not Attention; 0..16 writes/predict1..17,6460,7ac0eb980ff77f6f6ac03942aba0d5ff8706136323a4908397308bbe2c853d0b,# SM4-B Vulkan 生命周期验收报告
+pc/structured_memory_v2/vulkan/SM4B_PERFORMANCE_REPORT.md,GPU_memory_trace,fresh fair B1/B2 negative lifecycle speed,6096,d0ad73b4d586fc46fe4b22c207177d824970d8d861ac42366bc0ab5df1f387ce,# SM4-B 正式性能报告

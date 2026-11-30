@@ -1,0 +1,152 @@
+{
+  "status": "PASS",
+  "replay_count": 24,
+  "frames_per_mask_source": [
+    7,
+    12,
+    17
+  ],
+  "layers": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "mask_sources": [
+    "topk",
+    "mtp"
+  ],
+  "model": "SAM2.1 Hiera Tiny via Efficient-SAM2 build_sam2_video_predictor",
+  "config_yaml": "configs/sam2.1/sam2.1_hiera_t.yaml",
+  "checkpoint": "C:\\Users\\hp\\EfficientSAM2\\pc\\checkpoints\\sam2.1_hiera_tiny.pt",
+  "checkpoint_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+  "trace_script": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\p0_smr_trace.py",
+  "replay_preparation_script": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\gpu_fine_profile\\prepare_dynamic_replay.py",
+  "predictor_class_factory": "sam2.sam2_video_predictor.SAM2VideoPredictor; build_sam2_video_predictor default vos_optimized=False selects this target",
+  "smr_attachment": "build_WB_model(args, predictor, selected_layers=[])",
+  "disable_WB": true,
+  "disable_WB_meaning": "encoder Window Bypass disabled; original dynamic SMR memory-attention pruning remains active",
+  "video": "18-frame bedroom clip, box [210,350,400,550], object 1",
+  "device_replay_scope": "Input -> SDPA -> Permute -> Reshape -> Gemm; PC-derived Q/K/V; no Selection/QKV projection/RoPE/FFN",
+  "precision": "FP32 storage/arithmetic; packing layout false; cooperative matrix disabled for C0",
+  "build": "HAP/CMake runner Debug, OHOS arm64-v8a; frozen ncnn static library Release, NCNN_VULKAN=ON, NCNN_SIMPLEVK=ON, NCNN_OPENMP=ON; no ncnn rebuild in P3.1",
+  "baseline_nonfused_tail_byte_equivalent_after_source_parse": true,
+  "spirv": "N/A: runtime-generated SPIR-V is not exposed by this build; embedded GLSL source bytes are not SPIR-V",
+  "register_occupancy_spill": "N/A: no generic core-Vulkan query available",
+  "selected_cases": {
+    "dynamic_topk_f007_l0": {
+      "case": "dynamic_topk_f007_l0",
+      "config": "topk",
+      "frame": 7,
+      "layer": 0,
+      "source_npz": "pc\\structured_memory\\p1\\layer_io\\topk\\layerio_f007_l0.npz",
+      "source_npz_sha256": "ba64a0c0f2573fd2a50f85ec63d85248069ee4bcb5b6bc24212714244fae90e2",
+      "source_shapes": {
+        "q": [
+          1,
+          4096,
+          256
+        ],
+        "k": [
+          1,
+          28700,
+          64
+        ],
+        "v": [
+          1,
+          28700,
+          64
+        ],
+        "out": [
+          1,
+          4096,
+          256
+        ],
+        "num_k_exclude_rope": [],
+        "mem_mask": [
+          20480
+        ]
+      },
+      "N_k": 28700,
+      "N_k_p": 9240,
+      "mask_kept": 1020,
+      "num_k_exclude_rope": 28,
+      "Nq": 4096,
+      "heads": 1,
+      "head_dim": 256,
+      "dtype": "float32",
+      "pc_reconstruction_maxabs": 0.0,
+      "pc_reconstruction_violations": 0,
+      "device_scope": "SDPA + output projection only; selection/QKV projection/RoPE are PC-derived inputs",
+      "status": "PREPARED",
+      "ncnn_operator_counts": {
+        "Gemm": 1,
+        "Input": 3,
+        "Permute": 1,
+        "Reshape": 1,
+        "SDPA": 1
+      },
+      "onnx_sha256": "d1f156f0b027ef43d223a15f9f0134047fc6fa9952a6c491ee08f0985512978f",
+      "ncnn_param_sha256": "c3dfef4ae31ff188feb7955a99ce0d164195c10997567445ebfb9c18ed6ef333",
+      "ncnn_bin_sha256": "5d7150e0340d658e5d08a80bd808d896a7dae9fdfe8e27d0996b6b8d42d1fa16",
+      "reference": "original WB final output in source NPZ"
+    },
+    "dynamic_mtp_f007_l1": {
+      "case": "dynamic_mtp_f007_l1",
+      "config": "mtp",
+      "frame": 7,
+      "layer": 1,
+      "source_npz": "pc\\structured_memory\\p1\\layer_io\\mtp\\layerio_f007_l1.npz",
+      "source_npz_sha256": "ba0a0616944d5e3458835f9bbc0a92413c6cd9a9e12743a344bda30fcc79eabf",
+      "source_shapes": {
+        "q": [
+          1,
+          4096,
+          256
+        ],
+        "k": [
+          1,
+          28700,
+          64
+        ],
+        "v": [
+          1,
+          28700,
+          64
+        ],
+        "out": [
+          1,
+          4096,
+          256
+        ],
+        "num_k_exclude_rope": [],
+        "mem_mask": [
+          20480
+        ]
+      },
+      "N_k": 28700,
+      "N_k_p": 14767,
+      "mask_kept": 6547,
+      "num_k_exclude_rope": 28,
+      "Nq": 4096,
+      "heads": 1,
+      "head_dim": 256,
+      "dtype": "float32",
+      "pc_reconstruction_maxabs": 0.0,
+      "pc_reconstruction_violations": 0,
+      "device_scope": "SDPA + output projection only; selection/QKV projection/RoPE are PC-derived inputs",
+      "status": "PREPARED",
+      "ncnn_operator_counts": {
+        "Gemm": 1,
+        "Input": 3,
+        "Permute": 1,
+        "Reshape": 1,
+        "SDPA": 1
+      },
+      "onnx_sha256": "5793a5ae37a537071faf0b8a8aa3701657be2831571f85cc1075bc541a670c74",
+      "ncnn_param_sha256": "c3dfef4ae31ff188feb7955a99ce0d164195c10997567445ebfb9c18ed6ef333",
+      "ncnn_bin_sha256": "6b0293f76b6b40b30cb944f49e2b322cac0a62300651604b09c4d87cd43b76d3",
+      "reference": "original WB final output in source NPZ"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "overall_status": "FAIL",
+  "shader_sha256": "2d1aefcded67274d7b7f1668c383b78ed48b882ab260d8f0f8371387f86b52f3",
+  "shader_source_sha256": "0964955d0c6324775ff7e47695f3d8430ddecfc21786a1219908b9a5a9336bda",
+  "evidence_rows": 86,
+  "cases": {
+    "dynamic_topk_f007_l0_qk": {
+      "exit_code": 21,
+      "failure": "unknown_exception",
+      "input_pass": true,
+      "output_present": false
+    },
+    "dynamic_mtp_f007_l1_qk": {
+      "exit_code": 21,
+      "failure": "unknown_exception",
+      "input_pass": true,
+      "output_present": false
+    }
+  },
+  "wave1_prerequisites_satisfied": false
+}
