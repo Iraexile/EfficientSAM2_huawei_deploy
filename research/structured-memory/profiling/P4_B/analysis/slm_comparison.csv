@@ -1,0 +1,5 @@
+case,M,N,K,transB,slm0_p50_ms,slm1_p50_ms,slm0_p90_ms,slm1_p90_ms,speedup_slm1_over_slm0,change_percent,gemm_p50_ms,scope
+dynamic_topk_f007_l0_pv,4096,256,9240,0,323.1275,178.1535,329.88,181.503,1.8137589213795968,-44.86588111503973,629.1475,whole SLM branch: reuse + unroll + workgroup barriers; not isolated shared-memory effect
+dynamic_topk_f007_l0_qk,4096,9240,256,1,1466.115,299.777,1471.26,300.946,4.89068540948772,-79.55296821872773,444.4765,whole SLM branch: reuse + unroll + workgroup barriers; not isolated shared-memory effect
+shape_m4096_n256_k8192_t0,4096,256,8192,0,500.144,146.74099999999999,564.828,147.408,3.4083453158967165,-70.66024984804376,529.8924999999999,whole SLM branch: reuse + unroll + workgroup barriers; not isolated shared-memory effect
+shape_m4096_n8192_k256_t1,4096,8192,256,1,1306.785,264.4635,1316.84,266.046,4.941267887629106,-79.76227918134965,393.7115,whole SLM branch: reuse + unroll + workgroup barriers; not isolated shared-memory effect

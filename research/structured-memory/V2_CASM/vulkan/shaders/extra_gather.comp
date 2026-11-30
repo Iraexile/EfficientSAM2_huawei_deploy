@@ -1,0 +1,8 @@
+#version 450
+// Encoding is a bit operation with RNE and the same canonical NaN as Native bf16().
+layout(local_size_x=64) in;
+layout(set=0,binding=0,std430) readonly buffer Input {uint x[];};
+layout(set=0,binding=2,std430) buffer Output {uint y[];};
+layout(push_constant,std430) uniform P {uint src;uint dst;uint index;uint count;uint rows;uint dr;uint age;uint ids;} p;
+uint bf(uint u){return (u&0x7fffffffu)>0x7f800000u?0x7fffu:((u+0x7fffu+((u>>16u)&1u))>>16u);}
+void main(){uint i=gl_GlobalInvocationID.x;if(i>=p.count*32u)return;y[i]=bf(x[2u*i])|(bf(x[2u*i+1u])<<16u);}

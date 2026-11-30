@@ -1,0 +1,2 @@
+graph,layer_index,layer_name,layer_type,use_flash_attention,use_cooperative_matrix,qk_local_x,qk_local_y,qk_local_z,qkv_local_x,qkv_local_y,qkv_local_z,softmax_type,path
+dynamic_mtp_f007_l1_baseline,3,sdpa_3,SDPA,0,0,8,8,1,8,8,1,,FP32_NONFUSED_QK_SOFTMAX_QKV

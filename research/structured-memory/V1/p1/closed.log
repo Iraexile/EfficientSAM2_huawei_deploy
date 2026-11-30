@@ -1,0 +1,306 @@
+The Zen of Python, by Tim Peters
+
+Beautiful is better than ugly.
+Explicit is better than implicit.
+Simple is better than complex.
+Complex is better than complicated.
+Flat is better than nested.
+Sparse is better than dense.
+Readability counts.
+Special cases aren't special enough to break the rules.
+Although practicality beats purity.
+Errors should never pass silently.
+Unless explicitly silenced.
+In the face of ambiguity, refuse the temptation to guess.
+There should be one-- and preferably only one --obvious way to do it.
+Although that way may not be obvious at first unless you're Dutch.
+Now is better than never.
+Although never is often better than *right* now.
+If the implementation is hard to explain, it's a bad idea.
+If the implementation is easy to explain, it may be a good idea.
+Namespaces are one honking great idea -- let's do more of those!
+frame loading (JPEG):   0%|          | 0/18 [00:00<?, ?it/s]frame loading (JPEG):  22%|██▏       | 4/18 [00:00<00:00, 38.79it/s]frame loading (JPEG):  50%|█████     | 9/18 [00:00<00:00, 39.57it/s]frame loading (JPEG):  72%|███████▏  | 13/18 [00:00<00:00, 39.53it/s]frame loading (JPEG):  94%|█████████▍| 17/18 [00:00<00:00, 39.54it/s]frame loading (JPEG): 100%|██████████| 18/18 [00:00<00:00, 39.44it/s]
+C:\Users\hp\EfficientSAM2\pc\vendor\Efficient-SAM2\sam2\sam2_video_predictor_with_bypass.py:2207: UserWarning: cannot import name '_C' from 'sam2' (C:\Users\hp\EfficientSAM2\pc\vendor\Efficient-SAM2\sam2\__init__.py)
+
+Skipping the post-processing step due to the error above. You can still use SAM 2 and it's OK to ignore the error above, although some post-processing functionality may be limited (which doesn't affect the results in most cases; see https://github.com/facebookresearch/sam2/blob/main/INSTALL.md).
+  pred_masks_gpu = fill_holes_in_mask_scores(
+propagate in video:   0%|          | 0/18 [00:00<?, ?it/s]frame 0 area=29191 t=1619.8ms
+frame 1 area=29525 t=14.0ms
+frame 2 area=28723 t=242.8ms
+propagate in video:  17%|█▋        | 3/18 [00:00<00:01, 11.55it/s]frame 3 area=27189 t=96.0ms
+frame 4 area=22767 t=116.3ms
+propagate in video:  28%|██▊       | 5/18 [00:00<00:01, 10.40it/s]frame 5 area=20995 t=123.8ms
+frame 6 area=20176 t=135.2ms
+propagate in video:  39%|███▉      | 7/18 [00:00<00:01,  9.10it/s]frame 7 area=20044 t=146.9ms
+propagate in video:  44%|████▍     | 8/18 [00:00<00:01,  8.46it/s]frame 8 area=22168 t=147.3ms
+propagate in video:  50%|█████     | 9/18 [00:01<00:01,  7.98it/s]frame 9 area=21730 t=118.4ms
+propagate in video:  56%|█████▌    | 10/18 [00:01<00:00,  8.09it/s]frame 10 area=22189 t=125.8ms
+propagate in video:  61%|██████    | 11/18 [00:01<00:00,  8.05it/s]frame 11 area=20417 t=110.0ms
+propagate in video:  67%|██████▋   | 12/18 [00:01<00:00,  8.32it/s]frame 12 area=18847 t=105.0ms
+propagate in video:  72%|███████▏  | 13/18 [00:01<00:00,  8.63it/s]frame 13 area=19774 t=102.5ms
+propagate in video:  78%|███████▊  | 14/18 [00:01<00:00,  8.95it/s]frame 14 area=19907 t=99.7ms
+frame 15 area=25348 t=100.0ms
+propagate in video:  89%|████████▉ | 16/18 [00:01<00:00,  9.40it/s]frame 16 area=25447 t=108.6ms
+propagate in video:  94%|█████████▍| 17/18 [00:01<00:00,  9.35it/s]frame 17 area=24746 t=115.2ms
+propagate in video: 100%|██████████| 18/18 [00:02<00:00,  9.15it/s]propagate in video: 100%|██████████| 18/18 [00:02<00:00,  8.95it/s]
+
+[w4_anyhit_topk] sel_overhead_total=895.0ms
+  IoU vs full: min=0.6994 mean=0.9743
+  IoU vs topk: min=0.6978 mean=0.9744
+  IoU vs mtp: min=0.6971 mean=0.9782
+written pc/structured_memory/p1/closed\w4_anyhit_topk
+The Zen of Python, by Tim Peters
+
+Beautiful is better than ugly.
+Explicit is better than implicit.
+Simple is better than complex.
+Complex is better than complicated.
+Flat is better than nested.
+Sparse is better than dense.
+Readability counts.
+Special cases aren't special enough to break the rules.
+Although practicality beats purity.
+Errors should never pass silently.
+Unless explicitly silenced.
+In the face of ambiguity, refuse the temptation to guess.
+There should be one-- and preferably only one --obvious way to do it.
+Although that way may not be obvious at first unless you're Dutch.
+Now is better than never.
+Although never is often better than *right* now.
+If the implementation is hard to explain, it's a bad idea.
+If the implementation is easy to explain, it may be a good idea.
+Namespaces are one honking great idea -- let's do more of those!
+frame loading (JPEG):   0%|          | 0/18 [00:00<?, ?it/s]frame loading (JPEG):  22%|██▏       | 4/18 [00:00<00:00, 39.29it/s]frame loading (JPEG):  50%|█████     | 9/18 [00:00<00:00, 39.95it/s]frame loading (JPEG):  72%|███████▏  | 13/18 [00:00<00:00, 39.78it/s]frame loading (JPEG):  94%|█████████▍| 17/18 [00:00<00:00, 39.11it/s]frame loading (JPEG): 100%|██████████| 18/18 [00:00<00:00, 39.29it/s]
+C:\Users\hp\EfficientSAM2\pc\vendor\Efficient-SAM2\sam2\sam2_video_predictor_with_bypass.py:2207: UserWarning: cannot import name '_C' from 'sam2' (C:\Users\hp\EfficientSAM2\pc\vendor\Efficient-SAM2\sam2\__init__.py)
+
+Skipping the post-processing step due to the error above. You can still use SAM 2 and it's OK to ignore the error above, although some post-processing functionality may be limited (which doesn't affect the results in most cases; see https://github.com/facebookresearch/sam2/blob/main/INSTALL.md).
+  pred_masks_gpu = fill_holes_in_mask_scores(
+propagate in video:   0%|          | 0/18 [00:00<?, ?it/s]frame 0 area=29191 t=1650.1ms
+frame 1 area=29525 t=15.0ms
+frame 2 area=28723 t=246.4ms
+propagate in video:  17%|█▋        | 3/18 [00:00<00:01, 11.43it/s]frame 3 area=27189 t=94.5ms
+frame 4 area=22767 t=115.1ms
+propagate in video:  28%|██▊       | 5/18 [00:00<00:01, 10.40it/s]frame 5 area=20995 t=120.6ms
+frame 6 area=20176 t=135.5ms
+propagate in video:  39%|███▉      | 7/18 [00:00<00:01,  9.17it/s]frame 7 area=20195 t=133.9ms
+propagate in video:  44%|████▍     | 8/18 [00:00<00:01,  8.68it/s]frame 8 area=22170 t=158.3ms
+propagate in video:  50%|█████     | 9/18 [00:01<00:01,  7.96it/s]frame 9 area=21671 t=129.9ms
+propagate in video:  56%|█████▌    | 10/18 [00:01<00:01,  7.90it/s]frame 10 area=22190 t=144.9ms
+propagate in video:  61%|██████    | 11/18 [00:01<00:00,  7.61it/s]frame 11 area=20319 t=118.5ms
+propagate in video:  67%|██████▋   | 12/18 [00:01<00:00,  7.84it/s]frame 12 area=18777 t=113.7ms
+propagate in video:  72%|███████▏  | 13/18 [00:01<00:00,  8.09it/s]frame 13 area=19766 t=113.0ms
+propagate in video:  78%|███████▊  | 14/18 [00:01<00:00,  8.29it/s]frame 14 area=19914 t=111.6ms
+propagate in video:  83%|████████▎ | 15/18 [00:01<00:00,  8.48it/s]frame 15 area=25436 t=112.5ms
+propagate in video:  89%|████████▉ | 16/18 [00:01<00:00,  8.57it/s]frame 16 area=25575 t=129.9ms
+propagate in video:  94%|█████████▍| 17/18 [00:01<00:00,  8.32it/s]frame 17 area=24903 t=132.0ms
+propagate in video: 100%|██████████| 18/18 [00:02<00:00,  8.08it/s]propagate in video: 100%|██████████| 18/18 [00:02<00:00,  8.47it/s]
+
+[w8_anyhit_topk] sel_overhead_total=978.4ms
+  IoU vs full: min=0.7004 mean=0.9757
+  IoU vs topk: min=0.6988 mean=0.9725
+  IoU vs mtp: min=0.6981 mean=0.9769
+written pc/structured_memory/p1/closed\w8_anyhit_topk
+The Zen of Python, by Tim Peters
+
+Beautiful is better than ugly.
+Explicit is better than implicit.
+Simple is better than complex.
+Complex is better than complicated.
+Flat is better than nested.
+Sparse is better than dense.
+Readability counts.
+Special cases aren't special enough to break the rules.
+Although practicality beats purity.
+Errors should never pass silently.
+Unless explicitly silenced.
+In the face of ambiguity, refuse the temptation to guess.
+There should be one-- and preferably only one --obvious way to do it.
+Although that way may not be obvious at first unless you're Dutch.
+Now is better than never.
+Although never is often better than *right* now.
+If the implementation is hard to explain, it's a bad idea.
+If the implementation is easy to explain, it may be a good idea.
+Namespaces are one honking great idea -- let's do more of those!
+frame loading (JPEG):   0%|          | 0/18 [00:00<?, ?it/s]frame loading (JPEG):  22%|██▏       | 4/18 [00:00<00:00, 36.19it/s]frame loading (JPEG):  44%|████▍     | 8/18 [00:00<00:00, 38.00it/s]frame loading (JPEG):  67%|██████▋   | 12/18 [00:00<00:00, 38.75it/s]frame loading (JPEG):  89%|████████▉ | 16/18 [00:00<00:00, 38.93it/s]frame loading (JPEG): 100%|██████████| 18/18 [00:00<00:00, 38.61it/s]
+C:\Users\hp\EfficientSAM2\pc\vendor\Efficient-SAM2\sam2\sam2_video_predictor_with_bypass.py:2207: UserWarning: cannot import name '_C' from 'sam2' (C:\Users\hp\EfficientSAM2\pc\vendor\Efficient-SAM2\sam2\__init__.py)
+
+Skipping the post-processing step due to the error above. You can still use SAM 2 and it's OK to ignore the error above, although some post-processing functionality may be limited (which doesn't affect the results in most cases; see https://github.com/facebookresearch/sam2/blob/main/INSTALL.md).
+  pred_masks_gpu = fill_holes_in_mask_scores(
+propagate in video:   0%|          | 0/18 [00:00<?, ?it/s]frame 0 area=29191 t=1621.7ms
+frame 1 area=29525 t=15.0ms
+frame 2 area=28723 t=238.9ms
+propagate in video:  17%|█▋        | 3/18 [00:00<00:01, 11.77it/s]frame 3 area=27189 t=96.5ms
+frame 4 area=22767 t=114.0ms
+propagate in video:  28%|██▊       | 5/18 [00:00<00:01, 10.51it/s]frame 5 area=20995 t=124.3ms
+frame 6 area=20176 t=135.1ms
+propagate in video:  39%|███▉      | 7/18 [00:00<00:01,  9.16it/s]frame 7 area=20203 t=136.5ms
+propagate in video:  44%|████▍     | 8/18 [00:00<00:01,  8.65it/s]frame 8 area=22229 t=153.9ms
+propagate in video:  50%|█████     | 9/18 [00:01<00:01,  8.00it/s]frame 9 area=21786 t=119.1ms
+propagate in video:  56%|█████▌    | 10/18 [00:01<00:00,  8.12it/s]frame 10 area=22158 t=123.5ms
+propagate in video:  61%|██████    | 11/18 [00:01<00:00,  8.11it/s]frame 11 area=20408 t=104.7ms
+propagate in video:  67%|██████▋   | 12/18 [00:01<00:00,  8.47it/s]frame 12 area=18873 t=101.9ms
+propagate in video:  72%|███████▏  | 13/18 [00:01<00:00,  8.81it/s]frame 13 area=19738 t=98.7ms
+frame 14 area=24016 t=97.6ms
+propagate in video:  83%|████████▎ | 15/18 [00:01<00:00,  9.38it/s]frame 15 area=25336 t=99.9ms
+propagate in video:  89%|████████▉ | 16/18 [00:01<00:00,  9.52it/s]frame 16 area=25211 t=107.8ms
+propagate in video:  94%|█████████▍| 17/18 [00:01<00:00,  9.44it/s]frame 17 area=24602 t=121.9ms
+propagate in video: 100%|██████████| 18/18 [00:01<00:00,  9.08it/s]propagate in video: 100%|██████████| 18/18 [00:01<00:00,  9.04it/s]
+
+[w4_threshold_0.1_topk] sel_overhead_total=879.0ms
+  IoU vs full: min=0.9736 mean=0.9902
+  IoU vs topk: min=0.9349 mean=0.9914
+  IoU vs mtp: min=0.9739 mean=0.9938
+written pc/structured_memory/p1/closed\w4_threshold_0.1_topk
+The Zen of Python, by Tim Peters
+
+Beautiful is better than ugly.
+Explicit is better than implicit.
+Simple is better than complex.
+Complex is better than complicated.
+Flat is better than nested.
+Sparse is better than dense.
+Readability counts.
+Special cases aren't special enough to break the rules.
+Although practicality beats purity.
+Errors should never pass silently.
+Unless explicitly silenced.
+In the face of ambiguity, refuse the temptation to guess.
+There should be one-- and preferably only one --obvious way to do it.
+Although that way may not be obvious at first unless you're Dutch.
+Now is better than never.
+Although never is often better than *right* now.
+If the implementation is hard to explain, it's a bad idea.
+If the implementation is easy to explain, it may be a good idea.
+Namespaces are one honking great idea -- let's do more of those!
+frame loading (JPEG):   0%|          | 0/18 [00:00<?, ?it/s]frame loading (JPEG):  22%|██▏       | 4/18 [00:00<00:00, 39.37it/s]frame loading (JPEG):  50%|█████     | 9/18 [00:00<00:00, 40.88it/s]frame loading (JPEG):  78%|███████▊  | 14/18 [00:00<00:00, 41.09it/s]frame loading (JPEG): 100%|██████████| 18/18 [00:00<00:00, 41.14it/s]
+C:\Users\hp\EfficientSAM2\pc\vendor\Efficient-SAM2\sam2\sam2_video_predictor_with_bypass.py:2207: UserWarning: cannot import name '_C' from 'sam2' (C:\Users\hp\EfficientSAM2\pc\vendor\Efficient-SAM2\sam2\__init__.py)
+
+Skipping the post-processing step due to the error above. You can still use SAM 2 and it's OK to ignore the error above, although some post-processing functionality may be limited (which doesn't affect the results in most cases; see https://github.com/facebookresearch/sam2/blob/main/INSTALL.md).
+  pred_masks_gpu = fill_holes_in_mask_scores(
+propagate in video:   0%|          | 0/18 [00:00<?, ?it/s]frame 0 area=29191 t=1593.5ms
+frame 1 area=29525 t=14.1ms
+frame 2 area=28723 t=167.2ms
+propagate in video:  17%|█▋        | 3/18 [00:00<00:00, 16.37it/s]frame 3 area=27189 t=19.0ms
+frame 4 area=22767 t=102.1ms
+propagate in video:  28%|██▊       | 5/18 [00:00<00:01, 12.04it/s]frame 5 area=20995 t=117.1ms
+frame 6 area=20176 t=122.8ms
+propagate in video:  39%|███▉      | 7/18 [00:00<00:01,  9.90it/s]frame 7 area=20061 t=241.4ms
+frame 8 area=22154 t=142.9ms
+propagate in video:  50%|█████     | 9/18 [00:00<00:01,  8.51it/s]frame 9 area=21626 t=145.4ms
+propagate in video:  56%|█████▌    | 10/18 [00:01<00:00,  8.12it/s]frame 10 area=22177 t=124.6ms
+propagate in video:  61%|██████    | 11/18 [00:01<00:00,  8.13it/s]frame 11 area=20241 t=117.0ms
+propagate in video:  67%|██████▋   | 12/18 [00:01<00:00,  8.28it/s]frame 12 area=18756 t=109.6ms
+propagate in video:  72%|███████▏  | 13/18 [00:01<00:00,  8.49it/s]frame 13 area=19757 t=108.1ms
+propagate in video:  78%|███████▊  | 14/18 [00:01<00:00,  8.65it/s]frame 14 area=24236 t=108.7ms
+propagate in video:  83%|████████▎ | 15/18 [00:01<00:00,  8.82it/s]frame 15 area=25679 t=117.4ms
+propagate in video:  89%|████████▉ | 16/18 [00:01<00:00,  8.76it/s]frame 16 area=25618 t=114.2ms
+propagate in video:  94%|█████████▍| 17/18 [00:01<00:00,  8.59it/s]frame 17 area=24940 t=130.1ms
+propagate in video: 100%|██████████| 18/18 [00:02<00:00,  8.40it/s]propagate in video: 100%|██████████| 18/18 [00:02<00:00,  8.95it/s]
+
+[w4_anyhit_mtp] sel_overhead_total=933.1ms
+  IoU vs full: min=0.9620 mean=0.9917
+  IoU vs topk: min=0.9447 mean=0.9891
+  IoU vs mtp: min=0.9820 mean=0.9941
+written pc/structured_memory/p1/closed\w4_anyhit_mtp
+The Zen of Python, by Tim Peters
+
+Beautiful is better than ugly.
+Explicit is better than implicit.
+Simple is better than complex.
+Complex is better than complicated.
+Flat is better than nested.
+Sparse is better than dense.
+Readability counts.
+Special cases aren't special enough to break the rules.
+Although practicality beats purity.
+Errors should never pass silently.
+Unless explicitly silenced.
+In the face of ambiguity, refuse the temptation to guess.
+There should be one-- and preferably only one --obvious way to do it.
+Although that way may not be obvious at first unless you're Dutch.
+Now is better than never.
+Although never is often better than *right* now.
+If the implementation is hard to explain, it's a bad idea.
+If the implementation is easy to explain, it may be a good idea.
+Namespaces are one honking great idea -- let's do more of those!
+frame loading (JPEG):   0%|          | 0/18 [00:00<?, ?it/s]frame loading (JPEG):  22%|██▏       | 4/18 [00:00<00:00, 38.01it/s]frame loading (JPEG):  44%|████▍     | 8/18 [00:00<00:00, 38.59it/s]frame loading (JPEG):  67%|██████▋   | 12/18 [00:00<00:00, 38.45it/s]frame loading (JPEG):  89%|████████▉ | 16/18 [00:00<00:00, 37.67it/s]frame loading (JPEG): 100%|██████████| 18/18 [00:00<00:00, 37.98it/s]
+C:\Users\hp\EfficientSAM2\pc\vendor\Efficient-SAM2\sam2\sam2_video_predictor_with_bypass.py:2207: UserWarning: cannot import name '_C' from 'sam2' (C:\Users\hp\EfficientSAM2\pc\vendor\Efficient-SAM2\sam2\__init__.py)
+
+Skipping the post-processing step due to the error above. You can still use SAM 2 and it's OK to ignore the error above, although some post-processing functionality may be limited (which doesn't affect the results in most cases; see https://github.com/facebookresearch/sam2/blob/main/INSTALL.md).
+  pred_masks_gpu = fill_holes_in_mask_scores(
+propagate in video:   0%|          | 0/18 [00:00<?, ?it/s]frame 0 area=29191 t=1625.5ms
+frame 1 area=29525 t=20.0ms
+frame 2 area=28723 t=204.6ms
+propagate in video:  17%|█▋        | 3/18 [00:00<00:01, 13.30it/s]frame 3 area=27189 t=31.8ms
+frame 4 area=22767 t=96.6ms
+propagate in video:  28%|██▊       | 5/18 [00:00<00:01, 10.88it/s]frame 5 area=20995 t=112.4ms
+frame 6 area=20176 t=129.5ms
+propagate in video:  39%|███▉      | 7/18 [00:00<00:01,  9.25it/s]frame 7 area=20073 t=259.8ms
+propagate in video:  44%|████▍     | 8/18 [00:00<00:01,  8.28it/s]frame 8 area=22114 t=177.6ms
+propagate in video:  50%|█████     | 9/18 [00:01<00:01,  7.58it/s]frame 9 area=21528 t=133.2ms
+propagate in video:  56%|█████▌    | 10/18 [00:01<00:01,  7.40it/s]frame 10 area=22091 t=138.3ms
+propagate in video:  61%|██████    | 11/18 [00:01<00:00,  7.40it/s]frame 11 area=20136 t=126.6ms
+propagate in video:  67%|██████▋   | 12/18 [00:01<00:00,  7.60it/s]frame 12 area=18672 t=122.1ms
+propagate in video:  72%|███████▏  | 13/18 [00:01<00:00,  7.73it/s]frame 13 area=19616 t=129.6ms
+propagate in video:  78%|███████▊  | 14/18 [00:01<00:00,  7.90it/s]frame 14 area=24133 t=114.6ms
+propagate in video:  83%|████████▎ | 15/18 [00:01<00:00,  8.03it/s]frame 15 area=25566 t=137.4ms
+propagate in video:  89%|████████▉ | 16/18 [00:01<00:00,  7.78it/s]frame 16 area=25505 t=132.5ms
+propagate in video:  94%|█████████▍| 17/18 [00:02<00:00,  7.59it/s]frame 17 area=24847 t=137.5ms
+propagate in video: 100%|██████████| 18/18 [00:02<00:00,  7.52it/s]propagate in video: 100%|██████████| 18/18 [00:02<00:00,  8.12it/s]
+
+[w8_anyhit_mtp] sel_overhead_total=966.0ms
+  IoU vs full: min=0.9691 mean=0.9944
+  IoU vs topk: min=0.9411 mean=0.9891
+  IoU vs mtp: min=0.9789 mean=0.9929
+written pc/structured_memory/p1/closed\w8_anyhit_mtp
+The Zen of Python, by Tim Peters
+
+Beautiful is better than ugly.
+Explicit is better than implicit.
+Simple is better than complex.
+Complex is better than complicated.
+Flat is better than nested.
+Sparse is better than dense.
+Readability counts.
+Special cases aren't special enough to break the rules.
+Although practicality beats purity.
+Errors should never pass silently.
+Unless explicitly silenced.
+In the face of ambiguity, refuse the temptation to guess.
+There should be one-- and preferably only one --obvious way to do it.
+Although that way may not be obvious at first unless you're Dutch.
+Now is better than never.
+Although never is often better than *right* now.
+If the implementation is hard to explain, it's a bad idea.
+If the implementation is easy to explain, it may be a good idea.
+Namespaces are one honking great idea -- let's do more of those!
+frame loading (JPEG):   0%|          | 0/18 [00:00<?, ?it/s]frame loading (JPEG):  22%|██▏       | 4/18 [00:00<00:00, 39.25it/s]frame loading (JPEG):  50%|█████     | 9/18 [00:00<00:00, 39.95it/s]frame loading (JPEG):  72%|███████▏  | 13/18 [00:00<00:00, 39.58it/s]frame loading (JPEG):  94%|█████████▍| 17/18 [00:00<00:00, 39.64it/s]frame loading (JPEG): 100%|██████████| 18/18 [00:00<00:00, 39.58it/s]
+C:\Users\hp\EfficientSAM2\pc\vendor\Efficient-SAM2\sam2\sam2_video_predictor_with_bypass.py:2207: UserWarning: cannot import name '_C' from 'sam2' (C:\Users\hp\EfficientSAM2\pc\vendor\Efficient-SAM2\sam2\__init__.py)
+
+Skipping the post-processing step due to the error above. You can still use SAM 2 and it's OK to ignore the error above, although some post-processing functionality may be limited (which doesn't affect the results in most cases; see https://github.com/facebookresearch/sam2/blob/main/INSTALL.md).
+  pred_masks_gpu = fill_holes_in_mask_scores(
+propagate in video:   0%|          | 0/18 [00:00<?, ?it/s]frame 0 area=29191 t=1616.9ms
+frame 1 area=29525 t=13.6ms
+frame 2 area=28723 t=164.4ms
+propagate in video:  17%|█▋        | 3/18 [00:00<00:00, 16.67it/s]frame 3 area=27189 t=17.1ms
+frame 4 area=22767 t=105.5ms
+propagate in video:  28%|██▊       | 5/18 [00:00<00:01, 12.36it/s]frame 5 area=20995 t=108.9ms
+frame 6 area=20176 t=133.5ms
+propagate in video:  39%|███▉      | 7/18 [00:00<00:01, 10.22it/s]frame 7 area=20122 t=208.6ms
+frame 8 area=22201 t=127.4ms
+propagate in video:  50%|█████     | 9/18 [00:00<00:00,  9.10it/s]frame 9 area=21647 t=145.0ms
+propagate in video:  56%|█████▌    | 10/18 [00:01<00:00,  8.52it/s]frame 10 area=22178 t=127.0ms
+propagate in video:  61%|██████    | 11/18 [00:01<00:00,  8.40it/s]frame 11 area=20300 t=111.9ms
+propagate in video:  67%|██████▋   | 12/18 [00:01<00:00,  8.52it/s]frame 12 area=18781 t=112.1ms
+propagate in video:  72%|███████▏  | 13/18 [00:01<00:00,  8.67it/s]frame 13 area=19778 t=105.7ms
+propagate in video:  78%|███████▊  | 14/18 [00:01<00:00,  8.88it/s]frame 14 area=24261 t=102.4ms
+propagate in video:  83%|████████▎ | 15/18 [00:01<00:00,  9.10it/s]frame 15 area=25693 t=106.5ms
+propagate in video:  89%|████████▉ | 16/18 [00:01<00:00,  9.17it/s]frame 16 area=25594 t=110.8ms
+propagate in video:  94%|█████████▍| 17/18 [00:01<00:00,  9.12it/s]frame 17 area=24899 t=115.9ms
+propagate in video: 100%|██████████| 18/18 [00:01<00:00,  8.94it/s]propagate in video: 100%|██████████| 18/18 [00:01<00:00,  9.34it/s]
+
+[w4_threshold_0.1_mtp] sel_overhead_total=909.3ms
+  IoU vs full: min=0.9649 mean=0.9912
+  IoU vs topk: min=0.9414 mean=0.9888
+  IoU vs mtp: min=0.9802 mean=0.9941
+written pc/structured_memory/p1/closed\w4_threshold_0.1_mtp

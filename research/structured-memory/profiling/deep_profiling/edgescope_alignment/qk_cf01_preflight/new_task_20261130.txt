@@ -1,0 +1,704 @@
+# EfficientSAM2：Structured Memory 历史成果归档与 E-comp 计算结构化 Attention 设计任务
+
+## 项目目标
+
+当前 EfficientSAM2 项目已经完成两代 Structured Memory 方案的设计、PC 端实验、Native 实现、Vulkan 验证以及 GPU Kernel 深度 Profiling。
+
+经过前期研究，我们形成了一个新的阶段性认识：
+
+原有 Structured Memory V1/V2 主要优化 Memory Bank 的存储组织、Token 访问和生命周期管理，但结构化信息没有充分参与 Attention Kernel 内部的计算映射。经过 Gather、Projection 和 RoPE 等数据准备过程后，Attention 最终仍然接收常规 Q/K/V 张量，执行原有的 Attention 计算路径。
+
+因此，下一阶段拟研究：
+
+**Structured Memory–Attention Kernel Co-design**
+
+即从 Storage Structuring 进一步发展为 Computation-Aware Structuring，让历史 Memory 的结构化布局、Selection 和 Block 信息直接参与 GPU Attention Kernel 的数据访问与计算执行。
+
+本任务分为两个严格按顺序执行的阶段。
+
+---
+
+# PHASE A：历史研究成果完整归档并推送 GitHub
+
+<badge>第一优先级 · 必须先完成</badge>
+
+目标仓库：
+
+https://github.com/Iraexile/EfficientSAM2_huawei_deploy
+
+本阶段不进行任何新的模型优化或实验，而是将此前两种 Structured Memory 方案的设计、源码、实验、Profiling 证据和研究结论完整归档，建立一个可追溯、可复现的历史研究基线。
+
+## A1. 全面盘点历史研究资产
+
+首先检查本地 EfficientSAM2 项目目录、历史实验目录、源码和报告。
+
+重点检查以下位置（作为检索起点，不代表全部资料）：
+
+- `C:/Users/hp/EfficientSAM2/`
+- `pc/structured_memory_v2/`
+- `pc/structured_memory_v2/native/`
+- `pc/structured_memory_v2/vulkan/`
+- `pc/p4/`
+- 原始 EfficientSAM2 源码与端侧部署工程。
+
+### 需要归档的第一类资产：Structured Memory V1
+
+重点包括：
+
+1. V1 原始设计方案和设计演进记录。
+2. Window Selection、Window Expansion、Window Packing 的实现与说明。
+3. Block Pool、Block Table、Selection Table 的数据结构。
+4. 相关源码、测试代码、构建脚本。
+5. V1 的数学分析、复杂度分析和正确性证明。
+6. 所有相关 Benchmark、CSV、原始输出、性能曲线。
+7. 失败实验、异常日志和问题分析。
+8. V1 最终验收报告与阶段性结论。
+
+需要明确区分：
+- 设计方案。
+- 实际实现。
+- 已通过验证的功能。
+- 尚未验证或已经放弃的功能。
+
+### 需要归档的第二类资产：Structured Memory V2 / CASM
+
+重点包括：
+
+1. CASM V2 设计规范。
+2. Logical Memory、Union、Compact Storage 的架构。
+3. Selection Signature、Membership 和 Mapping。
+4. Block/Page、Block Table、Allocator。
+5. Generation、Pin/Reference Count、Fence 和延迟回收。
+6. Python/NumPy 原型。
+7. Native C++ 实现。
+8. Vulkan 实现与 Shader。
+9. CPU/GPU 数值对拍代码。
+10. 生命周期、容量、迁移和性能测试。
+11. 全部原始 CSV、日志、测试结果、图表。
+12. 所有失败实验和验收报告。
+
+重点覆盖：
+
+- SM3-A：生命周期与数据结构理论验证。
+- SM3-B：变长存储、Allocator、Strict Index、Gray 等实现。
+- SM3-C：PC 在线反馈闭环。
+- SM4-A：Native 核心实现。
+- SM4-B：Vulkan 实现、设备正确性、生命周期和性能重测。
+
+不要只归档最终通过的结果。中间失败、修订、复测和最终验收之间的关系也要保留。
+
+### 需要归档的第三类资产：GPU Profiling 研究证据
+
+这部分是后续 E-comp 研究的直接依据。
+
+重点归档：
+
+- P3.1 C0 Flash 实验及其负面结果。
+- P4 第一检查点 A/B。
+- P4 第二检查点 Deep Profiling。
+- QK/PV Kernel 对比。
+- SLM0、SLM1 和 GEMM 实验。
+- Dispatch、Submit、Wait 分析。
+- 等 FLOPs 不同矩阵形状的对照。
+- GPU Timestamp 原始记录。
+- Profiling 脚本、Shader、配置和分析报告。
+
+特别保留以下历史结论及其原始证据：
+
+| 实验发现 | 历史结果 |
+|---|---:|
+| QK 阶段耗时占比 | 75.63% |
+| PV 阶段耗时占比 | 16.70% |
+| Top-K QK/PV 延迟比 | 4.5373× |
+| MTP QK/PV 延迟比 | 5.5523× |
+| SLM1 整分支最高观察加速 | 4.9413× |
+| Top-K 提交优化性能变化 | -0.0833% |
+| MTP 提交优化性能变化 | +0.4761% |
+
+注意：这些数据必须与原始 CSV 核对，保留设备、测试范围和统计口径。
+
+特别说明：
+- SLM1 同时改变了 Shared Memory、循环展开、线程协作和同步等因素，不能将全部收益归因于 Shared Memory。
+- GPU 时间与 CPU Submit/Wait 时间必须分开。
+- 单 Kernel、固定 Replay 和完整模型端到端数据必须分开。
+- DRAM、Cache、Occupancy 等尚未取得的硬件 Counter 不得补造。
+
+## A2. 建立统一归档目录
+
+建议采用以下目录结构，可根据实际文件组织进行调整：
+
+```text
+research/
+└── structured-memory/
+    ├── README.md
+    ├── V1/
+    │   ├── design/
+    │   ├── architecture/
+    │   ├── source/
+    │   ├── experiments/
+    │   ├── results/
+    │   ├── validation/
+    │   └── reports/
+    │
+    ├── V2_CASM/
+    │   ├── design/
+    │   ├── architecture/
+    │   ├── python/
+    │   ├── native/
+    │   ├── vulkan/
+    │   ├── experiments/
+    │   ├── results/
+    │   ├── validation/
+    │   └── reports/
+    │
+    ├── profiling/
+    │   ├── P3_1/
+    │   ├── P4_A/
+    │   ├── P4_B/
+    │   └── deep_profiling/
+    │
+    ├── comparative_analysis/
+    │   ├── V1_V2_comparison.md
+    │   └── research_conclusions.md
+    │
+    └── manifests/
+        ├── FILE_INDEX.csv
+        ├── EXPERIMENT_INDEX.csv
+        ├── DATA_PROVENANCE.md
+        └── SHA256SUMS.txt
+```
+
+目录结构可以调整，但必须保证 V1、V2 和 Profiling 三类资产能够独立检索。
+
+## A3. 建立实验索引与可复现说明
+
+至少建立三个文档：
+
+### README.md
+
+介绍整个历史研究的：
+- 研究背景。
+- V1 设计。
+- V2 设计。
+- 实验阶段。
+- 最终研究发现。
+- 与新 E-comp 方向的关系。
+
+### EXPERIMENT_INDEX.csv
+
+每项实验记录：
+
+- Experiment ID。
+- 方案版本。
+- 设备。
+- GPU Backend。
+- Replay / Case。
+- 测试目的。
+- 输入规模。
+- 主要指标。
+- 样本数量。
+- 原始结果位置。
+- 验收状态。
+
+### REPRODUCIBILITY.md
+
+记录：
+- 编译环境。
+- 工具链版本。
+- 依赖。
+- 设备要求。
+- Shader 编译方式。
+- 测试命令。
+- 数据输入位置。
+- 复现限制。
+
+## A4. GitHub 推送要求
+
+在推送之前：
+
+1. 检查目标仓库当前分支、文件和工作区。
+2. 确认仓库是否公开，以及当前账号是否有推送权限。
+3. 不覆盖已有文件。
+4. 不删除历史内容。
+5. 不修改原始实验结果。
+6. 不将个人密钥、访问令牌、模型权重或不适合公开的数据上传。
+7. 对大型文件检查 GitHub 文件大小限制，必要时采用 Git LFS。
+8. 对无法上传的文件建立明确的排除清单及原始位置记录。
+
+建议使用独立归档分支，例如：
+
+`archive/structured-memory-v1-v2`
+
+不要直接强制推送或覆盖 main。
+
+完成后进行远程回读核验。
+
+### Phase A 验收标准
+
+必须提供：
+
+- GitHub 仓库地址。
+- 推送分支。
+- Commit SHA。
+- 完整目录树。
+- 文件数量及分类统计。
+- SHA-256 校验结果。
+- 大文件及未上传文件清单。
+- 原始文件与归档文件对应关系。
+- 远程回读验证结果。
+
+只有确认远程归档完整、可访问、可追溯后，才进入 Phase B。
+
+---
+
+# PHASE B：E-comp Structured Attention Kernel 技术设计
+
+<badge color="success">第二阶段 · 新研究方向</badge>
+
+本阶段的目标是完成一套严谨、可实施、可验证的 GPU Kernel 技术方案。
+
+**注意：本阶段只做研究设计、源码分析、数学推导和实验协议，不直接开发或修改 Kernel。**
+
+不要一开始就编写 Shader。首先需要明确原始计算语义、接口、数据布局和硬件约束。
+
+## B1. 重新分析原始 EfficientSAM2 Attention 路径
+
+以实际归档的源码和当前部署版本为依据。
+
+重点分析：
+
+`WB_RoPEAttention_ca`
+
+以及端侧导出图中的相关计算路径。
+
+Cursor 曾给出的源码定位：
+
+- 1314–1336：mem_mask Gather K/V。
+- 1350–1399：Projection、RoPE 和 Attention 相关逻辑。
+
+这些行号仅作为检索线索，必须以当前实际源码版本为准。
+
+需要画出完整执行链：
+
+```text
+Memory Bank
+    ↓
+SMR / Selection Mask
+    ↓
+Gather K/V
+    ↓
+K/V Projection
+    ↓
+RoPE
+    ↓
+QK
+    ↓
+Softmax
+    ↓
+AV
+    ↓
+Output Projection
+    ↓
+SMR Score Feedback
+    ↓
+FIFO / Memory Update
+```
+
+逐步明确：
+
+1. 原始 Memory 的物理布局。
+2. Token Selection 的具体语义。
+3. Gather 的输入输出。
+4. Projection 的计算形式和权重布局。
+5. RoPE 的位置坐标。
+6. Attention 的输入 Shape。
+7. Softmax 的归约维度。
+8. Output Projection。
+9. SMR Score Feedback 的计算。
+10. FIFO 更新机制。
+
+尤其需要确定：哪些操作可以融合，哪些操作存在严格的数据依赖。
+
+## B2. 定义 E-comp 的核心研究问题
+
+新的核心研究问题：
+
+**如何将 Structured Memory 的物理布局、Token Selection 和 Block/Window 元数据直接引入 GPU Attention Kernel，使数据组织方式参与计算 Tile 的划分、线程映射和数据复用，而不是先 Gather 成常规 K/V 序列再交给通用 Attention Kernel？**
+
+核心架构从：
+
+```text
+Structured Memory
+      ↓
+Global Gather
+      ↓
+Dense K/V
+      ↓
+Standard Attention
+```
+
+转变为：
+
+```text
+Structured Memory Bank
+      +
+SelectionTable
+      +
+BlockTable
+      ↓
+StructuredAttentionKernel
+      ↓
+Attention Output
+```
+
+这一改变不是单纯消除 Gather，而是改变 Kernel 对 Memory 的访问和计算组织方式。
+
+## B3. P0：Block-Sparse / Window-Aware Attention
+
+这是第一优先级，需要重点展开。
+
+研究如何建立：
+
+\[
+(Q\text{-tile}, Memory\text{-block})
+\]
+
+二维计算映射。
+
+建议分析：
+
+- Q 如何划分 Tile。
+- Memory 如何划分 Block/Window。
+- SelectionTable 如何决定哪些 Block 被访问。
+- Workgroup 如何加载 K/V。
+- Shared Memory 如何组织。
+- QK 如何计算。
+- Online Softmax 如何跨 Block 合并。
+- AV 如何累积。
+- 最终如何恢复原始 Attention Output。
+
+### Selection 语义要求
+
+首版必须严格保留原始 Token Selection。
+
+不能因为一个 Window 中有一个 Token 被选中，就把整个 Window 全部纳入 Attention。
+
+可以采用：
+
+- 精确 Token Index。
+- Block 内 Membership Bitmask。
+- Block ID + Offset + Exact Selection List。
+
+需要比较不同索引表示的：
+
+- 存储成本。
+- 解析成本。
+- GPU 访问连续性。
+- 线程分支。
+- 合并访问效率。
+
+V1 的 Window Expansion 不应作为首版的数学等价依据。
+
+### Online Softmax
+
+必须给出完整数学推导。
+
+对于每个 Query，设当前已经处理的 K/V 集合对应统计量：
+
+\[
+m,\quad l,\quad o
+\]
+
+新增一个 K/V Block 后，更新：
+
+\[
+m'=\max(m,\max_j s_j)
+\]
+
+\[
+l'=e^{m-m'}l+\sum_j e^{s_j-m'}
+\]
+
+\[
+o'=e^{m-m'}o+\sum_j e^{s_j-m'}v_j
+\]
+
+最终：
+
+\[
+O=o/l
+\]
+
+需要说明：
+- 数值稳定性。
+- 不同 Block 的归约顺序。
+- 与 Dense Reference 的误差。
+- 空 Selection 和边界情况。
+- FP32 首版验证策略。
+
+## B4. Projection 与 RoPE 的融合分析
+
+不要默认直接把原始 Memory Bank 输入 Attention 就能完成所有计算。
+
+需要比较至少三种架构：
+
+**方案 A：预投影 K/V**
+
+Memory Bank 中已经保存适合 Attention 使用的 K/V。
+
+优点：Attention Kernel 简单。
+
+缺点：可能增加存储空间、投影缓存管理和更新成本。
+
+**方案 B：Kernel 内执行 Projection + RoPE + Attention**
+
+直接从原始 Memory Feature 加载数据，执行投影和位置编码，再计算 Attention。
+
+优点：可以最大限度减少中间张量物化。
+
+缺点：权重加载、寄存器压力、计算资源竞争和 Kernel 复杂度可能很高。
+
+**方案 C：分阶段结构化计算**
+
+保留必要的 Projection/RoPE 阶段，但不再进行全局 Gather，直接按 Structured Memory Block 构建计算 Tile。
+
+比较三种方案的：
+
+- 数据搬运。
+- 中间张量。
+- Kernel 数量。
+- 计算量。
+- Shared Memory。
+- 寄存器压力。
+- 实际可行性。
+
+推荐第一版实现路径，并解释选择依据。
+
+## B5. SMR Score Feedback 兼容
+
+这是不能忽略的原始模型语义。
+
+原始 SMR 需要：
+
+\[
+Feedback_j=
+\operatorname{mean}_{Q}
+\left(
+\operatorname{softmax}_{J}(Score_{q,j})
+\right)
+\]
+
+FlashAttention / Online Softmax 不需要物化完整 Score 矩阵。
+
+但原始 SMR 仍然需要 Score 的统计信息来更新 FIFO。
+
+因此需要分析：
+
+1. 是否可以通过分块计算累计 Feedback。
+2. 是否需要第二次遍历 Q/K。
+3. 是否需要保存中间归一化统计量。
+4. 是否可以通过重计算避免保存完整 Score。
+5. 是否会引入额外 GPU Pass。
+
+首版允许冻结已保存 Replay 的 Selection Mask，先验证固定 Mask 下的 Attention Kernel 正确性和性能。
+
+但是必须保留后续恢复在线 SMR Feedback 的技术方案。
+
+不能在首版中同时改变 Attention 映射和 SMR Selection 语义。
+
+## B6. Maleoon 920 / Vulkan 硬件适配
+
+本项目的目标硬件是 Mate 80 上的 Maleoon 920。
+
+必须以实际设备 Vulkan 能力查询为准。
+
+重点核查：
+
+- Subgroup Size。
+- Shared Memory / Workgroup Shared Memory。
+- 最大 Workgroup Size。
+- 最大 Storage Buffer。
+- FP16 支持。
+- 相关矩阵运算扩展。
+- Cooperative Matrix 等能力是否存在。
+- Buffer Alignment。
+- Barrier。
+- GPU Timestamp。
+- Vulkan Pipeline 与 Dispatch 成本。
+
+已知工作负载线索：
+
+- `num_heads = 1`
+- `head_dim = 256`
+- Q 空间网格约为 4096。
+
+这些必须与真实 Replay 和模型配置再次核对。
+
+不要直接套用 NVIDIA CUDA、Tensor Core 或 Ampere/Hopper FlashAttention 的硬件假设。
+
+需要分析 Bd=32、64 等分块方案，以及不同 Workgroup 组织的资源占用和可行性。
+
+## B7. 跨四层计算复用分析
+
+当前模型涉及四层 CA。
+
+研究：
+
+- 四层是否共享相同的 Memory 原始 Feature。
+- 四层 Selection 是否相同或相近。
+- 四层 Projection 权重是否相同。
+- 原始 Feature 是否可以跨层复用。
+- Projection 后的 K/V 是否可以复用。
+- SelectionTable 是否可以共享。
+- GPU Dispatch 之间是否能够保证资源驻留。
+
+必须区分：
+
+原始 Memory 数据复用、Projection 后数据复用、计算结果复用。
+
+不能因为 V2 使用 Union，就假设四层的 Projection 结果相同。
+
+## B8. 设计三组公平对照实验
+
+建立以下正式实验体系：
+
+| 实验 | 实现 | 目的 |
+|---|---|---|
+| G0 | Original Dense Attention | 原始基线 |
+| E-store | V2 Structured Memory + Dense Attention | 评估仅存储结构化的收益与成本 |
+| E-comp | Structured Bank + Structured Attention Kernel | 验证计算结构化 |
+
+三组必须使用：
+
+- 同一设备。
+- 同一 GPU Backend。
+- 同一 Replay。
+- 同一 Token 集合。
+- 同一 Selection Mask。
+- 同一 FP32 精度。
+- 同一 RoPE 位置语义。
+- 同一 Attention Scale。
+- 同一 Softmax 维度。
+- 同一输出对拍标准。
+
+E-comp 与 G0 的比较必须证明逻辑 Attention 输入完全一致。
+
+不能让 E-comp 通过少算 Token 来获得性能优势。
+
+### Profiling 指标
+
+必须区分：
+
+| 层级 | 指标 |
+|---|---|
+| 数据访问 | Selection Decode、K/V Load |
+| 计算 | QK、Softmax、AV |
+| 数据准备 | Projection、RoPE |
+| 调度 | Dispatch、Submit、Wait |
+| 总体 | GPU Kernel 时间、完整生命周期时间 |
+
+如果采用融合 Kernel，需要设计独立的 Profiling 变体或其他可验证方式，避免阶段计时本身破坏实际性能。
+
+主要性能指标使用 GPU Timestamp。
+
+不能将 CPU Submit/Wait 与 GPU 时间相加。
+
+## B9. 分阶段技术路线
+
+请提出明确的开发优先级：
+
+| 阶段 | 目标 | 验收 |
+|---|---|---|
+| E0 | 原始计算语义和源码审计 | 数学与数据流完整 |
+| E1 | SelectionTable / BlockTable 接口设计 | 精确恢复原始 Token 集合 |
+| E2 | 最小 Structured Attention Kernel | FP32 正确性对拍 |
+| E3 | Block/Window Tile 与 Online Softmax | GPU 正确性和分段 Profiling |
+| E4 | Projection / RoPE 融合 | 衡量中间数据搬运收益 |
+| E5 | SMR Feedback 恢复 | 在线 Mask 和 FIFO 正确 |
+| E6 | 性能调优 | 与 G0、E-store 公平对比 |
+
+每个阶段必须给出：
+- 输入。
+- 输出。
+- 需要实现的模块。
+- 测试方法。
+- 通过标准。
+- 停止条件。
+
+---
+
+# PHASE B 最终交付
+
+请在仓库的独立目录下准备设计文档，例如：
+
+```text
+research/
+└── ecomp/
+    ├── README.md
+    ├── SOURCE_SEMANTICS_AUDIT.md
+    ├── ECOMP_ARCHITECTURE.md
+    ├── API_SPEC.md
+    ├── SELECTION_LAYOUT.md
+    ├── WORKGROUP_MAPPING.md
+    ├── ONLINE_SOFTMAX_DERIVATION.md
+    ├── PROJECTION_ROPE_DESIGN.md
+    ├── SMR_FEEDBACK_DESIGN.md
+    ├── MALEOON920_VULKAN_AUDIT.md
+    ├── EXPERIMENT_PROTOCOL.md
+    ├── RISK_REGISTER.md
+    └── diagrams/
+```
+
+至少绘制以下可编辑 SVG：
+
+1. 原始 Attention 与 E-comp 数据流对比。
+2. Structured Memory Bank 与 SelectionTable 接口。
+3. Q-tile × Memory-block 二维 Workgroup 映射。
+4. K/V Tile 的 Shared Memory 加载结构。
+5. Online Softmax 分块计算流程。
+6. Projection / RoPE / Attention 的三种融合方案。
+7. G0 / E-store / E-comp 实验对照架构。
+
+最后提供一份：
+
+`ECOMP_DESIGN_REVIEW.md`
+
+明确回答：
+
+- 为什么现有 V1/V2 不足以改善 Attention Kernel 执行效率？
+- E-comp 到底改变了什么？
+- 与普通 FlashAttention 有什么区别？
+- 结构化 Memory 在 Kernel 中具体发挥什么作用？
+- 哪些优化具有可行性？
+- 哪些方向存在高风险？
+- 首个值得实现和测试的最小 Kernel 是什么？
+- 如何证明加速确实来自计算结构化？
+
+---
+
+# 总体执行纪律
+
+1. 严格按 Phase A → Phase B 顺序执行。
+2. Phase A 未完成远程核验，不得宣称归档完成。
+3. 保留全部历史负面结果和失败日志。
+4. 不修改原始实验结果。
+5. 不上传密钥、模型权重及不适合公开的数据。
+6. 不虚构 GPU Counter。
+7. 不把局部 Replay 性能称为端到端性能。
+8. 不把理论压缩率称为实际 GPU 加速。
+9. 不在本任务中修改原始模型、Vendor、Shader 或 Kernel。
+10. Phase B 只完成技术设计与可行性审查，不直接开始编码和 Benchmark。
+
+## 最终汇报要求
+
+完成 Phase A 后，先向我报告：
+- 归档是否完整。
+- GitHub 是否成功推送。
+- Commit SHA。
+- 是否存在遗漏。
+
+确认 Phase A 完成后，再继续 Phase B。
+
+Phase B 完成后，向我提交完整设计报告、架构图、实验协议和技术风险清单，等待审核。
+
+**本任务的核心目标：完整保存 Structured Memory V1/V2 的研究积累，并基于真实源码和历史 Profiling 证据，建立下一阶段 Structured Attention Kernel 的严谨技术路线。**

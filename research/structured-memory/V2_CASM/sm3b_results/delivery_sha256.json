@@ -1,0 +1,406 @@
+{
+  "pc/structured_memory_v2/core.py": {
+    "sha256": "3c572eaac07f0aa56da1c7d8c23d4524e1fe9a2b11377fdd19f21dbc0310658a",
+    "bytes": 19231
+  },
+  "pc/structured_memory_v2/test_sm3b.py": {
+    "sha256": "8ded93e67310eab7df988c2ca2f19413f63805ed8dfaa2f41c9dc467d4f73277",
+    "bytes": 7750
+  },
+  "pc/structured_memory_v2/prepare_sm3b_positions.py": {
+    "sha256": "29dddf4b6cafd653c89e82fd549ef8d4d532183bb2a3af4ae723197027acc13c",
+    "bytes": 1608
+  },
+  "pc/structured_memory_v2/sm3b_trace.py": {
+    "sha256": "ad4301d1f5cd54be764a5ddcfbc784692379d7377b8f35a0f60e53bd063f8ab2",
+    "bytes": 9361
+  },
+  "pc/structured_memory_v2/sm3b_attention.py": {
+    "sha256": "b1a63f17b5842fc9da16e6c701e57d4acc44f3b1f09780beb48ec6159eb883ac",
+    "bytes": 6878
+  },
+  "pc/structured_memory_v2/verify_sm3b.py": {
+    "sha256": "92d80049cafeadace5a480a4c45ca92d00c36219a0b7dab395383c92824357e6",
+    "bytes": 3537
+  },
+  "pc/structured_memory_v2/summarize_sm3b.py": {
+    "sha256": "a622d35a70e5fd2c60280d297de6d14346e9ade051a86eba5efad24f847b6433",
+    "bytes": 5050
+  },
+  "pc/structured_memory_v2/finalize_sm3b.py": {
+    "sha256": "ff0a92ff99e31aa60b7d09c12a3da5a32265dc65f70134376881df78318d0e73",
+    "bytes": 1398
+  },
+  "pc/structured_memory_v2/SM3B_IMPLEMENTATION_REPORT.md": {
+    "sha256": "d128482f80474c3c2c1f487cf61736d710c0d31cd9d7862c66991a354155ad16",
+    "bytes": 9899
+  },
+  "pc/structured_memory_v2/SM3C_ONLINE_PLAN.md": {
+    "sha256": "f6737b5b2fda5928e4c49929afca610af08878c0e24e7f250ebc9b4b52ee1326",
+    "bytes": 2348
+  },
+  "pc/structured_memory_v2/CASM_V2_SPEC.md": {
+    "sha256": "9164febc36e625b71f5e31e1249a8b11ae1a8b5b422932fac7215eb09856bcb0",
+    "bytes": 5707
+  },
+  "pc/structured_memory_v2/sm3b_results/allocator_trace.csv": {
+    "sha256": "4387806860027a24734e33cdecd4add5331150dd570af60c7ee0ffd0aff0e24e",
+    "bytes": 455033
+  },
+  "pc/structured_memory_v2/sm3b_results/assets_sha256.json": {
+    "sha256": "196bc02078ae4c11e0a6e57c16d853a256e61e3472df5c729f0fcac7d54840fe",
+    "bytes": 26877
+  },
+  "pc/structured_memory_v2/sm3b_results/attention_assets_sha256.json": {
+    "sha256": "bd486e3a96caf98b1420e280e4f71c87fff49ba19b842db3eb7c79776396ac34",
+    "bytes": 15464
+  },
+  "pc/structured_memory_v2/sm3b_results/attention_projection.log": {
+    "sha256": "4fea6d1d8da432d9a8c69461295aaaaa44651abe04ec3a851a55c0c8ff894b2d",
+    "bytes": 10367
+  },
+  "pc/structured_memory_v2/sm3b_results/attention_run.log": {
+    "sha256": "06b3a935b347727b246f8164b12468887459db16481718c704cdadb6ec60f9c4",
+    "bytes": 10367
+  },
+  "pc/structured_memory_v2/sm3b_results/attention_validation.csv": {
+    "sha256": "e3d988b52cee182801c8b67408eeef360e32d5c2ae18c3f8e990ac370fcdfb80",
+    "bytes": 70235
+  },
+  "pc/structured_memory_v2/sm3b_results/block_table_trace.csv": {
+    "sha256": "1a6454f0a1b252c575c51db4731f3649471b1eb2764f559096b35a21b52e1300",
+    "bytes": 79133
+  },
+  "pc/structured_memory_v2/sm3b_results/canonical_positions.npz": {
+    "sha256": "c20932671909b937b3dc5a0c9de8cc07d944c2333c68988f323212199197eb1a",
+    "bytes": 1210934
+  },
+  "pc/structured_memory_v2/sm3b_results/CASM_V2_SPEC.SM3A.md": {
+    "sha256": "3ba6792176e6a0671e660b232ef20506d2a89ba3f80991140f37c82bff0f0e95",
+    "bytes": 3068
+  },
+  "pc/structured_memory_v2/sm3b_results/diagnostic_summary.csv": {
+    "sha256": "8b554c0d56445dc0782d94879aec7fa54e7d29449682b716d7a30ea0927e68b6",
+    "bytes": 3100
+  },
+  "pc/structured_memory_v2/sm3b_results/index_overhead.csv": {
+    "sha256": "a333264cce20a7fa2b93de46a8d3612641b082d8aebe72a93abfc8399af5a96c",
+    "bytes": 11526
+  },
+  "pc/structured_memory_v2/sm3b_results/layout_read_cost.csv": {
+    "sha256": "5783e0cb153978696fffadf1b183ee0fb28188f03638e650869f2ab1aac298ba",
+    "bytes": 334130
+  },
+  "pc/structured_memory_v2/sm3b_results/lifecycle_complete.log": {
+    "sha256": "1635ba5ac8ac6dd6bda704e28b04d6bd8c72e33135ad96903654f9846b0e36f4",
+    "bytes": 237
+  },
+  "pc/structured_memory_v2/sm3b_results/lifecycle_events.log": {
+    "sha256": "1635ba5ac8ac6dd6bda704e28b04d6bd8c72e33135ad96903654f9846b0e36f4",
+    "bytes": 237
+  },
+  "pc/structured_memory_v2/sm3b_results/lifecycle_final.log": {
+    "sha256": "1635ba5ac8ac6dd6bda704e28b04d6bd8c72e33135ad96903654f9846b0e36f4",
+    "bytes": 237
+  },
+  "pc/structured_memory_v2/sm3b_results/lifecycle_replay.csv": {
+    "sha256": "1cac291dddd05a245f5482e76073addbda3925af2c9d067ed06d29ea82e77f5f",
+    "bytes": 342519
+  },
+  "pc/structured_memory_v2/sm3b_results/lifecycle_run.log": {
+    "sha256": "1635ba5ac8ac6dd6bda704e28b04d6bd8c72e33135ad96903654f9846b0e36f4",
+    "bytes": 237
+  },
+  "pc/structured_memory_v2/sm3b_results/lifecycle_storage.png": {
+    "sha256": "d0ed31fe1a1870aee5ce9b43386e43c5af77b3f2660cd9ffeb4244777cf56e6c",
+    "bytes": 81827
+  },
+  "pc/structured_memory_v2/sm3b_results/lifecycle_summary.csv": {
+    "sha256": "2c080bd7405e4277921e29a8346730cbf6f073bdadf57e3365a52d7373687d75",
+    "bytes": 454
+  },
+  "pc/structured_memory_v2/sm3b_results/lifecycle_transactional.log": {
+    "sha256": "1635ba5ac8ac6dd6bda704e28b04d6bd8c72e33135ad96903654f9846b0e36f4",
+    "bytes": 237
+  },
+  "pc/structured_memory_v2/sm3b_results/memory_accounting.csv": {
+    "sha256": "c10bf311c0d9a4f2a1ca05f47b3b75950dbeccbc11b8207a1175f4f7a4986277",
+    "bytes": 39414
+  },
+  "pc/structured_memory_v2/sm3b_results/migration_cost.csv": {
+    "sha256": "4eee107525398865dfc198bb5eac251caf7fe5e96cc3c347a216dfc0d20879eb",
+    "bytes": 10643
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_validation.csv": {
+    "sha256": "c441f03a7ac3d2f99516b3471155504ec6c3a2c4f459b5c713991e45d12affdc",
+    "bytes": 530597
+  },
+  "pc/structured_memory_v2/sm3b_results/position_provenance.json": {
+    "sha256": "6d724d06291c02ef5cdd87ea58252004c4d9ef7479396a1eb753a9e0cd7ace70",
+    "bytes": 349
+  },
+  "pc/structured_memory_v2/sm3b_results/segment_copy_calls.png": {
+    "sha256": "79230863dfdde5db654422b939f2d00cd652285c01c495b82d9a247e2438f562",
+    "bytes": 36276
+  },
+  "pc/structured_memory_v2/sm3b_results/summary.log": {
+    "sha256": "a7c0c5ecec0aaf4cf546f2ed6b27b53cf76663d2182a0624b70a98d4659141a4",
+    "bytes": 9761
+  },
+  "pc/structured_memory_v2/sm3b_results/summary_final.log": {
+    "sha256": "8955a5ad650b45b493edb57f466d1930b7546086e77971a91918f7277e4f64ef",
+    "bytes": 12279
+  },
+  "pc/structured_memory_v2/sm3b_results/trace_summary.json": {
+    "sha256": "bb8642a11ca406f2315d6693564d13f7357d4ad42abd2dee8b75fabe353da891",
+    "bytes": 1900
+  },
+  "pc/structured_memory_v2/sm3b_results/unit_tests.log": {
+    "sha256": "1615495988b5df981596d13db76c962278ae55edc71a24b890376ed4660f9f45",
+    "bytes": 1266
+  },
+  "pc/structured_memory_v2/sm3b_results/unit_tests_complete.log": {
+    "sha256": "152489bd5cc3f56cac85c35770ca8fca466fc5640d56c61746900eeeacc6a702",
+    "bytes": 1554
+  },
+  "pc/structured_memory_v2/sm3b_results/unit_tests_delivery.log": {
+    "sha256": "509f7ec90e98bbe5cfe8904d21983d481fddb1899ed3be99676b0676b050f860",
+    "bytes": 1554
+  },
+  "pc/structured_memory_v2/sm3b_results/unit_tests_final.log": {
+    "sha256": "2cef129c940ba40b68f4c62d39d80c41050d985dcf55963f6458c6f0eccb4b66",
+    "bytes": 1458
+  },
+  "pc/structured_memory_v2/sm3b_results/unit_tests_verified.log": {
+    "sha256": "e6cc381b03eeef98aa7fa285c4576b05fdd3593e60bdf7035e60c765c3297a48",
+    "bytes": 1554
+  },
+  "pc/structured_memory_v2/sm3b_results/verification.json": {
+    "sha256": "49802dca5b946d7249bc51fee2bb1b3e0ae06f8eb0a9f1e74abdd5e83f1d5c90",
+    "bytes": 385
+  },
+  "pc/structured_memory_v2/sm3b_results/verify.log": {
+    "sha256": "d6c3cc8ac5e5e33f8794010c9f02d5517779765843e3a607566feaaa6ce5b4cc",
+    "bytes": 308
+  },
+  "pc/structured_memory_v2/sm3b_results/verify_final.log": {
+    "sha256": "8741bd46a97655630d8637d3eb694ee4d538833346426e158af4b189d89e7abb",
+    "bytes": 351
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f007_l0_segment.npz": {
+    "sha256": "a27a237152ab8c7d8ca216957ebc7832bada02ff442c789dfc257a16bb1f36a5",
+    "bytes": 8438056
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f007_l0_strict.npz": {
+    "sha256": "d3d9a3f95bbb3ad0b9e525fe3fd4bc65d3aeb77e4a9e990b20932982348c557c",
+    "bytes": 8438056
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f007_l1_segment.npz": {
+    "sha256": "087a1b8f0abf840ab56988000f5b42da4764715eb817fba730d0cfb4399a81a4",
+    "bytes": 8452772
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f007_l1_strict.npz": {
+    "sha256": "9130cae9eaafdec9e719e5cd25d134d5cc61fe4cda065bd4c952e67c7f6fa83b",
+    "bytes": 8452772
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f007_l2_segment.npz": {
+    "sha256": "3f136bda8271e881d5889ac0e200d1d940c0ab1e0374877c811696b6d0068e3c",
+    "bytes": 8428648
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f007_l2_strict.npz": {
+    "sha256": "8b3f578e007136a5abe7493f7fea2b9e20984f57debdfa91392f58d88d63bb0c",
+    "bytes": 8428648
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f007_l3_segment.npz": {
+    "sha256": "b022750e263e0c3a2fb219b64508586d47059787eb230ad8f86dfd341eae081b",
+    "bytes": 8436064
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f007_l3_strict.npz": {
+    "sha256": "51764ffaaf1ca58690ffa3b71f99793408a1ee97306efa24f5931fa606d412c4",
+    "bytes": 8436064
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f012_l0_segment.npz": {
+    "sha256": "2a53fa54471afd2c67cd618eb39072d48d8c05c8825612b24a1f490bfa9153d2",
+    "bytes": 8437656
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f012_l0_strict.npz": {
+    "sha256": "b4e89268785e84db29419f9b645fb93464f4a9df26f23f0d83ad36dfddcbeba8",
+    "bytes": 8437656
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f012_l1_segment.npz": {
+    "sha256": "9ab192433797b74010f92412c1ead11caa888df3c352364ed5162920f62d6b3d",
+    "bytes": 8452604
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f012_l1_strict.npz": {
+    "sha256": "a571269a47a913cff272f3d376866f01244050e00d3e8441aac068f054242f0d",
+    "bytes": 8452604
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f012_l2_segment.npz": {
+    "sha256": "26854292c00695b853b6fe73a8abdb6edccc01f240889b9d86d779bf24de64a9",
+    "bytes": 8428272
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f012_l2_strict.npz": {
+    "sha256": "dd4224d15cea06d3cd3d258dd3e22c20fedd11cfd674801515f886378a208ee2",
+    "bytes": 8428272
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f012_l3_segment.npz": {
+    "sha256": "767d2612dbe56f3f05eba79bf62b4e0cb921911fbbb634a4c24f52e1a90585ff",
+    "bytes": 8435532
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f012_l3_strict.npz": {
+    "sha256": "fb5557d534ad5e6bde4861f0691f1c6084e8327a345fb114c1e910bc3e9fb7a5",
+    "bytes": 8435532
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f017_l0_segment.npz": {
+    "sha256": "5a319d31a2fc5973dbe96152b81a1953a10fdf6c3fcc45c169d95e3459efcb66",
+    "bytes": 8438808
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f017_l0_strict.npz": {
+    "sha256": "0ea789f50de16f684f135d1aa7ecb5c2569973e55ef49d46f957941587ebcce7",
+    "bytes": 8438808
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f017_l1_segment.npz": {
+    "sha256": "4845cb71e08b0a5f9024827e53d9fd762ca93f62841b57bfe62761fe037cb932",
+    "bytes": 8452556
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f017_l1_strict.npz": {
+    "sha256": "b717042cb7cc4584f130de02e46f343901fea6f37f9c17d2b072ec8862c0f1e5",
+    "bytes": 8452556
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f017_l2_segment.npz": {
+    "sha256": "b7dba9584ccf687bf32aa65cb1662182aa3871e082d99cd0fa5f530c3c9b1b80",
+    "bytes": 8428260
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f017_l2_strict.npz": {
+    "sha256": "1753fe625daecdd6a5cab8a4ffb8aaf5942595480e89e0e77cad14eaee358104",
+    "bytes": 8428260
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f017_l3_segment.npz": {
+    "sha256": "2bb04d2329bf3e7930f642ee2e2767d2d1da7bd9585b2e9ec122f9c7f86a11bd",
+    "bytes": 8435356
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/mtp_E_gray_f017_l3_strict.npz": {
+    "sha256": "efe1ed1856b19a7eba0508bceeaab5361b04037f934ef3ee712fc1339239b117",
+    "bytes": 8435356
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f007_l0_segment.npz": {
+    "sha256": "979fb853e2a9fb0b94933f25ae6904e0d3e8995c20a791b8299054e81372a5f3",
+    "bytes": 8430664
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f007_l0_strict.npz": {
+    "sha256": "f7d640da111dc02bb70203342298178bfae5717492b2c241d939f44ce8806d82",
+    "bytes": 8430664
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f007_l1_segment.npz": {
+    "sha256": "f303e8ab1976fd33bf7411058e7c6833f3afb558efbae21177545b13de775572",
+    "bytes": 8430664
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f007_l1_strict.npz": {
+    "sha256": "309107f23440351021fbfc211fd8464a3f41749dcdc9b5dc65a307c900b64702",
+    "bytes": 8430664
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f007_l2_segment.npz": {
+    "sha256": "af2af3d8b0b8120abe1fac4d07383dcd3e9dc2bb49761548ed1e52a7c1306add",
+    "bytes": 8430664
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f007_l2_strict.npz": {
+    "sha256": "df91dd24293f4473205fbddac34b5ebb51b829125dacbc62382bae68f34b1315",
+    "bytes": 8430664
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f007_l3_segment.npz": {
+    "sha256": "2267c5cf77d2478af09faa1eaa201a11c0c0509d328b6a0b4e23bf8539db5083",
+    "bytes": 8430664
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f007_l3_strict.npz": {
+    "sha256": "2d26a3ee49f1bc183e696a855b8fa4b5f6471a134cbcc6ba4e2ce63ac5cccf93",
+    "bytes": 8430664
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f012_l0_segment.npz": {
+    "sha256": "62df5de7c0ad2004147a5169122ee8952ae5c168683b3f93655d3edd0b2d89d9",
+    "bytes": 8430744
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f012_l0_strict.npz": {
+    "sha256": "7d565e66cf5f27dfdcdf51459a06b6cc20c14d5d58b25a0791352fb35ce0b033",
+    "bytes": 8430744
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f012_l1_segment.npz": {
+    "sha256": "a527ac412f9404d701dba1cfec331818affda7846ba2568591eeff95be45b0f7",
+    "bytes": 8430744
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f012_l1_strict.npz": {
+    "sha256": "d50b8c88a663b242feab99eb3ed6abfcc9f1e8f67f3cc9cd2ee89010cc3291ed",
+    "bytes": 8430744
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f012_l2_segment.npz": {
+    "sha256": "194cb2b46a0dbb5f401d57c0edf8e61b79e7051bf652bd47b7ece8432c81ffa4",
+    "bytes": 8430744
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f012_l2_strict.npz": {
+    "sha256": "0365079001a82a545f1a98a89d53c5f8264cd8eab3ba0c159c9e461b87287e2f",
+    "bytes": 8430744
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f012_l3_segment.npz": {
+    "sha256": "1d7b9bf559fd2c4200f6ada60177124c094ec35bad62260b0c08ad53368927e7",
+    "bytes": 8430744
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f012_l3_strict.npz": {
+    "sha256": "490dc68ad69c24fdd033bdc33fc95fd12ffdc376a67f34fc7fdcd1da145b3a9c",
+    "bytes": 8430744
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f017_l0_segment.npz": {
+    "sha256": "888298975466d93394cf772f3a00b29943b6fae1ecd35b1b859c128858b9f40a",
+    "bytes": 8430808
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f017_l0_strict.npz": {
+    "sha256": "beea45893bbddeb33803b58c21cf14b9168e17ead622ca23db3fa277f5811fda",
+    "bytes": 8430808
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f017_l1_segment.npz": {
+    "sha256": "eebd8ab1a441eeed70b19d8c91ca3865fcc004519ac92f05e6489e31cbaa5a77",
+    "bytes": 8430808
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f017_l1_strict.npz": {
+    "sha256": "a1fb1834b4056d7f41b6c33c97dfba19bb4a528c6864aa2d52cd3861809952bb",
+    "bytes": 8430808
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f017_l2_segment.npz": {
+    "sha256": "1a7065cc5ce9fa48266ba62c68111309241f792fe918d65e315c2b8ef435cd63",
+    "bytes": 8430808
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f017_l2_strict.npz": {
+    "sha256": "05469a96b99b92fcccb411b2780bb34ac4e73585468fcec52bdbefd16822316e",
+    "bytes": 8430808
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f017_l3_segment.npz": {
+    "sha256": "69395d52ddf2d79417201bc6b44b7334c969d29c26a64d618d72f96f18d94665",
+    "bytes": 8430808
+  },
+  "pc/structured_memory_v2/sm3b_results/numeric_outputs/topk_E_gray_f017_l3_strict.npz": {
+    "sha256": "2560208713ea9700bbd5b46001d98c446b7a22a0b55a38d9f53ea5340bd9dac8",
+    "bytes": 8430808
+  },
+  "pc/vendor/Efficient-SAM2/sam2/modeling/position_encoding.py": {
+    "sha256": "75a37cb3bf4187ec93864d32d72dc2db159dde5f30db6ee21cdae41a00883efd",
+    "bytes": 9247
+  },
+  "pc/vendor/Efficient-SAM2/sam2/modeling/memory_encoder.py": {
+    "sha256": "e47925d53f7dbc7e4c9900d3aad78947166b2eafb7021288530a8df292970c0f",
+    "bytes": 5687
+  },
+  "pc/vendor/Efficient-SAM2/sam2/modeling/memory_attention.py": {
+    "sha256": "0dee241ad93a5070f42d3985adfb83dabe5b57300c7905485c67e2c706b62901",
+    "bytes": 5898
+  },
+  "pc/vendor/Efficient-SAM2/sam2/modeling/sam2_utils.py": {
+    "sha256": "e35bbf13bc2e544a0272cd3f9539af38a752676ac3cd744be31cd8220afee804",
+    "bytes": 13173
+  },
+  "pc/structured_memory/p0_smr_trace.py": {
+    "sha256": "f51b70081055ce61f3dbfe9cf451a125974b7f2496d4d9fff58224960867d9e2",
+    "bytes": 12298
+  },
+  "pc/structured_memory/p1_capture_layer_io.py": {
+    "sha256": "b38cbd1a76d00bdc494b30cb448676431dd3957a450d415563c6eb315fc264be",
+    "bytes": 3056
+  }
+}

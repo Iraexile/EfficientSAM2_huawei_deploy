@@ -1,0 +1,664 @@
+-------------------------------[memory]-------------------------------
+Total Memory Usage by PID:
+PID        Total Pss(xxx in SwapPss)    Total Vss    Total Rss    Total Uss           GL        Graph          Dma      PurgSum      PurgPin     Name            
+1           5630(2632 in SwapPss) kB   2172964 kB      4836 kB      2732 kB         0 kB         0 kB         0 kB         0 kB         0 kB     init            
+2            137826(0 in SwapPss) kB  35340812 kB    139476 kB    136980 kB         0 kB         0 kB         0 kB         0 kB         0 kB     sysmgr-main     
+64             2266(0 in SwapPss) kB   2144676 kB      5552 kB       884 kB         0 kB         0 kB         0 kB         0 kB         0 kB     crypto.elf      
+65             9337(0 in SwapPss) kB   2160428 kB     13208 kB      7484 kB         0 kB         0 kB         0 kB         0 kB         0 kB     devmgr.elf      
+69           134369(0 in SwapPss) kB  37751224 kB    138484 kB    132392 kB         0 kB         0 kB         0 kB         0 kB         0 kB     devhost.elf     
+445            2293(0 in SwapPss) kB   2142732 kB      4148 kB      1596 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hguard.elf      
+530          1703(836 in SwapPss) kB   2134872 kB      2224 kB       852 kB         0 kB         0 kB         0 kB         0 kB         0 kB     ueventd         
+544         4526(1008 in SwapPss) kB   2199376 kB      6512 kB      3492 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hilogd          
+562          1148(748 in SwapPss) kB   2159344 kB      1652 kB       388 kB         0 kB         0 kB         0 kB         0 kB         0 kB     faultloggerd    
+576         3366(1056 in SwapPss) kB   2198036 kB      8024 kB      2172 kB         0 kB         0 kB         0 kB         0 kB         0 kB     storage_manager 
+577         5992(3144 in SwapPss) kB   2178472 kB      6964 kB      2672 kB         0 kB         0 kB         0 kB         0 kB         0 kB     storage_daemon  
+578         7966(1468 in SwapPss) kB   2211744 kB     17224 kB      6048 kB         0 kB         0 kB         0 kB         0 kB         0 kB     samgr           
+579          2559(840 in SwapPss) kB   2179220 kB      5604 kB      1468 kB         0 kB         0 kB         0 kB         0 kB         0 kB     param_watcher   
+580            2377(0 in SwapPss) kB   2164876 kB     11612 kB      2140 kB         0 kB         0 kB         0 kB         0 kB         0 kB     wiseplay_host   
+581        39500(8320 in SwapPss) kB   2553600 kB     61184 kB     29696 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hiview          
+582          2010(928 in SwapPss) kB   2162380 kB      4640 kB      1036 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hdf_devmgr      
+583         5792(5236 in SwapPss) kB  23455364 kB      4276 kB       396 kB         0 kB         0 kB         0 kB         0 kB         0 kB     appspawn        
+584         2511(1248 in SwapPss) kB   2191644 kB      5876 kB      1200 kB         0 kB         0 kB         0 kB         0 kB         0 kB     cadaemon        
+585          1059(572 in SwapPss) kB   2160180 kB      1632 kB       480 kB         0 kB         0 kB         0 kB         0 kB         0 kB     teecd           
+587           950(508 in SwapPss) kB   2144580 kB      2476 kB       420 kB         0 kB         0 kB         0 kB         0 kB         0 kB     oeminfo_nvme_server
+652       45945(26930 in SwapPss) kB  44701164 kB     86156 kB      5072 kB       744 kB         4 kB         4 kB         0 kB         0 kB     com.tencent.wechat:Native_libxwebcore0
+752           862(672 in SwapPss) kB   2134204 kB      1284 kB       180 kB         0 kB         0 kB         0 kB         0 kB         0 kB     rfile_user_phone
+753           871(500 in SwapPss) kB   2144488 kB      2396 kB       352 kB         0 kB         0 kB         0 kB         0 kB         0 kB     bms_event       
+757         8789(5384 in SwapPss) kB   2338780 kB     13304 kB      3100 kB         0 kB         0 kB         0 kB         0 kB         0 kB     accessibility   
+774       21815(11752 in SwapPss) kB   2398152 kB     20876 kB      9696 kB         0 kB         0 kB         0 kB         0 kB         0 kB     audio_server    
+775         3119(1244 in SwapPss) kB   2189696 kB      7584 kB      1784 kB         0 kB         0 kB         0 kB         0 kB         0 kB     concurrent_task_service
+821            2411(0 in SwapPss) kB   2170716 kB     17124 kB       896 kB         0 kB         0 kB         0 kB         0 kB         0 kB     nativespawn     
+826         6230(2432 in SwapPss) kB   2270008 kB     18244 kB      3400 kB         0 kB         0 kB         0 kB         0 kB         0 kB     healthsport_services
+832       68388(31480 in SwapPss) kB 122714132 kB    142236 kB     14172 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.tencent.wechat:Native_libxwebcore1
+873         4426(1836 in SwapPss) kB   2214540 kB      9516 kB      2356 kB         0 kB         0 kB         0 kB         0 kB         0 kB     huks_service    
+875            8244(0 in SwapPss) kB   6416120 kB     31944 kB      7016 kB         4 kB         0 kB         0 kB         0 kB         0 kB     memmgrservice   
+876        15581(5312 in SwapPss) kB   2337724 kB     36400 kB      8600 kB         0 kB         0 kB         0 kB         0 kB         0 kB     multimodalinput 
+940         3814(1976 in SwapPss) kB   2175444 kB      5832 kB      1720 kB         0 kB         0 kB         0 kB         0 kB         0 kB     resource_schedule_executor
+960       49428(18508 in SwapPss) kB   2528464 kB     60700 kB     29108 kB         0 kB         0 kB         0 kB         0 kB         0 kB     resource_schedule_service
+1001        2606(1276 in SwapPss) kB   2177416 kB      7056 kB      1244 kB         0 kB         0 kB         0 kB         0 kB         0 kB     wireless_hid_accessory_manager_ability
+1003      33144(18112 in SwapPss) kB   2443324 kB     21964 kB     14268 kB         0 kB     10240 kB     10240 kB         0 kB         0 kB     hiaiserver      
+1004        1433(1344 in SwapPss) kB   2163792 kB       160 kB        88 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hinetmanager    
+1021        5376(2080 in SwapPss) kB   2185956 kB      9640 kB      2424 kB         0 kB       512 kB       512 kB         0 kB         0 kB     mhcserver       
+1023    160972(104788 in SwapPss) kB  10569892 kB     82668 kB     50884 kB      5396 kB       552 kB       552 kB         0 kB         0 kB     CameraDaemon    
+1024        5420(1608 in SwapPss) kB   2204000 kB     10788 kB      3604 kB         0 kB         0 kB         0 kB         0 kB         0 kB     accesstoken_service
+1032      33403(16168 in SwapPss) kB   2420620 kB     46044 kB     15936 kB         0 kB         0 kB         0 kB         0 kB         0 kB     netmanager      
+1037      28991(11684 in SwapPss) kB   2478224 kB     44768 kB     16124 kB         0 kB         0 kB         0 kB         0 kB         0 kB     telephony       
+1070        3336(2680 in SwapPss) kB   2235464 kB       792 kB       656 kB         0 kB         0 kB         0 kB         0 kB         0 kB     wallpaper_service
+1207        4310(1716 in SwapPss) kB   2207132 kB     10400 kB      2404 kB         0 kB         0 kB         0 kB         0 kB         0 kB     file_monitor_service
+1230          11481(4 in SwapPss) kB   2327124 kB     57144 kB      7964 kB         0 kB         0 kB         0 kB         0 kB         0 kB     aiengine        
+1237         3009(828 in SwapPss) kB   2169136 kB      3340 kB      2148 kB         0 kB         0 kB         0 kB         0 kB         0 kB     isulad          
+1243      23021(13536 in SwapPss) kB   2486612 kB     34208 kB      8256 kB         0 kB         0 kB         0 kB         0 kB         0 kB     msdp            
+1264       12874(4164 in SwapPss) kB   2339048 kB     32448 kB      7888 kB         0 kB         0 kB         0 kB         0 kB         0 kB     push_manager_service
+1318        4316(1460 in SwapPss) kB   2187092 kB     10948 kB      2732 kB         0 kB         0 kB         0 kB         0 kB         0 kB     time_service    
+1364        3648(1340 in SwapPss) kB   2177012 kB      5552 kB      2272 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hmi_host        
+1365        5933(1480 in SwapPss) kB   2168460 kB      8620 kB      4392 kB         0 kB         0 kB         0 kB         0 kB         0 kB     aptouch_daemon  
+1366         1727(620 in SwapPss) kB   6355572 kB      4196 kB      1072 kB         4 kB         0 kB         0 kB         0 kB         0 kB     hwsched_host    
+1367        2421(1120 in SwapPss) kB   2165620 kB      4404 kB      1272 kB         0 kB         0 kB         0 kB         0 kB         0 kB     perfgenius_host 
+1370         1674(732 in SwapPss) kB   2164488 kB      4436 kB       908 kB         0 kB         0 kB         0 kB         0 kB         0 kB     battery_extra_host
+1371         1729(700 in SwapPss) kB   2165140 kB      5296 kB       976 kB         0 kB         0 kB         0 kB         0 kB         0 kB     factory_host    
+1372        1661(1012 in SwapPss) kB   2161812 kB      3672 kB       624 kB         0 kB         0 kB         0 kB         0 kB         0 kB     lcd_host        
+1373         1855(768 in SwapPss) kB   2163024 kB      5148 kB      1036 kB         0 kB         0 kB         0 kB         0 kB         0 kB     tp_host         
+1375        1329(1244 in SwapPss) kB   2161464 kB       156 kB        84 kB         0 kB         0 kB         0 kB         0 kB         0 kB     input_user_host 
+1376         1951(988 in SwapPss) kB   2166060 kB      3264 kB       940 kB         0 kB         0 kB         0 kB         0 kB         0 kB     user_auth_host  
+1378        3221(1188 in SwapPss) kB   2172596 kB      6428 kB      1944 kB         0 kB         0 kB         0 kB         0 kB         0 kB     face_auth_host  
+1381        1625(1540 in SwapPss) kB   2162556 kB       156 kB        84 kB         0 kB         0 kB         0 kB         0 kB         0 kB     secure_element_host
+1396        2032(1016 in SwapPss) kB   2173596 kB      4556 kB       988 kB         0 kB         0 kB         0 kB         0 kB         0 kB     nfc_host        
+1399         2564(876 in SwapPss) kB   2172348 kB      4612 kB      1604 kB         0 kB         0 kB         0 kB         0 kB         0 kB     codec_host      
+1402         2439(872 in SwapPss) kB   2171252 kB      5268 kB      1508 kB         0 kB         0 kB         0 kB         0 kB         0 kB     wifi_host       
+1403        2473(1112 in SwapPss) kB   2170740 kB      4692 kB      1288 kB         0 kB         0 kB         0 kB         0 kB         0 kB     vibrator_host   
+1413        2631(1024 in SwapPss) kB   2171372 kB      4876 kB      1560 kB         0 kB         0 kB         0 kB         0 kB         0 kB     sensor_host     
+1418        7316(2312 in SwapPss) kB   2213356 kB      9620 kB      4840 kB         0 kB         0 kB         0 kB         0 kB         0 kB     riladapter_host 
+1419         1833(956 in SwapPss) kB   2166992 kB      4684 kB       840 kB         0 kB         0 kB         0 kB         0 kB         0 kB     allocator_host  
+1430       20270(4752 in SwapPss) kB   2548752 kB     21596 kB     15228 kB         0 kB      4440 kB      4440 kB         0 kB         0 kB     composer_host   
+1433         2575(680 in SwapPss) kB   2165960 kB      6624 kB      1768 kB         0 kB         0 kB         0 kB         0 kB         0 kB     usb_host        
+1434         1785(892 in SwapPss) kB   2163740 kB      4112 kB       856 kB         0 kB         0 kB         0 kB         0 kB         0 kB     blue_host       
+1436         1734(780 in SwapPss) kB   2166244 kB      1320 kB       948 kB         0 kB         0 kB         0 kB         0 kB         0 kB     nearlink_host   
+1439       15997(2984 in SwapPss) kB   2334116 kB     31824 kB     12360 kB         0 kB         0 kB         0 kB         0 kB         0 kB     wifi_manager_service
+1440        1642(1532 in SwapPss) kB   2166904 kB       284 kB       108 kB         0 kB         0 kB         0 kB         0 kB         0 kB     off_find_host   
+1441        9965(3696 in SwapPss) kB   2440468 kB     13756 kB      5868 kB         0 kB         0 kB         0 kB         0 kB         0 kB     audio_host      
+1442        2567(1020 in SwapPss) kB   2185344 kB      5264 kB      1508 kB         0 kB         0 kB         0 kB         0 kB         0 kB     power_host      
+1443        8134(3344 in SwapPss) kB   2285660 kB     17844 kB      4232 kB         0 kB         0 kB         0 kB         0 kB         0 kB     device_manager  
+1462        5648(3032 in SwapPss) kB   2273724 kB      7476 kB      2244 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hmos_fusion_manager
+1470        2850(1124 in SwapPss) kB   2188416 kB      4364 kB      1688 kB         0 kB         0 kB         0 kB         0 kB         0 kB     fingerprint_auth_host
+1483        8346(1608 in SwapPss) kB   2226092 kB     18756 kB      6360 kB         0 kB         0 kB         0 kB         0 kB         0 kB     useriam         
+1491        2574(1248 in SwapPss) kB   2182076 kB      4672 kB      1284 kB         0 kB         0 kB         0 kB         0 kB         0 kB     ui_service      
+1497       22480(5728 in SwapPss) kB   2371780 kB     34208 kB     15956 kB         0 kB         0 kB         0 kB         0 kB         0 kB     bluetooth_service
+1504       15446(3416 in SwapPss) kB   2274348 kB     26016 kB     11256 kB         0 kB         0 kB         0 kB         0 kB         0 kB     softbus_server  
+1505        3786(1216 in SwapPss) kB   2180124 kB      9196 kB      2472 kB         0 kB         0 kB         0 kB         0 kB         0 kB     sensors         
+1515        3802(1492 in SwapPss) kB   2192240 kB      9688 kB      2152 kB         0 kB         0 kB         0 kB         0 kB         0 kB     comm_protocol_resource_manager
+1517        8031(1700 in SwapPss) kB   2248732 kB     19032 kB      6016 kB         0 kB         0 kB         0 kB         0 kB         0 kB     security_guard  
+1522        2030(1068 in SwapPss) kB   2171208 kB      2776 kB       944 kB         0 kB         0 kB         0 kB         0 kB         0 kB     pin_auth_host   
+1560        5078(1296 in SwapPss) kB   2234568 kB     10680 kB      3572 kB         0 kB         0 kB         0 kB         0 kB         0 kB     av_codec_service
+1562         3900(968 in SwapPss) kB   2179180 kB      9772 kB      2724 kB         0 kB         0 kB         0 kB         0 kB         0 kB     privacy_service 
+1565       10166(3356 in SwapPss) kB   2296536 kB     17652 kB      6412 kB         0 kB         0 kB         0 kB         0 kB         0 kB     powermgr        
+1572        8826(2936 in SwapPss) kB   2287288 kB     24740 kB      5272 kB         0 kB         0 kB         0 kB         0 kB         0 kB     parent_control_service
+1580        3572(1220 in SwapPss) kB   2225452 kB      6964 kB      2308 kB         0 kB         0 kB         0 kB         0 kB         0 kB     netsysnative    
+1598        8636(5248 in SwapPss) kB   2280428 kB     12192 kB      3124 kB         0 kB         0 kB         0 kB         0 kB         0 kB     swing_service   
+1599      44074(21256 in SwapPss) kB   2612160 kB     40076 kB     20688 kB         0 kB     14796 kB     14796 kB         0 kB         0 kB     media_service   
+1600         2534(724 in SwapPss) kB   2182544 kB      6488 kB      1736 kB         0 kB         0 kB         0 kB         0 kB         0 kB     media_monitor   
+1601        5511(2484 in SwapPss) kB   2281308 kB     14336 kB      2744 kB         0 kB         0 kB         0 kB         0 kB         0 kB     inputmethod_service
+1602        9268(1976 in SwapPss) kB   2222056 kB     23720 kB      6460 kB         0 kB         0 kB         0 kB         0 kB         0 kB     huawei_id_svc   
+1622       21966(5564 in SwapPss) kB   2343116 kB     40232 kB     15440 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hianalytics     
+1628    524132(158276 in SwapPss) kB   8048508 kB    424229 kB    354389 kB     69257 kB     70080 kB     70080 kB         0 kB         0 kB     render_service  
+1630        2976(1076 in SwapPss) kB   2181396 kB      7060 kB      1720 kB         0 kB         0 kB         0 kB         0 kB         0 kB     fusion_connectivity_manager_ext
+1673     170181(61460 in SwapPss) kB   3094236 kB    160412 kB    104440 kB         0 kB         0 kB         0 kB         0 kB         0 kB     foundation      
+1676        3232(1564 in SwapPss) kB   2189108 kB      7264 kB      1580 kB         0 kB         0 kB         0 kB         0 kB         0 kB     drm_service     
+1700       20826(2508 in SwapPss) kB   2377856 kB     41196 kB     16696 kB         0 kB         0 kB         0 kB         0 kB         0 kB     distributeddata 
+1705        3640(1252 in SwapPss) kB   2193356 kB      9828 kB      2284 kB         0 kB         0 kB         0 kB         0 kB         0 kB     display_engine_service
+1706          894(552 in SwapPss) kB   2144280 kB      1928 kB       332 kB         0 kB         0 kB         0 kB         0 kB         0 kB     data_monitor_service
+1708        2701(1536 in SwapPss) kB   2192068 kB      2344 kB      1136 kB         0 kB         0 kB         0 kB         0 kB         0 kB     code_protect    
+1710        5324(3752 in SwapPss) kB   2241720 kB      3192 kB      1460 kB         0 kB         0 kB         0 kB         0 kB         0 kB     cloudfiledaemon 
+1713        4607(1352 in SwapPss) kB   2207436 kB     15576 kB      2892 kB         0 kB         0 kB         0 kB         0 kB         0 kB     client_cloud_cache_service
+1714      16822(11620 in SwapPss) kB   2459832 kB     21536 kB      4480 kB         0 kB         0 kB         0 kB         0 kB         0 kB     camera_service  
+1742       10657(3596 in SwapPss) kB   2323452 kB     24164 kB      6596 kB         0 kB         0 kB         0 kB         0 kB         0 kB     batterycare_service
+1743       18059(7724 in SwapPss) kB   2314508 kB     29868 kB      9460 kB         0 kB         0 kB         0 kB         0 kB         0 kB     av_session      
+1744        6367(3080 in SwapPss) kB   2203052 kB      9712 kB      3076 kB         0 kB         0 kB         0 kB         0 kB         0 kB     aps_manager     
+1745        4541(1568 in SwapPss) kB   2195404 kB      8680 kB      2792 kB         0 kB         0 kB         0 kB         0 kB         0 kB     accountmgr      
+1766      30982(15568 in SwapPss) kB   2483972 kB     50356 kB     12112 kB         0 kB         0 kB         0 kB         0 kB         0 kB     CollaborationFwk
+1797         2066(880 in SwapPss) kB   2167596 kB      5876 kB      1140 kB         0 kB         0 kB         0 kB         0 kB         0 kB     thp_extra       
+2538        3243(1624 in SwapPss) kB   2193068 kB      5088 kB      1368 kB         0 kB         0 kB         0 kB         0 kB         0 kB     rgm_manager     
+2557         2743(884 in SwapPss) kB   2174052 kB      5796 kB      1804 kB         0 kB         0 kB         0 kB         0 kB         0 kB     location_host   
+2975      43043(16852 in SwapPss) kB   6952700 kB     46936 kB     23328 kB     10544 kB         0 kB         0 kB         0 kB         0 kB     video_processing_service
+3152       15786(6124 in SwapPss) kB   2458548 kB     16880 kB      9516 kB         0 kB         0 kB         0 kB         0 kB         0 kB     bms_broker      
+3187         8548(840 in SwapPss) kB   2508724 kB     16772 kB      7344 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hignss_110x_ohos
+3188         1124(612 in SwapPss) kB   2150220 kB      2292 kB       496 kB         0 kB         0 kB         0 kB         0 kB         0 kB     oam_hisi        
+3448        6977(4344 in SwapPss) kB   2281760 kB     13036 kB      2112 kB         0 kB         0 kB         0 kB         0 kB         0 kB     CollaborationFwkExt
+4069    272428(235965 in SwapPss) kB  24189068 kB    162756 kB     23100 kB         0 kB      4936 kB      4936 kB         0 kB         0 kB     com.huawei.hmos.photos:PickerUIExtensionAbility
+4309       30085(9236 in SwapPss) kB   6461312 kB     73820 kB     18520 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.location
+4317    702819(116409 in SwapPss) kB  11941524 kB    773323 kB    561043 kB     20875 kB     37396 kB     37396 kB         0 kB         0 kB     com.ohos.sceneboard
+4449      27310(23150 in SwapPss) kB   6513284 kB     30284 kB      3200 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.walletservice
+4505      37188(17617 in SwapPss) kB   6514368 kB     76044 kB     16980 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.aidispatchservice
+4539      92219(24354 in SwapPss) kB   6789920 kB    139780 kB     62288 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.aidataservice
+4562      47844(23427 in SwapPss) kB   6541212 kB     79848 kB     21704 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hms.adsservice
+4580      30556(25262 in SwapPss) kB   6512304 kB     46872 kB      3096 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmsapp.intelligent
+4612      22915(20356 in SwapPss) kB   6475200 kB     28360 kB      1724 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hms.pafservice
+4644      32844(28513 in SwapPss) kB   6518756 kB     39884 kB      2572 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.ohos.contactsdataability
+4817      77582(21188 in SwapPss) kB   6661040 kB    103832 kB     53420 kB     21312 kB     18992 kB     18992 kB         0 kB         0 kB     com.ohos.sceneboard:EngineServiceAbility:1
+4984    171399(108057 in SwapPss) kB  28307312 kB    131480 kB     58508 kB         8 kB         0 kB         0 kB         0 kB         0 kB     com.tencent.hm.qqmusic
+5058      16386(14320 in SwapPss) kB  19401492 kB      4304 kB       444 kB         0 kB         0 kB         0 kB         0 kB         0 kB     nwebspawn       
+5290        5248(2032 in SwapPss) kB   2260444 kB      9632 kB      2964 kB         0 kB         0 kB         0 kB         0 kB         0 kB     pasteboard_service
+5294      90912(51769 in SwapPss) kB  11007216 kB    163656 kB     23156 kB      5868 kB         0 kB         0 kB         0 kB         0 kB     com.ohos.formrenderservice
+5443       74594(1807 in SwapPss) kB  28009988 kB    148132 kB     66160 kB      8248 kB         0 kB         0 kB         0 kB         0 kB     com.example.efficientsam2
+6097        6434(4252 in SwapPss) kB   2265288 kB      7428 kB      1968 kB         0 kB         0 kB         0 kB         0 kB         0 kB     intell_voice_service
+6125        3641(3560 in SwapPss) kB   2175852 kB       164 kB        80 kB         0 kB         0 kB         0 kB         0 kB         0 kB     intell_voice_host
+6441         1701(932 in SwapPss) kB   2162616 kB      2916 kB       748 kB         0 kB         0 kB         0 kB         0 kB         0 kB     contexthub_ble_host
+6581    316380(268811 in SwapPss) kB  24471168 kB    210436 kB     28836 kB       256 kB     17952 kB     17952 kB         0 kB         0 kB     com.huawei.hmos.photos
+6598       14640(5468 in SwapPss) kB   2352156 kB     31056 kB      8200 kB         0 kB         0 kB         0 kB         0 kB         0 kB     locationhub     
+7505         8892(900 in SwapPss) kB   2232288 kB     32032 kB      6428 kB         0 kB         0 kB         0 kB         0 kB         0 kB     deviceprofile   
+8026        9829(1732 in SwapPss) kB   2217688 kB     24916 kB      7428 kB         0 kB         0 kB         0 kB         0 kB         0 kB     findnetwork     
+8099       12943(7868 in SwapPss) kB   2342300 kB     22728 kB      4208 kB         0 kB        16 kB        16 kB         0 kB         0 kB     nfc_service     
+8607      31256(29748 in SwapPss) kB  23542832 kB     27268 kB       176 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.aibase
+9086    318679(300438 in SwapPss) kB  24353196 kB    156476 kB      4652 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.ohos.mms    
+9266      18684(17969 in SwapPss) kB  23508780 kB     18560 kB       140 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.ohos.telephonydataability
+9276      40923(22400 in SwapPss) kB   2452648 kB     51676 kB     15244 kB         0 kB         0 kB         0 kB         0 kB         0 kB     anco_service_broker
+9277        5196(4040 in SwapPss) kB   2265860 kB      6884 kB       832 kB         0 kB         0 kB         0 kB         0 kB         0 kB     anco_audio      
+9279        4343(2616 in SwapPss) kB   2249852 kB      4612 kB      1600 kB         0 kB         0 kB         0 kB         0 kB         0 kB     virt_device     
+9465        1920(1516 in SwapPss) kB   2142668 kB       744 kB       388 kB         0 kB         0 kB         0 kB         0 kB         0 kB     lxc-start       
+11081        1667(116 in SwapPss) kB   2162844 kB      5320 kB      1428 kB         0 kB         0 kB         0 kB         0 kB         0 kB     deviceinfoservice
+11991         8883(48 in SwapPss) kB   2271032 kB     49348 kB      6792 kB         0 kB         0 kB         0 kB         0 kB         0 kB     appgallery_service
+12071          5483(0 in SwapPss) kB   2198216 kB     28916 kB      4316 kB         0 kB         0 kB         0 kB         0 kB         0 kB     asset_service   
+12106     50255(48560 in SwapPss) kB  23625048 kB     30588 kB        88 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.filemanager:sysPicker/filePicker
+12485     78380(65352 in SwapPss) kB  27899404 kB     92440 kB      7084 kB      2352 kB         0 kB         0 kB         0 kB         0 kB     com.ohos.sceneboard:ScreenLockEditUIExtAbility:1923
+12803     54217(14004 in SwapPss) kB  23560628 kB    144788 kB     32776 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.health.core:co
+15868     142069(3048 in SwapPss) kB  23796964 kB    293544 kB    122700 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.inputmethod:inputMethod
+15937      27458(7145 in SwapPss) kB  23481900 kB    104224 kB     15356 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hms.pushservice
+16204       5792(4477 in SwapPss) kB  23454556 kB      4548 kB      1168 kB         0 kB         0 kB         0 kB         0 kB         0 kB     apppool         
+16654   235128(200299 in SwapPss) kB  28302316 kB    146676 kB     23532 kB     13548 kB      4320 kB      4320 kB         0 kB         0 kB     com.huawei.hmsapp.totemweather
+16816   236583(207840 in SwapPss) kB  42325092 kB    166788 kB     13372 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.aliyun.tongyi4ohos
+16874          1536(0 in SwapPss) kB   2155032 kB      7832 kB      1436 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hidumper        
+17508       3492(1120 in SwapPss) kB   2174060 kB      7288 kB      1904 kB         0 kB         0 kB         0 kB         0 kB         0 kB     wpa_host        
+18613   264748(222099 in SwapPss) kB  28652720 kB    224080 kB     18912 kB      1684 kB     13704 kB     13704 kB         0 kB         0 kB     com.huawei.hmos.camera
+20002         5987(20 in SwapPss) kB   2225604 kB     17104 kB      5572 kB         0 kB         0 kB         0 kB         0 kB         0 kB     dllite_service  
+20151         9110(24 in SwapPss) kB   2266320 kB     42436 kB      7192 kB         0 kB         0 kB         0 kB         0 kB         0 kB     download_server 
+20692   182759(122180 in SwapPss) kB  24721560 kB    136784 kB     54744 kB         0 kB     53648 kB     53648 kB         0 kB         0 kB     com.huawei.hmsapp.hiai.vision
+22814     53856(36877 in SwapPss) kB  28009992 kB     67576 kB     12868 kB      4328 kB         0 kB         0 kB         0 kB         0 kB     com.ohos.medialibrary.medialibrarydata
+22996        1833(744 in SwapPss) kB   2167696 kB      2200 kB      1048 kB         0 kB         0 kB         0 kB         0 kB         0 kB     bindfs          
+26045       2383(2252 in SwapPss) kB   2190852 kB       732 kB       116 kB         0 kB         0 kB         0 kB         0 kB         0 kB     cert_manager_service
+27471     41923(37910 in SwapPss) kB  23576844 kB     62652 kB       188 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.photos:RecentUIExtensionAbility
+30152 1376866(1179001 in SwapPss) kB  65632620 kB    415168 kB    162040 kB      8372 kB     51660 kB     51660 kB         0 kB         0 kB     com.alipay.mobile.client
+31910     11921(11627 in SwapPss) kB  23495556 kB      6684 kB       168 kB         0 kB         0 kB         0 kB         0 kB         0 kB     yylx.danmaku.bili
+36121     27929(24507 in SwapPss) kB  23519796 kB     60892 kB       316 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmsapp.hiai.core
+36770     43547(12756 in SwapPss) kB  23504856 kB    108560 kB     25972 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.health.core
+37553        2789(320 in SwapPss) kB   2173004 kB      6640 kB      2020 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hostapd_host    
+37895         8293(64 in SwapPss) kB   2225444 kB     28196 kB      7420 kB         0 kB         0 kB         0 kB         0 kB         0 kB     nearlink_service
+45498     74433(66860 in SwapPss) kB  23770288 kB     91764 kB       640 kB         0 kB        88 kB        88 kB         0 kB         0 kB     com.huawei.hmos.instantshare:SystemShareModalAbility
+49860         8742(68 in SwapPss) kB   2261656 kB     52676 kB      6412 kB         0 kB        40 kB        40 kB         0 kB         0 kB     usb_service     
+50483       10780(172 in SwapPss) kB   2286232 kB     50640 kB      7604 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hidumper_service
+52103         1280(16 in SwapPss) kB   2158964 kB      6248 kB      1172 kB         0 kB         0 kB         0 kB         0 kB         0 kB     bms_behavior    
+52634          5611(0 in SwapPss) kB   2181112 kB     20760 kB      5224 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hdcd            
+52870       14945(148 in SwapPss) kB   2354508 kB     75844 kB     10204 kB         0 kB         0 kB         0 kB         0 kB         0 kB     atomicservice_ecological_rule_manager
+53372     51850(41496 in SwapPss) kB  23580548 kB     72696 kB      6784 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hms.mapservice
+53974        1342(820 in SwapPss) kB   2176224 kB       708 kB       480 kB         0 kB         0 kB         0 kB         0 kB         0 kB     bindfs          
+54396          5181(0 in SwapPss) kB   2234040 kB     32728 kB      4016 kB         0 kB         0 kB         0 kB         0 kB         0 kB     advertising_service
+56922     24321(21425 in SwapPss) kB  23528100 kB     34116 kB      1644 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.ohos.FusionSearch
+58017     43377(27400 in SwapPss) kB 106135516 kB     29592 kB      9776 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.alipay.mobile.client:render
+59521         21324(4 in SwapPss) kB   2389072 kB     99824 kB     15580 kB         0 kB         0 kB         0 kB         0 kB         0 kB     gameservice_server
+59832         2359(16 in SwapPss) kB   2178860 kB     10552 kB      2044 kB         0 kB         0 kB         0 kB         0 kB         0 kB     gamecontroller_server
+60348       8469(4640 in SwapPss) kB   2325684 kB     18772 kB      3212 kB         0 kB         0 kB         0 kB         0 kB         0 kB     wear_link_service
+60887   953336(383630 in SwapPss) kB 137227156 kB    755108 kB    537832 kB      1260 kB         0 kB         0 kB         0 kB         0 kB     com.tencent.wechat
+62265      10744(8612 in SwapPss) kB   2334832 kB     10320 kB      1624 kB         0 kB         0 kB         0 kB         0 kB         0 kB     dhardware       
+62285       9216(4540 in SwapPss) kB   2344412 kB     16172 kB      4172 kB         0 kB         0 kB         0 kB         0 kB         0 kB     distributedsched
+62326       6951(4140 in SwapPss) kB   2290504 kB     13112 kB      2368 kB         0 kB         0 kB         0 kB         0 kB         0 kB     dmodem          
+62343     15948(15273 in SwapPss) kB  23505088 kB     16632 kB       140 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.numberidentity
+62355       2795(1708 in SwapPss) kB   2197356 kB      3832 kB      1032 kB         0 kB         0 kB         0 kB         0 kB         0 kB     token_sync_service
+62382       3613(2300 in SwapPss) kB   2211596 kB      5428 kB      1220 kB         0 kB         0 kB         0 kB         0 kB         0 kB     distributedfiledaemon
+62871     87239(87159 in SwapPss) kB  23731924 kB       100 kB        80 kB         0 kB         0 kB         0 kB         0 kB         0 kB     wei.hmos.wallet 
+62888     62637(62561 in SwapPss) kB  23817388 kB        96 kB        76 kB         0 kB         0 kB         0 kB         0 kB         0 kB     bao.taobao4hmos 
+
+Total Memory Usage by Size:
+PID        Total Pss(xxx in SwapPss)    Total Vss    Total Rss    Total Uss           GL        Graph          Dma      PurgSum      PurgPin     Name            
+30152 1376866(1179001 in SwapPss) kB  65632620 kB    415168 kB    162040 kB      8372 kB     51660 kB     51660 kB         0 kB         0 kB     com.alipay.mobile.client
+60887   953336(383630 in SwapPss) kB 137227156 kB    755108 kB    537832 kB      1260 kB         0 kB         0 kB         0 kB         0 kB     com.tencent.wechat
+4317    702819(116409 in SwapPss) kB  11941524 kB    773323 kB    561043 kB     20875 kB     37396 kB     37396 kB         0 kB         0 kB     com.ohos.sceneboard
+1628    524132(158276 in SwapPss) kB   8048508 kB    424229 kB    354389 kB     69257 kB     70080 kB     70080 kB         0 kB         0 kB     render_service  
+9086    318679(300438 in SwapPss) kB  24353196 kB    156476 kB      4652 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.ohos.mms    
+6581    316380(268811 in SwapPss) kB  24471168 kB    210436 kB     28836 kB       256 kB     17952 kB     17952 kB         0 kB         0 kB     com.huawei.hmos.photos
+4069    272428(235965 in SwapPss) kB  24189068 kB    162756 kB     23100 kB         0 kB      4936 kB      4936 kB         0 kB         0 kB     com.huawei.hmos.photos:PickerUIExtensionAbility
+18613   264748(222099 in SwapPss) kB  28652720 kB    224080 kB     18912 kB      1684 kB     13704 kB     13704 kB         0 kB         0 kB     com.huawei.hmos.camera
+16816   236583(207840 in SwapPss) kB  42325092 kB    166788 kB     13372 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.aliyun.tongyi4ohos
+16654   235128(200299 in SwapPss) kB  28302316 kB    146676 kB     23532 kB     13548 kB      4320 kB      4320 kB         0 kB         0 kB     com.huawei.hmsapp.totemweather
+20692   182759(122180 in SwapPss) kB  24721560 kB    136784 kB     54744 kB         0 kB     53648 kB     53648 kB         0 kB         0 kB     com.huawei.hmsapp.hiai.vision
+4984    171399(108057 in SwapPss) kB  28307312 kB    131480 kB     58508 kB         8 kB         0 kB         0 kB         0 kB         0 kB     com.tencent.hm.qqmusic
+1673     170181(61460 in SwapPss) kB   3094236 kB    160412 kB    104440 kB         0 kB         0 kB         0 kB         0 kB         0 kB     foundation      
+1023    160972(104788 in SwapPss) kB  10569892 kB     82668 kB     50884 kB      5396 kB       552 kB       552 kB         0 kB         0 kB     CameraDaemon    
+15868     142069(3048 in SwapPss) kB  23796964 kB    293544 kB    122700 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.inputmethod:inputMethod
+2            137826(0 in SwapPss) kB  35340812 kB    139476 kB    136980 kB         0 kB         0 kB         0 kB         0 kB         0 kB     sysmgr-main     
+69           134369(0 in SwapPss) kB  37751224 kB    138484 kB    132392 kB         0 kB         0 kB         0 kB         0 kB         0 kB     devhost.elf     
+4539      92219(24354 in SwapPss) kB   6789920 kB    139780 kB     62288 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.aidataservice
+5294      90912(51769 in SwapPss) kB  11007216 kB    163656 kB     23156 kB      5868 kB         0 kB         0 kB         0 kB         0 kB     com.ohos.formrenderservice
+62871     87239(87159 in SwapPss) kB  23731924 kB       100 kB        80 kB         0 kB         0 kB         0 kB         0 kB         0 kB     wei.hmos.wallet 
+12485     78380(65352 in SwapPss) kB  27899404 kB     92440 kB      7084 kB      2352 kB         0 kB         0 kB         0 kB         0 kB     com.ohos.sceneboard:ScreenLockEditUIExtAbility:1923
+4817      77582(21188 in SwapPss) kB   6661040 kB    103832 kB     53420 kB     21312 kB     18992 kB     18992 kB         0 kB         0 kB     com.ohos.sceneboard:EngineServiceAbility:1
+5443       74594(1807 in SwapPss) kB  28009988 kB    148132 kB     66160 kB      8248 kB         0 kB         0 kB         0 kB         0 kB     com.example.efficientsam2
+45498     74433(66860 in SwapPss) kB  23770288 kB     91764 kB       640 kB         0 kB        88 kB        88 kB         0 kB         0 kB     com.huawei.hmos.instantshare:SystemShareModalAbility
+832       68388(31480 in SwapPss) kB 122714132 kB    142236 kB     14172 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.tencent.wechat:Native_libxwebcore1
+62888     62637(62561 in SwapPss) kB  23817388 kB        96 kB        76 kB         0 kB         0 kB         0 kB         0 kB         0 kB     bao.taobao4hmos 
+12803     54217(14004 in SwapPss) kB  23560628 kB    144788 kB     32776 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.health.core:co
+22814     53856(36877 in SwapPss) kB  28009992 kB     67576 kB     12868 kB      4328 kB         0 kB         0 kB         0 kB         0 kB     com.ohos.medialibrary.medialibrarydata
+53372     51850(41496 in SwapPss) kB  23580548 kB     72696 kB      6784 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hms.mapservice
+12106     50255(48560 in SwapPss) kB  23625048 kB     30588 kB        88 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.filemanager:sysPicker/filePicker
+960       49428(18508 in SwapPss) kB   2528464 kB     60700 kB     29108 kB         0 kB         0 kB         0 kB         0 kB         0 kB     resource_schedule_service
+4562      47844(23427 in SwapPss) kB   6541212 kB     79848 kB     21704 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hms.adsservice
+652       45945(26930 in SwapPss) kB  44701164 kB     86156 kB      5072 kB       744 kB         4 kB         4 kB         0 kB         0 kB     com.tencent.wechat:Native_libxwebcore0
+1599      44074(21256 in SwapPss) kB   2612160 kB     40076 kB     20688 kB         0 kB     14796 kB     14796 kB         0 kB         0 kB     media_service   
+36770     43547(12756 in SwapPss) kB  23504856 kB    108560 kB     25972 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.health.core
+58017     43377(27400 in SwapPss) kB 106135516 kB     29592 kB      9776 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.alipay.mobile.client:render
+2975      43043(16852 in SwapPss) kB   6952700 kB     46936 kB     23328 kB     10544 kB         0 kB         0 kB         0 kB         0 kB     video_processing_service
+27471     41923(37910 in SwapPss) kB  23576844 kB     62652 kB       188 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.photos:RecentUIExtensionAbility
+9276      40923(22400 in SwapPss) kB   2452648 kB     51676 kB     15244 kB         0 kB         0 kB         0 kB         0 kB         0 kB     anco_service_broker
+581        39500(8320 in SwapPss) kB   2553600 kB     61184 kB     29696 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hiview          
+4505      37188(17617 in SwapPss) kB   6514368 kB     76044 kB     16980 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.aidispatchservice
+1032      33403(16168 in SwapPss) kB   2420620 kB     46044 kB     15936 kB         0 kB         0 kB         0 kB         0 kB         0 kB     netmanager      
+1003      33144(18112 in SwapPss) kB   2443324 kB     21964 kB     14268 kB         0 kB     10240 kB     10240 kB         0 kB         0 kB     hiaiserver      
+4644      32844(28513 in SwapPss) kB   6518756 kB     39884 kB      2572 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.ohos.contactsdataability
+8607      31256(29748 in SwapPss) kB  23542832 kB     27268 kB       176 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.aibase
+1766      30982(15568 in SwapPss) kB   2483972 kB     50356 kB     12112 kB         0 kB         0 kB         0 kB         0 kB         0 kB     CollaborationFwk
+4580      30556(25262 in SwapPss) kB   6512304 kB     46872 kB      3096 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmsapp.intelligent
+4309       30085(9236 in SwapPss) kB   6461312 kB     73820 kB     18520 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.location
+1037      28991(11684 in SwapPss) kB   2478224 kB     44768 kB     16124 kB         0 kB         0 kB         0 kB         0 kB         0 kB     telephony       
+36121     27929(24507 in SwapPss) kB  23519796 kB     60892 kB       316 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmsapp.hiai.core
+15937      27458(7145 in SwapPss) kB  23481900 kB    104224 kB     15356 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hms.pushservice
+4449      27310(23150 in SwapPss) kB   6513284 kB     30284 kB      3200 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.walletservice
+56922     24321(21425 in SwapPss) kB  23528100 kB     34116 kB      1644 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.ohos.FusionSearch
+1243      23021(13536 in SwapPss) kB   2486612 kB     34208 kB      8256 kB         0 kB         0 kB         0 kB         0 kB         0 kB     msdp            
+4612      22915(20356 in SwapPss) kB   6475200 kB     28360 kB      1724 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hms.pafservice
+1497       22480(5728 in SwapPss) kB   2371780 kB     34208 kB     15956 kB         0 kB         0 kB         0 kB         0 kB         0 kB     bluetooth_service
+1622       21966(5564 in SwapPss) kB   2343116 kB     40232 kB     15440 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hianalytics     
+774       21815(11752 in SwapPss) kB   2398152 kB     20876 kB      9696 kB         0 kB         0 kB         0 kB         0 kB         0 kB     audio_server    
+59521         21324(4 in SwapPss) kB   2389072 kB     99824 kB     15580 kB         0 kB         0 kB         0 kB         0 kB         0 kB     gameservice_server
+1700       20826(2508 in SwapPss) kB   2377856 kB     41196 kB     16696 kB         0 kB         0 kB         0 kB         0 kB         0 kB     distributeddata 
+1430       20270(4752 in SwapPss) kB   2548752 kB     21596 kB     15228 kB         0 kB      4440 kB      4440 kB         0 kB         0 kB     composer_host   
+9266      18684(17969 in SwapPss) kB  23508780 kB     18560 kB       140 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.ohos.telephonydataability
+1743       18059(7724 in SwapPss) kB   2314508 kB     29868 kB      9460 kB         0 kB         0 kB         0 kB         0 kB         0 kB     av_session      
+1714      16822(11620 in SwapPss) kB   2459832 kB     21536 kB      4480 kB         0 kB         0 kB         0 kB         0 kB         0 kB     camera_service  
+5058      16386(14320 in SwapPss) kB  19401492 kB      4304 kB       444 kB         0 kB         0 kB         0 kB         0 kB         0 kB     nwebspawn       
+1439       15997(2984 in SwapPss) kB   2334116 kB     31824 kB     12360 kB         0 kB         0 kB         0 kB         0 kB         0 kB     wifi_manager_service
+62343     15948(15273 in SwapPss) kB  23505088 kB     16632 kB       140 kB         0 kB         0 kB         0 kB         0 kB         0 kB     com.huawei.hmos.numberidentity
+3152       15786(6124 in SwapPss) kB   2458548 kB     16880 kB      9516 kB         0 kB         0 kB         0 kB         0 kB         0 kB     bms_broker      
+876        15581(5312 in SwapPss) kB   2337724 kB     36400 kB      8600 kB         0 kB         0 kB         0 kB         0 kB         0 kB     multimodalinput 
+1504       15446(3416 in SwapPss) kB   2274348 kB     26016 kB     11256 kB         0 kB         0 kB         0 kB         0 kB         0 kB     softbus_server  
+52870       14945(148 in SwapPss) kB   2354508 kB     75844 kB     10204 kB         0 kB         0 kB         0 kB         0 kB         0 kB     atomicservice_ecological_rule_manager
+6598       14640(5468 in SwapPss) kB   2352156 kB     31056 kB      8200 kB         0 kB         0 kB         0 kB         0 kB         0 kB     locationhub     
+8099       12943(7868 in SwapPss) kB   2342300 kB     22728 kB      4208 kB         0 kB        16 kB        16 kB         0 kB         0 kB     nfc_service     
+1264       12874(4164 in SwapPss) kB   2339048 kB     32448 kB      7888 kB         0 kB         0 kB         0 kB         0 kB         0 kB     push_manager_service
+31910     11921(11627 in SwapPss) kB  23495556 kB      6684 kB       168 kB         0 kB         0 kB         0 kB         0 kB         0 kB     yylx.danmaku.bili
+1230          11481(4 in SwapPss) kB   2327124 kB     57144 kB      7964 kB         0 kB         0 kB         0 kB         0 kB         0 kB     aiengine        
+50483       10780(172 in SwapPss) kB   2286232 kB     50640 kB      7604 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hidumper_service
+62265      10744(8612 in SwapPss) kB   2334832 kB     10320 kB      1624 kB         0 kB         0 kB         0 kB         0 kB         0 kB     dhardware       
+1742       10657(3596 in SwapPss) kB   2323452 kB     24164 kB      6596 kB         0 kB         0 kB         0 kB         0 kB         0 kB     batterycare_service
+1565       10166(3356 in SwapPss) kB   2296536 kB     17652 kB      6412 kB         0 kB         0 kB         0 kB         0 kB         0 kB     powermgr        
+1441        9965(3696 in SwapPss) kB   2440468 kB     13756 kB      5868 kB         0 kB         0 kB         0 kB         0 kB         0 kB     audio_host      
+8026        9829(1732 in SwapPss) kB   2217688 kB     24916 kB      7428 kB         0 kB         0 kB         0 kB         0 kB         0 kB     findnetwork     
+65             9337(0 in SwapPss) kB   2160428 kB     13208 kB      7484 kB         0 kB         0 kB         0 kB         0 kB         0 kB     devmgr.elf      
+1602        9268(1976 in SwapPss) kB   2222056 kB     23720 kB      6460 kB         0 kB         0 kB         0 kB         0 kB         0 kB     huawei_id_svc   
+62285       9216(4540 in SwapPss) kB   2344412 kB     16172 kB      4172 kB         0 kB         0 kB         0 kB         0 kB         0 kB     distributedsched
+20151         9110(24 in SwapPss) kB   2266320 kB     42436 kB      7192 kB         0 kB         0 kB         0 kB         0 kB         0 kB     download_server 
+7505         8892(900 in SwapPss) kB   2232288 kB     32032 kB      6428 kB         0 kB         0 kB         0 kB         0 kB         0 kB     deviceprofile   
+11991         8883(48 in SwapPss) kB   2271032 kB     49348 kB      6792 kB         0 kB         0 kB         0 kB         0 kB         0 kB     appgallery_service
+1572        8826(2936 in SwapPss) kB   2287288 kB     24740 kB      5272 kB         0 kB         0 kB         0 kB         0 kB         0 kB     parent_control_service
+757         8789(5384 in SwapPss) kB   2338780 kB     13304 kB      3100 kB         0 kB         0 kB         0 kB         0 kB         0 kB     accessibility   
+49860         8742(68 in SwapPss) kB   2261656 kB     52676 kB      6412 kB         0 kB        40 kB        40 kB         0 kB         0 kB     usb_service     
+1598        8636(5248 in SwapPss) kB   2280428 kB     12192 kB      3124 kB         0 kB         0 kB         0 kB         0 kB         0 kB     swing_service   
+3187         8548(840 in SwapPss) kB   2508724 kB     16772 kB      7344 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hignss_110x_ohos
+60348       8469(4640 in SwapPss) kB   2325684 kB     18772 kB      3212 kB         0 kB         0 kB         0 kB         0 kB         0 kB     wear_link_service
+1483        8346(1608 in SwapPss) kB   2226092 kB     18756 kB      6360 kB         0 kB         0 kB         0 kB         0 kB         0 kB     useriam         
+37895         8293(64 in SwapPss) kB   2225444 kB     28196 kB      7420 kB         0 kB         0 kB         0 kB         0 kB         0 kB     nearlink_service
+875            8244(0 in SwapPss) kB   6416120 kB     31944 kB      7016 kB         4 kB         0 kB         0 kB         0 kB         0 kB     memmgrservice   
+1443        8134(3344 in SwapPss) kB   2285660 kB     17844 kB      4232 kB         0 kB         0 kB         0 kB         0 kB         0 kB     device_manager  
+1517        8031(1700 in SwapPss) kB   2248732 kB     19032 kB      6016 kB         0 kB         0 kB         0 kB         0 kB         0 kB     security_guard  
+578         7966(1468 in SwapPss) kB   2211744 kB     17224 kB      6048 kB         0 kB         0 kB         0 kB         0 kB         0 kB     samgr           
+1418        7316(2312 in SwapPss) kB   2213356 kB      9620 kB      4840 kB         0 kB         0 kB         0 kB         0 kB         0 kB     riladapter_host 
+3448        6977(4344 in SwapPss) kB   2281760 kB     13036 kB      2112 kB         0 kB         0 kB         0 kB         0 kB         0 kB     CollaborationFwkExt
+62326       6951(4140 in SwapPss) kB   2290504 kB     13112 kB      2368 kB         0 kB         0 kB         0 kB         0 kB         0 kB     dmodem          
+6097        6434(4252 in SwapPss) kB   2265288 kB      7428 kB      1968 kB         0 kB         0 kB         0 kB         0 kB         0 kB     intell_voice_service
+1744        6367(3080 in SwapPss) kB   2203052 kB      9712 kB      3076 kB         0 kB         0 kB         0 kB         0 kB         0 kB     aps_manager     
+826         6230(2432 in SwapPss) kB   2270008 kB     18244 kB      3400 kB         0 kB         0 kB         0 kB         0 kB         0 kB     healthsport_services
+577         5992(3144 in SwapPss) kB   2178472 kB      6964 kB      2672 kB         0 kB         0 kB         0 kB         0 kB         0 kB     storage_daemon  
+20002         5987(20 in SwapPss) kB   2225604 kB     17104 kB      5572 kB         0 kB         0 kB         0 kB         0 kB         0 kB     dllite_service  
+1365        5933(1480 in SwapPss) kB   2168460 kB      8620 kB      4392 kB         0 kB         0 kB         0 kB         0 kB         0 kB     aptouch_daemon  
+583         5792(5236 in SwapPss) kB  23455364 kB      4276 kB       396 kB         0 kB         0 kB         0 kB         0 kB         0 kB     appspawn        
+16204       5792(4477 in SwapPss) kB  23454556 kB      4548 kB      1168 kB         0 kB         0 kB         0 kB         0 kB         0 kB     apppool         
+1462        5648(3032 in SwapPss) kB   2273724 kB      7476 kB      2244 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hmos_fusion_manager
+1           5630(2632 in SwapPss) kB   2172964 kB      4836 kB      2732 kB         0 kB         0 kB         0 kB         0 kB         0 kB     init            
+52634          5611(0 in SwapPss) kB   2181112 kB     20760 kB      5224 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hdcd            
+1601        5511(2484 in SwapPss) kB   2281308 kB     14336 kB      2744 kB         0 kB         0 kB         0 kB         0 kB         0 kB     inputmethod_service
+12071          5483(0 in SwapPss) kB   2198216 kB     28916 kB      4316 kB         0 kB         0 kB         0 kB         0 kB         0 kB     asset_service   
+1024        5420(1608 in SwapPss) kB   2204000 kB     10788 kB      3604 kB         0 kB         0 kB         0 kB         0 kB         0 kB     accesstoken_service
+1021        5376(2080 in SwapPss) kB   2185956 kB      9640 kB      2424 kB         0 kB       512 kB       512 kB         0 kB         0 kB     mhcserver       
+1710        5324(3752 in SwapPss) kB   2241720 kB      3192 kB      1460 kB         0 kB         0 kB         0 kB         0 kB         0 kB     cloudfiledaemon 
+5290        5248(2032 in SwapPss) kB   2260444 kB      9632 kB      2964 kB         0 kB         0 kB         0 kB         0 kB         0 kB     pasteboard_service
+9277        5196(4040 in SwapPss) kB   2265860 kB      6884 kB       832 kB         0 kB         0 kB         0 kB         0 kB         0 kB     anco_audio      
+54396          5181(0 in SwapPss) kB   2234040 kB     32728 kB      4016 kB         0 kB         0 kB         0 kB         0 kB         0 kB     advertising_service
+1560        5078(1296 in SwapPss) kB   2234568 kB     10680 kB      3572 kB         0 kB         0 kB         0 kB         0 kB         0 kB     av_codec_service
+1713        4607(1352 in SwapPss) kB   2207436 kB     15576 kB      2892 kB         0 kB         0 kB         0 kB         0 kB         0 kB     client_cloud_cache_service
+1745        4541(1568 in SwapPss) kB   2195404 kB      8680 kB      2792 kB         0 kB         0 kB         0 kB         0 kB         0 kB     accountmgr      
+544         4526(1008 in SwapPss) kB   2199376 kB      6512 kB      3492 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hilogd          
+873         4426(1836 in SwapPss) kB   2214540 kB      9516 kB      2356 kB         0 kB         0 kB         0 kB         0 kB         0 kB     huks_service    
+9279        4343(2616 in SwapPss) kB   2249852 kB      4612 kB      1600 kB         0 kB         0 kB         0 kB         0 kB         0 kB     virt_device     
+1318        4316(1460 in SwapPss) kB   2187092 kB     10948 kB      2732 kB         0 kB         0 kB         0 kB         0 kB         0 kB     time_service    
+1207        4310(1716 in SwapPss) kB   2207132 kB     10400 kB      2404 kB         0 kB         0 kB         0 kB         0 kB         0 kB     file_monitor_service
+1562         3900(968 in SwapPss) kB   2179180 kB      9772 kB      2724 kB         0 kB         0 kB         0 kB         0 kB         0 kB     privacy_service 
+940         3814(1976 in SwapPss) kB   2175444 kB      5832 kB      1720 kB         0 kB         0 kB         0 kB         0 kB         0 kB     resource_schedule_executor
+1515        3802(1492 in SwapPss) kB   2192240 kB      9688 kB      2152 kB         0 kB         0 kB         0 kB         0 kB         0 kB     comm_protocol_resource_manager
+1505        3786(1216 in SwapPss) kB   2180124 kB      9196 kB      2472 kB         0 kB         0 kB         0 kB         0 kB         0 kB     sensors         
+1364        3648(1340 in SwapPss) kB   2177012 kB      5552 kB      2272 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hmi_host        
+6125        3641(3560 in SwapPss) kB   2175852 kB       164 kB        80 kB         0 kB         0 kB         0 kB         0 kB         0 kB     intell_voice_host
+1705        3640(1252 in SwapPss) kB   2193356 kB      9828 kB      2284 kB         0 kB         0 kB         0 kB         0 kB         0 kB     display_engine_service
+62382       3613(2300 in SwapPss) kB   2211596 kB      5428 kB      1220 kB         0 kB         0 kB         0 kB         0 kB         0 kB     distributedfiledaemon
+1580        3572(1220 in SwapPss) kB   2225452 kB      6964 kB      2308 kB         0 kB         0 kB         0 kB         0 kB         0 kB     netsysnative    
+17508       3492(1120 in SwapPss) kB   2174060 kB      7288 kB      1904 kB         0 kB         0 kB         0 kB         0 kB         0 kB     wpa_host        
+576         3366(1056 in SwapPss) kB   2198036 kB      8024 kB      2172 kB         0 kB         0 kB         0 kB         0 kB         0 kB     storage_manager 
+1070        3336(2680 in SwapPss) kB   2235464 kB       792 kB       656 kB         0 kB         0 kB         0 kB         0 kB         0 kB     wallpaper_service
+2538        3243(1624 in SwapPss) kB   2193068 kB      5088 kB      1368 kB         0 kB         0 kB         0 kB         0 kB         0 kB     rgm_manager     
+1676        3232(1564 in SwapPss) kB   2189108 kB      7264 kB      1580 kB         0 kB         0 kB         0 kB         0 kB         0 kB     drm_service     
+1378        3221(1188 in SwapPss) kB   2172596 kB      6428 kB      1944 kB         0 kB         0 kB         0 kB         0 kB         0 kB     face_auth_host  
+775         3119(1244 in SwapPss) kB   2189696 kB      7584 kB      1784 kB         0 kB         0 kB         0 kB         0 kB         0 kB     concurrent_task_service
+1237         3009(828 in SwapPss) kB   2169136 kB      3340 kB      2148 kB         0 kB         0 kB         0 kB         0 kB         0 kB     isulad          
+1630        2976(1076 in SwapPss) kB   2181396 kB      7060 kB      1720 kB         0 kB         0 kB         0 kB         0 kB         0 kB     fusion_connectivity_manager_ext
+1470        2850(1124 in SwapPss) kB   2188416 kB      4364 kB      1688 kB         0 kB         0 kB         0 kB         0 kB         0 kB     fingerprint_auth_host
+62355       2795(1708 in SwapPss) kB   2197356 kB      3832 kB      1032 kB         0 kB         0 kB         0 kB         0 kB         0 kB     token_sync_service
+37553        2789(320 in SwapPss) kB   2173004 kB      6640 kB      2020 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hostapd_host    
+2557         2743(884 in SwapPss) kB   2174052 kB      5796 kB      1804 kB         0 kB         0 kB         0 kB         0 kB         0 kB     location_host   
+1708        2701(1536 in SwapPss) kB   2192068 kB      2344 kB      1136 kB         0 kB         0 kB         0 kB         0 kB         0 kB     code_protect    
+1413        2631(1024 in SwapPss) kB   2171372 kB      4876 kB      1560 kB         0 kB         0 kB         0 kB         0 kB         0 kB     sensor_host     
+1001        2606(1276 in SwapPss) kB   2177416 kB      7056 kB      1244 kB         0 kB         0 kB         0 kB         0 kB         0 kB     wireless_hid_accessory_manager_ability
+1433         2575(680 in SwapPss) kB   2165960 kB      6624 kB      1768 kB         0 kB         0 kB         0 kB         0 kB         0 kB     usb_host        
+1491        2574(1248 in SwapPss) kB   2182076 kB      4672 kB      1284 kB         0 kB         0 kB         0 kB         0 kB         0 kB     ui_service      
+1442        2567(1020 in SwapPss) kB   2185344 kB      5264 kB      1508 kB         0 kB         0 kB         0 kB         0 kB         0 kB     power_host      
+1399         2564(876 in SwapPss) kB   2172348 kB      4612 kB      1604 kB         0 kB         0 kB         0 kB         0 kB         0 kB     codec_host      
+579          2559(840 in SwapPss) kB   2179220 kB      5604 kB      1468 kB         0 kB         0 kB         0 kB         0 kB         0 kB     param_watcher   
+1600         2534(724 in SwapPss) kB   2182544 kB      6488 kB      1736 kB         0 kB         0 kB         0 kB         0 kB         0 kB     media_monitor   
+584         2511(1248 in SwapPss) kB   2191644 kB      5876 kB      1200 kB         0 kB         0 kB         0 kB         0 kB         0 kB     cadaemon        
+1403        2473(1112 in SwapPss) kB   2170740 kB      4692 kB      1288 kB         0 kB         0 kB         0 kB         0 kB         0 kB     vibrator_host   
+1402         2439(872 in SwapPss) kB   2171252 kB      5268 kB      1508 kB         0 kB         0 kB         0 kB         0 kB         0 kB     wifi_host       
+1367        2421(1120 in SwapPss) kB   2165620 kB      4404 kB      1272 kB         0 kB         0 kB         0 kB         0 kB         0 kB     perfgenius_host 
+821            2411(0 in SwapPss) kB   2170716 kB     17124 kB       896 kB         0 kB         0 kB         0 kB         0 kB         0 kB     nativespawn     
+26045       2383(2252 in SwapPss) kB   2190852 kB       732 kB       116 kB         0 kB         0 kB         0 kB         0 kB         0 kB     cert_manager_service
+580            2377(0 in SwapPss) kB   2164876 kB     11612 kB      2140 kB         0 kB         0 kB         0 kB         0 kB         0 kB     wiseplay_host   
+59832         2359(16 in SwapPss) kB   2178860 kB     10552 kB      2044 kB         0 kB         0 kB         0 kB         0 kB         0 kB     gamecontroller_server
+445            2293(0 in SwapPss) kB   2142732 kB      4148 kB      1596 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hguard.elf      
+64             2266(0 in SwapPss) kB   2144676 kB      5552 kB       884 kB         0 kB         0 kB         0 kB         0 kB         0 kB     crypto.elf      
+1797         2066(880 in SwapPss) kB   2167596 kB      5876 kB      1140 kB         0 kB         0 kB         0 kB         0 kB         0 kB     thp_extra       
+1396        2032(1016 in SwapPss) kB   2173596 kB      4556 kB       988 kB         0 kB         0 kB         0 kB         0 kB         0 kB     nfc_host        
+1522        2030(1068 in SwapPss) kB   2171208 kB      2776 kB       944 kB         0 kB         0 kB         0 kB         0 kB         0 kB     pin_auth_host   
+582          2010(928 in SwapPss) kB   2162380 kB      4640 kB      1036 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hdf_devmgr      
+1376         1951(988 in SwapPss) kB   2166060 kB      3264 kB       940 kB         0 kB         0 kB         0 kB         0 kB         0 kB     user_auth_host  
+9465        1920(1516 in SwapPss) kB   2142668 kB       744 kB       388 kB         0 kB         0 kB         0 kB         0 kB         0 kB     lxc-start       
+1373         1855(768 in SwapPss) kB   2163024 kB      5148 kB      1036 kB         0 kB         0 kB         0 kB         0 kB         0 kB     tp_host         
+22996        1833(744 in SwapPss) kB   2167696 kB      2200 kB      1048 kB         0 kB         0 kB         0 kB         0 kB         0 kB     bindfs          
+1419         1833(956 in SwapPss) kB   2166992 kB      4684 kB       840 kB         0 kB         0 kB         0 kB         0 kB         0 kB     allocator_host  
+1434         1785(892 in SwapPss) kB   2163740 kB      4112 kB       856 kB         0 kB         0 kB         0 kB         0 kB         0 kB     blue_host       
+1436         1734(780 in SwapPss) kB   2166244 kB      1320 kB       948 kB         0 kB         0 kB         0 kB         0 kB         0 kB     nearlink_host   
+1371         1729(700 in SwapPss) kB   2165140 kB      5296 kB       976 kB         0 kB         0 kB         0 kB         0 kB         0 kB     factory_host    
+1366         1727(620 in SwapPss) kB   6355572 kB      4196 kB      1072 kB         4 kB         0 kB         0 kB         0 kB         0 kB     hwsched_host    
+530          1703(836 in SwapPss) kB   2134872 kB      2224 kB       852 kB         0 kB         0 kB         0 kB         0 kB         0 kB     ueventd         
+6441         1701(932 in SwapPss) kB   2162616 kB      2916 kB       748 kB         0 kB         0 kB         0 kB         0 kB         0 kB     contexthub_ble_host
+1370         1674(732 in SwapPss) kB   2164488 kB      4436 kB       908 kB         0 kB         0 kB         0 kB         0 kB         0 kB     battery_extra_host
+11081        1667(116 in SwapPss) kB   2162844 kB      5320 kB      1428 kB         0 kB         0 kB         0 kB         0 kB         0 kB     deviceinfoservice
+1372        1661(1012 in SwapPss) kB   2161812 kB      3672 kB       624 kB         0 kB         0 kB         0 kB         0 kB         0 kB     lcd_host        
+1440        1642(1532 in SwapPss) kB   2166904 kB       284 kB       108 kB         0 kB         0 kB         0 kB         0 kB         0 kB     off_find_host   
+1381        1625(1540 in SwapPss) kB   2162556 kB       156 kB        84 kB         0 kB         0 kB         0 kB         0 kB         0 kB     secure_element_host
+16874          1536(0 in SwapPss) kB   2155032 kB      7832 kB      1436 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hidumper        
+1004        1433(1344 in SwapPss) kB   2163792 kB       160 kB        88 kB         0 kB         0 kB         0 kB         0 kB         0 kB     hinetmanager    
+53974        1342(820 in SwapPss) kB   2176224 kB       708 kB       480 kB         0 kB         0 kB         0 kB         0 kB         0 kB     bindfs          
+1375        1329(1244 in SwapPss) kB   2161464 kB       156 kB        84 kB         0 kB         0 kB         0 kB         0 kB         0 kB     input_user_host 
+52103         1280(16 in SwapPss) kB   2158964 kB      6248 kB      1172 kB         0 kB         0 kB         0 kB         0 kB         0 kB     bms_behavior    
+562          1148(748 in SwapPss) kB   2159344 kB      1652 kB       388 kB         0 kB         0 kB         0 kB         0 kB         0 kB     faultloggerd    
+3188         1124(612 in SwapPss) kB   2150220 kB      2292 kB       496 kB         0 kB         0 kB         0 kB         0 kB         0 kB     oam_hisi        
+585          1059(572 in SwapPss) kB   2160180 kB      1632 kB       480 kB         0 kB         0 kB         0 kB         0 kB         0 kB     teecd           
+587           950(508 in SwapPss) kB   2144580 kB      2476 kB       420 kB         0 kB         0 kB         0 kB         0 kB         0 kB     oeminfo_nvme_server
+1706          894(552 in SwapPss) kB   2144280 kB      1928 kB       332 kB         0 kB         0 kB         0 kB         0 kB         0 kB     data_monitor_service
+753           871(500 in SwapPss) kB   2144488 kB      2396 kB       352 kB         0 kB         0 kB         0 kB         0 kB         0 kB     bms_event       
+752           862(672 in SwapPss) kB   2134204 kB      1284 kB       180 kB         0 kB         0 kB         0 kB         0 kB         0 kB     rfile_user_phone
+
+Total Pss by OOM adjustment:
+System: 1773839 kB
+   render_service(pid=1628):  524132 kB (158276 kB in SwapPss)
+   foundation(pid=1673):      170181 kB (61460 kB in SwapPss)
+   CameraDaemon(pid=1023):    160972 kB (104788 kB in SwapPss)
+   sysmgr-main(pid=2):        137826 kB
+   devhost.elf(pid=69):       134369 kB
+   resource_schedule_service(pid=960): 49428 kB (18508 kB in SwapPss)
+   hiview(pid=581):           39500 kB (8320 kB in SwapPss)
+   netmanager(pid=1032):      33403 kB (16168 kB in SwapPss)
+   hiaiserver(pid=1003):      33144 kB (18112 kB in SwapPss)
+   CollaborationFwk(pid=1766): 30982 kB (15568 kB in SwapPss)
+   telephony(pid=1037):       28991 kB (11684 kB in SwapPss)
+   audio_server(pid=774):     21815 kB (11752 kB in SwapPss)
+   composer_host(pid=1430):   20270 kB (4752 kB in SwapPss)
+   camera_service(pid=1714):  16822 kB (11620 kB in SwapPss)
+   nwebspawn(pid=5058):       16386 kB (14320 kB in SwapPss)
+   multimodalinput(pid=876):  15581 kB (5312 kB in SwapPss)
+   softbus_server(pid=1504):  15446 kB (3416 kB in SwapPss)
+   push_manager_service(pid=1264): 12874 kB (4164 kB in SwapPss)
+   batterycare_service(pid=1742): 10657 kB (3596 kB in SwapPss)
+   powermgr(pid=1565):        10166 kB (3356 kB in SwapPss)
+   audio_host(pid=1441):      9965 kB (3696 kB in SwapPss)
+   devmgr.elf(pid=65):        9337 kB
+   huawei_id_svc(pid=1602):   9268 kB (1976 kB in SwapPss)
+   hignss_110x_ohos(pid=3187): 8548 kB (840 kB in SwapPss)
+   useriam(pid=1483):         8346 kB (1608 kB in SwapPss)
+   memmgrservice(pid=875):    8244 kB
+   security_guard(pid=1517):  8031 kB (1700 kB in SwapPss)
+   samgr(pid=578):            7966 kB (1468 kB in SwapPss)
+   riladapter_host(pid=1418): 7316 kB (2312 kB in SwapPss)
+   aps_manager(pid=1744):     6367 kB (3080 kB in SwapPss)
+   healthsport_services(pid=826): 6230 kB (2432 kB in SwapPss)
+   storage_daemon(pid=577):   5992 kB (3144 kB in SwapPss)
+   aptouch_daemon(pid=1365):  5933 kB (1480 kB in SwapPss)
+   appspawn(pid=583):         5792 kB (5236 kB in SwapPss)
+   apppool(pid=16204):        5792 kB (4477 kB in SwapPss)
+   init(pid=1):               5630 kB (2632 kB in SwapPss)
+   hdcd(pid=52634):           5611 kB
+   accesstoken_service(pid=1024): 5420 kB (1608 kB in SwapPss)
+   mhcserver(pid=1021):       5376 kB (2080 kB in SwapPss)
+   cloudfiledaemon(pid=1710): 5324 kB (3752 kB in SwapPss)
+   anco_audio(pid=9277):      5196 kB (4040 kB in SwapPss)
+   client_cloud_cache_service(pid=1713): 4607 kB (1352 kB in SwapPss)
+   accountmgr(pid=1745):      4541 kB (1568 kB in SwapPss)
+   hilogd(pid=544):           4526 kB (1008 kB in SwapPss)
+   huks_service(pid=873):     4426 kB (1836 kB in SwapPss)
+   time_service(pid=1318):    4316 kB (1460 kB in SwapPss)
+   file_monitor_service(pid=1207): 4310 kB (1716 kB in SwapPss)
+   privacy_service(pid=1562): 3900 kB (968 kB in SwapPss)
+   resource_schedule_executor(pid=940): 3814 kB (1976 kB in SwapPss)
+   hmi_host(pid=1364):        3648 kB (1340 kB in SwapPss)
+   display_engine_service(pid=1705): 3640 kB (1252 kB in SwapPss)
+   netsysnative(pid=1580):    3572 kB (1220 kB in SwapPss)
+   storage_manager(pid=576):  3366 kB (1056 kB in SwapPss)
+   face_auth_host(pid=1378):  3221 kB (1188 kB in SwapPss)
+   concurrent_task_service(pid=775): 3119 kB (1244 kB in SwapPss)
+   isulad(pid=1237):          3009 kB (828 kB in SwapPss)
+   fusion_connectivity_manager_ext(pid=1630): 2976 kB (1076 kB in SwapPss)
+   fingerprint_auth_host(pid=1470): 2850 kB (1124 kB in SwapPss)
+   code_protect(pid=1708):    2701 kB (1536 kB in SwapPss)
+   sensor_host(pid=1413):     2631 kB (1024 kB in SwapPss)
+   wireless_hid_accessory_manager_ability(pid=1001): 2606 kB (1276 kB in SwapPss)
+   usb_host(pid=1433):        2575 kB (680 kB in SwapPss)
+   ui_service(pid=1491):      2574 kB (1248 kB in SwapPss)
+   power_host(pid=1442):      2567 kB (1020 kB in SwapPss)
+   codec_host(pid=1399):      2564 kB (876 kB in SwapPss)
+   param_watcher(pid=579):    2559 kB (840 kB in SwapPss)
+   media_monitor(pid=1600):   2534 kB (724 kB in SwapPss)
+   cadaemon(pid=584):         2511 kB (1248 kB in SwapPss)
+   vibrator_host(pid=1403):   2473 kB (1112 kB in SwapPss)
+   wifi_host(pid=1402):       2439 kB (872 kB in SwapPss)
+   perfgenius_host(pid=1367): 2421 kB (1120 kB in SwapPss)
+   hguard.elf(pid=445):       2293 kB
+   crypto.elf(pid=64):        2266 kB
+   thp_extra(pid=1797):       2066 kB (880 kB in SwapPss)
+   nfc_host(pid=1396):        2032 kB (1016 kB in SwapPss)
+   pin_auth_host(pid=1522):   2030 kB (1068 kB in SwapPss)
+   hdf_devmgr(pid=582):       2010 kB (928 kB in SwapPss)
+   user_auth_host(pid=1376):  1951 kB (988 kB in SwapPss)
+   lxc-start(pid=9465):       1920 kB (1516 kB in SwapPss)
+   tp_host(pid=1373):         1855 kB (768 kB in SwapPss)
+   bindfs(pid=22996):         1833 kB (744 kB in SwapPss)
+   allocator_host(pid=1419):  1833 kB (956 kB in SwapPss)
+   blue_host(pid=1434):       1785 kB (892 kB in SwapPss)
+   nearlink_host(pid=1436):   1734 kB (780 kB in SwapPss)
+   factory_host(pid=1371):    1729 kB (700 kB in SwapPss)
+   hwsched_host(pid=1366):    1727 kB (620 kB in SwapPss)
+   battery_extra_host(pid=1370): 1674 kB (732 kB in SwapPss)
+   lcd_host(pid=1372):        1661 kB (1012 kB in SwapPss)
+   off_find_host(pid=1440):   1642 kB (1532 kB in SwapPss)
+   secure_element_host(pid=1381): 1625 kB (1540 kB in SwapPss)
+   hidumper(pid=16874):       1536 kB
+   hinetmanager(pid=1004):    1433 kB (1344 kB in SwapPss)
+   bindfs(pid=53974):         1342 kB (820 kB in SwapPss)
+   input_user_host(pid=1375): 1329 kB (1244 kB in SwapPss)
+   faultloggerd(pid=562):     1148 kB (748 kB in SwapPss)
+   oam_hisi(pid=3188):        1124 kB (612 kB in SwapPss)
+   teecd(pid=585):            1059 kB (572 kB in SwapPss)
+   oeminfo_nvme_server(pid=587): 950 kB (508 kB in SwapPss)
+   data_monitor_service(pid=1706): 894 kB (552 kB in SwapPss)
+   bms_event(pid=753):        871 kB (500 kB in SwapPss)
+   rfile_user_phone(pid=752): 862 kB (672 kB in SwapPss)
+OnDemand_system: 229244 kB
+   anco_service_broker(pid=9276): 40923 kB (22400 kB in SwapPss)
+   bluetooth_service(pid=1497): 22480 kB (5728 kB in SwapPss)
+   wifi_manager_service(pid=1439): 15997 kB (2984 kB in SwapPss)
+   bms_broker(pid=3152):      15786 kB (6124 kB in SwapPss)
+   nfc_service(pid=8099):     12943 kB (7868 kB in SwapPss)
+   hidumper_service(pid=50483): 10780 kB (172 kB in SwapPss)
+   findnetwork(pid=8026):     9829 kB (1732 kB in SwapPss)
+   distributedsched(pid=62285): 9216 kB (4540 kB in SwapPss)
+   swing_service(pid=1598):   8636 kB (5248 kB in SwapPss)
+   wear_link_service(pid=60348): 8469 kB (4640 kB in SwapPss)
+   nearlink_service(pid=37895): 8293 kB (64 kB in SwapPss)
+   CollaborationFwkExt(pid=3448): 6977 kB (4344 kB in SwapPss)
+   dmodem(pid=62326):         6951 kB (4140 kB in SwapPss)
+   intell_voice_service(pid=6097): 6434 kB (4252 kB in SwapPss)
+   dllite_service(pid=20002): 5987 kB (20 kB in SwapPss)
+   hmos_fusion_manager(pid=1462): 5648 kB (3032 kB in SwapPss)
+   virt_device(pid=9279):     4343 kB (2616 kB in SwapPss)
+   comm_protocol_resource_manager(pid=1515): 3802 kB (1492 kB in SwapPss)
+   intell_voice_host(pid=6125): 3641 kB (3560 kB in SwapPss)
+   distributedfiledaemon(pid=62382): 3613 kB (2300 kB in SwapPss)
+   wpa_host(pid=17508):       3492 kB (1120 kB in SwapPss)
+   hostapd_host(pid=37553):   2789 kB (320 kB in SwapPss)
+   location_host(pid=2557):   2743 kB (884 kB in SwapPss)
+   nativespawn(pid=821):      2411 kB
+   wiseplay_host(pid=580):    2377 kB
+   ueventd(pid=530):          1703 kB (836 kB in SwapPss)
+   contexthub_ble_host(pid=6441): 1701 kB (932 kB in SwapPss)
+   bms_behavior(pid=52103):   1280 kB (16 kB in SwapPss)
+Persistent: 1194289 kB
+   com.ohos.sceneboard(pid=4317): 702819 kB (116409 kB in SwapPss)
+   com.huawei.hmos.aidataservice(pid=4539): 92219 kB (24354 kB in SwapPss)
+   wei.hmos.wallet(pid=62871): 87239 kB (87159 kB in SwapPss)
+   com.ohos.sceneboard:EngineServiceAbility:1(pid=4817): 77582 kB (21188 kB in SwapPss)
+   bao.taobao4hmos(pid=62888): 62637 kB (62561 kB in SwapPss)
+   media_service(pid=1599):   44074 kB (21256 kB in SwapPss)
+   msdp(pid=1243):            23021 kB (13536 kB in SwapPss)
+   hianalytics(pid=1622):     21966 kB (5564 kB in SwapPss)
+   av_session(pid=1743):      18059 kB (7724 kB in SwapPss)
+   locationhub(pid=6598):     14640 kB (5468 kB in SwapPss)
+   deviceprofile(pid=7505):   8892 kB (900 kB in SwapPss)
+   parent_control_service(pid=1572): 8826 kB (2936 kB in SwapPss)
+   usb_service(pid=49860):    8742 kB (68 kB in SwapPss)
+   device_manager(pid=1443):  8134 kB (3344 kB in SwapPss)
+   sensors(pid=1505):         3786 kB (1216 kB in SwapPss)
+   rgm_manager(pid=2538):     3243 kB (1624 kB in SwapPss)
+   drm_service(pid=1676):     3232 kB (1564 kB in SwapPss)
+   token_sync_service(pid=62355): 2795 kB (1708 kB in SwapPss)
+   cert_manager_service(pid=26045): 2383 kB (2252 kB in SwapPss)
+Foreground: 315639 kB
+   com.example.efficientsam2(pid=5443): 74594 kB (1807 kB in SwapPss)
+   com.huawei.hms.adsservice(pid=4562): 47844 kB (23427 kB in SwapPss)
+   com.huawei.hmos.aidispatchservice(pid=4505): 37188 kB (17617 kB in SwapPss)
+   com.huawei.hmsapp.intelligent(pid=4580): 30556 kB (25262 kB in SwapPss)
+   com.huawei.hmos.location(pid=4309): 30085 kB (9236 kB in SwapPss)
+   com.huawei.hmos.walletservice(pid=4449): 27310 kB (23150 kB in SwapPss)
+   com.ohos.FusionSearch(pid=56922): 24321 kB (21425 kB in SwapPss)
+   com.huawei.hms.pafservice(pid=4612): 22915 kB (20356 kB in SwapPss)
+   distributeddata(pid=1700): 20826 kB (2508 kB in SwapPss)
+visible: 8789 kB
+   accessibility(pid=757):    8789 kB (5384 kB in SwapPss)
+Suspend-delay: 165434 kB
+   com.huawei.hmos.health.core:co(pid=12803): 54217 kB (14004 kB in SwapPss)
+   com.ohos.medialibrary.medialibrarydata(pid=22814): 53856 kB (36877 kB in SwapPss)
+   com.huawei.hms.mapservice(pid=53372): 51850 kB (41496 kB in SwapPss)
+   inputmethod_service(pid=1601): 5511 kB (2484 kB in SwapPss)
+Perceived: 1474809 kB
+   com.tencent.wechat(pid=60887): 953336 kB (383630 kB in SwapPss)
+   com.huawei.hmos.inputmethod:inputMethod(pid=15868): 142069 kB (3048 kB in SwapPss)
+   com.ohos.formrenderservice(pid=5294): 90912 kB (51769 kB in SwapPss)
+   com.tencent.wechat:Native_libxwebcore1(pid=832): 68388 kB (31480 kB in SwapPss)
+   com.tencent.wechat:Native_libxwebcore0(pid=652): 45945 kB (26930 kB in SwapPss)
+   com.huawei.hmos.health.core(pid=36770): 43547 kB (12756 kB in SwapPss)
+   com.huawei.hmos.aibase(pid=8607): 31256 kB (29748 kB in SwapPss)
+   gameservice_server(pid=59521): 21324 kB (4 kB in SwapPss)
+   atomicservice_ecological_rule_manager(pid=52870): 14945 kB (148 kB in SwapPss)
+   aiengine(pid=1230):        11481 kB (4 kB in SwapPss)
+   dhardware(pid=62265):      10744 kB (8612 kB in SwapPss)
+   download_server(pid=20151): 9110 kB (24 kB in SwapPss)
+   appgallery_service(pid=11991): 8883 kB (48 kB in SwapPss)
+   pasteboard_service(pid=5290): 5248 kB (2032 kB in SwapPss)
+   advertising_service(pid=54396): 5181 kB
+   av_codec_service(pid=1560): 5078 kB (1296 kB in SwapPss)
+   wallpaper_service(pid=1070): 3336 kB (2680 kB in SwapPss)
+   gamecontroller_server(pid=59832): 2359 kB (16 kB in SwapPss)
+   deviceinfoservice(pid=11081): 1667 kB (116 kB in SwapPss)
+Dist-device: 1596791 kB
+   com.alipay.mobile.client(pid=30152): 1376866 kB (1179001 kB in SwapPss)
+   com.tencent.hm.qqmusic(pid=4984): 171399 kB (108057 kB in SwapPss)
+   video_processing_service(pid=2975): 43043 kB (16852 kB in SwapPss)
+   asset_service(pid=12071):  5483 kB
+Background: 2249857 kB
+   com.ohos.mms(pid=9086):    318679 kB (300438 kB in SwapPss)
+   com.huawei.hmos.photos(pid=6581): 316380 kB (268811 kB in SwapPss)
+   com.huawei.hmos.photos:PickerUIExtensionAbility(pid=4069): 272428 kB (235965 kB in SwapPss)
+   com.huawei.hmos.camera(pid=18613): 264748 kB (222099 kB in SwapPss)
+   com.aliyun.tongyi4ohos(pid=16816): 236583 kB (207840 kB in SwapPss)
+   com.huawei.hmsapp.totemweather(pid=16654): 235128 kB (200299 kB in SwapPss)
+   com.huawei.hmsapp.hiai.vision(pid=20692): 182759 kB (122180 kB in SwapPss)
+   com.ohos.sceneboard:ScreenLockEditUIExtAbility:1923(pid=12485): 78380 kB (65352 kB in SwapPss)
+   com.huawei.hmos.instantshare:SystemShareModalAbility(pid=45498): 74433 kB (66860 kB in SwapPss)
+   com.huawei.hmos.filemanager:sysPicker/filePicker(pid=12106): 50255 kB (48560 kB in SwapPss)
+   com.alipay.mobile.client:render(pid=58017): 43377 kB (27400 kB in SwapPss)
+   com.huawei.hmos.photos:RecentUIExtensionAbility(pid=27471): 41923 kB (37910 kB in SwapPss)
+   com.ohos.contactsdataability(pid=4644): 32844 kB (28513 kB in SwapPss)
+   com.huawei.hmsapp.hiai.core(pid=36121): 27929 kB (24507 kB in SwapPss)
+   com.huawei.hms.pushservice(pid=15937): 27458 kB (7145 kB in SwapPss)
+   com.ohos.telephonydataability(pid=9266): 18684 kB (17969 kB in SwapPss)
+   com.huawei.hmos.numberidentity(pid=62343): 15948 kB (15273 kB in SwapPss)
+   yylx.danmaku.bili(pid=31910): 11921 kB (11627 kB in SwapPss)
+Undefined: 0 kB
+
+Total Pss by Category:
+File-backed Page(1812540 kB):
+      1397861 kB : .so
+       200150 kB : other
+       186952 kB : .hap
+        23285 kB : .ttf
+         3556 kB : .db
+          736 kB : dev
+Anonymous Page(6677693 kB):
+      3840206 kB : native heap
+      1743039 kB : ark ts heap
+      1023606 kB : other
+        70686 kB : stack
+          156 kB : dev
+            0 kB : guard
+GPU(174060 kB):
+       174060 kB : GL
+Graph(303376 kB):
+       303376 kB : Graph
+DMA(303376 kB):
+       303376 kB : Dma
+
+      Total RAM:16018052 kB
+       Free RAM:6633828 kB (5990020 cached + 643808 free)
+       Used RAM:5001130 kB (3443122 total pss + 1558008 kernel)
+       Lost RAM:9430205 kB
+
+Total RAM by Category:
+ Hardware Usage:1870343 kB
+      CMA Usage:0 kB
+   Kernel Usage:1079706 kB
+Processes Usage:8490233 kB
+
+Total Purgeable:
+  Total PurgSum:0 kB
+  Total PurgPin:0 kB

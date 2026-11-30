@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "scope": "P4 checkpoint2 saved-evidence audit; no device execution in this validator",
+  "definitions": {
+    "p50": "sample median",
+    "p90": "nearest rank ceil(0.9*n)",
+    "schedule_formal_rows": "round>=0; excludes two warmup rows per mode",
+    "host_gpu_accounting": "separate scopes; never added",
+    "mode2": "two independent batched workers; not a same-graph async speedup",
+    "roofline": "measured-reference map, not hardware peak or DRAM roof"
+  },
+  "checks": {
+    "csv_files": 180,
+    "csv_data_rows": 6323,
+    "csv_empty_files_preserved": [],
+    "csv_malformed_unused_preserved": [
+      {
+        "path": "device_results\\c2-20261129-221808-smoke\\c2_dynamic_topk_f007_l0_pv\\fine_input_checks.csv",
+        "line": 2,
+        "fields": 7,
+        "expected": 13
+      },
+      {
+        "path": "device_results\\c2-20261129-221808-smoke\\c2_dynamic_topk_f007_l0_qk\\fine_input_checks.csv",
+        "line": 2,
+        "fields": 7,
+        "expected": 13
+      }
+    ],
+    "csv_structure": "PASS",
+    "matrix_groups_recomputed": 48,
+    "matrix_statistics": "PASS",
+    "schedule_groups_recomputed": 6,
+    "failed_schedule_attempt_excluded": true,
+    "schedule_statistics": "PASS",
+    "gap_groups_recomputed": 6,
+    "gap_statistics": "PASS",
+    "slm_pairs_recomputed": 4,
+    "slm_statistics": "PASS",
+    "derived_tables": "PASS",
+    "source_files_hashed": 13,
+    "source_integrity": "PASS",
+    "required_reports": 6,
+    "figures": 8,
+    "deliverables": "PASS"
+  },
+  "hardware_counter_values_obtained": 0,
+  "hardware_counter_fields": "N/A; absence of data is not a hardware-support claim",
+  "historical_k07_steady": "strict FAIL unchanged; diagnostic only; not rerun here",
+  "failed_schedule_run_preserved_and_excluded": "c2-20261129-230801-schedule",
+  "valid_schedule_run": "c2-20261129-231626-schedule"
+}

@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "sources_read": 119,
+  "source_bytes_unchanged": true,
+  "unified_stat_rows": 1646,
+  "order_effect_rows": 242,
+  "paired_comparison_rows": 176,
+  "paired_sample_rows": 18552,
+  "correctness_rows": [
+    {
+      "dataset": "P3.1",
+      "check_type": "raw primary/secondary/final",
+      "records": 72,
+      "passed": 72,
+      "failed": 0
+    },
+    {
+      "dataset": "P4-A/B",
+      "check_type": "two saved-output checks per case",
+      "records": 50,
+      "passed": 50,
+      "failed": 0
+    },
+    {
+      "dataset": "P4-A/B",
+      "check_type": "independent saved-output recheck",
+      "records": 25,
+      "passed": 25,
+      "failed": 0
+    },
+    {
+      "dataset": "SM4-B",
+      "check_type": "native and independent oracle",
+      "records": 16,
+      "passed": 16,
+      "failed": 0
+    },
+    {
+      "dataset": "SM4-B",
+      "check_type": "lifecycle fault injection",
+      "records": 8,
+      "passed": 8,
+      "failed": 0
+    }
+  ],
+  "definitions": {
+    "quantiles": "numpy linear interpolation, q=0.50/0.90/0.99",
+    "std": "population, ddof=0",
+    "outliers": "retained",
+    "early_late": "ceil(25% of retained ordered samples) at each end",
+    "bootstrap": "5000 pair resamples; deterministic seed; percentile 95% CI",
+    "permutation": "10000 paired sign flips where reported; two-sided",
+    "B3": "correctness only; excluded from all performance rankings"
+  }
+}

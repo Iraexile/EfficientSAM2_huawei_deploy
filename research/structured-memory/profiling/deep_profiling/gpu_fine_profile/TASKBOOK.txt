@@ -1,0 +1,770 @@
+# EfficientSAM2 · Mate 80 GPU Profiling 可信性复核与精细性能归因任务书
+
+**任务性质：原始数据审计 + GPU Kernel 级 Profiling + SDPA 实现路径核查**
+
+**优先级：高**
+
+**执行者：Kimi**
+
+**目标设备：Huawei Mate 80 / Kirin 9020 / Maleoon 920 GPU**
+
+**后端：ncnn + Vulkan**
+
+## 0. 任务背景与本轮原则
+
+导师审阅此前的 Profiling 结果后，提出了以下疑问：
+
+1. 原报告中 SDPA 约占 90.7%，GEMM 约占 6.2%，这个比例是否统计正确？
+2. 该比例对应 Memory Attention 子图，还是完整视频分割流水线？
+3. 为什么 SDPA/GEMM 耗时比达到约 14.6？是否存在理论计算量与实际耗时明显不匹配的问题？
+4. 当前 Vulkan SDPA 是否使用了合适的 FlashAttention 或其他高效融合路径？
+5. 能否使用 Vulkan Timestamp、Perfetto、HiTrace 和 DevEco Graphics Profiler 获得更可信的性能分解？
+6. 如果 SDPA 确实是主要瓶颈，是否有必要进一步研究 Query 侧稀疏化？
+
+此外，我们需要确认 P0、P1、P2-A 和 P2-B 以前的关键实验结论是否严谨，避免因统计口径、代码实现、数值误差或不公平对照，错误地调整研究方向。
+
+**本轮第一目标是验证实验结论的可靠性，不是为了找到某个预设瓶颈，也不是为了证明 SDPA 一定需要优化。**
+
+不允许为了获得更好看的结果而修改统计范围、调低正确性标准、删除异常样本或改变基线实现。
+
+---
+
+## 1. Phase 0：历史 Profiling 数据全面审计
+
+先进行代码和原始日志审查，不急于运行新的设备实验。
+
+### 1.1 核查 90.7% 与 6.2% 的准确来源
+
+重点检查：
+
+- `GPU_21_GRAPH_REPORT.md`
+- `GPU_PROFILING_CAPABILITY_AUDIT.md`
+- `experiments/logs/gpu_suite_op_profile.csv`
+- `experiments/logs/gpu_suite_summary.csv`
+- `experiments/native/gpu_graph.cpp`
+- `experiments/summarize_gpu_suite.py`
+- 原始设备运行日志。
+
+目前已有审计显示：
+
+- 90.7% / 6.2% 来自 18 张产生完整 GPU 输出的图的 Host Submit/Wait 汇总，其中包括 16 张 Memory Attention 图和 2 张 Memory Encoder 图。
+- 仅统计 16 张 Memory Attention 图时，SDPA 约 90.96%，GEMM 约 6.11%。
+- 两者均不是 GPU Kernel Time，也不是完整视频端到端时间。
+- 这些 Memory Attention 图是 Full Attention 路径，不是动态稀疏 SMR。
+
+这些是待独立复算的历史结论，不能仅凭已有报告直接判定通过。
+
+**要求重新读取原始 CSV/日志，并独立复算。**
+
+请提供：
+
+1. 18 张有完整 GPU 输出的图各自名称、运行状态与统计权重。
+2. 仅 16 张 Memory Attention 图的独立结果。
+3. 对每一张图单独计算 SDPA、GEMM 及其他操作的比例。
+4. SDPA 与 GEMM 的绝对时间、总时间和分母。
+5. 算子类别是否存在遗漏、重复计时、嵌套计时或错误归类。
+6. 失败图、精度不通过图是否包含在原始统计中，以及纳入原因。
+7. 各图总时间是否可以与子阶段时间求和复核。
+
+特别注意：16 张 Memory Attention 图代表 16 种 Memory 历史长度配置，不等于一帧中的 16 层 Attention，严禁直接把 16 张图的总耗时当作单帧耗时。
+
+### 1.2 核查时间统计代码
+
+逐行审查计时器的起止位置。
+
+区分：
+
+- Host Command Encoding。
+- Vulkan Queue Submit API。
+- Fence/Wait。
+- GPU Kernel。
+- Buffer Upload/Readback。
+- 模型加载、Pipeline 创建和 Shader 编译。
+- 内存分配与释放。
+
+检查 `submit_and_wait()` 的实际覆盖范围。
+
+明确过去的 90.7% 究竟能证明什么、不能证明什么。
+
+**验收要求：所有百分比都能够由原始日志通过独立脚本复现，误差不超过四舍五入造成的 0.1 个百分点。**
+
+任何无法复现的数字，必须标记为待核实，不能沿用。
+
+---
+
+## 2. Phase 1：建立理论计算量与实际算子分类的统一口径
+
+导师怀疑 SDPA/GEMM 的耗时比例异常，因此需要重新审查算子组成和理论 MACs。
+
+### 2.1 建立算子明细
+
+对 Memory Attention 的四层 Attention Block，逐层统计：
+
+- Q Projection。
+- K Projection。
+- V Projection。
+- Q/K 位置编码与 RoPE。
+- QKᵀ。
+- Softmax。
+- Attention × V。
+- Output Projection。
+- FFN 的 Linear 计算。
+- LayerNorm / Activation。
+- Reshape、Transpose、Split、Concat。
+- 数据搬运及其他算子。
+
+要求明确：
+
+**旧 Profiling 中的 GEMM 类别到底包含哪些操作？**
+
+不能直接假设 GEMM 包含所有 QKV、Output Projection 与 FFN。
+
+还要检查 SDPA 分类是否包含多个内部 Kernel，以及 QKᵀ 和 Attention × V 是否已被融合。
+
+### 2.2 重新计算 MACs / FLOPs
+
+必须使用实际源码和真实 Tensor Shape，而非根据模型名称猜测。
+
+已知历史 Trace 表明：
+
+- Query 数量通常为 4096。
+- Query Feature 维度为 256。
+- Memory Feature 输入维度为 64。
+- K/V Projection 为 64→256。
+- 动态 SMR 的 K/V 数量随帧与 Attention 层变化。
+
+这些值必须再次从 Trace 和源码核实。
+
+分别计算：
+
+**G0：Full Attention**
+
+选择 `memattn_k01`、`memattn_k07`、`memattn_steady`。
+
+**E0：Original Dynamic SMR**
+
+至少选择真实 P0 Trace 中 Frame 7、12、17 的四层数据。
+
+每一项都要给出：
+
+- 实际输入、输出 Shape。
+- 数据类型。
+- Head 数量与 Head Dimension。
+- MACs。
+- FLOPs。
+- 理论读取/写入字节。
+- 是否属于 Tensor Core/Matrix Matrix 等实际 GPU 算法可利用的形式。
+- 计算公式及所引用的源码行。
+
+统一注明：1 MAC = 2 FLOPs 是否适用，避免 MACs 与 FLOPs 混用。
+
+对于 FFN，要按实际网络结构计算，不能将全部 GEMM 简单视为 256×256 投影。
+
+### 2.3 特别核查理论与实测的差异
+
+计算：
+
+- SDPA MACs / GEMM MACs。
+- SDPA GPU 时间 / GEMM GPU 时间（实测后填）。
+- 两类算子的有效计算吞吐量。
+- 两者的实际 Kernel Dispatch 数。
+- 是否存在精度、布局、Fusion、Padding 或其他执行机制差异。
+
+**验收要求：必须能明确回答导师提出的 14.6 倍耗时比是否异常，以及异常来自统计口径、不同计算量、Kernel 实现效率，还是当前证据不足。**
+
+不能仅因为耗时比与理论 MACs 比不同，就断言 FlashAttention 实现有缺陷。
+
+---
+
+## 3. Phase 2：SDPA Vulkan 实现路径审查
+
+这是本轮非常重要的一部分。
+
+请检查当前实际使用的 ncnn Vulkan SDPA 代码、Shader 和运行时调度路径。
+
+重点文件包括：
+
+- `dependencies/sdpa_vulkan.cpp`
+- 与其对应的 SPIR-V / GLSL Shader。
+- ncnn Vulkan Pipeline 创建与 Dispatch 代码。
+- `experiments/native/gpu_graph.cpp`
+- 相关构建选项。
+
+### 3.1 必须回答的技术问题
+
+1. 当前 SDPA 是否为单 Kernel 融合实现，还是拆分成多个 Kernel？
+2. 是否采用 Q/K/V 分块？
+3. 是否采用 Online Softmax？
+4. 是否将 QKᵀ Score 矩阵完整写入显存？
+5. 是否存在大型中间 Attention Tensor？
+6. K/V 是如何被读取和复用的？
+7. 是否使用 Shared Memory、Subgroup 或其他硬件协作机制？
+8. Workgroup Size、Tile Size、Head 维度与实际 Query/Key 长度是否匹配？
+9. FP32 是否是当前实际执行精度？
+10. 有无 Padding 带来的额外计算？
+11. 是否存在多余的 Barrier、Buffer Copy 或 CPU/GPU 同步？
+12. 是否存在没有启用的优化分支或 fallback 路径？
+13. 最终在 Mate 80 上运行的实际 Shader 是哪一个？
+
+请给出源码位置、Shader 名称、Pipeline 配置和设备执行证据。
+
+**特别要求：不要只根据函数名包含 SDPA 或 FlashAttention，就判断使用了 FlashAttention。**
+
+如果满足分块、在线 Softmax、融合计算等特征，应明确具体实现；如果不满足，也应按实际实现描述。
+
+不要使用“已经最优”或“完全没有优化”这类无证据结论。
+
+### 3.2 性能问题归因
+
+如果发现某个 Shader 结构可能导致性能下降，先提供：
+
+- 对应代码。
+- 可能增加的访存或计算。
+- 哪些负载受到影响。
+- 是否有真实设备证据。
+- 最小可复现实验建议。
+
+不要立即大幅重写 SDPA。
+
+---
+
+## 4. Phase 3：Mate 80 GPU Kernel 级精细 Profiling
+
+完成旧数据审计和代码路径核查后，进行新的设备实验。
+
+### 4.1 实验原则
+
+沿用 P2-A 已打通的 Vulkan Timestamp 设施。
+
+禁止再用 Host `submit_wait_ms` 冒充 GPU Kernel 时间。
+
+优先选择：
+
+**G0 / Full Attention：**
+
+- K01。
+- K07。
+- Steady。
+
+**E0 / Original Dynamic SMR：**
+
+- Frame 7。
+- Frame 12。
+- Frame 17。
+- 每帧四层 Attention。
+
+E0 必须使用 P0 的真实动态 SMR Token 选择结果、实际 K/V 长度及对应 Q/K/V 数据。
+
+如果设备端尚无法完整执行动态 SMR，应先实现可核验的逐层 Trace Replay，并明确声明它是 Replay，不是完整视频流水线。
+
+不能把 G0 的固定全量 Attention 图当作动态 SMR 的替代品。
+
+### 4.2 时间测量要求
+
+按阶段记录：
+
+1. Gather / Token Selection。
+2. Q Projection。
+3. K Projection。
+4. V Projection。
+5. RoPE。
+6. SDPA。
+7. Output Projection。
+8. FFN。
+9. LayerNorm / Activation。
+10. 其他 Tensor 与 Buffer 操作。
+
+如果某个融合 Kernel 无法内部拆分，只记录可测的融合总耗时，并注明覆盖范围。
+
+**禁止通过随意修改融合 Kernel 来制造细分结果，并将它们当作原始实现耗时。**
+
+如需内部拆分测量，应将其标记为独立诊断实验。
+
+同时记录：
+
+- Host Encoding。
+- Queue Submit。
+- CPU Wait。
+- Dispatch Count。
+- Command Buffer Count。
+- Fence/Barrier Count。
+- 完整 Memory Attention 子图的 GPU 时间。
+- 端到端 Host Wall Time。
+
+### 4.3 Timestamp 校验
+
+检查：
+
+- 时间戳有效位数。
+- Timestamp Period。
+- Query 的放置位置。
+- Timestamp Wraparound。
+- Query Pool 复用。
+- GPU/CPU 同步正确性。
+- Command Buffer 中是否包含额外操作。
+- 空 Dispatch / 空 Query 对的测量开销。
+
+明确所称的 GPU Kernel Time 是否实际包含 Queue 内 Barrier 或其他 GPU 命令。
+
+Timestamp 的测量区间必须与被统计操作对应。
+
+### 4.4 重复性要求
+
+控制并记录：
+
+- 设备与系统版本。
+- Vulkan 驱动版本。
+- GPU 设备名。
+- 运行精度。
+- Shader / SPIR-V 哈希。
+- Workgroup、Tile 配置。
+- 电池电量与供电状态。
+- 设备温度或可获取的热状态。
+- 后台负载。
+- 是否连接性能分析工具。
+- Warm-up 数量。
+- 正式测量次数。
+
+建议：
+
+- Kernel 微基准每配置至少 5 次预热、30 次正式测量。
+- 每组重要结论至少独立重复 3 轮。
+- 耗时较大的完整子图至少重复 10 次，若因设备或时间限制无法完成，说明原因。
+- 报告 P50、P90、Mean、Standard Deviation。
+- 原始数据全部保留。
+
+如存在热降频或结果漂移，不能只保留最快的一组。
+
+不要使用一次运行的偶然最小值代表稳态性能。
+
+---
+
+## 5. Phase 4：Perfetto / HiTrace / DevEco Graphics Profiler
+
+导师明确提到了这几种工具，需要实际调查并尝试。
+
+### 5.1 DevEco Graphics Profiler
+
+请检查当前安装的 DevEco Studio、Frame Profiler 插件以及设备支持情况。
+
+重点确认能否看到：
+
+- Vulkan Compute Dispatch。
+- GPU Kernel Timeline。
+- GPU Busy / Idle。
+- Shader 执行信息。
+- Cache Hit/Miss。
+- DRAM Read/Write。
+- Memory Bandwidth。
+- GPU 利用率。
+- Compute Pipeline Stall。
+
+注意：上述是需要调查的目标，不代表设备已经支持全部指标。
+
+要求输出：
+
+- 工具版本。
+- 设备连接状态。
+- 是否能成功抓取 Compute 负载。
+- 实际支持的 Counter 名称和单位。
+- 原始截图或导出数据。
+- 不支持项目的错误信息。
+- 采集过程是否改变程序性能。
+
+### 5.2 Perfetto / HiTrace
+
+参考：
+
+https://perfetto.dev/docs/getting-started/system-tracing
+
+重点用于：
+
+- CPU 线程执行时间线。
+- Vulkan Queue Submit。
+- Fence Wait。
+- CPU/GPU 同步。
+- 调度阻塞。
+- 线程迁移。
+- GPU 事件（如果实际可用）。
+
+先确认 HarmonyOS 7 上的可用采集方式和权限。
+
+不要假设 Android 的所有 atrace 或 Perfetto 功能都能在 HarmonyOS 上直接使用。
+
+如果设备缺少对应服务、权限或事件源，请保留日志并如实报告。
+
+### 5.3 工具交叉验证
+
+如成功获取多种计时数据，比较：
+
+- Vulkan Timestamp。
+- Host API 计时。
+- Perfetto/HiTrace Timeline。
+- Graphics Profiler GPU Timeline。
+
+明确统计区间是否一致。
+
+如果数值不同，先解释测量边界与工具开销，而不是任选一个结果。
+
+本阶段工具排障应限制时间。硬件 Counter 无法获取时，不阻塞已有 Timestamp 实验，但相关结论必须标记为“未测”。
+
+---
+
+## 6. Phase 5：重新核查 P0–P2-B 历史实验的严谨性
+
+这部分是本轮必须完成的独立检查。
+
+### 6.1 P0
+
+复核原始动态 SMR：
+
+- 是否真正执行了 `build_WB_model` 接入路径。
+- Top-K 与 MTP 是否正确区分。
+- 四层 Mask 是否独立。
+- Mask FIFO 的生成与消费时序是否正确。
+- 首帧、最近帧和对象指针是否正确保留。
+- RoPE 位置是否匹配。
+- N_k 和 N_k_p 是否来自真实 Trace。
+
+尽可能使用已有 Trace、日志和复现脚本，不必重复大量视频推理。
+
+### 6.2 P1
+
+复核：
+
+- Window ID 与 Token ID 映射。
+- 选择后 Token 顺序。
+- 原始 Mask 同内核重放的零误差结论。
+- 18 帧闭环测试的运行条件。
+- IoU 是否确实是相对于 Full Attention，而不是 Ground Truth。
+- Top-K + Any-hit 第 14 帧的异常是否如实保存。
+- Window 冗余统计是否包含或排除强制保留的 Token。
+
+### 6.3 P2-A
+
+重点复核：
+
+- 72/72 正确性检查是否可重跑。
+- PC 和设备输入是否一一对应。
+- Gather / Pack 输出格式是否一致或经过明确映射。
+- 等字节实验是否除了访问粒度还改变了线程映射、索引运算、写入路径等变量。
+- 读取量 2.4～3.9 倍的计算是否正确。
+- GPU Kernel 时间 1.20～1.77 倍是否可从原始测量值复算。
+- `per` 与 `batch` 的工作量是否一致。
+- 0.55 ms 是否只是特定诊断提交模式的 CPU 侧差异。
+
+特别要求：对“等字节实验只有访问粒度一个变量”的旧表述进行严格复核。
+
+因为 Gather 和 Pack 是两个不同 Shader，不能仅凭逻辑读取字节相同就认定其他因素完全相同。
+
+如果存在实现差异，应明确列出并相应缩小结论范围。
+
+### 6.4 P2-B v2
+
+复核：
+
+- 真实 K/V 输入维度 64、投影维度 256。
+- 完整 K/V 长度是否包含所有强制保留部分。
+- Frame 7 四层 FLOPs 的 +17.2% 是否能够由独立脚本复算。
+- 理论 FLOPs 是否被错误解释成 Kernel Time。
+- 代码审查结论是否被错误描述为真机实测结论。
+
+任何发现的错误都必须生成 Errata，而不是无痕覆盖历史报告。
+
+---
+
+## 7. 正确性与性能实验必须同时通过的检查
+
+本轮最重要的要求是：
+
+**一个 Kernel 即使很快，只要计算不正确，就不能被视为有效的性能优化结果。**
+
+### 7.1 正确性
+
+每个设备实验至少记录：
+
+- Case ID。
+- 图名、帧号、层号。
+- 输入 Shape、Dtype。
+- GPU Output Shape、Dtype。
+- Reference 来源。
+- Max Absolute Error。
+- Max Relative Error。
+- Relative L2 Error。
+- RMS Error。
+- NaN/Inf Count。
+- 超出容差的元素数与比例。
+- Pass/Fail。
+
+沿用历史严格阈值：
+
+`abs(gpu - ref) <= 1e-4 + 1e-4 * abs(ref)`
+
+对于不同精度模式，另设明确阈值，但必须在实验前确定并同时保留与 FP32 参考的偏差。
+
+历史 K03–steady 已出现严格数值容差超限，不能因为这些图成功在 GPU 上执行，就认为其数值正确。
+
+如果本轮需要使用这些图进行性能分析，可以继续测量，但必须明确标注为“执行成功、数值精度未达原标准的诊断样本”。
+
+如出现明显数值错误，优先定位首次发生差异的算子，不能将该样本直接用于算法有效性或最终加速结论。
+
+### 7.2 性能
+
+至少区分：
+
+- 正确且完成 Profiling。
+- 正确但 Profiling 不完整。
+- 可以执行但数值错误。
+- 设备不支持。
+- 无法运行。
+- 数据缺失。
+
+任何失败或缺失不得从汇总表中静默删除。
+
+---
+
+## 8. 最终实验结果的明确交付要求
+
+请交付以下内容。
+
+### 8.1 主报告
+
+建议命名：
+
+`GPU_FINE_PROFILING_VALIDATION_REPORT.md`
+
+必须包含：
+
+1. Executive Summary。
+2. 历史 90.7% / 6.2% 的复核结论。
+3. 原始统计范围与误差来源。
+4. SDPA/GEMM 理论计算量对照。
+5. Vulkan SDPA 实现路径审查。
+6. GPU Kernel 级真实时间分解。
+7. Full Attention 与 Dynamic SMR 的差异。
+8. 调度与同步开销。
+9. Graphics Profiler / Perfetto / HiTrace 调查结果。
+10. P0–P2-B 历史结论再审核。
+11. 证据不足、无法测量及仍未解决的问题。
+12. 是否支持继续研究 Query 侧稀疏化。
+13. 推荐的下一阶段研究工作。
+
+### 8.2 必须出现的结果表
+
+**表 A：历史比例来源复核**
+
+| Scope | 图数量 | Timing 类型 | SDPA ms | GEMM ms | 总 ms | SDPA % | GEMM % |
+|---|---|---|---|---|---|---|---|
+
+必须包含 18 图、16 张 Memory Attention 图，以及各代表图分别统计的结果。
+
+**表 B：理论算量**
+
+| 图/Frame/Layer | Nq | Nk | Dtype | SDPA GFLOPs | GEMM GFLOPs | SDPA/GEMM |
+|---|---|---|---|---|---|---|
+
+**表 C：真实 GPU Kernel Profiling**
+
+| Case | Stage | Dispatch 数 | GPU P50 ms | GPU P90 ms | Host 时间 | 正确性 |
+|---|---|---|---|---|---|---|
+
+**表 D：Full 与动态 SMR 对照**
+
+| Case | G0/E0 | Nk | SDPA GPU ms | Projection GPU ms | 其他 GPU ms | 总 GPU ms | 正确性 |
+|---|---|---|---|---|---|---|---|
+
+如果某个字段当前无法实测，填 N/A，并解释原因，不得用理论值替代。
+
+**表 E：SDPA 内部实现证据**
+
+| 机制 | 是否支持 | 代码位置 | 运行时证据 | 性能影响证据 |
+|---|---|---|---|---|
+
+包括 Fusion、Tiling、Online Softmax、Score Materialization、Pipeline、精度等。
+
+**表 F：历史结论复核**
+
+| 历史结论 | 原报告证据 | 复核方法 | 结果 | 是否需要修正 |
+|---|---|---|---|---|
+
+### 8.3 图表
+
+至少输出：
+
+1. 旧 Host 口径与新 GPU Kernel 口径的占比对比。
+2. 各算子 GPU Kernel 时间分布。
+3. 不同 Nk 下的 SDPA 时间变化。
+4. 理论 FLOPs 与实际 GPU 时间关系。
+5. CPU Submit/Wait 与 GPU 执行的时间线。
+6. 如果有可用硬件 Counter，附带对应分析图。
+
+所有图必须保留：
+
+- 原始单位。
+- 数据来源。
+- 统计口径。
+- 样本数。
+- 是否为理论值或实测值。
+
+不准把不同计时口径的数据混在同一张图中而不标注。
+
+### 8.4 原始产物
+
+要求保留：
+
+- 原始设备日志。
+- Timestamp 原始采样。
+- CPU 侧 Trace。
+- Profiler 导出文件或失败日志。
+- Kernel、Shader 源代码及哈希。
+- 构建参数。
+- 输入数据索引和校验和。
+- PC/GPU 正确性比较结果。
+- 结果解析脚本。
+- FLOPs 计算脚本。
+- 汇总 CSV。
+- 复现实验步骤。
+
+所有聚合统计都必须能够从原始数据重新生成。
+
+建议使用独立目录：
+
+`pc/structured_memory/gpu_fine_profile/`
+
+`pc/device_results/gpu_fine_profile/`
+
+具体目录以现有工程约定为准，不覆盖历史 P0–P2-B 产物。
+
+---
+
+## 9. 结果证据等级与禁止事项
+
+继续使用以下证据区分：
+
+- **A：设备 GPU 实测。** 例如经过验证的 Vulkan Timestamp。
+- **B：直接观测或代码埋点。** 例如 Dispatch 数、Host 时间、实际 Tensor Shape。
+- **C：理论计算。** 例如 FLOPs、逻辑搬运量。
+- **D：未能获取。** 例如当前尚不可用的 DRAM Counter。
+
+每一个主要性能结论都要标记证据等级。
+
+禁止：
+
+1. 用 Host Submit/Wait 推断纯 GPU Kernel 百分比。
+2. 用理论 MACs 直接推断实际 GPU 耗时。
+3. 用 Kernel 时间倒推真实 DRAM 流量。
+4. 将 Full Attention 的结果当成动态 SMR 结果。
+5. 将 16 张 Memory 长度图视为一帧 16 层。
+6. 不经过代码审查就断言启用了 FlashAttention。
+7. 不经过实测就断言 SDPA 存在严重低效。
+8. 因负面结果而修改或隐藏原始测试数据。
+9. 降低正确性标准以使旧实验通过。
+10. 在没有完整流水线测量时报告整帧端到端 FPS 或加速倍率。
+
+---
+
+## 10. Query 侧稀疏化：本轮只评估研究可行性
+
+导师建议考虑 Query 侧稀疏化，但本轮不要直接实现训练算法。
+
+请先评估：
+
+1. 当前 Memory Attention 中四层 Query 是否始终为 4096。
+2. Query 在计算图中如何参与历史 Memory 交互。
+3. 是否存在可以跳过完整 Cross-Attention 的 Query。
+4. 跳过后如何恢复完整的空间特征输出。
+5. 是否能够使用历史帧特征、低运动区域或显著性信息进行选择。
+6. Query 选择器自身的计算与访存开销。
+7. 对 RoPE、残差连接、LayerNorm 和后续层的影响。
+8. 是否已有类似方法，创新空间在哪里。
+9. 在理论上减少 Query 数量可以减少多少 SDPA FLOPs。
+10. 如果实际 GPU 瓶颈不是 SDPA，该方向是否仍值得研究。
+
+至少区分：
+
+- 理论可减少的 FLOPs。
+- 实际可消除的 Kernel 工作量。
+- Query Selection 的额外成本。
+- 质量与时序稳定性风险。
+
+这里仅形成研究可行性分析，不开展完整算法训练或端侧部署。
+
+---
+
+## 11. 执行顺序与停止条件
+
+按照以下顺序执行：
+
+**阶段 A：历史数据审计与 FLOPs 复核。**
+
+先修复所有统计口径错误。若 90.7% 等历史结果无法复现，必须先报告原因。
+
+**阶段 B：SDPA 源码及 Shader 审查。**
+
+明确实际实现路径和可能的性能问题。
+
+**阶段 C：GPU Timestamp 精细测量。**
+
+优先 K01、K07、steady；再补充动态 SMR 的真实 Trace Replay。
+
+**阶段 D：Perfetto / HiTrace / Graphics Profiler。**
+
+在限定时间内尝试可用的工具与 Counter，不因工具不可用而无限排障。
+
+**阶段 E：结果复核与研究方向判断。**
+
+完成报告后暂停。
+
+以下情况必须及时停止对应子任务并说明原因：
+
+- GPU 输出与参考严重不一致。
+- Timestamp 测量不稳定或计时边界不可信。
+- 新旧实验输入或计算路径不可比。
+- 某个工具缺少必要权限或不支持目标事件。
+- 需要修改原始模型数学语义才能继续 Profiling。
+- 实验结果依赖于未经验证的数值修补。
+
+在这些情况下，可继续不依赖该问题的其他审计工作，但不能生成无依据的结论。
+
+---
+
+## 12. 工程约束
+
+- 保留所有历史 P0–P2-B 报告和原始数据。
+- 不修改模型权重。
+- 不覆盖原始 ONNX。
+- 不合并 PR #2。
+- 不继续 NPU。
+- 不开发完整 Structured Window 系统。
+- 不直接实施 Query 稀疏化算法。
+- 新的性能埋点尽量采用独立分支或独立实验路径。
+- 若必须修改执行器，保留旧执行方式作为对照。
+- 不推送远程仓库。
+- 不上传权重、Golden Tensor 或敏感设备数据。
+- 不把诊断执行的性能结果冒充生产级完整流水线性能。
+
+完成后提交报告与全部本地实验产物，停止等待审核。
+
+---
+
+## 13. 本轮最终必须回答的 8 个问题
+
+最终报告开头必须用简明结论逐条回答：
+
+**Q1.** 原来 90.7% SDPA / 6.2% GEMM 的统计是否正确？准确分母、范围、单位是什么？
+
+**Q2.** 对 16 张 Memory Attention 图重新统计后，比例是多少？动态 SMR 的比例又是多少？
+
+**Q3.** 用真实 GPU Timestamp 测量后，SDPA 是否仍然是主要耗时项？分别占 Memory Attention 子图和所测执行路径的多少？
+
+**Q4.** SDPA/GEMM 的理论 MACs 比与实测时间比为何不同？异常是否具有可复现性？
+
+**Q5.** 当前 ncnn Vulkan SDPA 究竟采用什么计算实现？是否有明确证据显示其不是高效路径？
+
+**Q6.** Perfetto、HiTrace、Graphics Profiler 在 Mate 80 上实际能测到哪些指标？哪些仍不可获得？
+
+**Q7.** 经过独立复核后，P0–P2-B 的主要实验结论有哪些可以保留，哪些需要修正或降低置信度？
+
+**Q8.** 如果导师希望继续研究 Query 侧稀疏化，现有 Profiling 是否提供了足够的研究动机？还缺什么关键实验？
+
+**任务完成标准不是得出“SDPA 很慢”，而是获得可复现、能够审计、统计口径清楚的 GPU Profiling 结果，并据此判断下一阶段是否值得研究 Query 侧稀疏化。**

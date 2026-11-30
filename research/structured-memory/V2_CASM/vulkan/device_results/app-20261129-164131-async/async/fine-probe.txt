@@ -1,0 +1,22 @@
+DEVICE name=Maleoon 920 api=4206901 driver=3104880233 vendor=6629 device=536875008 compute_queue=0
+LIMITS storage_range=1073741824 storage_offset_alignment=256 noncoherent_atom=64 timestamp_period=156.25 timestamp_bits=64 workgroup_invocations=512 max_x=512 fence_core=1
+HEAP 0 bytes=16015036416 flags=1
+HEAP 1 bytes=671088640 flags=1
+MEMORY_TYPE 0 heap=0 flags=7
+MEMORY_TYPE 1 heap=0 flags=11
+MEMORY_TYPE 2 heap=0 flags=17
+MEMORY_TYPE 3 heap=1 flags=33
+SUBGROUP size=64 stages=48 operations=511
+TIMELINE supported=1 enabled=0
+BUFFER logical=12288 allocation_request=12288 binding_alignment=256 type=0 flags=7
+BUFFER logical=4096 allocation_request=4096 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1 generation=1
+SUBMIT leases=1
+SUBMIT leases=2
+TWO_SUBMISSIONS_IN_FLIGHT fence0=1 fence1=1 reuse_blocked=1
+FENCE_COMPLETE
+FENCE_COMPLETE
+ASYNC_LEASE_TEST_COMPLETED bitwise_copy=PASS
+APP_CASM_EXIT=0

@@ -1,0 +1,57 @@
+{
+  "case": "dynamic_topk_f012_l1",
+  "config": "topk",
+  "frame": 12,
+  "layer": 1,
+  "source_npz": "pc\\structured_memory\\p1\\layer_io\\topk\\layerio_f012_l1.npz",
+  "source_npz_sha256": "18fb8bb0d26500b29c1fc9f5bd2e7c76285d9b0a8e823192f2f4d4fa23941fa7",
+  "source_shapes": {
+    "q": [
+      1,
+      4096,
+      256
+    ],
+    "k": [
+      1,
+      28720,
+      64
+    ],
+    "v": [
+      1,
+      28720,
+      64
+    ],
+    "out": [
+      1,
+      4096,
+      256
+    ],
+    "num_k_exclude_rope": [],
+    "mem_mask": [
+      20480
+    ]
+  },
+  "N_k": 28720,
+  "N_k_p": 9260,
+  "mask_kept": 1020,
+  "num_k_exclude_rope": 48,
+  "Nq": 4096,
+  "heads": 1,
+  "head_dim": 256,
+  "dtype": "float32",
+  "pc_reconstruction_maxabs": 0.0,
+  "pc_reconstruction_violations": 0,
+  "device_scope": "SDPA + output projection only; selection/QKV projection/RoPE are PC-derived inputs",
+  "status": "PREPARED",
+  "ncnn_operator_counts": {
+    "Gemm": 1,
+    "Input": 3,
+    "Permute": 1,
+    "Reshape": 1,
+    "SDPA": 1
+  },
+  "onnx_sha256": "c69f916a783f244a0cb9c71aa8f1170e5bf13f05b46ebc662101c67c192ee3d5",
+  "ncnn_param_sha256": "c3dfef4ae31ff188feb7955a99ce0d164195c10997567445ebfb9c18ed6ef333",
+  "ncnn_bin_sha256": "6b0293f76b6b40b30cb944f49e2b322cac0a62300651604b09c4d87cd43b76d3",
+  "reference": "original WB final output in source NPZ"
+}

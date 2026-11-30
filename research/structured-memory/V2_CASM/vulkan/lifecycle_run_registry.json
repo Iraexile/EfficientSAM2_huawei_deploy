@@ -1,0 +1,17 @@
+{
+  "diagnostic_fp32_correct": "life-20261129-172320-correct",
+  "diagnostic_O0_profile": "life-20261129-172641-profile",
+  "diagnostic_O0_extended": "life-20261129-174320-extended",
+  "exclusions": {
+    "life-20261129-171730-correct": "missing SPIR-V delivery assets; not GPU failure",
+    "life-20261129-171918-correct": "superseded pre-refinement scheduler",
+    "life-20261129-172214-correct": "stale HAP after failed build; not final evidence",
+    "life-20261129-174320-extended/*capacity*": "asset hard-link rejected before GPU capacity trial"
+  },
+  "final_correct": "life-20261129-194408-correct-fair",
+  "final_profile": "life-20261129-194534-final-fair",
+  "final_extended": "life-20261129-194534-final-fair",
+  "final_capacity": "life-20261129-194534-final-fair",
+  "prefair_correct": "life-20261129-175206-correct",
+  "prefair_profile": "life-20261129-175347-final"
+}

@@ -1,0 +1,61 @@
+[
+  {
+    "shader": "compact",
+    "bindings": [
+      0,
+      1
+    ],
+    "push_offsets": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28
+    ],
+    "array_stride": 4,
+    "status": "PASS"
+  },
+  {
+    "shader": "gather",
+    "bindings": [
+      0,
+      1,
+      2
+    ],
+    "push_offsets": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28
+    ],
+    "array_stride": 4,
+    "status": "PASS"
+  },
+  {
+    "shader": "position",
+    "bindings": [
+      2,
+      3,
+      4
+    ],
+    "push_offsets": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28
+    ],
+    "array_stride": 4,
+    "status": "PASS"
+  }
+]

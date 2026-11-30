@@ -1,0 +1,12 @@
+{
+  "name": "thermal_values",
+  "argv": [
+    "D:\\DevEco Studio\\sdk\\default\\openharmony\\toolchains\\hdc.exe",
+    "shell",
+    "for p in /sys/class/thermal/thermal_zone*/temp; do echo NODE:$p; cat $p 2>&1; done"
+  ],
+  "started_utc": "2026-11-30T05:01:50.147776+00:00",
+  "exit_code": 0,
+  "stdout": "NODE:/sys/class/thermal/thermal_zone*/temp\r\n/bin/sh: cat: /sys/class/thermal/thermal_zone*/temp: No such file or directory\r\n",
+  "stderr": ""
+}

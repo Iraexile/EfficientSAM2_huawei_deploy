@@ -1,0 +1,19 @@
+run,policy,layout,mode,frames,mask_changes,segmentation_violations,segmentation_maxabs,binary_mask_changes,iou_vs_online_smr_mean,iou_min,cross_violations,first_divergence,gpu_peak_allocated,final_predictor_memory_bytes,peak_pool_payload,wall_with_validation_ms
+mtp_A_dense_segment,mtp,A_dense,segment,18,0,0,0,0,1.0,1.0,0,None,2839982080,0,8388608,6963.1367
+mtp_A_dense_strict,mtp,A_dense,strict,18,0,0,0,0,1.0,1.0,0,None,2839982080,0,8388608,8787.0646
+mtp_B_union_segment,mtp,B_union,segment,18,0,0,0,0,1.0,1.0,0,None,2839982080,0,7340032,6922.7042
+mtp_B_union_strict,mtp,B_union,strict,18,0,0,0,0,1.0,1.0,0,None,2839982080,0,7340032,6983.6698
+mtp_baseline_strict,mtp,baseline,strict,18,0,0,0,0,1.0,1.0,0,None,2855715328,9437184,0,3934.7188
+mtp_D_binary_segment,mtp,D_binary,segment,18,2,0,0.0006322860717773438,3,0.9999918299210618,0.9999468565658712,858,"{'frame': 8, 'layer': 0, 'test': 'memory_feature', 'maxabs': 0.0078125, 'violations': 35, 'elements': 709248}",2839982080,0,7340032,6900.2845
+mtp_D_binary_strict,mtp,D_binary,strict,18,0,0,0,0,1.0,1.0,0,None,2839982080,0,7340032,6896.2568
+mtp_E_gray_segment,mtp,E_gray,segment,18,2,0,0.0003485679626464844,2,0.99999432120158,0.9999468565658712,880,"{'frame': 8, 'layer': 0, 'test': 'memory_feature', 'maxabs': 0.0078125, 'violations': 39, 'elements': 709248}",2839982080,0,7340032,6935.9086
+mtp_E_gray_strict,mtp,E_gray,strict,18,0,0,0,0,1.0,1.0,0,None,2839982080,0,7340032,6860.9141
+topk_A_dense_segment,topk,A_dense,segment,18,0,0,0,0,1.0,1.0,0,None,2839982080,0,8388608,6712.2348
+topk_A_dense_strict,topk,A_dense,strict,18,0,0,0,0,1.0,1.0,0,None,2839982080,0,8388608,8579.4867
+topk_B_union_segment,topk,B_union,segment,18,0,0,0,0,1.0,1.0,0,None,2839982080,0,7340032,6758.2477
+topk_B_union_strict,topk,B_union,strict,18,0,0,0,0,1.0,1.0,0,None,2839982080,0,7340032,6684.3092
+topk_baseline_strict,topk,baseline,strict,18,0,0,0,0,1.0,1.0,0,None,2855715328,9437184,0,4614.2688
+topk_D_binary_segment,topk,D_binary,segment,18,0,120,0.0021877288818359375,0,1.0,1.0,1594,"{'frame': 8, 'layer': 0, 'test': 'memory_feature', 'maxabs': 0.0078125, 'violations': 39, 'elements': 589568}",2839982080,0,7340032,6815.5944
+topk_D_binary_strict,topk,D_binary,strict,18,0,0,0,0,1.0,1.0,0,None,2839982080,0,7340032,6735.7249
+topk_E_gray_segment,topk,E_gray,segment,18,0,251,0.002204418182373047,1,0.9999972683864906,0.9999508309568296,1701,"{'frame': 8, 'layer': 0, 'test': 'memory_feature', 'maxabs': 0.0078125, 'violations': 35, 'elements': 589568}",2839982080,0,7340032,6795.7428
+topk_E_gray_strict,topk,E_gray,strict,18,0,0,0,0,1.0,1.0,0,None,2839982080,0,7340032,6668.8887

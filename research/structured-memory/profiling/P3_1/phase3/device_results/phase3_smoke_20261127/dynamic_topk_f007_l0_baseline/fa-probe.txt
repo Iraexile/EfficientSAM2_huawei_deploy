@@ -1,0 +1,99 @@
+FINE_BASE=/data/storage/el2/base/haps/entry/files/gpu-fa-phase3/dynamic_topk_f007_l0_baseline
+FINE_DEVICE name=Maleoon 920 driver=3104880233 api=4206901 vendor=6629 device=536875008
+FINE_TIMESTAMP period_ns=156.25 valid_bits=64 compute_queue_family=0 compute_queue_count=2 iterations=2 cold=1 warmup=1 measured=0 scope=correctness_smoke
+FA_VULKAN_LIMITS maxComputeSharedMemorySize=32768 maxComputeWorkGroupInvocations=512 maxComputeWorkGroupSize=512,512,512 maxComputeWorkGroupCount=65535,65535,65535 maxPushConstantsSize=256 maxStorageBufferRange=1073741824 minStorageBufferOffsetAlignment=256 maxPerStageDescriptorStorageBuffers=500000 maxBoundDescriptorSets=8
+FA_SUBGROUP size=64 min=32 max=64 maxComputeWorkGroupSubgroups=16 supportedOperations=0x1ff basic=1 vote=2 arithmetic=4 ballot=8 shuffle=16 shuffleRelative=32 clustered=64 quad=128 sizeControl=1 fullSubgroups=1
+FA_FP32_OPTIONS fp16_packed=0 fp16_storage=0 fp16_arithmetic=0 cooperative_matrix=disabled_for_C0 input_compute_output=float32 scale_default=0.0625 actual_register_count=N/A spill_count=N/A reason=core_vulkan_has_no_generic_query
+FINE_MAP index=0 type=Input name=in0 vulkan=1 metadata=1
+FINE_MAP index=1 type=Input name=in1 vulkan=1 metadata=1
+FINE_MAP index=2 type=Input name=in2 vulkan=1 metadata=1
+FINE_MAP index=3 type=SDPA name=sdpa_3 vulkan=1 metadata=0
+FINE_MAP index=4 type=Permute name=permute_1 vulkan=1 metadata=0
+FINE_MAP index=5 type=Reshape name=reshape_2 vulkan=1 metadata=0
+FINE_MAP index=6 type=Gemm name=gemm_0 vulkan=1 metadata=0
+FINE_LOAD ms=778.714375
+FINE_RUNTIME_SDPA layer=sdpa_3 flash=0 experimental_fp32=0 coopmat=0 qk_local=8,8,1 qkv_local=8,8,1 fa_local=0,0,0 softmax= path=FP32_NONFUSED_QK_SOFTMAX_QKV c0_static_shared_bytes=0 full_score_buffer_in_flash=0
+FINE_EMPTY iteration=0 phase=cold gpu_ms=0.00546875 encode_ms=0.044375 submit_wait_ms=0.654687
+FINE_EMPTY iteration=1 phase=warmup gpu_ms=0.00703125 encode_ms=0.004531 submit_wait_ms=1.404688
+FINE_INPUT name=in0 dims=3 w=256 h=4096 d=1 c=1 batch=1 dtype=float32
+FA_ALLOC event=malloc ptr=0x5aaa82f680 requested_bytes=4194304 live_bytes=4194304 peak_bytes=4194304
+FINE_INPUT name=in1 dims=3 w=256 h=9240 d=1 c=1 batch=1 dtype=float32
+FA_ALLOC event=malloc ptr=0x5aaa827200 requested_bytes=9461760 live_bytes=13656064 peak_bytes=13656064
+FINE_INPUT name=in2 dims=3 w=256 h=9240 d=1 c=1 batch=1 dtype=float32
+FA_ALLOC event=malloc ptr=0x5aaa82fbc0 requested_bytes=9461760 live_bytes=23117824 peak_bytes=23117824
+FINE_UPLOAD ms=62.483438 bytes=23117824 includes_file_read=1
+FINE_ITERATION_BEGIN graph=dynamic_topk_f007_l0_baseline iteration=0 phase=cold
+FA_ALLOC event=malloc ptr=0x5aaa82f9c0 requested_bytes=4194304 live_bytes=27312128 peak_bytes=27312128
+FA_ALLOC event=malloc ptr=0x5aaa82fc80 requested_bytes=9461760 live_bytes=36773888 peak_bytes=36773888
+FA_ALLOC event=malloc ptr=0x5aaa827380 requested_bytes=9461760 live_bytes=46235648 peak_bytes=46235648
+FA_ALLOC event=malloc ptr=0x5aaa8273c0 requested_bytes=151388160 live_bytes=197623808 peak_bytes=197623808
+FA_ALLOC event=malloc ptr=0x5aaa82fa40 requested_bytes=16384 live_bytes=197640192 peak_bytes=197640192
+FA_ALLOC event=malloc ptr=0x5aaa82f980 requested_bytes=16384 live_bytes=197656576 peak_bytes=197656576
+FA_ALLOC event=free ptr=0x5aaa82f980 requested_bytes=16384 live_bytes=197640192 peak_bytes=197656576
+FA_ALLOC event=free ptr=0x5aaa82fa40 requested_bytes=16384 live_bytes=197623808 peak_bytes=197656576
+FA_ALLOC event=malloc ptr=0x5aaa82f980 requested_bytes=4194304 live_bytes=201818112 peak_bytes=201818112
+FA_ALLOC event=free ptr=0x5aaa8273c0 requested_bytes=151388160 live_bytes=50429952 peak_bytes=201818112
+FINE_OP graph=dynamic_topk_f007_l0_baseline iteration=0 phase=cold index=3 name=sdpa_3 type=SDPA gpu_ms=1883.3513 encode_ms=24.782344 submit_wait_ms=1885.322188 query_read_ms=0.019844 workgroups=0 dispatches=6 barriers=16 live=50429952 peak=201818112
+FINE_COMPARE graph=dynamic_topk_f007_l0_baseline iteration=0 phase=cold label=sdpa_3/ONNX_REFERENCE maxabs=2.82526016e-05 maxrel=0.474183098 rel_l2=1.15541455e-05 rms=1.55604084e-06 violations=0 total=1048576 nonfinite=0 pass=1
+FINE_COMPARE graph=dynamic_topk_f007_l0_baseline iteration=0 phase=cold label=sdpa_3/PC_GOLDEN maxabs=2.84612179e-05 maxrel=0.399462064 rel_l2=1.18605032e-05 rms=1.59729836e-06 violations=0 total=1048576 nonfinite=0 pass=1
+FINE_READBACK graph=dynamic_topk_f007_l0_baseline iteration=0 blob=3 bytes=4194304 ms=6.321562
+FA_ALLOC event=free ptr=0x5aaa82f9c0 requested_bytes=4194304 live_bytes=46235648 peak_bytes=201818112
+FA_ALLOC event=free ptr=0x5aaa82fc80 requested_bytes=9461760 live_bytes=36773888 peak_bytes=201818112
+FA_ALLOC event=free ptr=0x5aaa827380 requested_bytes=9461760 live_bytes=27312128 peak_bytes=201818112
+FA_ALLOC event=malloc ptr=0x5aaa82f9c0 requested_bytes=4194304 live_bytes=31506432 peak_bytes=201818112
+FA_ALLOC event=malloc ptr=0x5aaa7dddc0 requested_bytes=4194304 live_bytes=35700736 peak_bytes=201818112
+FA_ALLOC event=free ptr=0x5aaa82f9c0 requested_bytes=4194304 live_bytes=31506432 peak_bytes=201818112
+FINE_OP graph=dynamic_topk_f007_l0_baseline iteration=0 phase=cold index=4 name=permute_1 type=Permute gpu_ms=2.77703125 encode_ms=0.163750 submit_wait_ms=6.529063 query_read_ms=0.053594 workgroups=0 dispatches=2 barriers=6 live=31506432 peak=201818112
+FA_ALLOC event=free ptr=0x5aaa82f980 requested_bytes=4194304 live_bytes=27312128 peak_bytes=201818112
+FA_ALLOC event=malloc ptr=0x5aaa736000 requested_bytes=1024 live_bytes=27313152 peak_bytes=201818112
+FA_ALLOC event=malloc ptr=0x5aaa827380 requested_bytes=4194304 live_bytes=31507456 peak_bytes=201818112
+FA_ALLOC event=free ptr=0x5aaa736000 requested_bytes=1024 live_bytes=31506432 peak_bytes=201818112
+FA_ALLOC event=malloc ptr=0x5aaa8275c0 requested_bytes=4194304 live_bytes=35700736 peak_bytes=201818112
+FA_ALLOC event=free ptr=0x5aaa827380 requested_bytes=4194304 live_bytes=31506432 peak_bytes=201818112
+FINE_OP graph=dynamic_topk_f007_l0_baseline iteration=0 phase=cold index=6 name=gemm_0 type=Gemm gpu_ms=16.399844 encode_ms=0.400938 submit_wait_ms=22.658907 query_read_ms=0.020625 workgroups=0 dispatches=3 barriers=11 live=31506432 peak=201818112
+FINE_COMPARE graph=dynamic_topk_f007_l0_baseline iteration=0 phase=cold label=gemm_0/ONNX_REFERENCE maxabs=2.77161598e-05 maxrel=6.38916016 rel_l2=9.91326558e-06 rms=1.61809927e-06 violations=0 total=1048576 nonfinite=0 pass=1
+FINE_READBACK graph=dynamic_topk_f007_l0_baseline iteration=0 blob=out0 bytes=4194304 ms=11.436719
+FA_ALLOC event=free ptr=0x5aaa7dddc0 requested_bytes=4194304 live_bytes=27312128 peak_bytes=201818112
+FINE_ITERATION_SUMMARY graph=dynamic_topk_f007_l0_baseline iteration=0 phase=cold input_prepare_ms=22.524219 sum_layer_gpu_ms=1902.52817 encode_ms=25.347032 submit_wait_ms=1914.510158 readback_ms=17.758281 compare_save_ms=472.139062 wall_ms=2485.575156 peak=201818112 checkpoints=2 result=0
+FA_ALLOC event=free ptr=0x5aaa8275c0 requested_bytes=4194304 live_bytes=23117824 peak_bytes=201818112
+FINE_ITERATION_BEGIN graph=dynamic_topk_f007_l0_baseline iteration=1 phase=warmup
+FA_ALLOC event=malloc ptr=0x5aaa7dddc0 requested_bytes=4194304 live_bytes=27312128 peak_bytes=201818112
+FA_ALLOC event=malloc ptr=0x5aaa579e00 requested_bytes=9461760 live_bytes=36773888 peak_bytes=201818112
+FA_ALLOC event=malloc ptr=0x5aaa82fc80 requested_bytes=9461760 live_bytes=46235648 peak_bytes=201818112
+FA_ALLOC event=malloc ptr=0x5aaa82f980 requested_bytes=151388160 live_bytes=197623808 peak_bytes=201818112
+FA_ALLOC event=malloc ptr=0x5aaa82f8c0 requested_bytes=16384 live_bytes=197640192 peak_bytes=201818112
+FA_ALLOC event=malloc ptr=0x5aaa7ddec0 requested_bytes=16384 live_bytes=197656576 peak_bytes=201818112
+FA_ALLOC event=free ptr=0x5aaa7ddec0 requested_bytes=16384 live_bytes=197640192 peak_bytes=201818112
+FA_ALLOC event=free ptr=0x5aaa82f8c0 requested_bytes=16384 live_bytes=197623808 peak_bytes=201818112
+FA_ALLOC event=malloc ptr=0x5aaa82f8c0 requested_bytes=4194304 live_bytes=201818112 peak_bytes=201818112
+FA_ALLOC event=free ptr=0x5aaa82f980 requested_bytes=151388160 live_bytes=50429952 peak_bytes=201818112
+FINE_OP graph=dynamic_topk_f007_l0_baseline iteration=1 phase=warmup index=3 name=sdpa_3 type=SDPA gpu_ms=1909.47802 encode_ms=0.449531 submit_wait_ms=1912.691406 query_read_ms=0.020000 workgroups=0 dispatches=6 barriers=16 live=50429952 peak=201818112
+FINE_COMPARE graph=dynamic_topk_f007_l0_baseline iteration=1 phase=warmup label=sdpa_3/ONNX_REFERENCE maxabs=2.82526016e-05 maxrel=0.474183098 rel_l2=1.15541455e-05 rms=1.55604084e-06 violations=0 total=1048576 nonfinite=0 pass=1
+FINE_COMPARE graph=dynamic_topk_f007_l0_baseline iteration=1 phase=warmup label=sdpa_3/PC_GOLDEN maxabs=2.84612179e-05 maxrel=0.399462064 rel_l2=1.18605032e-05 rms=1.59729836e-06 violations=0 total=1048576 nonfinite=0 pass=1
+FINE_READBACK graph=dynamic_topk_f007_l0_baseline iteration=1 blob=3 bytes=4194304 ms=12.354844
+FA_ALLOC event=free ptr=0x5aaa7dddc0 requested_bytes=4194304 live_bytes=46235648 peak_bytes=201818112
+FA_ALLOC event=free ptr=0x5aaa579e00 requested_bytes=9461760 live_bytes=36773888 peak_bytes=201818112
+FA_ALLOC event=free ptr=0x5aaa82fc80 requested_bytes=9461760 live_bytes=27312128 peak_bytes=201818112
+FA_ALLOC event=malloc ptr=0x5aaa82fa40 requested_bytes=4194304 live_bytes=31506432 peak_bytes=201818112
+FA_ALLOC event=malloc ptr=0x5aaa82f040 requested_bytes=4194304 live_bytes=35700736 peak_bytes=201818112
+FA_ALLOC event=free ptr=0x5aaa82fa40 requested_bytes=4194304 live_bytes=31506432 peak_bytes=201818112
+FINE_OP graph=dynamic_topk_f007_l0_baseline iteration=1 phase=warmup index=4 name=permute_1 type=Permute gpu_ms=2.78234375 encode_ms=0.146250 submit_wait_ms=6.411406 query_read_ms=0.044531 workgroups=0 dispatches=2 barriers=6 live=31506432 peak=201818112
+FA_ALLOC event=free ptr=0x5aaa82f8c0 requested_bytes=4194304 live_bytes=27312128 peak_bytes=201818112
+FA_ALLOC event=malloc ptr=0x5aaa736600 requested_bytes=1024 live_bytes=27313152 peak_bytes=201818112
+FA_ALLOC event=malloc ptr=0x5aaa82f8c0 requested_bytes=4194304 live_bytes=31507456 peak_bytes=201818112
+FA_ALLOC event=free ptr=0x5aaa736600 requested_bytes=1024 live_bytes=31506432 peak_bytes=201818112
+FA_ALLOC event=malloc ptr=0x5aaa7365c0 requested_bytes=4194304 live_bytes=35700736 peak_bytes=201818112
+FA_ALLOC event=free ptr=0x5aaa82f8c0 requested_bytes=4194304 live_bytes=31506432 peak_bytes=201818112
+FINE_OP graph=dynamic_topk_f007_l0_baseline iteration=1 phase=warmup index=6 name=gemm_0 type=Gemm gpu_ms=17.96875 encode_ms=0.265157 submit_wait_ms=21.864219 query_read_ms=0.025313 workgroups=0 dispatches=3 barriers=11 live=31506432 peak=201818112
+FINE_COMPARE graph=dynamic_topk_f007_l0_baseline iteration=1 phase=warmup label=gemm_0/ONNX_REFERENCE maxabs=2.77161598e-05 maxrel=6.38916016 rel_l2=9.91326558e-06 rms=1.61809927e-06 violations=0 total=1048576 nonfinite=0 pass=1
+FINE_READBACK graph=dynamic_topk_f007_l0_baseline iteration=1 blob=out0 bytes=4194304 ms=11.700156
+FA_ALLOC event=free ptr=0x5aaa82f040 requested_bytes=4194304 live_bytes=27312128 peak_bytes=201818112
+FINE_ITERATION_SUMMARY graph=dynamic_topk_f007_l0_baseline iteration=1 phase=warmup input_prepare_ms=18.687969 sum_layer_gpu_ms=1930.22911 encode_ms=0.860938 submit_wait_ms=1940.967031 readback_ms=24.055000 compare_save_ms=360.750312 wall_ms=2372.262031 peak=201818112 checkpoints=2 result=0
+FA_ALLOC event=free ptr=0x5aaa7365c0 requested_bytes=4194304 live_bytes=23117824 peak_bytes=201818112
+FINE_PROCESS VmHWM:	  214280 kB
+FINE_PROCESS VmRSS:	  196404 kB
+FA_ALLOC event=free ptr=0x5aaa82fbc0 requested_bytes=9461760 live_bytes=13656064 peak_bytes=201818112
+FA_ALLOC event=free ptr=0x5aaa827200 requested_bytes=9461760 live_bytes=4194304 peak_bytes=201818112
+FA_ALLOC event=free ptr=0x5aaa82f680 requested_bytes=4194304 live_bytes=0 peak_bytes=201818112
+FINE_EXIT=0
+APP_FA_PROBE_EXIT=0

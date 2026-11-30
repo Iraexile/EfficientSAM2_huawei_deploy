@@ -1,0 +1,65 @@
+pnnxparam = C:\Users\hp\EfficientSAM2\pc\structured_memory\gpu_fine_profile\dynamic_models\dynamic_mtp_f012_l2\model.pnnx.param
+pnnxbin = C:\Users\hp\EfficientSAM2\pc\structured_memory\gpu_fine_profile\dynamic_models\dynamic_mtp_f012_l2\model.pnnx.bin
+pnnxpy = C:\Users\hp\EfficientSAM2\pc\structured_memory\gpu_fine_profile\dynamic_models\dynamic_mtp_f012_l2\model_pnnx.py
+pnnxonnx = C:\Users\hp\EfficientSAM2\pc\structured_memory\gpu_fine_profile\dynamic_models\dynamic_mtp_f012_l2\model.pnnx.onnx
+ncnnparam = C:\Users\hp\EfficientSAM2\pc\structured_memory\gpu_fine_profile\dynamic_models\dynamic_mtp_f012_l2\model.param
+ncnnbin = C:\Users\hp\EfficientSAM2\pc\structured_memory\gpu_fine_profile\dynamic_models\dynamic_mtp_f012_l2\model.bin
+ncnnpy = C:\Users\hp\EfficientSAM2\pc\structured_memory\gpu_fine_profile\dynamic_models\dynamic_mtp_f012_l2\model_ncnn.py
+fp16 = 0
+optlevel = 2
+device = cpu
+inputshape = [1,1,4096,256]f32,[1,1,8642,256]f32,[1,1,8642,256]f32
+inputshape2 = 
+input = C:\Users\hp\EfficientSAM2\pc\structured_memory\gpu_fine_profile\dynamic_models\dynamic_mtp_f012_l2\trace_input_0.npy,C:\Users\hp\EfficientSAM2\pc\structured_memory\gpu_fine_profile\dynamic_models\dynamic_mtp_f012_l2\trace_input_1.npy,C:\Users\hp\EfficientSAM2\pc\structured_memory\gpu_fine_profile\dynamic_models\dynamic_mtp_f012_l2\trace_input_2.npy
+input2 = 
+customop = 
+moduleop = 
+get inputshape from traced inputs
+inputshape = [1,1,4096,256]f32,[1,1,8642,256]f32,[1,1,8642,256]f32
+inputshape2 = 
+############# pass_level0 onnx 
+inline_containers ...                 0.00ms
+eliminate_noop ...                    0.01ms
+fold_constants ...                [0;93m2026-11-27 19:15:47.2936431 [W:onnxruntime:pnnx, cpuid_info.cc:105 onnxruntime::CPUIDInfo::LogEarlyWarning] Unknown CPU vendor. cpuinfo_vendor value: 0[m
+  120.19ms
+canonicalize ...                      0.01ms
+shape_inference ...                 101.60ms
+fold_constants_dynamic_shape ...      0.02ms
+inline_if_graph ...                   0.00ms
+fuse_constant_as_attribute ...        0.02ms
+eliminate_noop_with_shape ...         0.00ms
+┌──────────────────┬──────────┬──────────┐
+│                  │ orig     │ opt      │
+├──────────────────┼──────────┼──────────┤
+│ node             │ 23       │ [32m10      [0m │
+│ initializer      │ 2        │ 4        │
+│ functions        │ 0        │ 0        │
+├──────────────────┼──────────┼──────────┤
+│ nn module op     │ 0        │ 0        │
+│ custom module op │ 0        │ 0        │
+│ aten op          │ 0        │ 0        │
+│ prims op         │ 0        │ 0        │
+│ onnx native op   │ 23       │ [32m10      [0m │
+├──────────────────┼──────────┼──────────┤
+│ Add              │ 1        │ 1        │
+│ Cast             │ 2        │ [32m0       [0m │
+│ Constant         │ 4        │ [32m0       [0m │
+│ Div              │ 1        │ [32m0       [0m │
+│ MatMul           │ 3        │ 3        │
+│ Mul              │ 2        │ 2        │
+│ Reshape          │ 1        │ 1        │
+│ Shape            │ 1        │ [32m0       [0m │
+│ Slice            │ 1        │ [32m0       [0m │
+│ Softmax          │ 1        │ 1        │
+│ Sqrt             │ 3        │ [32m0       [0m │
+│ Transpose        │ 3        │ [32m2       [0m │
+└──────────────────┴──────────┴──────────┘
+############# pass_level1 onnx
+############# pass_level2
+############# pass_level3
+############# pass_level4
+############# pass_level5
+############# pass_ncnn
+model inputshape = [1,1,4096,256]f32,[1,1,8642,256]f32,[1,1,8642,256]f32
+FLOPS = 36.962G
+memory OPS = 44.082M

@@ -1,0 +1,8 @@
+E0 N_k_p=9240  SDPA=38.76 GFLOP/layer  proj=0.606
+E1 L0 N_k_p=10604  SDPA=44.48 GFLOP  ratio=1.148 (+14.8%)
+E1 L1 N_k_p=12204  SDPA=51.19 GFLOP  ratio=1.321 (+32.1%)
+E1 L2 N_k_p=10300  SDPA=43.20 GFLOP  ratio=1.115 (+11.5%)
+E1 L3 N_k_p=10204  SDPA=42.80 GFLOP  ratio=1.104 (+10.4%)
+frame SDPA: E0=155.0  E1=181.7 GFLOP  ratio=1.172 (+17.2%)
+frame k/v proj: E0=2.42  E1=2.84 GFLOP
+per-token SDPA share: 98.5%

@@ -1,0 +1,11 @@
+--- C:\Users\hp\EfficientSAM2\pc\structured_memory\flash_attention\phase3\device_models\dynamic_mtp_f007_l1_baseline\model.param
++++ C:\Users\hp\EfficientSAM2\pc\structured_memory\flash_attention\phase3\device_models\dynamic_mtp_f007_l1_flash\model.param
+@@ -3,7 +3,7 @@
+ Input                    in0                      0 1 in0
+ Input                    in1                      0 1 in1
+ Input                    in2                      0 1 in2
+-SDPA                     sdpa_3                   3 1 in0 in1 in2 3 5=0 6=0.0625 19=0
++SDPA                     sdpa_3                   3 1 in0 in1 in2 3 5=0 6=0.0625 19=1
+ Permute                  permute_1                1 1 3 4 0=2
+ Reshape                  reshape_2                1 1 4 5 0=256 1=4096
+ Gemm                     gemm_0                   1 1 5 out0 10=4 2=0 3=1 4=0 5=1 6=1 7=4096 8=256 9=256

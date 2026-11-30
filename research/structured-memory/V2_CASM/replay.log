@@ -1,0 +1,35 @@
+The Zen of Python, by Tim Peters
+
+Beautiful is better than ugly.
+Explicit is better than implicit.
+Simple is better than complex.
+Complex is better than complicated.
+Flat is better than nested.
+Sparse is better than dense.
+Readability counts.
+Special cases aren't special enough to break the rules.
+Although practicality beats purity.
+Errors should never pass silently.
+Unless explicitly silenced.
+In the face of ambiguity, refuse the temptation to guess.
+There should be one-- and preferably only one --obvious way to do it.
+Although that way may not be obvious at first unless you're Dutch.
+Now is better than never.
+Although never is often better than *right* now.
+If the implementation is hard to explain, it's a bad idea.
+If the implementation is easy to explain, it may be a good idea.
+Namespaces are one honking great idea -- let's do more of those!
+Traceback (most recent call last):
+  File "C:\Users\hp\EfficientSAM2\pc\structured_memory_v2\replay.py", line 9, in <module>
+    from build_model.window_bypass import apply_rotary_enc_prune
+  File "C:\Users\hp\EfficientSAM2\pc\vendor\Efficient-SAM2\build_model\window_bypass.py", line 21, in <module>
+    from build_model.merge import *
+  File "C:\Users\hp\EfficientSAM2\pc\vendor\Efficient-SAM2\build_model\merge.py", line 4, in <module>
+    from einops import rearrange
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1132, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1190, in get_data
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\hp\\EfficientSAM2\\pc\\.venv\\Lib\\site-packages\\einops\\__init__.py'

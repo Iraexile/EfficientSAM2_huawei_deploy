@@ -1,0 +1,37 @@
+{
+  "repository_shader_source_path": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\gpu_fine_profile\\ncnn_source_20261020\\src\\src\\layer\\vulkan\\shader\\sdpa_cross.comp",
+  "repository_shader_source_bytes": 13013,
+  "repository_shader_source_sha256": "57a100d3efaf7e7fd1fc076883dddd8dbec04b562507e5adb6b06ac9094097dd",
+  "embedded_header_path": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\gpu_fine_profile\\ncnn_source_20261020\\build-ohos-arm64\\src\\layer\\vulkan\\shader\\sdpa_cross.comp.hex.h",
+  "embedded_source_bytes": 10361,
+  "embedded_source_sha256": "0964955d0c6324775ff7e47695f3d8430ddecfc21786a1219908b9a5a9336bda",
+  "shader_source_sha256": "0964955d0c6324775ff7e47695f3d8430ddecfc21786a1219908b9a5a9336bda",
+  "source_matches_embedded_registry_bytes": false,
+  "source_tokens_ignore_comments_whitespace_match": true,
+  "implementation": "QK_CURRENT",
+  "shader_type": "sdpa_cross",
+  "shader_type_index": 301,
+  "precision": "FP32",
+  "transB": 1,
+  "scale": 0.0625,
+  "local_size_requested": [
+    8,
+    8,
+    1
+  ],
+  "options": {
+    "use_shader_local_memory": false,
+    "use_packing_layout": false,
+    "use_fp16_packed": false,
+    "use_fp16_storage": false,
+    "use_fp16_arithmetic": false,
+    "use_fp16_uniform": false,
+    "use_cooperative_matrix": false
+  },
+  "original_slm0_deduplication": "Original and SLM0 are the same sdpa_cross implementation with use_shader_local_memory=false; not separate variants.",
+  "model_path_evidence": [
+    "pc/p4/native/p4_graph.cpp",
+    "pc/structured_memory/gpu_fine_profile/ncnn_source_20261020/src/src/layer/vulkan/sdpa_vulkan.cpp"
+  ],
+  "dispatch": "groups=((N+3)/4,(M+3)/4,1); one QK dispatch per case"
+}

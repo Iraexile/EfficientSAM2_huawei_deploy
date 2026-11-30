@@ -1,0 +1,75 @@
+Phase 3 FA server 127.0.0.1:8715; models -> C:\Users\hp\EfficientSAM2\pc\structured_memory\flash_attention\phase3\device_models ; uploads -> C:\Users\hp\EfficientSAM2\pc\structured_memory\flash_attention\phase3\device_results
+"PUT /upload/phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/fa-probe.txt HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/fa-probe.txt
+"PUT /upload/phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/fa-probe.txt.stderr HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/fa-probe.txt.stderr
+"PUT /upload/phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/fine_samples.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/fine_samples.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/fine_iterations.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/fine_iterations.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/fine_correctness.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/fine_correctness.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/fine_runtime.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/fine_runtime.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/fine_empty.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/fine_empty.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/gpu_3.bin HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/gpu_3.bin
+"PUT /upload/phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/gpu_out0.bin HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/gpu_out0.bin
+"PUT /upload/phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/fa-probe.txt HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/fa-probe.txt
+"PUT /upload/phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/fa-probe.txt.stderr HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/fa-probe.txt.stderr
+"PUT /upload/phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/fine_samples.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/fine_samples.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/fine_iterations.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/fine_iterations.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/fine_correctness.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/fine_correctness.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/fine_runtime.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/fine_runtime.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/fine_empty.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/fine_empty.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/gpu_3.bin HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/gpu_3.bin
+"PUT /upload/phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/gpu_out0.bin HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/gpu_out0.bin
+"PUT /upload/phase3_smoke_20261127/dynamic_topk_f007_l0_flash/fa-probe.txt HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_topk_f007_l0_flash/fa-probe.txt
+"PUT /upload/phase3_smoke_20261127/dynamic_topk_f007_l0_flash/fa-probe.txt.stderr HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_topk_f007_l0_flash/fa-probe.txt.stderr
+"PUT /upload/phase3_smoke_20261127/dynamic_topk_f007_l0_flash/fine_samples.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_topk_f007_l0_flash/fine_samples.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_topk_f007_l0_flash/fine_iterations.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_topk_f007_l0_flash/fine_iterations.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_topk_f007_l0_flash/fine_correctness.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_topk_f007_l0_flash/fine_correctness.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_topk_f007_l0_flash/fine_runtime.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_topk_f007_l0_flash/fine_runtime.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_topk_f007_l0_flash/fine_empty.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_topk_f007_l0_flash/fine_empty.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_topk_f007_l0_flash/gpu_3.bin HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_topk_f007_l0_flash/gpu_3.bin
+"PUT /upload/phase3_smoke_20261127/dynamic_topk_f007_l0_flash/gpu_out0.bin HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_topk_f007_l0_flash/gpu_out0.bin
+"PUT /upload/phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/fa-probe.txt HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/fa-probe.txt
+"PUT /upload/phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/fa-probe.txt.stderr HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/fa-probe.txt.stderr
+"PUT /upload/phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/fine_samples.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/fine_samples.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/fine_iterations.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/fine_iterations.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/fine_correctness.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/fine_correctness.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/fine_runtime.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/fine_runtime.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/fine_empty.csv HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/fine_empty.csv
+"PUT /upload/phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/gpu_3.bin HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/gpu_3.bin
+"PUT /upload/phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/gpu_out0.bin HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/gpu_out0.bin
+"PUT /upload/phase3_smoke_20261127/SUITE_COMPLETE.txt HTTP/1.1" 200 -
+SAVED phase3_smoke_20261127/SUITE_COMPLETE.txt

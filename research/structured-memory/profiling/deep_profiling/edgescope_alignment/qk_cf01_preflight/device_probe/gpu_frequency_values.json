@@ -1,0 +1,12 @@
+{
+  "name": "gpu_frequency_values",
+  "argv": [
+    "D:\\DevEco Studio\\sdk\\default\\openharmony\\toolchains\\hdc.exe",
+    "shell",
+    "for d in /sys/class/devfreq/*; do case \"$d\" in *gpu*|*GPU*|*mali*|*maleoon*) echo DEVICE:$d; for f in cur_freq min_freq max_freq available_frequencies governor; do echo NODE:$d/$f; cat $d/$f 2>&1; done;; esac; done"
+  ],
+  "started_utc": "2026-11-30T05:01:50.428586+00:00",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": ""
+}

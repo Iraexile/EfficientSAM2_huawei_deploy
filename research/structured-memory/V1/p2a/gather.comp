@@ -1,0 +1,17 @@
+#version 450
+// Token-level random gather: one workgroup per selected token, 256 threads each
+// copy one float -> 1 KB contiguous run per token at a random token offset.
+layout(local_size_x = 256) in;
+
+layout(set = 0, binding = 0) readonly buffer KBuf { float k[]; };
+layout(set = 0, binding = 1) readonly buffer IdxBuf { int idx[]; };
+layout(set = 0, binding = 2) writeonly buffer OutBuf { float o[]; };
+
+layout(push_constant) uniform PC { int dim; int pad0; int pad1; int pad2; } pc;
+
+void main() {
+    uint slot = gl_WorkGroupID.x;
+    uint c = gl_LocalInvocationID.x;
+    int src = idx[slot];
+    o[slot * pc.dim + c] = k[src * pc.dim + c];
+}

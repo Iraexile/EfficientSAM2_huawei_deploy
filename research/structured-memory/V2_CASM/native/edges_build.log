@@ -1,0 +1,7 @@
+pc/structured_memory_v2/native/test_edges.cpp: In function 'int main()':
+pc/structured_memory_v2/native/test_edges.cpp:7:5: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+    7 |     for(uint32_t t=3;t<=7;++t)e.begin(t);e.compact(1);for(int l=0;l<4;++l){auto r=e.read(1,l);require(r.ids.size()==(full?4096:0),"empty/full read");for(float v:r.values)require(v==1.5f,"feature");}
+      |     ^~~
+pc/structured_memory_v2/native/test_edges.cpp:7:42: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+    7 |     for(uint32_t t=3;t<=7;++t)e.begin(t);e.compact(1);for(int l=0;l<4;++l){auto r=e.read(1,l);require(r.ids.size()==(full?4096:0),"empty/full read");for(float v:r.values)require(v==1.5f,"feature");}
+      |                                          ^

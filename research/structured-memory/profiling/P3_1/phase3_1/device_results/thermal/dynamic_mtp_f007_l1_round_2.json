@@ -1,0 +1,21 @@
+{
+  "label": "dynamic_mtp_f007_l1_round_2",
+  "pc_time": "2026-11-27T23:57:27.093862+08:00",
+  "queries": {
+    "thermal_service": {
+      "returncode": 0,
+      "stdout": "\n-------------------------------[ability]-------------------------------\n\n\n----------------------------------ThermalService----------------------------------\nThermal manager dump options:\n  [-h] \n  description of the cmd option:\n    -h: show this help.\n    -t: show thermal zone data.\n  only for engineer:\n    -st: switch temperature report, 0: stop, 1: start.\n    -te: temperature emulation.\n    -d: show thermal level dialog.\n    -s: show thermal scene data.\n    -l: show thermal level data.\n    -a: show thermal action data.\n    -p: show thermal policy data.\n    -i: show thermal charging idle state data.\n",
+      "stderr": ""
+    },
+    "battery_service": {
+      "returncode": 0,
+      "stdout": "\n-------------------------------[ability]-------------------------------\n\n\n----------------------------------BatteryService----------------------------------\nUsage:\n      -h: dump help\n      -i: dump battery info\n",
+      "stderr": ""
+    },
+    "thermal_zones": {
+      "returncode": 0,
+      "stdout": "/sys/class/thermal/thermal_zone*/temp\n/bin/sh: cat: /sys/class/thermal/thermal_zone*/temp: No such file or directory\n",
+      "stderr": ""
+    }
+  }
+}

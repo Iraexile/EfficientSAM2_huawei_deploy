@@ -1,0 +1,34 @@
+[
+  {
+    "job": "dynamic_topk_f007_l0_baseline",
+    "case": "dynamic_topk_f007_l0",
+    "mode": "baseline",
+    "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\gpu_fine_profile\\dynamic_models\\dynamic_topk_f007_l0",
+    "source_param_sha256": "c3dfef4ae31ff188feb7955a99ce0d164195c10997567445ebfb9c18ed6ef333",
+    "isolated_param_sha256": "306551edb3f7f98641ba80d6bbed706a2789731764e921f452e4a818e93165b0"
+  },
+  {
+    "job": "dynamic_topk_f007_l0_flash",
+    "case": "dynamic_topk_f007_l0",
+    "mode": "flash",
+    "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\gpu_fine_profile\\dynamic_models\\dynamic_topk_f007_l0",
+    "source_param_sha256": "c3dfef4ae31ff188feb7955a99ce0d164195c10997567445ebfb9c18ed6ef333",
+    "isolated_param_sha256": "c8fcabc42ae3f5d72c7d15012fb8a1e2b0e5a493c8d9d4243a496df1150d6316"
+  },
+  {
+    "job": "dynamic_mtp_f007_l1_baseline",
+    "case": "dynamic_mtp_f007_l1",
+    "mode": "baseline",
+    "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\gpu_fine_profile\\dynamic_models\\dynamic_mtp_f007_l1",
+    "source_param_sha256": "c3dfef4ae31ff188feb7955a99ce0d164195c10997567445ebfb9c18ed6ef333",
+    "isolated_param_sha256": "306551edb3f7f98641ba80d6bbed706a2789731764e921f452e4a818e93165b0"
+  },
+  {
+    "job": "dynamic_mtp_f007_l1_flash",
+    "case": "dynamic_mtp_f007_l1",
+    "mode": "flash",
+    "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\gpu_fine_profile\\dynamic_models\\dynamic_mtp_f007_l1",
+    "source_param_sha256": "c3dfef4ae31ff188feb7955a99ce0d164195c10997567445ebfb9c18ed6ef333",
+    "isolated_param_sha256": "c8fcabc42ae3f5d72c7d15012fb8a1e2b0e5a493c8d9d4243a496df1150d6316"
+  }
+]

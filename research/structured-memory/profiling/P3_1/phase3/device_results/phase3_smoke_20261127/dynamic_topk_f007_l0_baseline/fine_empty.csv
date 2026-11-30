@@ -1,0 +1,3 @@
+graph,iteration,phase,gpu_ms,host_encode_ms,host_submit_wait_ms,query_read_ms,timestamp0,timestamp1,dispatch_count
+dynamic_topk_f007_l0_baseline,0,cold,0.00546875,0.044375,0.654687,0.030625,3172762213896,3172762213931,0
+dynamic_topk_f007_l0_baseline,1,warmup,0.00703125,0.004531,1.404688,0.002813,3172762218173,3172762218218,0

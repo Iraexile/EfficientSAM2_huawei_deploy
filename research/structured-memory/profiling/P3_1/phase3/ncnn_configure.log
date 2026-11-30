@@ -1,0 +1,57 @@
+-- CMAKE_TOOLCHAIN_FILE = D:/DevEco Studio/sdk/default/openharmony/native/build/cmake/ohos.toolchain.cmake
+-- CMAKE_INSTALL_PREFIX = C:/Users/hp/EfficientSAM2/pc/structured_memory/flash_attention/phase3/ncnn_build/install
+-- NCNN_VERSION_STRING = 1.0.20261127
+-- The C compiler identification is Clang 15.0.4
+-- The CXX compiler identification is Clang 15.0.4
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: D:/DevEco Studio/sdk/default/openharmony/native/llvm/bin/clang.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: D:/DevEco Studio/sdk/default/openharmony/native/llvm/bin/clang++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test NCNN_COMPILER_SUPPORT_GNU_INLINE_ASM
+-- Performing Test NCNN_COMPILER_SUPPORT_GNU_INLINE_ASM - Success
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM_VFPV4
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM_VFPV4 - Success
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM82_FP16
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM82_FP16 - Success
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM82_DOTPROD
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM82_DOTPROD - Success
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM82_FP16FML
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM82_FP16FML - Success
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM84_BF16
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM84_BF16 - Success
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM84_I8MM
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM84_I8MM - Success
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM86_SVE
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM86_SVE - Success
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM86_SVE2
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM86_SVE2 - Success
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM86_SVEBF16
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM86_SVEBF16 - Success
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM86_SVEI8MM
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM86_SVEI8MM - Success
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM86_SVEF32MM
+-- Performing Test NCNN_COMPILER_SUPPORT_ARM86_SVEF32MM - Success
+-- Target arch: arm 64bit
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Check if compiler accepts -pthread
+-- Check if compiler accepts -pthread - yes
+-- Found Threads: TRUE  
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+-- Found OpenMP_C: -fopenmp=libomp (found version "5.0") 
+-- Found OpenMP_CXX: -fopenmp=libomp (found version "5.0") 
+-- Found OpenMP: TRUE (found version "5.0")  
+-- Configuring done (6.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Users/hp/EfficientSAM2/pc/structured_memory/flash_attention/phase3/ncnn_build

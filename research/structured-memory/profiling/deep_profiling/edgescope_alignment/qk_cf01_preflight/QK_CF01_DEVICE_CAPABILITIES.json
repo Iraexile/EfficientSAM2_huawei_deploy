@@ -1,0 +1,48 @@
+{
+  "run": "qk-cf01-preflight-20261130-130047",
+  "device_serial": "6XE0225B05030865",
+  "device_name": "HUAWEI Mate 80",
+  "model": "VYG-AL00",
+  "soc": {
+    "value": "Kirin 9020",
+    "status": "HISTORICAL_HANDOFF_ONLY_NOT_CONFIRMED_BY_THIS_RUN",
+    "note": "const.product.hardware was unavailable; do not treat this as a fresh interface measurement"
+  },
+  "operating_system": {
+    "fullname": "OpenHarmony-7.0.0.111",
+    "kernel": "HarmonyOS localhost HongMeng Kernel 1.13.0 #1 SMP Wed Nov  4 13:11:38 UTC 2026 aarch64 Toybox",
+    "android_version": null,
+    "note": "HarmonyOS device; Android version is not applicable and was not inferred"
+  },
+  "gpu": {
+    "name": "Maleoon 920",
+    "api_version_raw": 4206901,
+    "api_version_decoded": "1.3.309",
+    "driver_version_raw": 3104880233,
+    "driver_version_hex": "0xb910b669",
+    "driver_version_decoded": null,
+    "driver_decode_note": "Vendor-specific raw value retained; no unsupported standard-version decoding assumed",
+    "vendor_id": 6629,
+    "device_id": 536875008,
+    "compute_queue_family": 0
+  },
+  "timestamp": {
+    "valid_bits": 64,
+    "period_ns": 156.25,
+    "property_check_pass": true,
+    "actual_query_availability": "NOT_VERIFIED",
+    "actual_query_availability_note": "Both cases exited before QK_CF01_TIMESTAMP_OK and qk_timestamp_capability.csv; nonzero properties alone do not prove a successful query round trip",
+    "diagnostic_gpu_samples": 0,
+    "formal_performance_samples": 0
+  },
+  "thermal_interface": {
+    "readable": false,
+    "evidence": "ls: /sys/class/thermal: Permission denied"
+  },
+  "gpu_frequency_interface": {
+    "readable": false,
+    "evidence": "ls: /sys/class/devfreq: Permission denied",
+    "frequency_fixed_assumption": false
+  },
+  "wave1_prerequisite_pass": false
+}

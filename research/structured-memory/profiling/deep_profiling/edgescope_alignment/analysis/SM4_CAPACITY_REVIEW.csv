@@ -1,0 +1,25 @@
+policy,baseline,depth,storage_bytes,minimum_observed_pass_bytes,maximum_observed_oom_bytes,trials,scope
+mtp,0,1,2,8912896,8908800,2,observed page-granular search; not a proof of global minimum
+mtp,0,1,4,17825792,17821696,2,observed page-granular search; not a proof of global minimum
+mtp,0,2,2,8912896,8908800,2,observed page-granular search; not a proof of global minimum
+mtp,0,2,4,17825792,17821696,2,observed page-granular search; not a proof of global minimum
+mtp,1,1,2,4194304,4190208,2,observed page-granular search; not a proof of global minimum
+mtp,1,1,4,8388608,8384512,2,observed page-granular search; not a proof of global minimum
+mtp,1,2,2,4194304,4190208,2,observed page-granular search; not a proof of global minimum
+mtp,1,2,4,8388608,8384512,2,observed page-granular search; not a proof of global minimum
+mtp,2,1,2,4714496,4710400,2,observed page-granular search; not a proof of global minimum
+mtp,2,1,4,9424896,9420800,2,observed page-granular search; not a proof of global minimum
+mtp,2,2,2,4714496,4710400,2,observed page-granular search; not a proof of global minimum
+mtp,2,2,4,9424896,9420800,2,observed page-granular search; not a proof of global minimum
+topk,0,1,2,8912896,8908800,2,observed page-granular search; not a proof of global minimum
+topk,0,1,4,17825792,17821696,2,observed page-granular search; not a proof of global minimum
+topk,0,2,2,8912896,8908800,2,observed page-granular search; not a proof of global minimum
+topk,0,2,4,17825792,17821696,2,observed page-granular search; not a proof of global minimum
+topk,1,1,2,4194304,4190208,2,observed page-granular search; not a proof of global minimum
+topk,1,1,4,8388608,8384512,2,observed page-granular search; not a proof of global minimum
+topk,1,2,2,4194304,4190208,2,observed page-granular search; not a proof of global minimum
+topk,1,2,4,8388608,8384512,2,observed page-granular search; not a proof of global minimum
+topk,2,1,2,3997696,3993600,2,observed page-granular search; not a proof of global minimum
+topk,2,1,4,7983104,7979008,2,observed page-granular search; not a proof of global minimum
+topk,2,2,2,3997696,3993600,2,observed page-granular search; not a proof of global minimum
+topk,2,2,4,7983104,7979008,2,observed page-granular search; not a proof of global minimum

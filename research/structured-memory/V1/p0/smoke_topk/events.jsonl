@@ -1,0 +1,47 @@
+{"event": "ca_forward", "frame": 1, "obj": 0, "layer": 0, "N_k": 4100, "num_k_exclude_rope": 4, "prune_active": false}
+{"event": "ca_forward", "frame": 1, "obj": 0, "layer": 1, "N_k": 4100, "num_k_exclude_rope": 4, "prune_active": false}
+{"event": "ca_forward", "frame": 1, "obj": 0, "layer": 2, "N_k": 4100, "num_k_exclude_rope": 4, "prune_active": false}
+{"event": "ca_forward", "frame": 1, "obj": 0, "layer": 3, "N_k": 4100, "num_k_exclude_rope": 4, "prune_active": false}
+{"event": "ma_call", "frame": 1, "memory_shape": [4100, 1, 64], "num_obj_ptr_tokens": 4}
+{"event": "ca_forward", "frame": 2, "obj": 0, "layer": 0, "N_k": 8200, "num_k_exclude_rope": 8, "prune_active": false}
+{"event": "ca_forward", "frame": 2, "obj": 0, "layer": 1, "N_k": 8200, "num_k_exclude_rope": 8, "prune_active": false}
+{"event": "ca_forward", "frame": 2, "obj": 0, "layer": 2, "N_k": 8200, "num_k_exclude_rope": 8, "prune_active": false}
+{"event": "ca_forward", "frame": 2, "obj": 0, "layer": 3, "N_k": 8200, "num_k_exclude_rope": 8, "prune_active": false}
+{"event": "ma_call", "frame": 2, "memory_shape": [8200, 1, 64], "num_obj_ptr_tokens": 8}
+{"event": "mask_gen", "frame": 2, "obj": 0, "kept_per_layer": [204, 204, 204, 204], "stack_len": 1, "enable_mem_prune": true}
+{"event": "ca_forward", "frame": 3, "obj": 0, "layer": 0, "N_k": 12300, "num_k_exclude_rope": 12, "prune_active": false}
+{"event": "ca_forward", "frame": 3, "obj": 0, "layer": 1, "N_k": 12300, "num_k_exclude_rope": 12, "prune_active": false}
+{"event": "ca_forward", "frame": 3, "obj": 0, "layer": 2, "N_k": 12300, "num_k_exclude_rope": 12, "prune_active": false}
+{"event": "ca_forward", "frame": 3, "obj": 0, "layer": 3, "N_k": 12300, "num_k_exclude_rope": 12, "prune_active": false}
+{"event": "ma_call", "frame": 3, "memory_shape": [12300, 1, 64], "num_obj_ptr_tokens": 12}
+{"event": "mask_gen", "frame": 3, "obj": 0, "kept_per_layer": [204, 204, 204, 204], "stack_len": 2, "enable_mem_prune": true}
+{"event": "ca_forward", "frame": 4, "obj": 0, "layer": 0, "N_k": 16400, "num_k_exclude_rope": 16, "prune_active": false}
+{"event": "ca_forward", "frame": 4, "obj": 0, "layer": 1, "N_k": 16400, "num_k_exclude_rope": 16, "prune_active": false}
+{"event": "ca_forward", "frame": 4, "obj": 0, "layer": 2, "N_k": 16400, "num_k_exclude_rope": 16, "prune_active": false}
+{"event": "ca_forward", "frame": 4, "obj": 0, "layer": 3, "N_k": 16400, "num_k_exclude_rope": 16, "prune_active": false}
+{"event": "ma_call", "frame": 4, "memory_shape": [16400, 1, 64], "num_obj_ptr_tokens": 16}
+{"event": "mask_gen", "frame": 4, "obj": 0, "kept_per_layer": [204, 204, 204, 204], "stack_len": 3, "enable_mem_prune": true}
+{"event": "ca_forward", "frame": 5, "obj": 0, "layer": 0, "N_k": 20500, "num_k_exclude_rope": 20, "prune_active": false}
+{"event": "ca_forward", "frame": 5, "obj": 0, "layer": 1, "N_k": 20500, "num_k_exclude_rope": 20, "prune_active": false}
+{"event": "ca_forward", "frame": 5, "obj": 0, "layer": 2, "N_k": 20500, "num_k_exclude_rope": 20, "prune_active": false}
+{"event": "ca_forward", "frame": 5, "obj": 0, "layer": 3, "N_k": 20500, "num_k_exclude_rope": 20, "prune_active": false}
+{"event": "ma_call", "frame": 5, "memory_shape": [20500, 1, 64], "num_obj_ptr_tokens": 20}
+{"event": "mask_gen", "frame": 5, "obj": 0, "kept_per_layer": [204, 204, 204, 204], "stack_len": 4, "enable_mem_prune": true}
+{"event": "ca_forward", "frame": 6, "obj": 0, "layer": 0, "N_k": 24600, "num_k_exclude_rope": 24, "prune_active": false}
+{"event": "ca_forward", "frame": 6, "obj": 0, "layer": 1, "N_k": 24600, "num_k_exclude_rope": 24, "prune_active": false}
+{"event": "ca_forward", "frame": 6, "obj": 0, "layer": 2, "N_k": 24600, "num_k_exclude_rope": 24, "prune_active": false}
+{"event": "ca_forward", "frame": 6, "obj": 0, "layer": 3, "N_k": 24600, "num_k_exclude_rope": 24, "prune_active": false}
+{"event": "ma_call", "frame": 6, "memory_shape": [24600, 1, 64], "num_obj_ptr_tokens": 24}
+{"event": "mask_gen", "frame": 6, "obj": 0, "kept_per_layer": [204, 204, 204, 204], "stack_len": 5, "enable_mem_prune": true}
+{"event": "ca_forward", "frame": 7, "obj": 0, "layer": 0, "N_k": 28700, "num_k_exclude_rope": 28, "prune_active": true, "kept": 1020, "mask_len": 20480, "drop_ratio": 0.6780487804878048, "N_k_p": 9240}
+{"event": "ca_forward", "frame": 7, "obj": 0, "layer": 1, "N_k": 28700, "num_k_exclude_rope": 28, "prune_active": true, "kept": 1020, "mask_len": 20480, "drop_ratio": 0.6780487804878048, "N_k_p": 9240}
+{"event": "ca_forward", "frame": 7, "obj": 0, "layer": 2, "N_k": 28700, "num_k_exclude_rope": 28, "prune_active": true, "kept": 1020, "mask_len": 20480, "drop_ratio": 0.6780487804878048, "N_k_p": 9240}
+{"event": "ca_forward", "frame": 7, "obj": 0, "layer": 3, "N_k": 28700, "num_k_exclude_rope": 28, "prune_active": true, "kept": 1020, "mask_len": 20480, "drop_ratio": 0.6780487804878048, "N_k_p": 9240}
+{"event": "ma_call", "frame": 7, "memory_shape": [28700, 1, 64], "num_obj_ptr_tokens": 28}
+{"event": "mask_gen", "frame": 7, "obj": 0, "kept_per_layer": [204, 204, 204, 204], "stack_len": 5, "enable_mem_prune": true}
+{"event": "ca_forward", "frame": 8, "obj": 0, "layer": 0, "N_k": 28704, "num_k_exclude_rope": 32, "prune_active": true, "kept": 1020, "mask_len": 20480, "drop_ratio": 0.6779542920847268, "N_k_p": 9244}
+{"event": "ca_forward", "frame": 8, "obj": 0, "layer": 1, "N_k": 28704, "num_k_exclude_rope": 32, "prune_active": true, "kept": 1020, "mask_len": 20480, "drop_ratio": 0.6779542920847268, "N_k_p": 9244}
+{"event": "ca_forward", "frame": 8, "obj": 0, "layer": 2, "N_k": 28704, "num_k_exclude_rope": 32, "prune_active": true, "kept": 1020, "mask_len": 20480, "drop_ratio": 0.6779542920847268, "N_k_p": 9244}
+{"event": "ca_forward", "frame": 8, "obj": 0, "layer": 3, "N_k": 28704, "num_k_exclude_rope": 32, "prune_active": true, "kept": 1020, "mask_len": 20480, "drop_ratio": 0.6779542920847268, "N_k_p": 9244}
+{"event": "ma_call", "frame": 8, "memory_shape": [28704, 1, 64], "num_obj_ptr_tokens": 32}
+{"event": "mask_gen", "frame": 8, "obj": 0, "kept_per_layer": [204, 204, 204, 204], "stack_len": 5, "enable_mem_prune": true}

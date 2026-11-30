@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "protocol_id": "CASM_SM4B_FRESH_VULKAN_V1",
+  "status": "PREPARED_NOT_MEASURED",
+  "history_usage": {"trace_inputs": "allowed", "performance_samples": "forbidden_for_speedup"},
+  "baselines": [
+    {"id": "B0_original", "layout": "token_major", "retention": "full_epoch_history", "gather": "original_token_ids", "priority": 1},
+    {"id": "B1_rolling", "layout": "token_major", "retention": "retire_at_f_plus_7", "gather": "original_token_ids", "priority": 1},
+    {"id": "B2_union", "layout": "union_ascending", "retention": "retire_at_f_plus_7", "gather": "precomputed_strict_offsets", "priority": 1},
+    {"id": "B3_gray", "layout": "gray_signature_strict", "retention": "retire_at_f_plus_7", "gather": "precomputed_strict_offsets", "priority": 2}
+  ],
+  "initial_storage": "FP32_original_cache_values",
+  "initial_index_build": "CPU_then_upload",
+  "mandatory_equalities": ["input_sha256", "original_masks_sha256", "selected_ids_in_original_order", "output_layout", "fp32_arithmetic", "local_size_x_64", "one_gather_thread_per_scalar", "submission_policy", "warmup_and_repeats"],
+  "gates": ["fresh_device_caps", "GPU_fill_copy_read", "real_fence_lifecycle", "all_output_correctness", "performance"],
+  "performance": {
+    "fixed_feature_pool_bytes": 33554432,
+    "warmup_lifecycle_runs_per_baseline": 3,
+    "rounds": 6,
+    "measured_lifecycle_runs_per_baseline_per_round": 10,
+    "order": "all_six_permutations_of_B0_B1_B2",
+    "optional_gray_order": "four_rotated_orders_and_their_reversals",
+    "separate_sampling": ["single_operator", "complete_memory_lifecycle"],
+    "submission_policy": "same_frame_batch_then_fence_for_all_baselines; async_lifecycle_separate",
+    "statistics": ["n", "p50", "p90", "min", "max"],
+    "state": ["battery", "charging", "thermal_if_available", "frequency_if_available", "background_state", "wall_clock"]
+  },
+  "capacity": {"separate_from_performance": true, "page_bytes": 4096, "allocator": "first_fit_shared_buffer", "inflight_depths": [1, 2], "require_gpu_correctness_each_trial": true, "metadata_and_workspace_accounted_separately": true},
+  "derived_attribution": ["B0_vs_B1_history_retirement", "B1_vs_B2_union_compression", "B2_vs_B3_layout", "same_baseline_FP32_vs_BF16Bits_storage"],
+  "forbidden_in_this_phase": ["complete_memory_attention_profiling", "SDPA_kernel_changes", "FlashAttention", "QuerySparsity", "model_speedup_extrapolation"]
+}

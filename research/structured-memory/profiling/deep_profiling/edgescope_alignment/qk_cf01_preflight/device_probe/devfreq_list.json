@@ -1,0 +1,12 @@
+{
+  "name": "devfreq_list",
+  "argv": [
+    "D:\\DevEco Studio\\sdk\\default\\openharmony\\toolchains\\hdc.exe",
+    "shell",
+    "ls /sys/class/devfreq"
+  ],
+  "started_utc": "2026-11-30T05:01:50.273407+00:00",
+  "exit_code": 0,
+  "stdout": "ls: /sys/class/devfreq: Permission denied\r\n",
+  "stderr": ""
+}

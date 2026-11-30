@@ -1,0 +1,73 @@
+{
+  "run": "c2-20261129-230224-fill",
+  "jobs": [
+    {
+      "name": "c2fill_shape_m4096_n1024_k2048_t0",
+      "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\p4\\checkpoint2\\assets\\shape_m4096_n1024_k2048_t0",
+      "files": [
+        "calibration.txt",
+        "a_0.bin",
+        "b_0.bin",
+        "ref_0.bin"
+      ]
+    },
+    {
+      "name": "c2fill_shape_m4096_n1024_k2048_t1",
+      "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\p4\\checkpoint2\\assets\\shape_m4096_n1024_k2048_t1",
+      "files": [
+        "calibration.txt",
+        "a_0.bin",
+        "b_0.bin",
+        "ref_0.bin"
+      ]
+    },
+    {
+      "name": "c2fill_shape_m4096_n512_k4096_t0",
+      "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\p4\\checkpoint2\\assets\\shape_m4096_n512_k4096_t0",
+      "files": [
+        "calibration.txt",
+        "a_0.bin",
+        "a_1.bin",
+        "b_0.bin",
+        "ref_0.bin"
+      ]
+    },
+    {
+      "name": "c2fill_shape_m4096_n512_k4096_t1",
+      "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\p4\\checkpoint2\\assets\\shape_m4096_n512_k4096_t1",
+      "files": [
+        "calibration.txt",
+        "a_0.bin",
+        "a_1.bin",
+        "b_0.bin",
+        "ref_0.bin"
+      ]
+    },
+    {
+      "name": "c2fill_shape_m4096_n256_k8192_t0",
+      "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\p4\\checkpoint2\\assets\\shape_m4096_n256_k8192_t0",
+      "files": [
+        "calibration.txt",
+        "a_0.bin",
+        "a_1.bin",
+        "a_2.bin",
+        "a_3.bin",
+        "b_0.bin",
+        "ref_0.bin"
+      ]
+    },
+    {
+      "name": "c2fill_shape_m4096_n256_k8192_t1",
+      "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\p4\\checkpoint2\\assets\\shape_m4096_n256_k8192_t1",
+      "files": [
+        "calibration.txt",
+        "a_0.bin",
+        "a_1.bin",
+        "a_2.bin",
+        "a_3.bin",
+        "b_0.bin",
+        "ref_0.bin"
+      ]
+    }
+  ]
+}

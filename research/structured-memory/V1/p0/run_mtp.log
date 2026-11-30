@@ -1,0 +1,147 @@
+The Zen of Python, by Tim Peters
+
+Beautiful is better than ugly.
+Explicit is better than implicit.
+Simple is better than complex.
+Complex is better than complicated.
+Flat is better than nested.
+Sparse is better than dense.
+Readability counts.
+Special cases aren't special enough to break the rules.
+Although practicality beats purity.
+Errors should never pass silently.
+Unless explicitly silenced.
+In the face of ambiguity, refuse the temptation to guess.
+There should be one-- and preferably only one --obvious way to do it.
+Although that way may not be obvious at first unless you're Dutch.
+Now is better than never.
+Although never is often better than *right* now.
+If the implementation is hard to explain, it's a bad idea.
+If the implementation is easy to explain, it may be a good idea.
+Namespaces are one honking great idea -- let's do more of those!
+frame loading (JPEG):   0%|          | 0/18 [00:00<?, ?it/s]frame loading (JPEG):  22%|██▏       | 4/18 [00:00<00:00, 39.56it/s]frame loading (JPEG):  50%|█████     | 9/18 [00:00<00:00, 40.08it/s]frame loading (JPEG):  78%|███████▊  | 14/18 [00:00<00:00, 40.26it/s]frame loading (JPEG): 100%|██████████| 18/18 [00:00<00:00, 39.96it/s]
+C:\Users\hp\EfficientSAM2\pc\vendor\Efficient-SAM2\sam2\sam2_video_predictor_with_bypass.py:2207: UserWarning: cannot import name '_C' from 'sam2' (C:\Users\hp\EfficientSAM2\pc\vendor\Efficient-SAM2\sam2\__init__.py)
+
+Skipping the post-processing step due to the error above. You can still use SAM 2 and it's OK to ignore the error above, although some post-processing functionality may be limited (which doesn't affect the results in most cases; see https://github.com/facebookresearch/sam2/blob/main/INSTALL.md).
+  pred_masks_gpu = fill_holes_in_mask_scores(
+propagate in video:   0%|          | 0/18 [00:00<?, ?it/s]frame 0: mask_area=29191
+TRACE {"event": "ca_forward", "frame": 1, "obj": 0, "layer": 0, "N_k": 4100, "num_k_exclude_rope": 4, "prune_active": false}
+TRACE {"event": "ca_forward", "frame": 1, "obj": 0, "layer": 1, "N_k": 4100, "num_k_exclude_rope": 4, "prune_active": false}
+TRACE {"event": "ca_forward", "frame": 1, "obj": 0, "layer": 2, "N_k": 4100, "num_k_exclude_rope": 4, "prune_active": false}
+TRACE {"event": "ca_forward", "frame": 1, "obj": 0, "layer": 3, "N_k": 4100, "num_k_exclude_rope": 4, "prune_active": false}
+TRACE {"event": "ma_call", "frame": 1, "memory_shape": [4100, 1, 64], "num_obj_ptr_tokens": 4}
+frame 1: mask_area=29525
+propagate in video:  11%|█         | 2/18 [00:00<00:00, 19.25it/s]TRACE {"event": "ca_forward", "frame": 2, "obj": 0, "layer": 0, "N_k": 8200, "num_k_exclude_rope": 8, "prune_active": false}
+TRACE {"event": "ca_forward", "frame": 2, "obj": 0, "layer": 1, "N_k": 8200, "num_k_exclude_rope": 8, "prune_active": false}
+TRACE {"event": "ca_forward", "frame": 2, "obj": 0, "layer": 2, "N_k": 8200, "num_k_exclude_rope": 8, "prune_active": false}
+TRACE {"event": "ca_forward", "frame": 2, "obj": 0, "layer": 3, "N_k": 8200, "num_k_exclude_rope": 8, "prune_active": false}
+TRACE {"event": "ma_call", "frame": 2, "memory_shape": [8200, 1, 64], "num_obj_ptr_tokens": 8}
+TRACE {"event": "mask_gen", "frame": 2, "obj": 0, "kept_per_layer": [587, 1330, 114, 501], "stack_len": 1, "enable_mem_prune": true}
+frame 2: mask_area=28723
+TRACE {"event": "ca_forward", "frame": 3, "obj": 0, "layer": 0, "N_k": 12300, "num_k_exclude_rope": 12, "prune_active": false}
+TRACE {"event": "ca_forward", "frame": 3, "obj": 0, "layer": 1, "N_k": 12300, "num_k_exclude_rope": 12, "prune_active": false}
+TRACE {"event": "ca_forward", "frame": 3, "obj": 0, "layer": 2, "N_k": 12300, "num_k_exclude_rope": 12, "prune_active": false}
+TRACE {"event": "ca_forward", "frame": 3, "obj": 0, "layer": 3, "N_k": 12300, "num_k_exclude_rope": 12, "prune_active": false}
+TRACE {"event": "ma_call", "frame": 3, "memory_shape": [12300, 1, 64], "num_obj_ptr_tokens": 12}
+TRACE {"event": "mask_gen", "frame": 3, "obj": 0, "kept_per_layer": [575, 1320, 105, 490], "stack_len": 2, "enable_mem_prune": true}
+frame 3: mask_area=27189
+propagate in video:  22%|██▏       | 4/18 [00:00<00:01,  8.62it/s]TRACE {"event": "ca_forward", "frame": 4, "obj": 0, "layer": 0, "N_k": 16400, "num_k_exclude_rope": 16, "prune_active": false}
+TRACE {"event": "ca_forward", "frame": 4, "obj": 0, "layer": 1, "N_k": 16400, "num_k_exclude_rope": 16, "prune_active": false}
+TRACE {"event": "ca_forward", "frame": 4, "obj": 0, "layer": 2, "N_k": 16400, "num_k_exclude_rope": 16, "prune_active": false}
+TRACE {"event": "ca_forward", "frame": 4, "obj": 0, "layer": 3, "N_k": 16400, "num_k_exclude_rope": 16, "prune_active": false}
+TRACE {"event": "ma_call", "frame": 4, "memory_shape": [16400, 1, 64], "num_obj_ptr_tokens": 16}
+TRACE {"event": "mask_gen", "frame": 4, "obj": 0, "kept_per_layer": [552, 1283, 116, 463], "stack_len": 3, "enable_mem_prune": true}
+frame 4: mask_area=22767
+TRACE {"event": "ca_forward", "frame": 5, "obj": 0, "layer": 0, "N_k": 20500, "num_k_exclude_rope": 20, "prune_active": false}
+TRACE {"event": "ca_forward", "frame": 5, "obj": 0, "layer": 1, "N_k": 20500, "num_k_exclude_rope": 20, "prune_active": false}
+TRACE {"event": "ca_forward", "frame": 5, "obj": 0, "layer": 2, "N_k": 20500, "num_k_exclude_rope": 20, "prune_active": false}
+TRACE {"event": "ca_forward", "frame": 5, "obj": 0, "layer": 3, "N_k": 20500, "num_k_exclude_rope": 20, "prune_active": false}
+TRACE {"event": "ma_call", "frame": 5, "memory_shape": [20500, 1, 64], "num_obj_ptr_tokens": 20}
+TRACE {"event": "mask_gen", "frame": 5, "obj": 0, "kept_per_layer": [602, 1301, 104, 458], "stack_len": 4, "enable_mem_prune": true}
+frame 5: mask_area=20995
+propagate in video:  33%|███▎      | 6/18 [00:00<00:01,  8.15it/s]TRACE {"event": "ca_forward", "frame": 6, "obj": 0, "layer": 0, "N_k": 24600, "num_k_exclude_rope": 24, "prune_active": false}
+TRACE {"event": "ca_forward", "frame": 6, "obj": 0, "layer": 1, "N_k": 24600, "num_k_exclude_rope": 24, "prune_active": false}
+TRACE {"event": "ca_forward", "frame": 6, "obj": 0, "layer": 2, "N_k": 24600, "num_k_exclude_rope": 24, "prune_active": false}
+TRACE {"event": "ca_forward", "frame": 6, "obj": 0, "layer": 3, "N_k": 24600, "num_k_exclude_rope": 24, "prune_active": false}
+TRACE {"event": "ma_call", "frame": 6, "memory_shape": [24600, 1, 64], "num_obj_ptr_tokens": 24}
+TRACE {"event": "mask_gen", "frame": 6, "obj": 0, "kept_per_layer": [552, 1313, 77, 458], "stack_len": 5, "enable_mem_prune": true}
+frame 6: mask_area=20176
+propagate in video:  39%|███▉      | 7/18 [00:00<00:01,  7.83it/s]TRACE {"event": "ca_forward", "frame": 7, "obj": 0, "layer": 0, "N_k": 28700, "num_k_exclude_rope": 28, "prune_active": true, "kept": 2868, "mask_len": 20480, "drop_ratio": 0.6136585365853658, "N_k_p": 11088}
+TRACE {"event": "ca_forward", "frame": 7, "obj": 0, "layer": 1, "N_k": 28700, "num_k_exclude_rope": 28, "prune_active": true, "kept": 6547, "mask_len": 20480, "drop_ratio": 0.4854703832752614, "N_k_p": 14767}
+TRACE {"event": "ca_forward", "frame": 7, "obj": 0, "layer": 2, "N_k": 28700, "num_k_exclude_rope": 28, "prune_active": true, "kept": 516, "mask_len": 20480, "drop_ratio": 0.6956097560975609, "N_k_p": 8736}
+TRACE {"event": "ca_forward", "frame": 7, "obj": 0, "layer": 3, "N_k": 28700, "num_k_exclude_rope": 28, "prune_active": true, "kept": 2370, "mask_len": 20480, "drop_ratio": 0.6310104529616725, "N_k_p": 10590}
+TRACE {"event": "ma_call", "frame": 7, "memory_shape": [28700, 1, 64], "num_obj_ptr_tokens": 28}
+TRACE {"event": "mask_gen", "frame": 7, "obj": 0, "kept_per_layer": [609, 1310, 91, 487], "stack_len": 5, "enable_mem_prune": true}
+frame 7: mask_area=19978
+propagate in video:  44%|████▍     | 8/18 [00:00<00:01,  7.63it/s]TRACE {"event": "ca_forward", "frame": 8, "obj": 0, "layer": 0, "N_k": 28704, "num_k_exclude_rope": 32, "prune_active": true, "kept": 2890, "mask_len": 20480, "drop_ratio": 0.6128065774804905, "N_k_p": 11114}
+TRACE {"event": "ca_forward", "frame": 8, "obj": 0, "layer": 1, "N_k": 28704, "num_k_exclude_rope": 32, "prune_active": true, "kept": 6527, "mask_len": 20480, "drop_ratio": 0.4860994983277592, "N_k_p": 14751}
+TRACE {"event": "ca_forward", "frame": 8, "obj": 0, "layer": 2, "N_k": 28704, "num_k_exclude_rope": 32, "prune_active": true, "kept": 493, "mask_len": 20480, "drop_ratio": 0.6963141025641026, "N_k_p": 8717}
+TRACE {"event": "ca_forward", "frame": 8, "obj": 0, "layer": 3, "N_k": 28704, "num_k_exclude_rope": 32, "prune_active": true, "kept": 2356, "mask_len": 20480, "drop_ratio": 0.6314102564102564, "N_k_p": 10580}
+TRACE {"event": "ma_call", "frame": 8, "memory_shape": [28704, 1, 64], "num_obj_ptr_tokens": 32}
+TRACE {"event": "mask_gen", "frame": 8, "obj": 0, "kept_per_layer": [585, 1315, 96, 449], "stack_len": 5, "enable_mem_prune": true}
+frame 8: mask_area=22299
+propagate in video:  50%|█████     | 9/18 [00:01<00:01,  7.41it/s]TRACE {"event": "ca_forward", "frame": 9, "obj": 0, "layer": 0, "N_k": 28708, "num_k_exclude_rope": 36, "prune_active": true, "kept": 2900, "mask_len": 20480, "drop_ratio": 0.6123728577400027, "N_k_p": 11128}
+TRACE {"event": "ca_forward", "frame": 9, "obj": 0, "layer": 1, "N_k": 28708, "num_k_exclude_rope": 36, "prune_active": true, "kept": 6522, "mask_len": 20480, "drop_ratio": 0.48620593562769965, "N_k_p": 14750}
+TRACE {"event": "ca_forward", "frame": 9, "obj": 0, "layer": 2, "N_k": 28708, "num_k_exclude_rope": 36, "prune_active": true, "kept": 484, "mask_len": 20480, "drop_ratio": 0.6965305838093911, "N_k_p": 8712}
+TRACE {"event": "ca_forward", "frame": 9, "obj": 0, "layer": 3, "N_k": 28708, "num_k_exclude_rope": 36, "prune_active": true, "kept": 2315, "mask_len": 20480, "drop_ratio": 0.6327504528354466, "N_k_p": 10543}
+TRACE {"event": "ma_call", "frame": 9, "memory_shape": [28708, 1, 64], "num_obj_ptr_tokens": 36}
+TRACE {"event": "mask_gen", "frame": 9, "obj": 0, "kept_per_layer": [517, 1279, 72, 442], "stack_len": 5, "enable_mem_prune": true}
+frame 9: mask_area=21816
+propagate in video:  56%|█████▌    | 10/18 [00:01<00:01,  7.30it/s]TRACE {"event": "ca_forward", "frame": 10, "obj": 0, "layer": 0, "N_k": 28712, "num_k_exclude_rope": 40, "prune_active": true, "kept": 2865, "mask_len": 20480, "drop_ratio": 0.6135065477848983, "N_k_p": 11097}
+TRACE {"event": "ca_forward", "frame": 10, "obj": 0, "layer": 1, "N_k": 28712, "num_k_exclude_rope": 40, "prune_active": true, "kept": 6518, "mask_len": 20480, "drop_ratio": 0.48627751462803004, "N_k_p": 14750}
+TRACE {"event": "ca_forward", "frame": 10, "obj": 0, "layer": 2, "N_k": 28712, "num_k_exclude_rope": 40, "prune_active": true, "kept": 440, "mask_len": 20480, "drop_ratio": 0.6979660072443578, "N_k_p": 8672}
+TRACE {"event": "ca_forward", "frame": 10, "obj": 0, "layer": 3, "N_k": 28712, "num_k_exclude_rope": 40, "prune_active": true, "kept": 2294, "mask_len": 20480, "drop_ratio": 0.6333937029813319, "N_k_p": 10526}
+TRACE {"event": "ma_call", "frame": 10, "memory_shape": [28712, 1, 64], "num_obj_ptr_tokens": 40}
+TRACE {"event": "mask_gen", "frame": 10, "obj": 0, "kept_per_layer": [531, 1295, 74, 427], "stack_len": 5, "enable_mem_prune": true}
+frame 10: mask_area=22243
+propagate in video:  61%|██████    | 11/18 [00:01<00:00,  7.20it/s]TRACE {"event": "ca_forward", "frame": 11, "obj": 0, "layer": 0, "N_k": 28716, "num_k_exclude_rope": 44, "prune_active": true, "kept": 2794, "mask_len": 20480, "drop_ratio": 0.6158935784928263, "N_k_p": 11030}
+TRACE {"event": "ca_forward", "frame": 11, "obj": 0, "layer": 1, "N_k": 28716, "num_k_exclude_rope": 44, "prune_active": true, "kept": 6512, "mask_len": 20480, "drop_ratio": 0.4864187212703719, "N_k_p": 14748}
+TRACE {"event": "ca_forward", "frame": 11, "obj": 0, "layer": 2, "N_k": 28716, "num_k_exclude_rope": 44, "prune_active": true, "kept": 410, "mask_len": 20480, "drop_ratio": 0.6989134977016298, "N_k_p": 8646}
+TRACE {"event": "ca_forward", "frame": 11, "obj": 0, "layer": 3, "N_k": 28716, "num_k_exclude_rope": 44, "prune_active": true, "kept": 2263, "mask_len": 20480, "drop_ratio": 0.6343850118400891, "N_k_p": 10499}
+TRACE {"event": "ma_call", "frame": 11, "memory_shape": [28716, 1, 64], "num_obj_ptr_tokens": 44}
+TRACE {"event": "mask_gen", "frame": 11, "obj": 0, "kept_per_layer": [506, 1286, 69, 412], "stack_len": 5, "enable_mem_prune": true}
+frame 11: mask_area=20376
+propagate in video:  67%|██████▋   | 12/18 [00:01<00:00,  7.44it/s]TRACE {"event": "ca_forward", "frame": 12, "obj": 0, "layer": 0, "N_k": 28720, "num_k_exclude_rope": 48, "prune_active": true, "kept": 2748, "mask_len": 20480, "drop_ratio": 0.6174094707520892, "N_k_p": 10988}
+TRACE {"event": "ca_forward", "frame": 12, "obj": 0, "layer": 1, "N_k": 28720, "num_k_exclude_rope": 48, "prune_active": true, "kept": 6485, "mask_len": 20480, "drop_ratio": 0.48729108635097496, "N_k_p": 14725}
+TRACE {"event": "ca_forward", "frame": 12, "obj": 0, "layer": 2, "N_k": 28720, "num_k_exclude_rope": 48, "prune_active": true, "kept": 402, "mask_len": 20480, "drop_ratio": 0.6990947075208913, "N_k_p": 8642}
+TRACE {"event": "ca_forward", "frame": 12, "obj": 0, "layer": 3, "N_k": 28720, "num_k_exclude_rope": 48, "prune_active": true, "kept": 2217, "mask_len": 20480, "drop_ratio": 0.6358983286908078, "N_k_p": 10457}
+TRACE {"event": "ma_call", "frame": 12, "memory_shape": [28720, 1, 64], "num_obj_ptr_tokens": 48}
+TRACE {"event": "mask_gen", "frame": 12, "obj": 0, "kept_per_layer": [547, 1291, 76, 402], "stack_len": 5, "enable_mem_prune": true}
+frame 12: mask_area=18816
+propagate in video:  72%|███████▏  | 13/18 [00:01<00:00,  7.47it/s]TRACE {"event": "ca_forward", "frame": 13, "obj": 0, "layer": 0, "N_k": 28724, "num_k_exclude_rope": 52, "prune_active": true, "kept": 2686, "mask_len": 20480, "drop_ratio": 0.6194819662999582, "N_k_p": 10930}
+TRACE {"event": "ca_forward", "frame": 13, "obj": 0, "layer": 1, "N_k": 28724, "num_k_exclude_rope": 52, "prune_active": true, "kept": 6466, "mask_len": 20480, "drop_ratio": 0.4878846957248294, "N_k_p": 14710}
+TRACE {"event": "ca_forward", "frame": 13, "obj": 0, "layer": 2, "N_k": 28724, "num_k_exclude_rope": 52, "prune_active": true, "kept": 387, "mask_len": 20480, "drop_ratio": 0.6995195655201225, "N_k_p": 8631}
+TRACE {"event": "ca_forward", "frame": 13, "obj": 0, "layer": 3, "N_k": 28724, "num_k_exclude_rope": 52, "prune_active": true, "kept": 2132, "mask_len": 20480, "drop_ratio": 0.6387689736805459, "N_k_p": 10376}
+TRACE {"event": "ma_call", "frame": 13, "memory_shape": [28724, 1, 64], "num_obj_ptr_tokens": 52}
+TRACE {"event": "mask_gen", "frame": 13, "obj": 0, "kept_per_layer": [569, 1310, 75, 417], "stack_len": 5, "enable_mem_prune": true}
+frame 13: mask_area=19711
+propagate in video:  78%|███████▊  | 14/18 [00:01<00:00,  7.55it/s]TRACE {"event": "ca_forward", "frame": 14, "obj": 0, "layer": 0, "N_k": 28728, "num_k_exclude_rope": 56, "prune_active": true, "kept": 2670, "mask_len": 20480, "drop_ratio": 0.6199526594263436, "N_k_p": 10918}
+TRACE {"event": "ca_forward", "frame": 14, "obj": 0, "layer": 1, "N_k": 28728, "num_k_exclude_rope": 56, "prune_active": true, "kept": 6461, "mask_len": 20480, "drop_ratio": 0.4879908103592314, "N_k_p": 14709}
+TRACE {"event": "ca_forward", "frame": 14, "obj": 0, "layer": 2, "N_k": 28728, "num_k_exclude_rope": 56, "prune_active": true, "kept": 366, "mask_len": 20480, "drop_ratio": 0.7001531606794764, "N_k_p": 8614}
+TRACE {"event": "ca_forward", "frame": 14, "obj": 0, "layer": 3, "N_k": 28728, "num_k_exclude_rope": 56, "prune_active": true, "kept": 2100, "mask_len": 20480, "drop_ratio": 0.6397939292676135, "N_k_p": 10348}
+TRACE {"event": "ma_call", "frame": 14, "memory_shape": [28728, 1, 64], "num_obj_ptr_tokens": 56}
+TRACE {"event": "mask_gen", "frame": 14, "obj": 0, "kept_per_layer": [583, 1311, 63, 393], "stack_len": 5, "enable_mem_prune": true}
+frame 14: mask_area=24327
+propagate in video:  83%|████████▎ | 15/18 [00:01<00:00,  7.59it/s]TRACE {"event": "ca_forward", "frame": 15, "obj": 0, "layer": 0, "N_k": 28732, "num_k_exclude_rope": 60, "prune_active": true, "kept": 2736, "mask_len": 20480, "drop_ratio": 0.6175692607545593, "N_k_p": 10988}
+TRACE {"event": "ca_forward", "frame": 15, "obj": 0, "layer": 1, "N_k": 28732, "num_k_exclude_rope": 60, "prune_active": true, "kept": 6493, "mask_len": 20480, "drop_ratio": 0.4868091326743701, "N_k_p": 14745}
+TRACE {"event": "ca_forward", "frame": 15, "obj": 0, "layer": 2, "N_k": 28732, "num_k_exclude_rope": 60, "prune_active": true, "kept": 357, "mask_len": 20480, "drop_ratio": 0.7003689266323263, "N_k_p": 8609}
+TRACE {"event": "ca_forward", "frame": 15, "obj": 0, "layer": 3, "N_k": 28732, "num_k_exclude_rope": 60, "prune_active": true, "kept": 2051, "mask_len": 20480, "drop_ratio": 0.6414102742586663, "N_k_p": 10303}
+TRACE {"event": "ma_call", "frame": 15, "memory_shape": [28732, 1, 64], "num_obj_ptr_tokens": 60}
+TRACE {"event": "mask_gen", "frame": 15, "obj": 0, "kept_per_layer": [655, 1270, 83, 477], "stack_len": 5, "enable_mem_prune": true}
+frame 15: mask_area=25725
+propagate in video:  89%|████████▉ | 16/18 [00:02<00:00,  7.71it/s]TRACE {"event": "ca_forward", "frame": 16, "obj": 0, "layer": 0, "N_k": 28736, "num_k_exclude_rope": 64, "prune_active": true, "kept": 2860, "mask_len": 20480, "drop_ratio": 0.6131681514476615, "N_k_p": 11116}
+TRACE {"event": "ca_forward", "frame": 16, "obj": 0, "layer": 1, "N_k": 28736, "num_k_exclude_rope": 64, "prune_active": true, "kept": 6468, "mask_len": 20480, "drop_ratio": 0.48761135857461024, "N_k_p": 14724}
+TRACE {"event": "ca_forward", "frame": 16, "obj": 0, "layer": 2, "N_k": 28736, "num_k_exclude_rope": 64, "prune_active": true, "kept": 366, "mask_len": 20480, "drop_ratio": 0.6999582405345212, "N_k_p": 8622}
+TRACE {"event": "ca_forward", "frame": 16, "obj": 0, "layer": 3, "N_k": 28736, "num_k_exclude_rope": 64, "prune_active": true, "kept": 2101, "mask_len": 20480, "drop_ratio": 0.639581013363029, "N_k_p": 10357}
+TRACE {"event": "ma_call", "frame": 16, "memory_shape": [28736, 1, 64], "num_obj_ptr_tokens": 64}
+TRACE {"event": "mask_gen", "frame": 16, "obj": 0, "kept_per_layer": [666, 1275, 86, 468], "stack_len": 5, "enable_mem_prune": true}
+frame 16: mask_area=25621
+propagate in video:  94%|█████████▍| 17/18 [00:02<00:00,  7.59it/s]TRACE {"event": "ca_forward", "frame": 17, "obj": 0, "layer": 0, "N_k": 28736, "num_k_exclude_rope": 64, "prune_active": true, "kept": 3020, "mask_len": 20480, "drop_ratio": 0.6076002227171492, "N_k_p": 11276}
+TRACE {"event": "ca_forward", "frame": 17, "obj": 0, "layer": 1, "N_k": 28736, "num_k_exclude_rope": 64, "prune_active": true, "kept": 6457, "mask_len": 20480, "drop_ratio": 0.487994153674833, "N_k_p": 14713}
+TRACE {"event": "ca_forward", "frame": 17, "obj": 0, "layer": 2, "N_k": 28736, "num_k_exclude_rope": 64, "prune_active": true, "kept": 383, "mask_len": 20480, "drop_ratio": 0.6993666481069043, "N_k_p": 8639}
+TRACE {"event": "ca_forward", "frame": 17, "obj": 0, "layer": 3, "N_k": 28736, "num_k_exclude_rope": 64, "prune_active": true, "kept": 2157, "mask_len": 20480, "drop_ratio": 0.6376322383073496, "N_k_p": 10413}
+TRACE {"event": "ma_call", "frame": 17, "memory_shape": [28736, 1, 64], "num_obj_ptr_tokens": 64}
+TRACE {"event": "mask_gen", "frame": 17, "obj": 0, "kept_per_layer": [685, 1275, 102, 507], "stack_len": 5, "enable_mem_prune": true}
+frame 17: mask_area=24928
+propagate in video: 100%|██████████| 18/18 [00:02<00:00,  7.50it/s]propagate in video: 100%|██████████| 18/18 [00:02<00:00,  7.77it/s]
+DONE config=mtp frames=18 events=101 wall=4.74s

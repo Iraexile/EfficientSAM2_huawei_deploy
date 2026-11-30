@@ -1,0 +1,75 @@
+{
+  "run": "c2-20261129-223442-raw",
+  "jobs": [
+    {
+      "name": "raw_caps",
+      "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\p4\\checkpoint2\\assets\\raw_caps",
+      "files": [
+        "raw.cfg",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "raw_fma",
+      "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\p4\\checkpoint2\\assets\\raw_fma",
+      "files": [
+        "raw.cfg",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "raw_repeat",
+      "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\p4\\checkpoint2\\assets\\raw_repeat",
+      "files": [
+        "raw.cfg",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "raw_memory",
+      "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\p4\\checkpoint2\\assets\\raw_memory",
+      "files": [
+        "raw.cfg",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "raw_reduce64",
+      "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\p4\\checkpoint2\\assets\\raw_reduce64",
+      "files": [
+        "raw.cfg",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "raw_reduce128",
+      "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\p4\\checkpoint2\\assets\\raw_reduce128",
+      "files": [
+        "raw.cfg",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    },
+    {
+      "name": "raw_reduce256",
+      "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\p4\\checkpoint2\\assets\\raw_reduce256",
+      "files": [
+        "raw.cfg",
+        "compact.spv",
+        "gather.spv",
+        "position.spv"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+> hvigor [32mUP-TO-DATE :entry:default@PreBuild...  [39m
+> hvigor [32mFinished :entry:default@CreateModuleInfo... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@GenerateMetadata...  [39m
+> hvigor [32mFinished :entry:default@ConfigureCmake... after 11 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@MergeProfile...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@CreateBuildProfile...  [39m
+> hvigor [32mFinished :entry:default@PreCheckSyscap... after 1 ms [39m
+> hvigor [32mFinished :entry:default@GeneratePkgSdkInfo... after 2 ms [39m
+> hvigor [32mFinished :entry:default@ProcessIntegratedHsp... after 1 ms [39m
+> hvigor [32mFinished :entry:default@BuildNativeWithCmake... after 12 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@MakePackInfo...  [39m
+> hvigor [32mFinished :entry:default@SyscapTransform... after 7 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@GeneratePkgContextInfo...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessProfile...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessRouterMap...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessShareConfig...  [39m
+> hvigor [32mFinished :entry:default@ProcessStartupConfig... after 2 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessResource...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@GenerateLoaderJson...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@CompileResource...  [39m
+> hvigor [32mFinished :entry:default@BuildJS... after 2 ms [39m
+> hvigor [33mWARN: When performing compilation for the arm64-v8a architecture:
+[33mclang++: warning: argument unused during compilation: '--gcc-toolchain=D:/DevEco Studio/sdk/default/hms/native/BiSheng' [-Wunused-command-line-argument][33m[39m
+[39m
+> hvigor [32mFinished :entry:default@BuildNativeWithNinja... after 1 s 118 ms [39m
+> hvigor [32mFinished :entry:default@ProcessLibs... after 153 ms [39m
+> hvigor [32mFinished :entry:default@DoNativeStrip... after 70 ms [39m
+> hvigor [32mFinished :entry:default@CacheNativeLibs... after 5 ms [39m
+> hvigor [33mWARN: [33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/gpuprobe/NpuCannSuiteAbility.ets:5:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/gpuprobe/NpuCannSuiteAbility.ets:6:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/gpuprobe/NpuCannK01Ability.ets:5:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/gpuprobe/NpuCannK01Ability.ets:6:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/gpuprobe/NpuCannAbility.ets:5:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/gpuprobe/NpuCannAbility.ets:6:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/gpuprobe/GpuFineAbility.ets:6:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/gpuprobe/GpuFineAbility.ets:7:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/gpuprobe/GpuFaAbility.ets:6:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/gpuprobe/GpuFaAbility.ets:7:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/gpuprobe/GpuFaPerfAbility.ets:5:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/gpuprobe/GpuFaPerfAbility.ets:6:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/gpuprobe/GpuSuiteAbility.ets:5:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/gpuprobe/GpuSuiteAbility.ets:6:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/gpuprobe/MemattnK01Ability.ets:5:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/gpuprobe/MemattnK01Ability.ets:6:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/gpuprobe/GpuProbeAbility.ets:5:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/Index.ets:7:22
+ Currently module for 'libp2a_probe.so' is not verified. If you're importing napi, its verification will be enabled in later SDK version. Please make sure the corresponding .d.ts file is provided and the napis are correctly declared.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/Index.ets:89:40
+ The system capacity of this api 'createMd' is not supported on all devices
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/Index.ets:269:12
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuProbe.ets:9:23
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/MemattnK01.ets:13:23
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuSuite.ets:12:32
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuSuite.ets:22:21
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuSuite.ets:24:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuSuite.ets:24:36
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuSuite.ets:25:51
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuSuite.ets:29:17
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuSuite.ets:29:39
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuSuite.ets:32:53
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuSuite.ets:33:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuSuite.ets:34:14
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuSuite.ets:34:46
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuSuite.ets:36:16
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuSuite.ets:38:37
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuSuite.ets:49:17
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuSuite.ets:51:37
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCann.ets:16:21
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCann.ets:18:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCann.ets:18:35
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCann.ets:22:51
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCann.ets:23:20
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCann.ets:24:10
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCann.ets:24:44
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCann.ets:27:34
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCann.ets:30:15
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCann.ets:31:23
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCann.ets:32:23
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCann.ets:33:46
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCann.ets:33:74
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannK01.ets:18:31
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannK01.ets:25:17
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannK01.ets:27:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannK01.ets:27:35
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannK01.ets:31:26
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannK01.ets:38:10
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannK01.ets:41:8
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannK01.ets:46:20
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannK01.ets:47:10
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannK01.ets:47:37
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannK01.ets:50:34
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannK01.ets:53:15
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannK01.ets:54:20
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannK01.ets:55:40
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannK01.ets:56:10
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannK01.ets:56:36
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannSuite.ets:20:34
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannSuite.ets:32:17
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannSuite.ets:34:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannSuite.ets:34:36
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannSuite.ets:39:15
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannSuite.ets:39:37
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannSuite.ets:75:16
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/NpuCannSuite.ets:75:56
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFine.ets:1:21
+ Currently module for 'libgpu_fine_probe.so' is not verified. If you're importing napi, its verification will be enabled in later SDK version. Please make sure the corresponding .d.ts file is provided and the napis are correctly declared.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFine.ets:15:32
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFine.ets:34:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFine.ets:35:21
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFine.ets:37:8
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFine.ets:38:8
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFine.ets:43:21
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFine.ets:45:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFine.ets:45:36
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFa.ets:1:19
+ Currently module for 'libgpu_fa_probe.so' is not verified. If you're importing napi, its verification will be enabled in later SDK version. Please make sure the corresponding .d.ts file is provided and the napis are correctly declared.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFa.ets:15:32
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFa.ets:34:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFa.ets:35:21
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFa.ets:37:8
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFa.ets:38:8
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFa.ets:43:21
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFa.ets:45:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFa.ets:45:36
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFaPerf.ets:1:23
+ Currently module for 'libgpu_fa_perf_probe.so' is not verified. If you're importing napi, its verification will be enabled in later SDK version. Please make sure the corresponding .d.ts file is provided and the napis are correctly declared.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFaPerf.ets:14:32
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFaPerf.ets:23:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFaPerf.ets:23:74
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFaPerf.ets:24:8
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFaPerf.ets:24:34
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFaPerf.ets:27:21
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFaPerf.ets:28:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: C:/Users/hp/EfficientSAM2/entry/src/main/ets/pages/GpuFaPerf.ets:28:36
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[39m
+> hvigor [32mFinished :entry:default@CompileArkTS... after 1 s 839 ms [39m
+> hvigor [32mFinished :entry:default@GeneratePkgModuleJson... after 2 ms [39m
+> hvigor [32mFinished :entry:default@ProcessCompiledResources... after 1 ms [39m
+> hvigor [32mFinished :entry:default@PackageHap... after 475 ms [39m
+> hvigor [32mFinished :entry:default@PackingCheck... after 3 ms [39m
+> hvigor [32mFinished :entry:default@SignHap... after 1 s 452 ms [39m
+> hvigor [32mFinished :entry:default@CollectDebugSymbol... after 1 ms [39m
+> hvigor [32mFinished :entry:assembleHap... after 1 ms [39m
+> hvigor [32mBUILD SUCCESSFUL in 5 s 553 ms [39m
+
+33 tasks in total: 21 executed, 12 up-to-date

@@ -1,0 +1,12 @@
+{
+  "name": "thermal_list",
+  "argv": [
+    "D:\\DevEco Studio\\sdk\\default\\openharmony\\toolchains\\hdc.exe",
+    "shell",
+    "ls /sys/class/thermal"
+  ],
+  "started_utc": "2026-11-30T05:01:49.977794+00:00",
+  "exit_code": 0,
+  "stdout": "ls: /sys/class/thermal: Permission denied\r\n",
+  "stderr": ""
+}

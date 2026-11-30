@@ -1,0 +1,37 @@
+#version 450
+// Structured window pack: dispatch is (n_windows, w). Each workgroup copies one
+// row-segment of a window: w consecutive tokens x dim floats (w4 = 4 KB, w8 =
+// 16 KB contiguous run). Output is window-major compact.
+layout(local_size_x = 256) in;
+
+layout(set = 0, binding = 0) readonly buffer KBuf { float k[]; };
+layout(set = 0, binding = 1) readonly buffer WinBuf { int wid[]; };
+layout(set = 0, binding = 2) writeonly buffer OutBuf { float o[]; };
+
+layout(push_constant) uniform PC {
+    int dim;          // 256 floats per token
+    int w;            // window side in tokens (4 or 8)
+    int grid;         // tokens per row in a memory frame (64)
+    int tokens_per_frame; // 4096
+    int nwin_per_frame;   // (grid/w)^2
+} pc;
+
+void main() {
+    uint slot = gl_WorkGroupID.x;   // window slot in output
+    uint r = gl_WorkGroupID.y;      // segment (row) inside window
+    uint c = gl_LocalInvocationID.x;
+    int g = wid[slot];
+    int frame = g / pc.nwin_per_frame;
+    int wloc = g % pc.nwin_per_frame;
+    int side = pc.grid / pc.w;
+    int wr = wloc / side;
+    int wc = wloc % side;
+    int src_tok0 = frame * pc.tokens_per_frame
+                 + (wr * pc.w + int(r)) * pc.grid + wc * pc.w;
+    // copy w tokens x dim
+    int dst_base = (int(slot) * pc.w * pc.w + int(r) * pc.w) * pc.dim;
+    int src_base = src_tok0 * pc.dim;
+    for (int t = 0; t < pc.w; ++t) {
+        o[dst_base + t * pc.dim + int(c)] = k[src_base + t * pc.dim + int(c)];
+    }
+}

@@ -1,0 +1,23 @@
+{
+  "elements": 1048576,
+  "shape": [
+    4096,
+    256
+  ],
+  "dtype": "float32",
+  "atol": 0.0001,
+  "rtol": 0.0001,
+  "maxabs": 2.2649765014648438e-06,
+  "maxabs_index": {
+    "query": 1010,
+    "dim": 107
+  },
+  "maxrel": 0.24240019917488098,
+  "relative_l2": 8.947212713034969e-07,
+  "rmse": 1.2050826114773372e-07,
+  "violations": 0,
+  "violation_ratio": 0.0,
+  "nonfinite": 0,
+  "first_violation": null,
+  "pass": true
+}

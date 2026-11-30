@@ -1,0 +1,51 @@
+{
+  "run": "p4-20261129-205652-smoke",
+  "jobs": [
+    {
+      "name": "p4_dynamic_topk_f007_l0",
+      "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\gpu_fine_profile\\dynamic_models\\dynamic_topk_f007_l0",
+      "files": [
+        "model.param",
+        "model.bin",
+        "inputs.txt",
+        "shapes.txt",
+        "refs.txt",
+        "input_0.bin",
+        "input_1.bin",
+        "input_2.bin",
+        "ref_0.bin"
+      ]
+    },
+    {
+      "name": "p4_dynamic_mtp_f007_l1",
+      "source": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\gpu_fine_profile\\dynamic_models\\dynamic_mtp_f007_l1",
+      "files": [
+        "model.param",
+        "model.bin",
+        "inputs.txt",
+        "shapes.txt",
+        "refs.txt",
+        "input_0.bin",
+        "input_1.bin",
+        "input_2.bin",
+        "ref_0.bin"
+      ]
+    },
+    {
+      "name": "p4_memattn_k01",
+      "source": "C:\\Users\\hp\\EfficientSAM2\\experiments\\artifacts\\gpu-suite\\memattn_k01",
+      "files": [
+        "model.param",
+        "model.bin",
+        "inputs.txt",
+        "shapes.txt",
+        "refs.txt",
+        "input_0.bin",
+        "input_1.bin",
+        "input_2.bin",
+        "input_3.bin",
+        "ref_0.bin"
+      ]
+    }
+  ]
+}

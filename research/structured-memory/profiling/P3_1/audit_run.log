@@ -1,0 +1,49 @@
+{
+  "scope": "Phase 0-2 read-only audit; no inference, model export, device execution, or Flash implementation",
+  "tolerance": "abs(gpu-ref) <= 1e-4 + 1e-4 * abs(ref)",
+  "checkpoint_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+  "checkpoint_matches_p0_records": true,
+  "p0_controlled_inputs_match_across_full_topk_mtp": true,
+  "evidence_hash_entries_computed_this_audit": 447,
+  "evidence_hash_entries_with_recorded_sha256": 148,
+  "evidence_hash_entries_verified_against_recorded_sha256": 148,
+  "evidence_hash_entries_computed_only_no_prior_hash": 299,
+  "evidence_hash_mismatches_or_missing": [],
+  "hash_claim": "447 hashes computed; 148 had prior hashes and all 148 matched; 299 are newly computed audit fingerprints without prior-hash comparison",
+  "new_device_inferences_this_audit": 0,
+  "saved_device_outputs_independently_recomputed": 27,
+  "historical_device_measured_records_reused_not_rerun": 270,
+  "baseline_cases": 27,
+  "strict_pass_cases": 25,
+  "strict_fail_cases": [
+    "memattn_k07",
+    "memattn_steady"
+  ],
+  "formal_pass_by_group": {
+    "G0_FULL": 1,
+    "E0_REPLAY": 24
+  },
+  "csv_violation_recompute_mismatches": [],
+  "max_recompute_maxabs_abs_delta": 4.843673205578991e-16,
+  "diagnostic_first_violations": [
+    {
+      "case": "memattn_k07",
+      "first_violation_flat_index": 5397,
+      "first_violation_output_coords_n_c_h_w": "(0, 1, 20, 21)",
+      "first_violation_ref": "-0.019720718264579773",
+      "first_violation_gpu": "-0.019618548452854156",
+      "first_violation_abs_error": "0.00010216981172561646",
+      "first_violation_tolerance": "0.00010197207182645798"
+    },
+    {
+      "case": "memattn_steady",
+      "first_violation_flat_index": 6685,
+      "first_violation_output_coords_n_c_h_w": "(0, 1, 40, 29)",
+      "first_violation_ref": "-0.33227318525314331",
+      "first_violation_gpu": "-0.33213365077972412",
+      "first_violation_abs_error": "0.00013953447341918945",
+      "first_violation_tolerance": "0.00013322731852531434"
+    }
+  ],
+  "flash_status": "Existing ncnn FA requires FP16/BF16 storage/packing; no FP32 FA device implementation or A/B benchmark executed in Phase 0-2"
+}

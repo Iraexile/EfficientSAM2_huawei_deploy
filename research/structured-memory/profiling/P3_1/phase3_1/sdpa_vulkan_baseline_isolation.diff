@@ -1,0 +1,30 @@
+--- C:\Users\hp\EfficientSAM2\pc\structured_memory\gpu_fine_profile\ncnn_source_20261020\src\src\layer\vulkan\sdpa_vulkan.cpp
++++ C:\Users\hp\EfficientSAM2\pc\structured_memory\flash_attention\phase3\ncnn_src\src\layer\vulkan\sdpa_vulkan.cpp
+@@ -140,7 +140,7 @@
+         }
+     }
+ 
+-    use_flash_attention = (opt.use_fp16_storage || opt.use_fp16_packed || opt.use_bf16_storage || opt.use_bf16_packed);
++    use_flash_attention = (opt.use_fp16_storage || opt.use_fp16_packed || opt.use_bf16_storage || opt.use_bf16_packed) || experimental_fp32_flash;
+     if (use_flash_attention && use_cooperative_matrix)
+     {
+         const uint32_t support_subgroup_ops = vkdev->info.support_subgroup_ops();
+@@ -260,7 +260,7 @@
+                 pipeline_sdpa_fa[i] = new Pipeline(vkdev);
+                 pipeline_sdpa_fa[i]->set_subgroup_size(subgroup_size);
+                 pipeline_sdpa_fa[i]->set_local_size_xyz(subgroup_size * FA_UNROLL_WG_M, 1, 1);
+-                pipeline_sdpa_fa[i]->create(LayerShaderType::sdpa_fa, opt, specializations);
++                pipeline_sdpa_fa[i]->create(experimental_fp32_flash ? LayerShaderType::sdpa_fa_fp32 : LayerShaderType::sdpa_fa, opt, specializations);
+             }
+         }
+     }
+@@ -581,6 +581,9 @@
+     }
+     const int num_heads_per_group = num_heads / num_group;
+ 
++    if (experimental_fp32_flash && !(elemsize == 4 && !attn_mask && !kv_cache && embed_dim == 256 && out_embed_dim == 256 && num_heads == 1))
++        return -1; // never silently fall back to non-fused SDPA in this experiment
++
+     if (use_flash_attention && embed_dim % 8 == 0 && out_embed_dim % 8 == 0 && out_embed_dim <= FA_coopmat_N * 8)
+     {
+         VkMat& top_blob = top_blobs[0];

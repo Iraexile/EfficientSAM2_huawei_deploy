@@ -1,0 +1,19 @@
+{
+  "source_csv": [
+    "dispatch_table.csv",
+    "dispatch_samples.csv",
+    "profiling_perturbation.csv"
+  ],
+  "precision": "FP32_pack1",
+  "correctness": "strict_PASS",
+  "N": 10,
+  "scope": "P4-A/B_only",
+  "pending_figures": [
+    "hardware_calibration",
+    "bandwidth_vs_working_set",
+    "roofline",
+    "kernel_ablation",
+    "structured_memory_retest",
+    "full_model"
+  ]
+}

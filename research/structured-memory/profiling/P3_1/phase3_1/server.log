@@ -1,0 +1,263 @@
+THERMAL suite_before
+P3.1 server 127.0.0.1:8716
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_1_baseline_pos1/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_1_baseline_pos1/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_1_baseline_pos1/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_1_baseline_pos1/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_1_baseline_pos1/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_1_baseline_pos1/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_1_baseline_pos1/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_1_baseline_pos1/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_1_baseline_pos1/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_1_baseline_pos1/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_2_flash_pos2/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_2_flash_pos2/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_2_flash_pos2/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_2_flash_pos2/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_2_flash_pos2/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_2_flash_pos2/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_2_flash_pos2/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_2_flash_pos2/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_2_flash_pos2/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_2_flash_pos2/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_3_flash_pos3/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_3_flash_pos3/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_3_flash_pos3/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_3_flash_pos3/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_3_flash_pos3/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_3_flash_pos3/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_3_flash_pos3/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_3_flash_pos3/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_3_flash_pos3/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_3_flash_pos3/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_4_baseline_pos4/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_4_baseline_pos4/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_4_baseline_pos4/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_4_baseline_pos4/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_4_baseline_pos4/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_4_baseline_pos4/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_4_baseline_pos4/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_4_baseline_pos4/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_4_baseline_pos4/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/run_4_baseline_pos4/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/ROUND_COMPLETE.txt HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_1/ROUND_COMPLETE.txt
+THERMAL dynamic_topk_f007_l0_round_1
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_5_baseline_pos1/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_5_baseline_pos1/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_5_baseline_pos1/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_5_baseline_pos1/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_5_baseline_pos1/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_5_baseline_pos1/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_5_baseline_pos1/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_5_baseline_pos1/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_5_baseline_pos1/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_5_baseline_pos1/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_6_flash_pos2/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_6_flash_pos2/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_6_flash_pos2/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_6_flash_pos2/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_6_flash_pos2/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_6_flash_pos2/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_6_flash_pos2/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_6_flash_pos2/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_6_flash_pos2/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_6_flash_pos2/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_7_flash_pos3/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_7_flash_pos3/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_7_flash_pos3/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_7_flash_pos3/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_7_flash_pos3/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_7_flash_pos3/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_7_flash_pos3/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_7_flash_pos3/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_7_flash_pos3/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_7_flash_pos3/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_8_baseline_pos4/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_8_baseline_pos4/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_8_baseline_pos4/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_8_baseline_pos4/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_8_baseline_pos4/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_8_baseline_pos4/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_8_baseline_pos4/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_8_baseline_pos4/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_8_baseline_pos4/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/run_8_baseline_pos4/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/ROUND_COMPLETE.txt HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_2/ROUND_COMPLETE.txt
+THERMAL dynamic_topk_f007_l0_round_2
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_9_baseline_pos1/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_9_baseline_pos1/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_9_baseline_pos1/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_9_baseline_pos1/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_9_baseline_pos1/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_9_baseline_pos1/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_9_baseline_pos1/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_9_baseline_pos1/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_9_baseline_pos1/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_9_baseline_pos1/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_10_flash_pos2/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_10_flash_pos2/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_10_flash_pos2/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_10_flash_pos2/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_10_flash_pos2/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_10_flash_pos2/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_10_flash_pos2/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_10_flash_pos2/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_10_flash_pos2/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_10_flash_pos2/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_11_flash_pos3/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_11_flash_pos3/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_11_flash_pos3/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_11_flash_pos3/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_11_flash_pos3/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_11_flash_pos3/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_11_flash_pos3/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_11_flash_pos3/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_11_flash_pos3/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_11_flash_pos3/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_12_baseline_pos4/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_12_baseline_pos4/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_12_baseline_pos4/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_12_baseline_pos4/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_12_baseline_pos4/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_12_baseline_pos4/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_12_baseline_pos4/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_12_baseline_pos4/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_12_baseline_pos4/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/run_12_baseline_pos4/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/ROUND_COMPLETE.txt HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_topk_f007_l0_round_3/ROUND_COMPLETE.txt
+THERMAL dynamic_topk_f007_l0_round_3
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_13_baseline_pos1/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_13_baseline_pos1/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_13_baseline_pos1/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_13_baseline_pos1/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_13_baseline_pos1/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_13_baseline_pos1/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_13_baseline_pos1/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_13_baseline_pos1/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_13_baseline_pos1/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_13_baseline_pos1/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_14_flash_pos2/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_14_flash_pos2/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_14_flash_pos2/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_14_flash_pos2/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_14_flash_pos2/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_14_flash_pos2/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_14_flash_pos2/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_14_flash_pos2/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_14_flash_pos2/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_14_flash_pos2/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_15_flash_pos3/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_15_flash_pos3/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_15_flash_pos3/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_15_flash_pos3/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_15_flash_pos3/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_15_flash_pos3/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_15_flash_pos3/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_15_flash_pos3/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_15_flash_pos3/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_15_flash_pos3/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_16_baseline_pos4/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_16_baseline_pos4/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_16_baseline_pos4/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_16_baseline_pos4/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_16_baseline_pos4/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_16_baseline_pos4/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_16_baseline_pos4/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_16_baseline_pos4/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_16_baseline_pos4/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/run_16_baseline_pos4/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/ROUND_COMPLETE.txt HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_1/ROUND_COMPLETE.txt
+THERMAL dynamic_mtp_f007_l1_round_1
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_17_baseline_pos1/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_17_baseline_pos1/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_17_baseline_pos1/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_17_baseline_pos1/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_17_baseline_pos1/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_17_baseline_pos1/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_17_baseline_pos1/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_17_baseline_pos1/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_17_baseline_pos1/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_17_baseline_pos1/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_18_flash_pos2/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_18_flash_pos2/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_18_flash_pos2/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_18_flash_pos2/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_18_flash_pos2/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_18_flash_pos2/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_18_flash_pos2/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_18_flash_pos2/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_18_flash_pos2/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_18_flash_pos2/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_19_flash_pos3/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_19_flash_pos3/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_19_flash_pos3/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_19_flash_pos3/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_19_flash_pos3/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_19_flash_pos3/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_19_flash_pos3/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_19_flash_pos3/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_19_flash_pos3/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_19_flash_pos3/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_20_baseline_pos4/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_20_baseline_pos4/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_20_baseline_pos4/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_20_baseline_pos4/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_20_baseline_pos4/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_20_baseline_pos4/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_20_baseline_pos4/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_20_baseline_pos4/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_20_baseline_pos4/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/run_20_baseline_pos4/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/ROUND_COMPLETE.txt HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_2/ROUND_COMPLETE.txt
+THERMAL dynamic_mtp_f007_l1_round_2
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_21_baseline_pos1/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_21_baseline_pos1/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_21_baseline_pos1/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_21_baseline_pos1/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_21_baseline_pos1/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_21_baseline_pos1/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_21_baseline_pos1/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_21_baseline_pos1/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_21_baseline_pos1/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_21_baseline_pos1/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_22_flash_pos2/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_22_flash_pos2/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_22_flash_pos2/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_22_flash_pos2/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_22_flash_pos2/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_22_flash_pos2/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_22_flash_pos2/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_22_flash_pos2/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_22_flash_pos2/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_22_flash_pos2/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_23_flash_pos3/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_23_flash_pos3/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_23_flash_pos3/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_23_flash_pos3/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_23_flash_pos3/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_23_flash_pos3/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_23_flash_pos3/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_23_flash_pos3/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_23_flash_pos3/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_23_flash_pos3/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_24_baseline_pos4/p31_samples.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_24_baseline_pos4/p31_samples.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_24_baseline_pos4/p31_correctness.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_24_baseline_pos4/p31_correctness.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_24_baseline_pos4/p31_runtime.csv HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_24_baseline_pos4/p31_runtime.csv
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_24_baseline_pos4/gpu_3.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_24_baseline_pos4/gpu_3.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_24_baseline_pos4/gpu_out0.bin HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/run_24_baseline_pos4/gpu_out0.bin
+"PUT /upload/p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/ROUND_COMPLETE.txt HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/dynamic_mtp_f007_l1_round_3/ROUND_COMPLETE.txt
+"PUT /upload/p3_1_controlled_20261127/SUITE_COMPLETE.txt HTTP/1.1" 200 -
+SAVED p3_1_controlled_20261127/SUITE_COMPLETE.txt
+THERMAL dynamic_mtp_f007_l1_round_3
+THERMAL suite_after

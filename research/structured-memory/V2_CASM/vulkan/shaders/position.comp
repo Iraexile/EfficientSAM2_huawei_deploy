@@ -1,0 +1,10 @@
+#version 450
+layout(local_size_x=64) in;
+layout(set=0,binding=2,std430) buffer Result {uint outdata[];};
+layout(set=0,binding=3,std430) readonly buffer Spatial {float spatial[];};
+layout(set=0,binding=4,std430) readonly buffer Temporal {float temporal[];};
+layout(push_constant,std430) uniform P {uint src_base_words;uint dst_base_words;uint index_base_words;uint count;uint src_rows;uint dst_rows;uint age;uint id_base_words;} p;
+void main(){uint i=gl_GlobalInvocationID.x;if(i>=p.count*64u||p.age>=7u)return;
+ uint r=i/64u,c=i%64u;if(p.count*64u+r>=outdata.length())return;
+ uint id=outdata[p.count*64u+r];if(id>=4096u||id*64u+c>=spatial.length()||p.age*64u+c>=temporal.length()||p.count*65u+i>=outdata.length())return;
+ precise float v=spatial[id*64u+c]+temporal[p.age*64u+c];outdata[p.count*65u+i]=floatBitsToUint(v);}

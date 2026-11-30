@@ -1,0 +1,259 @@
+{
+  "scope": "Two FP32 Cross Replay correctness smokes only; no 24-case performance A/B and no speedup conclusion.",
+  "suite_complete": true,
+  "all_12_offline_comparisons_strict_pass": true,
+  "all_violations": 0,
+  "all_nonfinite": 0,
+  "reference_gate": {
+    "cases": 2,
+    "all_a_b_within_strict_tolerance": true,
+    "device_phase_allowed": true,
+    "note": "A/B PASS is only a reference-consistency gate, not a device result."
+  },
+  "capabilities": {
+    "device": {
+      "name": "Maleoon 920",
+      "driver": "3104880233",
+      "api": "4206901",
+      "vendor": "6629",
+      "device": "536875008"
+    },
+    "timestamp": {
+      "period_ns": "156.25",
+      "valid_bits": "64",
+      "compute_queue_family": "0",
+      "compute_queue_count": "2",
+      "iterations": "2",
+      "cold": "1",
+      "warmup": "1",
+      "measured": "0",
+      "scope": "correctness_smoke"
+    },
+    "vulkan_limits": {
+      "maxComputeSharedMemorySize": "32768",
+      "maxComputeWorkGroupInvocations": "512",
+      "maxComputeWorkGroupSize": "512,512,512",
+      "maxComputeWorkGroupCount": "65535,65535,65535",
+      "maxPushConstantsSize": "256",
+      "maxStorageBufferRange": "1073741824",
+      "minStorageBufferOffsetAlignment": "256",
+      "maxPerStageDescriptorStorageBuffers": "500000",
+      "maxBoundDescriptorSets": "8"
+    },
+    "subgroup": {
+      "size": "64",
+      "min": "32",
+      "max": "64",
+      "maxComputeWorkGroupSubgroups": "16",
+      "supportedOperations": "0x1ff",
+      "basic": "1",
+      "vote": "2",
+      "arithmetic": "4",
+      "ballot": "8",
+      "shuffle": "16",
+      "shuffleRelative": "32",
+      "clustered": "64",
+      "quad": "128",
+      "sizeControl": "1",
+      "fullSubgroups": "1"
+    },
+    "fp32_options": {
+      "fp16_packed": "0",
+      "fp16_storage": "0",
+      "fp16_arithmetic": "0",
+      "cooperative_matrix": "disabled_for_C0",
+      "input_compute_output": "float32",
+      "scale_default": "0.0625",
+      "actual_register_count": "N/A",
+      "spill_count": "N/A",
+      "reason": "core_vulkan_has_no_generic_query"
+    }
+  },
+  "resources": {
+    "Bq": 4,
+    "Bkv": 32,
+    "Bd": 32,
+    "local_size": 256,
+    "query_workgroup_count": 1024,
+    "source_declared_shared_bytes": 6352,
+    "source_declared_shared_kib": 6.203125,
+    "device_max_shared_bytes": 32768,
+    "workgroup_invocations_within_limit": true,
+    "push_constant_bytes": 52,
+    "device_max_push_constant_bytes": 256,
+    "storage_buffer_bindings": 5,
+    "runner_reported_shared_bytes": 6316,
+    "runner_report_correction": "Instrument formula used +3 instead of +3*Bq row-state floats; add 36 bytes. No device rerun or binary change performed.",
+    "actual_register_count": null,
+    "actual_spill_count": null,
+    "register_spill_limitation": "Core Vulkan exposes no generic compiled-kernel register/spill query; values remain unknown."
+  },
+  "jobs": {
+    "dynamic_topk_f007_l0_baseline": {
+      "nk_prime": 9240,
+      "mask": "Top-K",
+      "frame": 7,
+      "layer": 0,
+      "variant": "baseline",
+      "strict_pass": true,
+      "runtime_path": "FP32_NONFUSED_QK_SOFTMAX_QKV",
+      "score_elements_if_materialized": 37847040,
+      "score_bytes_if_materialized": 151388160,
+      "score_mib_if_materialized": 144.375,
+      "full_score_allocation_observed": true,
+      "iteration_buffer_peak_bytes": 201818112,
+      "iteration_buffer_peak_mib": 192.46875,
+      "diagnostic_only_timing": [
+        {
+          "phase": "cold",
+          "gpu_ms": 1883.351296,
+          "host_encode_ms": 24.782344,
+          "host_submit_wait_ms": 1885.322188,
+          "dispatch_count": 6,
+          "barrier_count": 16,
+          "command_buffer_count": 1,
+          "queue_submit_count": 1,
+          "fence_wait_count": 1
+        },
+        {
+          "phase": "warmup",
+          "gpu_ms": 1909.478016,
+          "host_encode_ms": 0.449531,
+          "host_submit_wait_ms": 1912.691406,
+          "dispatch_count": 6,
+          "barrier_count": 16,
+          "command_buffer_count": 1,
+          "queue_submit_count": 1,
+          "fence_wait_count": 1
+        }
+      ],
+      "raw_output": "pc/structured_memory/flash_attention/phase3/device_results/phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/baseline_sdpa_out.bin",
+      "final_output": "pc/structured_memory/flash_attention/phase3/device_results/phase3_smoke_20261127/dynamic_topk_f007_l0_baseline/baseline_replay_out.bin"
+    },
+    "dynamic_topk_f007_l0_flash": {
+      "nk_prime": 9240,
+      "mask": "Top-K",
+      "frame": 7,
+      "layer": 0,
+      "variant": "flash",
+      "strict_pass": true,
+      "runtime_path": "C0_FP32_ONLINE_SOFTMAX_Bq4_Bkv32_Bd32",
+      "score_elements_if_materialized": 37847040,
+      "score_bytes_if_materialized": 151388160,
+      "score_mib_if_materialized": 144.375,
+      "full_score_allocation_observed": false,
+      "iteration_buffer_peak_bytes": 50429952,
+      "iteration_buffer_peak_mib": 48.09375,
+      "diagnostic_only_timing": [
+        {
+          "phase": "cold",
+          "gpu_ms": 2911.64928,
+          "host_encode_ms": 0.140937,
+          "host_submit_wait_ms": 2914.313281,
+          "dispatch_count": 1,
+          "barrier_count": 5,
+          "command_buffer_count": 1,
+          "queue_submit_count": 1,
+          "fence_wait_count": 1
+        },
+        {
+          "phase": "warmup",
+          "gpu_ms": 2927.153152,
+          "host_encode_ms": 0.0575,
+          "host_submit_wait_ms": 2929.054844,
+          "dispatch_count": 1,
+          "barrier_count": 5,
+          "command_buffer_count": 1,
+          "queue_submit_count": 1,
+          "fence_wait_count": 1
+        }
+      ],
+      "raw_output": "pc/structured_memory/flash_attention/phase3/device_results/phase3_smoke_20261127/dynamic_topk_f007_l0_flash/flash_sdpa_out.bin",
+      "final_output": "pc/structured_memory/flash_attention/phase3/device_results/phase3_smoke_20261127/dynamic_topk_f007_l0_flash/flash_replay_out.bin"
+    },
+    "dynamic_mtp_f007_l1_baseline": {
+      "nk_prime": 14767,
+      "mask": "MTP",
+      "frame": 7,
+      "layer": 1,
+      "variant": "baseline",
+      "strict_pass": true,
+      "runtime_path": "FP32_NONFUSED_QK_SOFTMAX_QKV",
+      "score_elements_if_materialized": 60485632,
+      "score_bytes_if_materialized": 241942528,
+      "score_mib_if_materialized": 230.734375,
+      "full_score_allocation_observed": true,
+      "iteration_buffer_peak_bytes": 315011072,
+      "iteration_buffer_peak_mib": 300.41796875,
+      "diagnostic_only_timing": [
+        {
+          "phase": "cold",
+          "gpu_ms": 3126.116352,
+          "host_encode_ms": 89.290937,
+          "host_submit_wait_ms": 3129.1475,
+          "dispatch_count": 6,
+          "barrier_count": 16,
+          "command_buffer_count": 1,
+          "queue_submit_count": 1,
+          "fence_wait_count": 1
+        },
+        {
+          "phase": "warmup",
+          "gpu_ms": 3119.264256,
+          "host_encode_ms": 0.246719,
+          "host_submit_wait_ms": 3122.907813,
+          "dispatch_count": 6,
+          "barrier_count": 16,
+          "command_buffer_count": 1,
+          "queue_submit_count": 1,
+          "fence_wait_count": 1
+        }
+      ],
+      "raw_output": "pc/structured_memory/flash_attention/phase3/device_results/phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/baseline_sdpa_out.bin",
+      "final_output": "pc/structured_memory/flash_attention/phase3/device_results/phase3_smoke_20261127/dynamic_mtp_f007_l1_baseline/baseline_replay_out.bin"
+    },
+    "dynamic_mtp_f007_l1_flash": {
+      "nk_prime": 14767,
+      "mask": "MTP",
+      "frame": 7,
+      "layer": 1,
+      "variant": "flash",
+      "strict_pass": true,
+      "runtime_path": "C0_FP32_ONLINE_SOFTMAX_Bq4_Bkv32_Bd32",
+      "score_elements_if_materialized": 60485632,
+      "score_bytes_if_materialized": 241942528,
+      "score_mib_if_materialized": 230.734375,
+      "full_score_allocation_observed": false,
+      "iteration_buffer_peak_bytes": 73068544,
+      "iteration_buffer_peak_mib": 69.68359375,
+      "diagnostic_only_timing": [
+        {
+          "phase": "cold",
+          "gpu_ms": 4628.02176,
+          "host_encode_ms": 0.186406,
+          "host_submit_wait_ms": 4630.355157,
+          "dispatch_count": 1,
+          "barrier_count": 5,
+          "command_buffer_count": 1,
+          "queue_submit_count": 1,
+          "fence_wait_count": 1
+        },
+        {
+          "phase": "warmup",
+          "gpu_ms": 4797.935104,
+          "host_encode_ms": 0.141719,
+          "host_submit_wait_ms": 4801.755313,
+          "dispatch_count": 1,
+          "barrier_count": 5,
+          "command_buffer_count": 1,
+          "queue_submit_count": 1,
+          "fence_wait_count": 1
+        }
+      ],
+      "raw_output": "pc/structured_memory/flash_attention/phase3/device_results/phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/flash_sdpa_out.bin",
+      "final_output": "pc/structured_memory/flash_attention/phase3/device_results/phase3_smoke_20261127/dynamic_mtp_f007_l1_flash/flash_replay_out.bin"
+    }
+  },
+  "identical_inputs_weights_and_references_within_each_case": true,
+  "dynamic_smr_limitation": "Replay begins after token selection and excludes recent-frame score statistics, Top-K/MTP mask generation, FIFO updates, and video closed-loop execution."
+}

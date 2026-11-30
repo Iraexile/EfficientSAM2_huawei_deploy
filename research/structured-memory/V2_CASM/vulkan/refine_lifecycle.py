@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path(__file__).with_name('lifecycle.cpp');s=p.read_text()
+s=s.replace('casm::Pool pages(0,capacity);','auto start=LifeClock::now();casm::Pool pages(0,capacity);',1).replace('LifeResult stats;auto start=LifeClock::now();','LifeResult stats;stats.allocator=life_ms(start);',1)
+s=s.replace('insert(0);','struct Timing {uint32_t t,f,l,shader;double ms;};std::vector<Timing> timing;\n insert(0);',1)
+s=s.replace('concurrent->retain(frames.at(0).h);barrier(concurrent->cmd);','auto held=migrations.empty()?frames.at(0).h:migrations.front().second.h;concurrent->retain(held);VkBufferCopy snapshot{pages.resolve(held,epoch).pod.byte_offset,output.size-4096,4096};vkCmdCopyBuffer(concurrent->cmd,arena.buffer,output.buffer,1,&snapshot);barrier(concurrent->cmd);',1)
+s=s.replace('a=LifeClock::now();batch.wait();','for(auto& change:migrations){pages.retire(frames.at(change.first).h,epoch);pages.collect();if(verify)events<<epoch<<\',\'<<change.first<<",RETIRE_WHILE_SUBMITTED,"<<change.second.h.block<<\',\'<<change.second.h.generation<<\',\'<<pages.stats().occupied<<\'\\n\';}\n  a=LifeClock::now();batch.wait();',1)
+s=s.replace('auto old=frames.at(change.first).h;frames[change.first]=std::move(change.second);pages.retire(old,epoch);pages.collect();','frames[change.first]=std::move(change.second);pages.collect();',1)
+s=s.replace("if(verify)operators<<epoch<<','<<t<<','<<op.frame<<','<<op.layer<<','<<op.shader<<','<<std::setprecision(10)<<ms<<'\\n';if(!op.migration)stats.position_gpu+=get();",'timing.push_back({t,op.frame,op.layer,op.shader,ms});if(!op.migration){auto posms=get();stats.position_gpu+=posms;timing.push_back({t,op.frame,op.layer,2,posms});}',1)
+s=s.replace('stats.wall=life_ms(start);return stats;','stats.wall=life_ms(start);for(auto row:timing)operators<<epoch<<\',\'<<row.t<<\',\'<<row.f<<\',\'<<row.l<<\',\'<<row.shader<<\',\'<<std::setprecision(10)<<row.ms<<\'\\n\';return stats;',1)
+p.write_text(s)

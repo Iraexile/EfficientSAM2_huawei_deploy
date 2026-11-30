@@ -1,0 +1,3 @@
+graph,iteration,phase,label,elements,dtype,maxabs,maxrel,relative_l2,rms,nonfinite,violations,violation_ratio,pass,reference
+p4_memattn_k01,0,correctness,reshape_194/ONNX_REFERENCE,1048576,float32,3.7670135498e-05,21.5714285714,1.58126081212e-06,1.21643350366e-06,0,0,0,1,/data/storage/el2/base/haps/entry/files/p4-profile/p4_memattn_k01/ref_0.bin
+p4_memattn_k01,1,correctness,reshape_194/ONNX_REFERENCE,1048576,float32,3.7670135498e-05,21.5714285714,1.58126081212e-06,1.21643350366e-06,0,0,0,1,/data/storage/el2/base/haps/entry/files/p4-profile/p4_memattn_k01/ref_0.bin

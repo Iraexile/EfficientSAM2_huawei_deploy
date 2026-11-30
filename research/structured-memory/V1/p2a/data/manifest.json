@@ -1,0 +1,1018 @@
+{
+ "dim": 256,
+ "nframes_mem": 5,
+ "tokens_per_frame": 4096,
+ "total_tokens": 20480,
+ "grid": 64,
+ "mem_formula": "mem[i,c] = ((i*131 + c*7) % 1024) / 1024.0 (fp32)",
+ "cases": [
+  {
+   "case": "w4thr01_topk_f07_l0",
+   "tag": "w4thr01_topk",
+   "mask_src": "topk",
+   "frame": 7,
+   "layer": 0,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 1020,
+   "n_struct": 2384,
+   "n_windows": 149,
+   "win_counts": [
+    29,
+    30,
+    29,
+    31,
+    30
+   ],
+   "files": [
+    "w4thr01_topk_f07_l0_orig.idx",
+    "w4thr01_topk_f07_l0_struct.idx",
+    "w4thr01_topk_f07_l0_win.idx",
+    "w4thr01_topk_f07_l0_wincnt.bin",
+    "ref_w4thr01_topk_f07_l0_gather.bin",
+    "ref_w4thr01_topk_f07_l0_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_topk_f07_l1",
+   "tag": "w4thr01_topk",
+   "mask_src": "topk",
+   "frame": 7,
+   "layer": 1,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 1020,
+   "n_struct": 3984,
+   "n_windows": 249,
+   "win_counts": [
+    49,
+    50,
+    54,
+    47,
+    49
+   ],
+   "files": [
+    "w4thr01_topk_f07_l1_orig.idx",
+    "w4thr01_topk_f07_l1_struct.idx",
+    "w4thr01_topk_f07_l1_win.idx",
+    "w4thr01_topk_f07_l1_wincnt.bin",
+    "ref_w4thr01_topk_f07_l1_gather.bin",
+    "ref_w4thr01_topk_f07_l1_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_topk_f07_l2",
+   "tag": "w4thr01_topk",
+   "mask_src": "topk",
+   "frame": 7,
+   "layer": 2,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 1020,
+   "n_struct": 2080,
+   "n_windows": 130,
+   "win_counts": [
+    23,
+    24,
+    28,
+    29,
+    26
+   ],
+   "files": [
+    "w4thr01_topk_f07_l2_orig.idx",
+    "w4thr01_topk_f07_l2_struct.idx",
+    "w4thr01_topk_f07_l2_win.idx",
+    "w4thr01_topk_f07_l2_wincnt.bin",
+    "ref_w4thr01_topk_f07_l2_gather.bin",
+    "ref_w4thr01_topk_f07_l2_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_topk_f07_l3",
+   "tag": "w4thr01_topk",
+   "mask_src": "topk",
+   "frame": 7,
+   "layer": 3,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 1020,
+   "n_struct": 1984,
+   "n_windows": 124,
+   "win_counts": [
+    24,
+    24,
+    26,
+    25,
+    25
+   ],
+   "files": [
+    "w4thr01_topk_f07_l3_orig.idx",
+    "w4thr01_topk_f07_l3_struct.idx",
+    "w4thr01_topk_f07_l3_win.idx",
+    "w4thr01_topk_f07_l3_wincnt.bin",
+    "ref_w4thr01_topk_f07_l3_gather.bin",
+    "ref_w4thr01_topk_f07_l3_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_topk_f12_l0",
+   "tag": "w4thr01_topk",
+   "mask_src": "topk",
+   "frame": 12,
+   "layer": 0,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 1020,
+   "n_struct": 2256,
+   "n_windows": 141,
+   "win_counts": [
+    27,
+    30,
+    29,
+    27,
+    28
+   ],
+   "files": [
+    "w4thr01_topk_f12_l0_orig.idx",
+    "w4thr01_topk_f12_l0_struct.idx",
+    "w4thr01_topk_f12_l0_win.idx",
+    "w4thr01_topk_f12_l0_wincnt.bin",
+    "ref_w4thr01_topk_f12_l0_gather.bin",
+    "ref_w4thr01_topk_f12_l0_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_topk_f12_l1",
+   "tag": "w4thr01_topk",
+   "mask_src": "topk",
+   "frame": 12,
+   "layer": 1,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 1020,
+   "n_struct": 4016,
+   "n_windows": 251,
+   "win_counts": [
+    54,
+    51,
+    45,
+    51,
+    50
+   ],
+   "files": [
+    "w4thr01_topk_f12_l1_orig.idx",
+    "w4thr01_topk_f12_l1_struct.idx",
+    "w4thr01_topk_f12_l1_win.idx",
+    "w4thr01_topk_f12_l1_wincnt.bin",
+    "ref_w4thr01_topk_f12_l1_gather.bin",
+    "ref_w4thr01_topk_f12_l1_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_topk_f12_l2",
+   "tag": "w4thr01_topk",
+   "mask_src": "topk",
+   "frame": 12,
+   "layer": 2,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 1020,
+   "n_struct": 1984,
+   "n_windows": 124,
+   "win_counts": [
+    27,
+    23,
+    25,
+    25,
+    24
+   ],
+   "files": [
+    "w4thr01_topk_f12_l2_orig.idx",
+    "w4thr01_topk_f12_l2_struct.idx",
+    "w4thr01_topk_f12_l2_win.idx",
+    "w4thr01_topk_f12_l2_wincnt.bin",
+    "ref_w4thr01_topk_f12_l2_gather.bin",
+    "ref_w4thr01_topk_f12_l2_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_topk_f12_l3",
+   "tag": "w4thr01_topk",
+   "mask_src": "topk",
+   "frame": 12,
+   "layer": 3,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 1020,
+   "n_struct": 1920,
+   "n_windows": 120,
+   "win_counts": [
+    24,
+    23,
+    25,
+    25,
+    23
+   ],
+   "files": [
+    "w4thr01_topk_f12_l3_orig.idx",
+    "w4thr01_topk_f12_l3_struct.idx",
+    "w4thr01_topk_f12_l3_win.idx",
+    "w4thr01_topk_f12_l3_wincnt.bin",
+    "ref_w4thr01_topk_f12_l3_gather.bin",
+    "ref_w4thr01_topk_f12_l3_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_topk_f17_l0",
+   "tag": "w4thr01_topk",
+   "mask_src": "topk",
+   "frame": 17,
+   "layer": 0,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 1020,
+   "n_struct": 2480,
+   "n_windows": 155,
+   "win_counts": [
+    28,
+    32,
+    32,
+    32,
+    31
+   ],
+   "files": [
+    "w4thr01_topk_f17_l0_orig.idx",
+    "w4thr01_topk_f17_l0_struct.idx",
+    "w4thr01_topk_f17_l0_win.idx",
+    "w4thr01_topk_f17_l0_wincnt.bin",
+    "ref_w4thr01_topk_f17_l0_gather.bin",
+    "ref_w4thr01_topk_f17_l0_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_topk_f17_l1",
+   "tag": "w4thr01_topk",
+   "mask_src": "topk",
+   "frame": 17,
+   "layer": 1,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 1020,
+   "n_struct": 3648,
+   "n_windows": 228,
+   "win_counts": [
+    44,
+    44,
+    49,
+    45,
+    46
+   ],
+   "files": [
+    "w4thr01_topk_f17_l1_orig.idx",
+    "w4thr01_topk_f17_l1_struct.idx",
+    "w4thr01_topk_f17_l1_win.idx",
+    "w4thr01_topk_f17_l1_wincnt.bin",
+    "ref_w4thr01_topk_f17_l1_gather.bin",
+    "ref_w4thr01_topk_f17_l1_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_topk_f17_l2",
+   "tag": "w4thr01_topk",
+   "mask_src": "topk",
+   "frame": 17,
+   "layer": 2,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 1020,
+   "n_struct": 2272,
+   "n_windows": 142,
+   "win_counts": [
+    25,
+    26,
+    28,
+    31,
+    32
+   ],
+   "files": [
+    "w4thr01_topk_f17_l2_orig.idx",
+    "w4thr01_topk_f17_l2_struct.idx",
+    "w4thr01_topk_f17_l2_win.idx",
+    "w4thr01_topk_f17_l2_wincnt.bin",
+    "ref_w4thr01_topk_f17_l2_gather.bin",
+    "ref_w4thr01_topk_f17_l2_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_topk_f17_l3",
+   "tag": "w4thr01_topk",
+   "mask_src": "topk",
+   "frame": 17,
+   "layer": 3,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 1020,
+   "n_struct": 2000,
+   "n_windows": 125,
+   "win_counts": [
+    22,
+    25,
+    26,
+    27,
+    25
+   ],
+   "files": [
+    "w4thr01_topk_f17_l3_orig.idx",
+    "w4thr01_topk_f17_l3_struct.idx",
+    "w4thr01_topk_f17_l3_win.idx",
+    "w4thr01_topk_f17_l3_wincnt.bin",
+    "ref_w4thr01_topk_f17_l3_gather.bin",
+    "ref_w4thr01_topk_f17_l3_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_mtp_f07_l0",
+   "tag": "w4thr01_mtp",
+   "mask_src": "mtp",
+   "frame": 7,
+   "layer": 0,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 2868,
+   "n_struct": 5504,
+   "n_windows": 344,
+   "win_counts": [
+    68,
+    65,
+    69,
+    74,
+    68
+   ],
+   "files": [
+    "w4thr01_mtp_f07_l0_orig.idx",
+    "w4thr01_mtp_f07_l0_struct.idx",
+    "w4thr01_mtp_f07_l0_win.idx",
+    "w4thr01_mtp_f07_l0_wincnt.bin",
+    "ref_w4thr01_mtp_f07_l0_gather.bin",
+    "ref_w4thr01_mtp_f07_l0_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_mtp_f07_l1",
+   "tag": "w4thr01_mtp",
+   "mask_src": "mtp",
+   "frame": 7,
+   "layer": 1,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 6547,
+   "n_struct": 18304,
+   "n_windows": 1144,
+   "win_counts": [
+    229,
+    230,
+    228,
+    230,
+    227
+   ],
+   "files": [
+    "w4thr01_mtp_f07_l1_orig.idx",
+    "w4thr01_mtp_f07_l1_struct.idx",
+    "w4thr01_mtp_f07_l1_win.idx",
+    "w4thr01_mtp_f07_l1_wincnt.bin",
+    "ref_w4thr01_mtp_f07_l1_gather.bin",
+    "ref_w4thr01_mtp_f07_l1_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_mtp_f07_l2",
+   "tag": "w4thr01_mtp",
+   "mask_src": "mtp",
+   "frame": 7,
+   "layer": 2,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 516,
+   "n_struct": 1344,
+   "n_windows": 84,
+   "win_counts": [
+    15,
+    19,
+    19,
+    19,
+    12
+   ],
+   "files": [
+    "w4thr01_mtp_f07_l2_orig.idx",
+    "w4thr01_mtp_f07_l2_struct.idx",
+    "w4thr01_mtp_f07_l2_win.idx",
+    "w4thr01_mtp_f07_l2_wincnt.bin",
+    "ref_w4thr01_mtp_f07_l2_gather.bin",
+    "ref_w4thr01_mtp_f07_l2_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_mtp_f07_l3",
+   "tag": "w4thr01_mtp",
+   "mask_src": "mtp",
+   "frame": 7,
+   "layer": 3,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 2370,
+   "n_struct": 4368,
+   "n_windows": 273,
+   "win_counts": [
+    55,
+    54,
+    52,
+    56,
+    56
+   ],
+   "files": [
+    "w4thr01_mtp_f07_l3_orig.idx",
+    "w4thr01_mtp_f07_l3_struct.idx",
+    "w4thr01_mtp_f07_l3_win.idx",
+    "w4thr01_mtp_f07_l3_wincnt.bin",
+    "ref_w4thr01_mtp_f07_l3_gather.bin",
+    "ref_w4thr01_mtp_f07_l3_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_mtp_f12_l0",
+   "tag": "w4thr01_mtp",
+   "mask_src": "mtp",
+   "frame": 12,
+   "layer": 0,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 2748,
+   "n_struct": 5488,
+   "n_windows": 343,
+   "win_counts": [
+    78,
+    79,
+    60,
+    62,
+    64
+   ],
+   "files": [
+    "w4thr01_mtp_f12_l0_orig.idx",
+    "w4thr01_mtp_f12_l0_struct.idx",
+    "w4thr01_mtp_f12_l0_win.idx",
+    "w4thr01_mtp_f12_l0_wincnt.bin",
+    "ref_w4thr01_mtp_f12_l0_gather.bin",
+    "ref_w4thr01_mtp_f12_l0_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_mtp_f12_l1",
+   "tag": "w4thr01_mtp",
+   "mask_src": "mtp",
+   "frame": 12,
+   "layer": 1,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 6485,
+   "n_struct": 18128,
+   "n_windows": 1133,
+   "win_counts": [
+    227,
+    230,
+    223,
+    224,
+    229
+   ],
+   "files": [
+    "w4thr01_mtp_f12_l1_orig.idx",
+    "w4thr01_mtp_f12_l1_struct.idx",
+    "w4thr01_mtp_f12_l1_win.idx",
+    "w4thr01_mtp_f12_l1_wincnt.bin",
+    "ref_w4thr01_mtp_f12_l1_gather.bin",
+    "ref_w4thr01_mtp_f12_l1_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_mtp_f12_l2",
+   "tag": "w4thr01_mtp",
+   "mask_src": "mtp",
+   "frame": 12,
+   "layer": 2,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 402,
+   "n_struct": 1056,
+   "n_windows": 66,
+   "win_counts": [
+    14,
+    15,
+    11,
+    13,
+    13
+   ],
+   "files": [
+    "w4thr01_mtp_f12_l2_orig.idx",
+    "w4thr01_mtp_f12_l2_struct.idx",
+    "w4thr01_mtp_f12_l2_win.idx",
+    "w4thr01_mtp_f12_l2_wincnt.bin",
+    "ref_w4thr01_mtp_f12_l2_gather.bin",
+    "ref_w4thr01_mtp_f12_l2_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_mtp_f12_l3",
+   "tag": "w4thr01_mtp",
+   "mask_src": "mtp",
+   "frame": 12,
+   "layer": 3,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 2217,
+   "n_struct": 4128,
+   "n_windows": 258,
+   "win_counts": [
+    60,
+    53,
+    51,
+    49,
+    45
+   ],
+   "files": [
+    "w4thr01_mtp_f12_l3_orig.idx",
+    "w4thr01_mtp_f12_l3_struct.idx",
+    "w4thr01_mtp_f12_l3_win.idx",
+    "w4thr01_mtp_f12_l3_wincnt.bin",
+    "ref_w4thr01_mtp_f12_l3_gather.bin",
+    "ref_w4thr01_mtp_f12_l3_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_mtp_f17_l0",
+   "tag": "w4thr01_mtp",
+   "mask_src": "mtp",
+   "frame": 17,
+   "layer": 0,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 3020,
+   "n_struct": 5952,
+   "n_windows": 372,
+   "win_counts": [
+    63,
+    65,
+    69,
+    84,
+    91
+   ],
+   "files": [
+    "w4thr01_mtp_f17_l0_orig.idx",
+    "w4thr01_mtp_f17_l0_struct.idx",
+    "w4thr01_mtp_f17_l0_win.idx",
+    "w4thr01_mtp_f17_l0_wincnt.bin",
+    "ref_w4thr01_mtp_f17_l0_gather.bin",
+    "ref_w4thr01_mtp_f17_l0_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_mtp_f17_l1",
+   "tag": "w4thr01_mtp",
+   "mask_src": "mtp",
+   "frame": 17,
+   "layer": 1,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 6457,
+   "n_struct": 18080,
+   "n_windows": 1130,
+   "win_counts": [
+    232,
+    226,
+    224,
+    222,
+    226
+   ],
+   "files": [
+    "w4thr01_mtp_f17_l1_orig.idx",
+    "w4thr01_mtp_f17_l1_struct.idx",
+    "w4thr01_mtp_f17_l1_win.idx",
+    "w4thr01_mtp_f17_l1_wincnt.bin",
+    "ref_w4thr01_mtp_f17_l1_gather.bin",
+    "ref_w4thr01_mtp_f17_l1_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_mtp_f17_l2",
+   "tag": "w4thr01_mtp",
+   "mask_src": "mtp",
+   "frame": 17,
+   "layer": 2,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 383,
+   "n_struct": 1120,
+   "n_windows": 70,
+   "win_counts": [
+    13,
+    16,
+    14,
+    14,
+    13
+   ],
+   "files": [
+    "w4thr01_mtp_f17_l2_orig.idx",
+    "w4thr01_mtp_f17_l2_struct.idx",
+    "w4thr01_mtp_f17_l2_win.idx",
+    "w4thr01_mtp_f17_l2_wincnt.bin",
+    "ref_w4thr01_mtp_f17_l2_gather.bin",
+    "ref_w4thr01_mtp_f17_l2_pack.bin"
+   ]
+  },
+  {
+   "case": "w4thr01_mtp_f17_l3",
+   "tag": "w4thr01_mtp",
+   "mask_src": "mtp",
+   "frame": 17,
+   "layer": 3,
+   "w": 4,
+   "mode": "threshold",
+   "param": 0.1,
+   "n_orig": 2157,
+   "n_struct": 4080,
+   "n_windows": 255,
+   "win_counts": [
+    44,
+    48,
+    42,
+    64,
+    57
+   ],
+   "files": [
+    "w4thr01_mtp_f17_l3_orig.idx",
+    "w4thr01_mtp_f17_l3_struct.idx",
+    "w4thr01_mtp_f17_l3_win.idx",
+    "w4thr01_mtp_f17_l3_wincnt.bin",
+    "ref_w4thr01_mtp_f17_l3_gather.bin",
+    "ref_w4thr01_mtp_f17_l3_pack.bin"
+   ]
+  },
+  {
+   "case": "w8anyhit_mtp_f07_l0",
+   "tag": "w8anyhit_mtp",
+   "mask_src": "mtp",
+   "frame": 7,
+   "layer": 0,
+   "w": 8,
+   "mode": "anyhit",
+   "param": null,
+   "n_orig": 2868,
+   "n_struct": 12416,
+   "n_windows": 194,
+   "win_counts": [
+    40,
+    38,
+    40,
+    38,
+    38
+   ],
+   "files": [
+    "w8anyhit_mtp_f07_l0_orig.idx",
+    "w8anyhit_mtp_f07_l0_struct.idx",
+    "w8anyhit_mtp_f07_l0_win.idx",
+    "w8anyhit_mtp_f07_l0_wincnt.bin",
+    "ref_w8anyhit_mtp_f07_l0_gather.bin",
+    "ref_w8anyhit_mtp_f07_l0_pack.bin"
+   ]
+  },
+  {
+   "case": "w8anyhit_mtp_f07_l1",
+   "tag": "w8anyhit_mtp",
+   "mask_src": "mtp",
+   "frame": 7,
+   "layer": 1,
+   "w": 8,
+   "mode": "anyhit",
+   "param": null,
+   "n_orig": 6547,
+   "n_struct": 20480,
+   "n_windows": 320,
+   "win_counts": [
+    64,
+    64,
+    64,
+    64,
+    64
+   ],
+   "files": [
+    "w8anyhit_mtp_f07_l1_orig.idx",
+    "w8anyhit_mtp_f07_l1_struct.idx",
+    "w8anyhit_mtp_f07_l1_win.idx",
+    "w8anyhit_mtp_f07_l1_wincnt.bin",
+    "ref_w8anyhit_mtp_f07_l1_gather.bin",
+    "ref_w8anyhit_mtp_f07_l1_pack.bin"
+   ]
+  },
+  {
+   "case": "w8anyhit_mtp_f07_l2",
+   "tag": "w8anyhit_mtp",
+   "mask_src": "mtp",
+   "frame": 7,
+   "layer": 2,
+   "w": 8,
+   "mode": "anyhit",
+   "param": null,
+   "n_orig": 516,
+   "n_struct": 2752,
+   "n_windows": 43,
+   "win_counts": [
+    9,
+    9,
+    9,
+    8,
+    8
+   ],
+   "files": [
+    "w8anyhit_mtp_f07_l2_orig.idx",
+    "w8anyhit_mtp_f07_l2_struct.idx",
+    "w8anyhit_mtp_f07_l2_win.idx",
+    "w8anyhit_mtp_f07_l2_wincnt.bin",
+    "ref_w8anyhit_mtp_f07_l2_gather.bin",
+    "ref_w8anyhit_mtp_f07_l2_pack.bin"
+   ]
+  },
+  {
+   "case": "w8anyhit_mtp_f07_l3",
+   "tag": "w8anyhit_mtp",
+   "mask_src": "mtp",
+   "frame": 7,
+   "layer": 3,
+   "w": 8,
+   "mode": "anyhit",
+   "param": null,
+   "n_orig": 2370,
+   "n_struct": 10048,
+   "n_windows": 157,
+   "win_counts": [
+    30,
+    27,
+    30,
+    35,
+    35
+   ],
+   "files": [
+    "w8anyhit_mtp_f07_l3_orig.idx",
+    "w8anyhit_mtp_f07_l3_struct.idx",
+    "w8anyhit_mtp_f07_l3_win.idx",
+    "w8anyhit_mtp_f07_l3_wincnt.bin",
+    "ref_w8anyhit_mtp_f07_l3_gather.bin",
+    "ref_w8anyhit_mtp_f07_l3_pack.bin"
+   ]
+  },
+  {
+   "case": "w8anyhit_mtp_f12_l0",
+   "tag": "w8anyhit_mtp",
+   "mask_src": "mtp",
+   "frame": 12,
+   "layer": 0,
+   "w": 8,
+   "mode": "anyhit",
+   "param": null,
+   "n_orig": 2748,
+   "n_struct": 12480,
+   "n_windows": 195,
+   "win_counts": [
+    46,
+    41,
+    37,
+    34,
+    37
+   ],
+   "files": [
+    "w8anyhit_mtp_f12_l0_orig.idx",
+    "w8anyhit_mtp_f12_l0_struct.idx",
+    "w8anyhit_mtp_f12_l0_win.idx",
+    "w8anyhit_mtp_f12_l0_wincnt.bin",
+    "ref_w8anyhit_mtp_f12_l0_gather.bin",
+    "ref_w8anyhit_mtp_f12_l0_pack.bin"
+   ]
+  },
+  {
+   "case": "w8anyhit_mtp_f12_l1",
+   "tag": "w8anyhit_mtp",
+   "mask_src": "mtp",
+   "frame": 12,
+   "layer": 1,
+   "w": 8,
+   "mode": "anyhit",
+   "param": null,
+   "n_orig": 6485,
+   "n_struct": 20480,
+   "n_windows": 320,
+   "win_counts": [
+    64,
+    64,
+    64,
+    64,
+    64
+   ],
+   "files": [
+    "w8anyhit_mtp_f12_l1_orig.idx",
+    "w8anyhit_mtp_f12_l1_struct.idx",
+    "w8anyhit_mtp_f12_l1_win.idx",
+    "w8anyhit_mtp_f12_l1_wincnt.bin",
+    "ref_w8anyhit_mtp_f12_l1_gather.bin",
+    "ref_w8anyhit_mtp_f12_l1_pack.bin"
+   ]
+  },
+  {
+   "case": "w8anyhit_mtp_f12_l2",
+   "tag": "w8anyhit_mtp",
+   "mask_src": "mtp",
+   "frame": 12,
+   "layer": 2,
+   "w": 8,
+   "mode": "anyhit",
+   "param": null,
+   "n_orig": 402,
+   "n_struct": 2432,
+   "n_windows": 38,
+   "win_counts": [
+    7,
+    8,
+    8,
+    7,
+    8
+   ],
+   "files": [
+    "w8anyhit_mtp_f12_l2_orig.idx",
+    "w8anyhit_mtp_f12_l2_struct.idx",
+    "w8anyhit_mtp_f12_l2_win.idx",
+    "w8anyhit_mtp_f12_l2_wincnt.bin",
+    "ref_w8anyhit_mtp_f12_l2_gather.bin",
+    "ref_w8anyhit_mtp_f12_l2_pack.bin"
+   ]
+  },
+  {
+   "case": "w8anyhit_mtp_f12_l3",
+   "tag": "w8anyhit_mtp",
+   "mask_src": "mtp",
+   "frame": 12,
+   "layer": 3,
+   "w": 8,
+   "mode": "anyhit",
+   "param": null,
+   "n_orig": 2217,
+   "n_struct": 10432,
+   "n_windows": 163,
+   "win_counts": [
+    36,
+    35,
+    31,
+    32,
+    29
+   ],
+   "files": [
+    "w8anyhit_mtp_f12_l3_orig.idx",
+    "w8anyhit_mtp_f12_l3_struct.idx",
+    "w8anyhit_mtp_f12_l3_win.idx",
+    "w8anyhit_mtp_f12_l3_wincnt.bin",
+    "ref_w8anyhit_mtp_f12_l3_gather.bin",
+    "ref_w8anyhit_mtp_f12_l3_pack.bin"
+   ]
+  },
+  {
+   "case": "w8anyhit_mtp_f17_l0",
+   "tag": "w8anyhit_mtp",
+   "mask_src": "mtp",
+   "frame": 17,
+   "layer": 0,
+   "w": 8,
+   "mode": "anyhit",
+   "param": null,
+   "n_orig": 3020,
+   "n_struct": 13696,
+   "n_windows": 214,
+   "win_counts": [
+    38,
+    38,
+    42,
+    46,
+    50
+   ],
+   "files": [
+    "w8anyhit_mtp_f17_l0_orig.idx",
+    "w8anyhit_mtp_f17_l0_struct.idx",
+    "w8anyhit_mtp_f17_l0_win.idx",
+    "w8anyhit_mtp_f17_l0_wincnt.bin",
+    "ref_w8anyhit_mtp_f17_l0_gather.bin",
+    "ref_w8anyhit_mtp_f17_l0_pack.bin"
+   ]
+  },
+  {
+   "case": "w8anyhit_mtp_f17_l1",
+   "tag": "w8anyhit_mtp",
+   "mask_src": "mtp",
+   "frame": 17,
+   "layer": 1,
+   "w": 8,
+   "mode": "anyhit",
+   "param": null,
+   "n_orig": 6457,
+   "n_struct": 20480,
+   "n_windows": 320,
+   "win_counts": [
+    64,
+    64,
+    64,
+    64,
+    64
+   ],
+   "files": [
+    "w8anyhit_mtp_f17_l1_orig.idx",
+    "w8anyhit_mtp_f17_l1_struct.idx",
+    "w8anyhit_mtp_f17_l1_win.idx",
+    "w8anyhit_mtp_f17_l1_wincnt.bin",
+    "ref_w8anyhit_mtp_f17_l1_gather.bin",
+    "ref_w8anyhit_mtp_f17_l1_pack.bin"
+   ]
+  },
+  {
+   "case": "w8anyhit_mtp_f17_l2",
+   "tag": "w8anyhit_mtp",
+   "mask_src": "mtp",
+   "frame": 17,
+   "layer": 2,
+   "w": 8,
+   "mode": "anyhit",
+   "param": null,
+   "n_orig": 383,
+   "n_struct": 2944,
+   "n_windows": 46,
+   "win_counts": [
+    9,
+    9,
+    9,
+    9,
+    10
+   ],
+   "files": [
+    "w8anyhit_mtp_f17_l2_orig.idx",
+    "w8anyhit_mtp_f17_l2_struct.idx",
+    "w8anyhit_mtp_f17_l2_win.idx",
+    "w8anyhit_mtp_f17_l2_wincnt.bin",
+    "ref_w8anyhit_mtp_f17_l2_gather.bin",
+    "ref_w8anyhit_mtp_f17_l2_pack.bin"
+   ]
+  },
+  {
+   "case": "w8anyhit_mtp_f17_l3",
+   "tag": "w8anyhit_mtp",
+   "mask_src": "mtp",
+   "frame": 17,
+   "layer": 3,
+   "w": 8,
+   "mode": "anyhit",
+   "param": null,
+   "n_orig": 2157,
+   "n_struct": 10432,
+   "n_windows": 163,
+   "win_counts": [
+    29,
+    28,
+    28,
+    39,
+    39
+   ],
+   "files": [
+    "w8anyhit_mtp_f17_l3_orig.idx",
+    "w8anyhit_mtp_f17_l3_struct.idx",
+    "w8anyhit_mtp_f17_l3_win.idx",
+    "w8anyhit_mtp_f17_l3_wincnt.bin",
+    "ref_w8anyhit_mtp_f17_l3_gather.bin",
+    "ref_w8anyhit_mtp_f17_l3_pack.bin"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+QK_CF01_CONFIG M=4096 N=14767 K=256 transB=1 scale=0.0625 scale_bits=1031798784 output_elements=60485632 execution_count=1 warmup=0 measured=0
+QK_CF01_DEVICE name=Maleoon 920 api=4206901 driver=3104880233 vendor=6629 device=536875008 compute_queue_family=0
+QK_CF01_TIMESTAMP valid_bits=64 period_ns=156.25
+QK_CF01_OPTIONS fp32=1 packing=0 fp16_packed=0 fp16_storage=0 fp16_arithmetic=0 fp16_uniform=0 cooperative_matrix=0 shader_local_memory=0 subgroup_ops=1
+QK_CF01_SHADER shader_type=sdpa_cross shader_type_index=301 pre_local_bytes=24580 loaded_bytes=24676 local=8,8,1
+QK_CF01_INPUT A=256x4096 pack=1 bytes=4194304 B=256x14767 pack=1 bytes=15121408 order=A_row_major_MxK_B_row_major_NxK
+QK_COMPARE tag=input_A elements=1048576 maxabs=0 maxrel=0 violations=0 nonfinite=0 pass=1
+QK_COMPARE tag=input_B elements=3780352 maxabs=0 maxrel=0 violations=0 nonfinite=0 pass=1
+QK_CF01_FAILURE unknown_exception
+APP_QK_CF01_PREFLIGHT_EXIT=21

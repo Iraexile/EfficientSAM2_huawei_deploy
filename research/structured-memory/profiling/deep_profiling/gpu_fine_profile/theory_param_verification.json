@@ -1,0 +1,41 @@
+[
+  {
+    "graph": "G0_k01",
+    "gemm_layers": 40,
+    "param_gemm_macs": 24159715328,
+    "formula_gemm_macs": 24159715328,
+    "difference": 0,
+    "shapes": {
+      "4100x256x64": 8,
+      "4096x256x256": 24,
+      "4096x2048x256": 4,
+      "4096x256x2048": 4
+    }
+  },
+  {
+    "graph": "G0_k07",
+    "gemm_layers": 40,
+    "param_gemm_macs": 27384086528,
+    "formula_gemm_macs": 27384086528,
+    "difference": 0,
+    "shapes": {
+      "28700x256x64": 8,
+      "4096x256x256": 24,
+      "4096x2048x256": 4,
+      "4096x256x2048": 4
+    }
+  },
+  {
+    "graph": "G0_steady",
+    "gemm_layers": 40,
+    "param_gemm_macs": 27388805120,
+    "formula_gemm_macs": 27388805120,
+    "difference": 0,
+    "shapes": {
+      "28736x256x64": 8,
+      "4096x256x256": 24,
+      "4096x2048x256": 4,
+      "4096x256x2048": 4
+    }
+  }
+]

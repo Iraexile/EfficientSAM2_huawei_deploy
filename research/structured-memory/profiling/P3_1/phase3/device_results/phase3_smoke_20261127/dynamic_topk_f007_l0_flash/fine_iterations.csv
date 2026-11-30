@@ -1,0 +1,3 @@
+graph,iteration,phase,input_prepare_ms,sum_layer_gpu_ms,host_encode_ms,host_submit_wait_ms,readback_ms,compare_save_ms,diagnostic_wall_ms,peak_requested_bytes,checkpoints,iteration_result
+dynamic_topk_f007_l0_flash,0,cold,18.5025,2929.1188115,0.343281,2936.082031,24.5175,320.10672,3327.402344,50429952,2,0
+dynamic_topk_f007_l0_flash,1,warmup,16.846093,2945.26565175,0.252499,2951.194531,26.685001,337.285626,3361.823281,50429952,2,0

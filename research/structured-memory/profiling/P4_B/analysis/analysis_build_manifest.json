@@ -1,0 +1,24 @@
+{
+  "matrix_groups": 48,
+  "validation_rows": 72,
+  "slm_pairs": 4,
+  "schedule_groups": 6,
+  "timeline_rows": 1584,
+  "gap_rows": 1344,
+  "figures": [
+    "01_gpu_dispatch_timeline.png",
+    "02_cpu_gpu_scheduling_relationship.png",
+    "03_submission_strategy_wall_time.png",
+    "04_qk_pv_gemm_throughput.png",
+    "05_slm_branch_comparison.png",
+    "06_working_set_logical_bandwidth.png",
+    "07_reference_roofline.png",
+    "08_quantified_bottleneck_gaps.png"
+  ],
+  "definitions": {
+    "p50": "sample median",
+    "p90": "nearest rank ceil(0.9*n)",
+    "roofline": "measured reference only; not hardware peak or DRAM roof",
+    "schedule_mode2": "two independent batched workers; not same-graph asynchronous optimization"
+  }
+}

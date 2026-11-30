@@ -1,0 +1,154 @@
+ M .gitignore
+ M EXPERIMENT_PLAN.md
+ M entry/oh-package-lock.json5
+ M entry/oh-package.json5
+ M entry/src/main/cpp/CMakeLists.txt
+ M entry/src/main/cpp/gpu_bridge.cpp
+ M entry/src/main/ets/pages/Index.ets
+ M entry/src/main/module.json5
+ M entry/src/main/resources/base/profile/main_pages.json
+ M experiments/logs/device-bundle-sha256.json
+ M experiments/logs/native-build.txt
+ M experiments/logs/native-configure.txt
+ M experiments/native/CMakeLists.txt
+ M pc/device_results/smoke.txt
+ M pc/scripts/export_onnx.py
+?? .vscode/
+?? GITHUB_PUBLISH_AUDIT.md
+?? GPU_FINE_PROFILING_VALIDATION_REPORT.md
+?? GPU_PROFILING_CAPABILITY_AUDIT.md
+?? HISTORICAL_RESULTS_ERRATA.md
+?? PUBLIC_RELEASE_PLAN.md
+?? Q1_INSTRUCTIONS.txt
+?? QUERY_SPARSITY_FEASIBILITY.md
+?? QUERY_SPARSITY_Q0_PLAN.md
+?? STRUCTURED_MEMORY_ARCHITECTURE.md
+?? STRUCTURED_MEMORY_DATAFLOW_AUDIT.md
+?? STRUCTURED_MEMORY_EXPERIMENT_PLAN.md
+?? STRUCTURED_MEMORY_REVIEW_KIMI.md
+?? app/
+?? entry/src/main/cpp/gpu_fine_bridge.cpp
+?? entry/src/main/cpp/npu_cann_bridge.cpp
+?? entry/src/main/cpp/p2a_bridge.cpp
+?? entry/src/main/cpp/types/libcasm_memory_probe/
+?? entry/src/main/cpp/types/libgpu_fine_probe/
+?? entry/src/main/cpp/types/libnpu_cann_probe/
+?? entry/src/main/cpp/types/libp4_probe/
+?? entry/src/main/ets/gpuprobe/CasmAbility.ets
+?? entry/src/main/ets/gpuprobe/GpuFaAbility.ets
+?? entry/src/main/ets/gpuprobe/GpuFaPerfAbility.ets
+?? entry/src/main/ets/gpuprobe/GpuFineAbility.ets
+?? entry/src/main/ets/gpuprobe/GpuSuiteAbility.ets
+?? entry/src/main/ets/gpuprobe/NpuCannAbility.ets
+?? entry/src/main/ets/gpuprobe/NpuCannK01Ability.ets
+?? entry/src/main/ets/gpuprobe/NpuCannSuiteAbility.ets
+?? entry/src/main/ets/gpuprobe/P4ProfileAbility.ets
+?? entry/src/main/ets/pages/CasmMemory.ets
+?? entry/src/main/ets/pages/GpuFa.ets
+?? entry/src/main/ets/pages/GpuFaPerf.ets
+?? entry/src/main/ets/pages/GpuFine.ets
+?? entry/src/main/ets/pages/GpuSuite.ets
+?? entry/src/main/ets/pages/NpuCann.ets
+?? entry/src/main/ets/pages/NpuCannK01.ets
+?? entry/src/main/ets/pages/NpuCannSuite.ets
+?? entry/src/main/ets/pages/P4Profile.ets
+?? entry/src/main/resources/rawfile/
+?? experiments/.vscode/
+?? experiments/GPU_21_GRAPH_REPORT.md
+?? experiments/GPU_NPU_COMPARISON.md
+?? experiments/NPU_21_GRAPH_CONVERSION_REPORT.md
+?? experiments/NPU_21_GRAPH_REPORT.md
+?? experiments/NPU_CANN_DOC_RESEARCH.md
+?? experiments/NPU_CANN_ENVIRONMENT.md
+?? experiments/NPU_DEVICE_RESULT.md
+?? experiments/NPU_DIAG_STAGE_REPORT.md
+?? experiments/NPU_HANDOFF_AUDIT.md
+?? experiments/NPU_PROFILING_REPORT.md
+?? experiments/build_diag_hap.bat
+?? experiments/derive_gpu_graph.py
+?? experiments/derive_memattn_cann.py
+?? experiments/extract_cannkit_linux.py
+?? experiments/gpu_suite_server.py
+?? experiments/inventory_gpu_suite.py
+?? experiments/logs/gpu_suite_op_profile.csv
+?? experiments/logs/gpu_suite_summary.csv
+?? experiments/logs/npu_cann_batch_terminal.txt
+?? experiments/logs/npu_cann_generic_build.txt
+?? experiments/logs/npu_cann_hap_build.txt
+?? experiments/logs/npu_cann_hap_build_no_profile.txt
+?? experiments/logs/npu_cann_k01_build.txt
+?? experiments/logs/npu_cann_k01_build_escalated.txt
+?? experiments/logs/npu_cann_k01_build_path.txt
+?? experiments/logs/npu_cann_k01_build_retry.txt
+?? experiments/logs/npu_cann_k01_chunk_build.txt
+?? experiments/logs/npu_cann_k01_chunk_server.err
+?? experiments/logs/npu_cann_k01_chunk_server.txt
+?? experiments/logs/npu_cann_k01_server.err
+?? experiments/logs/npu_cann_k01_server.txt
+?? experiments/logs/npu_cann_k03_om_server.err
+?? experiments/logs/npu_cann_k03_om_server.txt
+?? experiments/logs/npu_cann_result_server.err
+?? experiments/logs/npu_cann_result_server.txt
+?? experiments/logs/npu_cann_suite_build.txt
+?? experiments/logs/npu_cann_suite_server.err
+?? experiments/logs/npu_cann_suite_server.txt
+?? experiments/logs/npu_conversion_summary.csv
+?? experiments/logs/npu_device_evidence_sha256.csv
+?? experiments/logs/npu_diag_summary.csv
+?? experiments/logs/npu_memattn_compat_conversion_terminal.txt
+?? experiments/logs/npu_memattn_compat_terminal.txt
+?? experiments/logs/npu_memattn_compat_validation.json
+?? experiments/logs/npu_onnx_inventory.json
+?? experiments/logs/npu_other_compat_terminal.txt
+?? experiments/logs/npu_other_conversion_terminal.txt
+?? experiments/logs/npu_other_second_conversion_terminal.txt
+?? experiments/logs/npu_other_second_terminal.txt
+?? experiments/logs/npu_suite_op_profile.csv
+?? experiments/logs/npu_suite_summary.csv
+?? experiments/logs/p2a-20261126-205111/
+?? experiments/logs/p2a-20261126-205231/
+?? experiments/logs/p2a-20261126-205315/
+?? experiments/logs/suite_build.txt
+?? experiments/logs/suite_build_isolated.txt
+?? experiments/logs/suite_build_retry.txt
+?? experiments/logs/suite_build_slim.txt
+?? experiments/logs/suite_inventory.json
+?? experiments/logs/suite_prepare.txt
+?? experiments/logs/suite_server.txt
+?? experiments/logs/suite_server_resume.err
+?? experiments/logs/suite_server_resume.txt
+?? experiments/native/gpu_graph.cpp
+?? experiments/native/npu_cann_probe.cpp
+?? experiments/native/p2a_bench.cpp
+?? experiments/native/suite_rope_layout.h
+?? experiments/npu_cann_inventory.py
+?? experiments/npu_cann_result_server.py
+?? experiments/npu_cann_suite_server.py
+?? experiments/npu_diag_derive.py
+?? experiments/npu_diag_export_memattn.py
+?? experiments/npu_diag_server.py
+?? experiments/npu_diag_summarize.py
+?? experiments/p2a_run.sh
+?? experiments/prepare_gpu_suite.py
+?? experiments/prepare_npu_tinyconv.py
+?? experiments/run_npu_cann_batch.sh
+?? experiments/run_npu_memattn_compat_batch.sh
+?? experiments/run_npu_other_compat.sh
+?? experiments/run_python_args.ps1
+?? experiments/sample_npu_suite_memory.ps1
+?? experiments/summarize_gpu_suite.py
+?? experiments/summarize_npu_cann_batch.py
+?? experiments/summarize_npu_cann_conversion.py
+?? experiments/summarize_npu_cann_suite.py
+?? experiments/try_cann_k01_all_identity.py
+?? experiments/try_cann_k01_slice_identity.py
+?? experiments/try_cann_other_representatives.py
+?? experiments/try_cann_other_second.py
+?? experiments/write_npu_cann_reports.py
+?? pc/p4/
+?? pc/query_sparsity_q0/
+?? pc/query_sparsity_q1/
+?? pc/structured_memory/
+?? pc/structured_memory_v2/
+?? pelican-art-ride/
+?? structured_memory_search.template.yaml

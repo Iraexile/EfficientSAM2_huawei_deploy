@@ -1,0 +1,63 @@
+DEVICE name=Maleoon 920 api=4206901 driver=3104880233 vendor=6629 device=536875008 compute_queue=0
+LIMITS storage_range=1073741824 storage_offset_alignment=256 noncoherent_atom=64 timestamp_period=156.25 timestamp_bits=64 workgroup_invocations=512 max_x=512 fence_core=1
+HEAP 0 bytes=16015036416 flags=1
+HEAP 1 bytes=671088640 flags=1
+MEMORY_TYPE 0 heap=0 flags=7
+MEMORY_TYPE 1 heap=0 flags=11
+MEMORY_TYPE 2 heap=0 flags=17
+MEMORY_TYPE 3 heap=1 flags=33
+SUBGROUP size=64 stages=48 operations=511
+TIMELINE supported=1 enabled=0
+BUFFER logical=8388608 allocation_request=8388608 binding_alignment=256 type=0 flags=7
+BUFFER logical=23008 allocation_request=23008 binding_alignment=256 type=0 flags=7
+BUFFER logical=2113536 allocation_request=2113536 binding_alignment=256 type=0 flags=7
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+BUFFER logical=1792 allocation_request=1792 binding_alignment=256 type=0 flags=7
+BUFFER logical=2113536 allocation_request=2113536 binding_alignment=256 type=0 flags=7
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+BUFFER logical=1792 allocation_request=1792 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+BUFFER logical=6624 allocation_request=6624 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+SUBMIT leases=2
+FENCE_COMPLETE
+PUBLICATION_AFTER_FENCE generation=1
+BUFFER logical=9032 allocation_request=9032 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=256 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+LAYER 0 tokens=602 saved_bytes=310632
+BUFFER logical=11828 allocation_request=11828 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=256 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+LAYER 1 tokens=1301 saved_bytes=671316
+BUFFER logical=7040 allocation_request=7040 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=256 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+LAYER 2 tokens=104 saved_bytes=53664
+BUFFER logical=8456 allocation_request=8456 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=256 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+LAYER 3 tokens=458 saved_bytes=236328
+CASE_GPU_COMPLETED verification=PC_REQUIRED host_allocator_backing=8388608
+APP_CASM_EXIT=0

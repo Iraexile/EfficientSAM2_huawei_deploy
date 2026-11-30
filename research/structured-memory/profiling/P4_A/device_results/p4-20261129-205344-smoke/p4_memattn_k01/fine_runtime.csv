@@ -1,0 +1,9 @@
+graph,layer_index,layer_name,layer_type,use_flash_attention,use_cooperative_matrix,qk_local_x,qk_local_y,qk_local_z,qkv_local_x,qkv_local_y,qkv_local_z,softmax_type,path
+p4_memattn_k01,146,sdpa_227,SDPA,0,0,8,8,1,8,8,1,,FP32_NONFUSED_QK_SOFTMAX_QKV
+p4_memattn_k01,180,sdpa_228,SDPA,0,0,8,8,1,8,8,1,,FP32_NONFUSED_QK_SOFTMAX_QKV
+p4_memattn_k01,241,sdpa_229,SDPA,0,0,8,8,1,8,8,1,,FP32_NONFUSED_QK_SOFTMAX_QKV
+p4_memattn_k01,272,sdpa_230,SDPA,0,0,8,8,1,8,8,1,,FP32_NONFUSED_QK_SOFTMAX_QKV
+p4_memattn_k01,333,sdpa_231,SDPA,0,0,8,8,1,8,8,1,,FP32_NONFUSED_QK_SOFTMAX_QKV
+p4_memattn_k01,364,sdpa_232,SDPA,0,0,8,8,1,8,8,1,,FP32_NONFUSED_QK_SOFTMAX_QKV
+p4_memattn_k01,425,sdpa_233,SDPA,0,0,8,8,1,8,8,1,,FP32_NONFUSED_QK_SOFTMAX_QKV
+p4_memattn_k01,456,sdpa_234,SDPA,0,0,8,8,1,8,8,1,,FP32_NONFUSED_QK_SOFTMAX_QKV

@@ -1,0 +1,30 @@
+﻿参数或语义,PyTorch 原始值,ONNX 值,ncnn Baseline,Flash,审计结论,证据
+Checkpoint,sam2.1_hiera_tiny.pt；SHA-256=7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69,由 pc/scripts/export_onnx.py 导出；初始化参数来自该模型,由固定 ONNX/PNNX 链转换；model.bin 独立哈希已记录,未实现,版本可追溯；但 G0 原始 PyTorch→ONNX 的直接整图数值对拍证据不完整,p0/*/run_meta.json；export_onnx.py；evidence_hashes.csv
+Memory Attention 层数,4,4,8 个 SDPA=4 Self+4 Cross,未实现；不得改变,数学等价但实现不同,sam2.1_hiera_t.yaml:29-60；memattn_k01/status.json
+d_model,256,256,256,必须 256,未发现语义改变,sam2.1_hiera_t.yaml:31；status.json
+Head 数,1,1,1,必须 1,未发现语义改变,sam2.1_hiera_t.yaml:39-59；dynamic status.json
+Head Dimension,256,256,256,必须 256,未发现语义改变；不是 64,transformer.py:321-389；dynamic status.json
+Self Q/K/V 投影,256→256,同左,同左,不在最小 SDPA 替换范围内,数学等价但存在浮点舍入差异,transformer.py:197-217；memattn_k01/model.param
+Cross Q 投影,256→256,同左,同左；Replay 输入已是投影后 Q,不在最小 SDPA 替换范围内,数学等价但实现不同,transformer.py:197-217；prepare_dynamic_replay.py
+Cross K/V 输入与投影,原始输入 64；投影 64→256,同左,同左；Replay 的 K/V 已是选择并投影后的 256 维,必须接收投影后 256 维 K/V,数学等价但实现不同；64 维与 256 维已明确区分,sam2.1_hiera_t.yaml:50-59；dynamic status.json；baseline_correctness.csv
+Output Projection,256→256,同左,Gemm 256→256,正式 A/B 应共用同一投影或单独剔除投影范围,未发现语义改变；计时范围必须一致,transformer.py:214-217；dynamic model.param
+Attention Scale,1/sqrt(256)=1/16=0.0625,默认 SDPA Scale,参数 6 缺省 0 时取 1/sqrt(embed_dim)=0.0625,必须显式或默认得到 0.0625,数学等价但实现不同；不允许改 Scale,"transformer.py:381-383；sdpa.cpp:17-21,129；model.param 的 5=0"
+Softmax 轴,最后一个 Key 维,同左,Softmax 参数 axis=-1,必须沿 Key 维,数学等价但实现不同,transformer.py:248-252；sdpa_vulkan.cpp:383-391
+Dropout,配置 0.1；推理时实际 0,导出推理图 0,0,必须 0,数值语义一致,"sam2.1_hiera_t.yaml:37,46,58；transformer.py:242,381；model_pnnx.py"
+输入位置编码,curr+0.1*curr_pos,同左,同左,不属于最小 Kernel 替换范围,数学等价但存在浮点舍入差异,memory_attention.py:145-147
+Self Attention 位置,pos_enc_at_attn=false；内部仍对 Q/K 施加 RoPE,同左,同左,Flash 接收 RoPE 后 Q/K,数学等价但实现不同,memory_attention.py:59-65；transformer.py:359-383
+Cross Query 位置,不额外加 query_pos,同左,同左,不得添加,未发现语义改变,memory_attention.py:67-80；sam2.1_hiera_t.yaml:49
+Cross Key/Value 位置,Key=memory+memory_pos；Value=原始 memory,同左,同左,不得给 V 加位置,未发现语义改变,memory_attention.py:75-79
+RoPE,theta=10000；64×64；Cross rope_k_repeat=True,实数旋转展开,图内或 Replay 前已应用,接收 RoPE 后 Q/K；不重复施加,数学等价但实现不同；实数展开有浮点舍入差异,sam2.1_hiera_t.yaml:39-59；transformer.py:321-389；export_onnx.py
+对象指针 Token,位于 Key 末尾；num_k_exclude_rope 个不参与 RoPE,同左,Replay 前已处理；F7=28、F12=48、F17=64,不得对后缀施加 RoPE 或重排,数学等价但实现不同,memory_attention.py:163-176；transformer.py:368-379；dynamic status.json
+Memory 顺序,原始序列顺序,固定形状 G0 保留,动态 Replay 保留 Trace 顺序,必须保持 Token 顺序,已审计路径未发现语义改变,window_bypass.py；P0/P1 Trace；dynamic status.json
+强制保留规则,首帧前缀、最近帧及对象指针后缀保留；Top-K/MTP 不整帧删除,G0 不执行动态选择,Replay 已在图外消费选择结果,不属于 SDPA Padding Mask,Replay 内不改变；完整动态设备图未覆盖,window_bypass.py；P0 run_meta；dynamic status.json
+Top-K SMR,topk_mask=true；set_drop_ratio=0.95,G0 不包含,Replay 输入来自原始 Top-K Trace,不得在 Kernel A/B 中改策略,参考来源一致；不是 Full Attention,p0/topk/run_meta.json；dynamic status.json
+MTP SMR,MTP_theta=0.5；topk_mask=false,G0 不包含,Replay 输入来自原始 MTP Trace,不得在 Kernel A/B 中改策略,参考来源一致；不是 Full Attention,p0/mtp/run_meta.json；dynamic status.json
+Attention Mask,当前导出和 Replay 无 Padding/Additive Mask,无,SDPA 参数 5=0；Bool SMR 选择在图外已消费,首轮必须无 Mask；若以后加 Mask 必须保持加法语义,当前数值一致；不得把 Bool 选择误当 Padding Mask,sdpa.cpp:17-21；dynamic model_pnnx.py；prepare_dynamic_replay.py
+层内顺序,Norm1→Self→Residual；Norm2→Cross→Residual；Norm3→Linear→ReLU/Dropout→Linear→Residual,同左,同左；Replay 仅截出 Cross SDPA+Output Projection,最小 A/B 不得改其他层,数学等价但实现不同；Replay 不是完整四层动态模型,memory_attention.py:59-104；dynamic status.json
+最终 LayerNorm,四层后执行最终 LayerNorm,同左,同左,不属于最小 Kernel 替换范围,未发现语义改变,memory_attention.py:107-185
+FFN,2048；ReLU,同左,同左；Replay 不包含,不属于最小 Kernel 替换范围,未发现语义改变,"sam2.1_hiera_t.yaml:34-37；memory_attention.py:39-52,101-103"
+精度,PC FP32；TF32=false,G0/Replay FP32,FP16 packed/storage/arithmetic/uniform 全关；FP32 非融合,正式首轮必须 FP32 融合；现成 ncnn FA 不满足,当前 Baseline 精度口径明确；Flash 尚未验证,p0 run_meta；repro_manifest.json；sdpa_vulkan.cpp:143
+G0 输入覆盖,curr/curr_pos 来自 memattn_004；memory/memory_pos 为固定 Shape 全零输入,同左,同左,不适用,不是语义改动；但不能外推为所有真实视频输入覆盖,export_onnx.py；prepare_gpu_suite.py；G0 status.json
+E0-Replay 计算范围,原始 WB 完整动态路径产生 Trace,仅导出单层 Cross SDPA+Output Projection,Input×3→SDPA→Permute→Reshape→Gemm,应复用同一 Replay 图仅替换 SDPA,范围明确；不得称为完整动态 Memory Attention,dynamic status.json；model_pnnx.py；repro_manifest.json

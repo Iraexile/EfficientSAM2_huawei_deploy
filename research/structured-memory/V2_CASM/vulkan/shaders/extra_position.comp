@@ -1,0 +1,6 @@
+#version 450
+layout(local_size_x=64) in;
+layout(set=0,binding=0,std430) readonly buffer Input {uint x[];};
+layout(set=0,binding=2,std430) buffer Output {uint y[];};
+layout(push_constant,std430) uniform P {uint src;uint dst;uint index;uint count;uint rows;uint dr;uint age;uint ids;} p;
+void main(){uint i=gl_GlobalInvocationID.x;if(i>=p.count*64u)return;y[i]=((x[i/2u]>>((i&1u)*16u))&65535u)<<16u;}
