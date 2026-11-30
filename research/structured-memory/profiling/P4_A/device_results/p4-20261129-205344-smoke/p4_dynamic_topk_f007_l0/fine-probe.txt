@@ -1,0 +1,41 @@
+FINE_BASE=/data/storage/el2/base/haps/entry/files/p4-profile/p4_dynamic_topk_f007_l0
+FINE_DEVICE name=Maleoon 920 driver=3104880233 api=4206901 vendor=6629 device=536875008
+FINE_TIMESTAMP period_ns=156.25 valid_bits=64 compute_queue_family=0 compute_queue_count=2 iterations=14 cold=1 warmup=3 measured=10
+FINE_MAP index=0 type=Input name=in0 vulkan=1 metadata=1
+FINE_MAP index=1 type=Input name=in1 vulkan=1 metadata=1
+FINE_MAP index=2 type=Input name=in2 vulkan=1 metadata=1
+FINE_MAP index=3 type=SDPA name=sdpa_3 vulkan=1 metadata=0
+FINE_MAP index=4 type=Permute name=permute_1 vulkan=1 metadata=0
+FINE_MAP index=5 type=Reshape name=reshape_2 vulkan=1 metadata=0
+FINE_MAP index=6 type=Gemm name=gemm_0 vulkan=1 metadata=0
+FINE_LOAD ms=697.055000
+FINE_RUNTIME_SDPA layer=sdpa_3 flash=0 coopmat=0 qk_local=8,8,1 qkv_local=8,8,1 softmax=
+FINE_EMPTY iteration=0 phase=correctness gpu_ms=0.00453125 encode_ms=0.043750 submit_wait_ms=0.320937
+FINE_EMPTY iteration=1 phase=correctness gpu_ms=0.0046875 encode_ms=0.004532 submit_wait_ms=0.225625
+FINE_EMPTY iteration=2 phase=warmup gpu_ms=0.0046875 encode_ms=0.004219 submit_wait_ms=0.208906
+FINE_EMPTY iteration=3 phase=warmup gpu_ms=0.0046875 encode_ms=0.003906 submit_wait_ms=0.227813
+FINE_EMPTY iteration=4 phase=warmup gpu_ms=0.0046875 encode_ms=0.014688 submit_wait_ms=0.205312
+FINE_EMPTY iteration=5 phase=warmup gpu_ms=0.0053125 encode_ms=0.003437 submit_wait_ms=0.213907
+FINE_EMPTY iteration=6 phase=measured gpu_ms=0.00484375 encode_ms=0.003594 submit_wait_ms=0.231718
+FINE_EMPTY iteration=7 phase=measured gpu_ms=0.0053125 encode_ms=0.003593 submit_wait_ms=0.302657
+FINE_EMPTY iteration=8 phase=measured gpu_ms=0.00609375 encode_ms=0.003594 submit_wait_ms=0.266875
+FINE_EMPTY iteration=9 phase=measured gpu_ms=0.0046875 encode_ms=0.003907 submit_wait_ms=0.257343
+FINE_EMPTY iteration=10 phase=measured gpu_ms=0.00546875 encode_ms=0.003594 submit_wait_ms=0.304844
+FINE_EMPTY iteration=11 phase=measured gpu_ms=0.00546875 encode_ms=0.003438 submit_wait_ms=0.268906
+FINE_EMPTY iteration=12 phase=measured gpu_ms=0.0053125 encode_ms=0.003437 submit_wait_ms=0.238438
+FINE_EMPTY iteration=13 phase=measured gpu_ms=0.00546875 encode_ms=0.003593 submit_wait_ms=0.237969
+FINE_INPUT name=in0 dims=3 w=256 h=4096 d=1 c=1 batch=1 dtype=float32
+FINE_INPUT name=in1 dims=3 w=256 h=9240 d=1 c=1 batch=1 dtype=float32
+FINE_INPUT name=in2 dims=3 w=256 h=9240 d=1 c=1 batch=1 dtype=float32
+FINE_UPLOAD ms=57.608906 bytes=23117824 includes_file_read=1
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f007_l0 iteration=0 phase=correctness
+FINE_OP graph=p4_dynamic_topk_f007_l0 iteration=0 phase=correctness index=3 name=sdpa_3 type=SDPA gpu_ms=1774.58842 encode_ms=25.496094 submit_wait_ms=1776.872500 query_read_ms=0.025937 workgroups=0 dispatches=6 barriers=16 live=50429952 peak=201818112
+FINE_OP graph=p4_dynamic_topk_f007_l0 iteration=0 phase=correctness index=4 name=permute_1 type=Permute gpu_ms=1.52953125 encode_ms=0.199063 submit_wait_ms=4.591719 query_read_ms=0.025313 workgroups=0 dispatches=2 barriers=6 live=31506432 peak=201818112
+FINE_OP graph=p4_dynamic_topk_f007_l0 iteration=0 phase=correctness index=6 name=gemm_0 type=Gemm gpu_ms=14.622344 encode_ms=0.235938 submit_wait_ms=19.446250 query_read_ms=0.021406 workgroups=0 dispatches=3 barriers=11 live=31506432 peak=201818112
+FINE_COMPARE graph=p4_dynamic_topk_f007_l0 iteration=0 phase=correctness label=gemm_0/ONNX_REFERENCE maxabs=2.77161598e-05 maxrel=6.38916016 rel_l2=9.91326558e-06 rms=1.61809927e-06 violations=0 total=1048576 nonfinite=0 pass=1
+FINE_READBACK graph=p4_dynamic_topk_f007_l0 iteration=0 blob=out0 bytes=4194304 ms=16.165625
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f007_l0 iteration=0 phase=correctness input_prepare_ms=19.662656 sum_layer_gpu_ms=1790.74029 encode_ms=25.931095 submit_wait_ms=1800.910469 readback_ms=16.165625 compare_save_ms=43.770000 wall_ms=1912.526875 peak=201818112 checkpoints=1 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f007_l0 iteration=1 phase=correctness
+FINE_FAILURE graph=p4_dynamic_topk_f007_l0 reason=dispatch_queries
+FINE_EXIT=20
+APP_FINE_PROBE_EXIT=20

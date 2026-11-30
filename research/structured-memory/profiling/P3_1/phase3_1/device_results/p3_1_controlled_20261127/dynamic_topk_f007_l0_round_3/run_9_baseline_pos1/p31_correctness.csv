@@ -1,0 +1,4 @@
+case,variant,round,abba_position,run,label,elements,dtype,maxabs,maxrel,relative_l2,rms,nonfinite,violations,pass,reference
+dynamic_topk_f007_l0,baseline,3,1,9,"3/PRIMARY",1048576,float32,2.82526016235e-05,0.474183097718,1.1554145519e-05,1.55604083773e-06,0,0,1,"/data/storage/el2/base/haps/entry/files/gpu-fa-p31/dynamic_topk_f007_l0_baseline/reference_a_wb.bin"
+dynamic_topk_f007_l0,baseline,3,1,9,"3/SECONDARY",1048576,float32,2.84612178802e-05,0.39946206372,1.18605031841e-05,1.59729835814e-06,0,0,1,"/data/storage/el2/base/haps/entry/files/gpu-fa-p31/dynamic_topk_f007_l0_baseline/reference_b_sdpa.bin"
+dynamic_topk_f007_l0,baseline,3,1,9,"out0/PRIMARY",1048576,float32,2.77161598206e-05,6.38916015625,9.91326558342e-06,1.61809926703e-06,0,0,1,"/data/storage/el2/base/haps/entry/files/gpu-fa-p31/dynamic_topk_f007_l0_baseline/ref_0.bin"

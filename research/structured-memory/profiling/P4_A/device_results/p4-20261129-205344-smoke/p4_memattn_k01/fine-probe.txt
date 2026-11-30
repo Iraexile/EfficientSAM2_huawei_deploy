@@ -1,0 +1,842 @@
+FINE_BASE=/data/storage/el2/base/haps/entry/files/p4-profile/p4_memattn_k01
+FINE_DEVICE name=Maleoon 920 driver=3104880233 api=4206901 vendor=6629 device=536875008
+FINE_TIMESTAMP period_ns=156.25 valid_bits=64 compute_queue_family=0 compute_queue_count=2 iterations=14 cold=1 warmup=3 measured=10
+FINE_MAP index=0 type=Input name=in0 vulkan=1 metadata=1
+FINE_MAP index=1 type=Input name=in1 vulkan=1 metadata=1
+FINE_MAP index=2 type=Input name=in2 vulkan=1 metadata=1
+FINE_MAP index=3 type=Split name=splitncnn_0 vulkan=1 metadata=1
+FINE_MAP index=4 type=Input name=in3 vulkan=1 metadata=1
+FINE_MAP index=5 type=BinaryOp name=add_0 vulkan=1 metadata=0
+FINE_MAP index=6 type=Permute name=permute_57 vulkan=1 metadata=0
+FINE_MAP index=7 type=Reshape name=reshape_93 vulkan=1 metadata=0
+FINE_MAP index=8 type=Split name=splitncnn_1 vulkan=1 metadata=1
+FINE_MAP index=9 type=Gemm name=gemm_0 vulkan=1 metadata=0
+FINE_MAP index=10 type=Reshape name=reshape_94 vulkan=1 metadata=0
+FINE_MAP index=11 type=Permute name=permute_58 vulkan=1 metadata=0
+FINE_MAP index=12 type=Slice name=tensor_split_0 vulkan=1 metadata=0
+FINE_MAP index=13 type=Reshape name=reshape_95 vulkan=1 metadata=0
+FINE_MAP index=14 type=Slice name=unbind_0 vulkan=1 metadata=0
+FINE_MAP index=15 type=Reshape name=unbind_0_ncnnreshape1 vulkan=1 metadata=0
+FINE_MAP index=16 type=Split name=splitncnn_2 vulkan=1 metadata=1
+FINE_MAP index=17 type=Reshape name=unbind_0_ncnnreshape0 vulkan=1 metadata=0
+FINE_MAP index=18 type=Split name=splitncnn_3 vulkan=1 metadata=1
+FINE_MAP index=19 type=MemoryData name=/ma/layers.0/cross_attn_image/Tile_output_0 vulkan=1 metadata=0
+FINE_MAP index=20 type=Split name=splitncnn_0 vulkan=1 metadata=1
+FINE_MAP index=21 type=MemoryData name=/ma/layers.0/cross_attn_image/Tile_1_output_0 vulkan=1 metadata=0
+FINE_MAP index=22 type=Split name=splitncnn_1 vulkan=1 metadata=1
+FINE_MAP index=23 type=BinaryOp name=mul_1 vulkan=1 metadata=0
+FINE_MAP index=24 type=BinaryOp name=mul_2 vulkan=1 metadata=0
+FINE_MAP index=25 type=BinaryOp name=add_3 vulkan=1 metadata=0
+FINE_MAP index=26 type=Reshape name=unsqueeze_195 vulkan=1 metadata=0
+FINE_MAP index=27 type=BinaryOp name=mul_4 vulkan=1 metadata=0
+FINE_MAP index=28 type=BinaryOp name=mul_5 vulkan=1 metadata=0
+FINE_MAP index=29 type=BinaryOp name=sub_6 vulkan=1 metadata=0
+FINE_MAP index=30 type=Reshape name=unsqueeze_196 vulkan=1 metadata=0
+FINE_MAP index=31 type=Concat name=cat_0 vulkan=1 metadata=0
+FINE_MAP index=32 type=Reshape name=reshape_96 vulkan=1 metadata=0
+FINE_MAP index=33 type=Concat name=cat_1 vulkan=1 metadata=0
+FINE_MAP index=34 type=Gemm name=gemm_1 vulkan=1 metadata=0
+FINE_MAP index=35 type=Reshape name=reshape_97 vulkan=1 metadata=0
+FINE_MAP index=36 type=Permute name=permute_59 vulkan=1 metadata=0
+FINE_MAP index=37 type=Slice name=tensor_split_1 vulkan=1 metadata=0
+FINE_MAP index=38 type=Reshape name=reshape_98 vulkan=1 metadata=0
+FINE_MAP index=39 type=Slice name=unbind_1 vulkan=1 metadata=0
+FINE_MAP index=40 type=Reshape name=unbind_1_ncnnreshape1 vulkan=1 metadata=0
+FINE_MAP index=41 type=Split name=splitncnn_4 vulkan=1 metadata=1
+FINE_MAP index=42 type=Reshape name=unbind_1_ncnnreshape0 vulkan=1 metadata=0
+FINE_MAP index=43 type=Split name=splitncnn_5 vulkan=1 metadata=1
+FINE_MAP index=44 type=BinaryOp name=mul_7 vulkan=1 metadata=0
+FINE_MAP index=45 type=BinaryOp name=mul_8 vulkan=1 metadata=0
+FINE_MAP index=46 type=BinaryOp name=add_9 vulkan=1 metadata=0
+FINE_MAP index=47 type=Reshape name=unsqueeze_197 vulkan=1 metadata=0
+FINE_MAP index=48 type=BinaryOp name=mul_10 vulkan=1 metadata=0
+FINE_MAP index=49 type=BinaryOp name=mul_11 vulkan=1 metadata=0
+FINE_MAP index=50 type=BinaryOp name=sub_12 vulkan=1 metadata=0
+FINE_MAP index=51 type=Reshape name=unsqueeze_198 vulkan=1 metadata=0
+FINE_MAP index=52 type=Concat name=cat_2 vulkan=1 metadata=0
+FINE_MAP index=53 type=Reshape name=reshape_99 vulkan=1 metadata=0
+FINE_MAP index=54 type=Concat name=cat_3 vulkan=1 metadata=0
+FINE_MAP index=55 type=Gemm name=gemm_2 vulkan=1 metadata=0
+FINE_MAP index=56 type=Reshape name=reshape_100 vulkan=1 metadata=0
+FINE_MAP index=57 type=Permute name=permute_60 vulkan=1 metadata=0
+FINE_MAP index=58 type=Slice name=tensor_split_2 vulkan=1 metadata=0
+FINE_MAP index=59 type=Reshape name=reshape_101 vulkan=1 metadata=0
+FINE_MAP index=60 type=Slice name=unbind_2 vulkan=1 metadata=0
+FINE_MAP index=61 type=Reshape name=unbind_2_ncnnreshape1 vulkan=1 metadata=0
+FINE_MAP index=62 type=Split name=splitncnn_6 vulkan=1 metadata=1
+FINE_MAP index=63 type=Reshape name=unbind_2_ncnnreshape0 vulkan=1 metadata=0
+FINE_MAP index=64 type=Split name=splitncnn_7 vulkan=1 metadata=1
+FINE_MAP index=65 type=BinaryOp name=mul_13 vulkan=1 metadata=0
+FINE_MAP index=66 type=BinaryOp name=mul_14 vulkan=1 metadata=0
+FINE_MAP index=67 type=BinaryOp name=add_15 vulkan=1 metadata=0
+FINE_MAP index=68 type=Reshape name=unsqueeze_199 vulkan=1 metadata=0
+FINE_MAP index=69 type=BinaryOp name=mul_16 vulkan=1 metadata=0
+FINE_MAP index=70 type=BinaryOp name=mul_17 vulkan=1 metadata=0
+FINE_MAP index=71 type=BinaryOp name=sub_18 vulkan=1 metadata=0
+FINE_MAP index=72 type=Reshape name=unsqueeze_200 vulkan=1 metadata=0
+FINE_MAP index=73 type=Concat name=cat_4 vulkan=1 metadata=0
+FINE_MAP index=74 type=Reshape name=reshape_102 vulkan=1 metadata=0
+FINE_MAP index=75 type=Concat name=cat_5 vulkan=1 metadata=0
+FINE_MAP index=76 type=Gemm name=gemm_3 vulkan=1 metadata=0
+FINE_MAP index=77 type=Reshape name=reshape_103 vulkan=1 metadata=0
+FINE_MAP index=78 type=Permute name=permute_61 vulkan=1 metadata=0
+FINE_MAP index=79 type=Slice name=tensor_split_3 vulkan=1 metadata=0
+FINE_MAP index=80 type=Reshape name=reshape_104 vulkan=1 metadata=0
+FINE_MAP index=81 type=Slice name=unbind_3 vulkan=1 metadata=0
+FINE_MAP index=82 type=Reshape name=unbind_3_ncnnreshape1 vulkan=1 metadata=0
+FINE_MAP index=83 type=Split name=splitncnn_8 vulkan=1 metadata=1
+FINE_MAP index=84 type=Reshape name=unbind_3_ncnnreshape0 vulkan=1 metadata=0
+FINE_MAP index=85 type=Split name=splitncnn_9 vulkan=1 metadata=1
+FINE_MAP index=86 type=BinaryOp name=mul_19 vulkan=1 metadata=0
+FINE_MAP index=87 type=BinaryOp name=mul_20 vulkan=1 metadata=0
+FINE_MAP index=88 type=BinaryOp name=add_21 vulkan=1 metadata=0
+FINE_MAP index=89 type=Reshape name=unsqueeze_201 vulkan=1 metadata=0
+FINE_MAP index=90 type=BinaryOp name=mul_22 vulkan=1 metadata=0
+FINE_MAP index=91 type=BinaryOp name=mul_23 vulkan=1 metadata=0
+FINE_MAP index=92 type=BinaryOp name=sub_24 vulkan=1 metadata=0
+FINE_MAP index=93 type=Reshape name=unsqueeze_202 vulkan=1 metadata=0
+FINE_MAP index=94 type=Concat name=cat_6 vulkan=1 metadata=0
+FINE_MAP index=95 type=Reshape name=reshape_105 vulkan=1 metadata=0
+FINE_MAP index=96 type=Concat name=cat_7 vulkan=1 metadata=0
+FINE_MAP index=97 type=Reshape name=reshape_106 vulkan=1 metadata=0
+FINE_MAP index=98 type=Reshape name=reshape_107 vulkan=1 metadata=0
+FINE_MAP index=99 type=Eltwise name=weighted_sum_0 vulkan=1 metadata=0
+FINE_MAP index=100 type=Reshape name=reshape_108 vulkan=1 metadata=0
+FINE_MAP index=101 type=Split name=splitncnn_10 vulkan=1 metadata=1
+FINE_MAP index=102 type=LayerNorm name=ln_40 vulkan=1 metadata=0
+FINE_MAP index=103 type=Reshape name=reshape_109 vulkan=1 metadata=0
+FINE_MAP index=104 type=Split name=splitncnn_11 vulkan=1 metadata=1
+FINE_MAP index=105 type=Gemm name=gemm_4 vulkan=1 metadata=0
+FINE_MAP index=106 type=Reshape name=reshape_110 vulkan=1 metadata=0
+FINE_MAP index=107 type=Permute name=permute_63 vulkan=1 metadata=0
+FINE_MAP index=108 type=Reshape name=reshape_111 vulkan=1 metadata=0
+FINE_MAP index=109 type=Slice name=unbind_4 vulkan=1 metadata=0
+FINE_MAP index=110 type=Reshape name=unbind_4_ncnnreshape1 vulkan=1 metadata=0
+FINE_MAP index=111 type=Split name=splitncnn_12 vulkan=1 metadata=1
+FINE_MAP index=112 type=Reshape name=unbind_4_ncnnreshape0 vulkan=1 metadata=0
+FINE_MAP index=113 type=Split name=splitncnn_13 vulkan=1 metadata=1
+FINE_MAP index=114 type=BinaryOp name=mul_27 vulkan=1 metadata=0
+FINE_MAP index=115 type=BinaryOp name=mul_28 vulkan=1 metadata=0
+FINE_MAP index=116 type=BinaryOp name=add_29 vulkan=1 metadata=0
+FINE_MAP index=117 type=Reshape name=unsqueeze_203 vulkan=1 metadata=0
+FINE_MAP index=118 type=BinaryOp name=mul_30 vulkan=1 metadata=0
+FINE_MAP index=119 type=BinaryOp name=mul_31 vulkan=1 metadata=0
+FINE_MAP index=120 type=BinaryOp name=sub_32 vulkan=1 metadata=0
+FINE_MAP index=121 type=Reshape name=unsqueeze_204 vulkan=1 metadata=0
+FINE_MAP index=122 type=Concat name=cat_8 vulkan=1 metadata=0
+FINE_MAP index=123 type=Reshape name=reshape_112 vulkan=1 metadata=0
+FINE_MAP index=124 type=Gemm name=gemm_5 vulkan=1 metadata=0
+FINE_MAP index=125 type=Reshape name=reshape_113 vulkan=1 metadata=0
+FINE_MAP index=126 type=Permute name=permute_64 vulkan=1 metadata=0
+FINE_MAP index=127 type=Reshape name=reshape_114 vulkan=1 metadata=0
+FINE_MAP index=128 type=Slice name=unbind_5 vulkan=1 metadata=0
+FINE_MAP index=129 type=Reshape name=unbind_5_ncnnreshape1 vulkan=1 metadata=0
+FINE_MAP index=130 type=Split name=splitncnn_14 vulkan=1 metadata=1
+FINE_MAP index=131 type=Reshape name=unbind_5_ncnnreshape0 vulkan=1 metadata=0
+FINE_MAP index=132 type=Split name=splitncnn_15 vulkan=1 metadata=1
+FINE_MAP index=133 type=BinaryOp name=mul_33 vulkan=1 metadata=0
+FINE_MAP index=134 type=BinaryOp name=mul_34 vulkan=1 metadata=0
+FINE_MAP index=135 type=BinaryOp name=add_35 vulkan=1 metadata=0
+FINE_MAP index=136 type=Reshape name=unsqueeze_205 vulkan=1 metadata=0
+FINE_MAP index=137 type=BinaryOp name=mul_36 vulkan=1 metadata=0
+FINE_MAP index=138 type=BinaryOp name=mul_37 vulkan=1 metadata=0
+FINE_MAP index=139 type=BinaryOp name=sub_38 vulkan=1 metadata=0
+FINE_MAP index=140 type=Reshape name=unsqueeze_206 vulkan=1 metadata=0
+FINE_MAP index=141 type=Concat name=cat_9 vulkan=1 metadata=0
+FINE_MAP index=142 type=Reshape name=reshape_115 vulkan=1 metadata=0
+FINE_MAP index=143 type=Gemm name=gemm_6 vulkan=1 metadata=0
+FINE_MAP index=144 type=Reshape name=reshape_116 vulkan=1 metadata=0
+FINE_MAP index=145 type=Permute name=permute_65 vulkan=1 metadata=0
+FINE_MAP index=146 type=SDPA name=sdpa_227 vulkan=1 metadata=0
+FINE_MAP index=147 type=Permute name=permute_66 vulkan=1 metadata=0
+FINE_MAP index=148 type=Reshape name=reshape_117 vulkan=1 metadata=0
+FINE_MAP index=149 type=Gemm name=gemm_7 vulkan=1 metadata=0
+FINE_MAP index=150 type=Reshape name=reshape_118 vulkan=1 metadata=0
+FINE_MAP index=151 type=BinaryOp name=add_39 vulkan=1 metadata=0
+FINE_MAP index=152 type=Split name=splitncnn_16 vulkan=1 metadata=1
+FINE_MAP index=153 type=LayerNorm name=ln_41 vulkan=1 metadata=0
+FINE_MAP index=154 type=Reshape name=reshape_119 vulkan=1 metadata=0
+FINE_MAP index=155 type=Gemm name=gemm_8 vulkan=1 metadata=0
+FINE_MAP index=156 type=Reshape name=reshape_120 vulkan=1 metadata=0
+FINE_MAP index=157 type=Permute name=permute_67 vulkan=1 metadata=0
+FINE_MAP index=158 type=Reshape name=reshape_121 vulkan=1 metadata=0
+FINE_MAP index=159 type=Slice name=unbind_6 vulkan=1 metadata=0
+FINE_MAP index=160 type=Reshape name=unbind_6_ncnnreshape1 vulkan=1 metadata=0
+FINE_MAP index=161 type=Split name=splitncnn_17 vulkan=1 metadata=1
+FINE_MAP index=162 type=Reshape name=unbind_6_ncnnreshape0 vulkan=1 metadata=0
+FINE_MAP index=163 type=Split name=splitncnn_18 vulkan=1 metadata=1
+FINE_MAP index=164 type=BinaryOp name=mul_40 vulkan=1 metadata=0
+FINE_MAP index=165 type=BinaryOp name=mul_41 vulkan=1 metadata=0
+FINE_MAP index=166 type=BinaryOp name=add_42 vulkan=1 metadata=0
+FINE_MAP index=167 type=Reshape name=unsqueeze_207 vulkan=1 metadata=0
+FINE_MAP index=168 type=BinaryOp name=mul_43 vulkan=1 metadata=0
+FINE_MAP index=169 type=BinaryOp name=mul_44 vulkan=1 metadata=0
+FINE_MAP index=170 type=BinaryOp name=sub_45 vulkan=1 metadata=0
+FINE_MAP index=171 type=Reshape name=unsqueeze_208 vulkan=1 metadata=0
+FINE_MAP index=172 type=Concat name=cat_10 vulkan=1 metadata=0
+FINE_MAP index=173 type=Reshape name=reshape_122 vulkan=1 metadata=0
+FINE_MAP index=174 type=Permute name=permute_68 vulkan=1 metadata=0
+FINE_MAP index=175 type=Reshape name=reshape_123 vulkan=1 metadata=0
+FINE_MAP index=176 type=Split name=splitncnn_19 vulkan=1 metadata=1
+FINE_MAP index=177 type=Gemm name=gemm_9 vulkan=1 metadata=0
+FINE_MAP index=178 type=Reshape name=reshape_124 vulkan=1 metadata=0
+FINE_MAP index=179 type=Permute name=permute_69 vulkan=1 metadata=0
+FINE_MAP index=180 type=SDPA name=sdpa_228 vulkan=1 metadata=0
+FINE_MAP index=181 type=Permute name=permute_70 vulkan=1 metadata=0
+FINE_MAP index=182 type=Reshape name=reshape_125 vulkan=1 metadata=0
+FINE_MAP index=183 type=Gemm name=gemm_10 vulkan=1 metadata=0
+FINE_MAP index=184 type=Reshape name=reshape_126 vulkan=1 metadata=0
+FINE_MAP index=185 type=BinaryOp name=add_46 vulkan=1 metadata=0
+FINE_MAP index=186 type=Split name=splitncnn_20 vulkan=1 metadata=1
+FINE_MAP index=187 type=LayerNorm name=ln_42 vulkan=1 metadata=0
+FINE_MAP index=188 type=Reshape name=reshape_127 vulkan=1 metadata=0
+FINE_MAP index=189 type=Gemm name=gemm_11 vulkan=1 metadata=0
+FINE_MAP index=190 type=Reshape name=reshape_128 vulkan=1 metadata=0
+FINE_MAP index=191 type=ReLU name=relu_53 vulkan=1 metadata=0
+FINE_MAP index=192 type=Reshape name=reshape_129 vulkan=1 metadata=0
+FINE_MAP index=193 type=Gemm name=gemm_12 vulkan=1 metadata=0
+FINE_MAP index=194 type=Reshape name=reshape_130 vulkan=1 metadata=0
+FINE_MAP index=195 type=BinaryOp name=add_47 vulkan=1 metadata=0
+FINE_MAP index=196 type=Split name=splitncnn_21 vulkan=1 metadata=1
+FINE_MAP index=197 type=LayerNorm name=ln_43 vulkan=1 metadata=0
+FINE_MAP index=198 type=Reshape name=reshape_131 vulkan=1 metadata=0
+FINE_MAP index=199 type=Split name=splitncnn_22 vulkan=1 metadata=1
+FINE_MAP index=200 type=Gemm name=gemm_13 vulkan=1 metadata=0
+FINE_MAP index=201 type=Reshape name=reshape_132 vulkan=1 metadata=0
+FINE_MAP index=202 type=Permute name=permute_71 vulkan=1 metadata=0
+FINE_MAP index=203 type=Reshape name=reshape_133 vulkan=1 metadata=0
+FINE_MAP index=204 type=Slice name=unbind_7 vulkan=1 metadata=0
+FINE_MAP index=205 type=Reshape name=unbind_7_ncnnreshape1 vulkan=1 metadata=0
+FINE_MAP index=206 type=Split name=splitncnn_23 vulkan=1 metadata=1
+FINE_MAP index=207 type=Reshape name=unbind_7_ncnnreshape0 vulkan=1 metadata=0
+FINE_MAP index=208 type=Split name=splitncnn_24 vulkan=1 metadata=1
+FINE_MAP index=209 type=BinaryOp name=mul_48 vulkan=1 metadata=0
+FINE_MAP index=210 type=BinaryOp name=mul_49 vulkan=1 metadata=0
+FINE_MAP index=211 type=BinaryOp name=add_50 vulkan=1 metadata=0
+FINE_MAP index=212 type=Reshape name=unsqueeze_209 vulkan=1 metadata=0
+FINE_MAP index=213 type=BinaryOp name=mul_51 vulkan=1 metadata=0
+FINE_MAP index=214 type=BinaryOp name=mul_52 vulkan=1 metadata=0
+FINE_MAP index=215 type=BinaryOp name=sub_53 vulkan=1 metadata=0
+FINE_MAP index=216 type=Reshape name=unsqueeze_210 vulkan=1 metadata=0
+FINE_MAP index=217 type=Concat name=cat_11 vulkan=1 metadata=0
+FINE_MAP index=218 type=Reshape name=reshape_134 vulkan=1 metadata=0
+FINE_MAP index=219 type=Gemm name=gemm_14 vulkan=1 metadata=0
+FINE_MAP index=220 type=Reshape name=reshape_135 vulkan=1 metadata=0
+FINE_MAP index=221 type=Permute name=permute_72 vulkan=1 metadata=0
+FINE_MAP index=222 type=Reshape name=reshape_136 vulkan=1 metadata=0
+FINE_MAP index=223 type=Slice name=unbind_8 vulkan=1 metadata=0
+FINE_MAP index=224 type=Reshape name=unbind_8_ncnnreshape1 vulkan=1 metadata=0
+FINE_MAP index=225 type=Split name=splitncnn_25 vulkan=1 metadata=1
+FINE_MAP index=226 type=Reshape name=unbind_8_ncnnreshape0 vulkan=1 metadata=0
+FINE_MAP index=227 type=Split name=splitncnn_26 vulkan=1 metadata=1
+FINE_MAP index=228 type=BinaryOp name=mul_54 vulkan=1 metadata=0
+FINE_MAP index=229 type=BinaryOp name=mul_55 vulkan=1 metadata=0
+FINE_MAP index=230 type=BinaryOp name=add_56 vulkan=1 metadata=0
+FINE_MAP index=231 type=Reshape name=unsqueeze_211 vulkan=1 metadata=0
+FINE_MAP index=232 type=BinaryOp name=mul_57 vulkan=1 metadata=0
+FINE_MAP index=233 type=BinaryOp name=mul_58 vulkan=1 metadata=0
+FINE_MAP index=234 type=BinaryOp name=sub_59 vulkan=1 metadata=0
+FINE_MAP index=235 type=Reshape name=unsqueeze_212 vulkan=1 metadata=0
+FINE_MAP index=236 type=Concat name=cat_12 vulkan=1 metadata=0
+FINE_MAP index=237 type=Reshape name=reshape_137 vulkan=1 metadata=0
+FINE_MAP index=238 type=Gemm name=gemm_15 vulkan=1 metadata=0
+FINE_MAP index=239 type=Reshape name=reshape_138 vulkan=1 metadata=0
+FINE_MAP index=240 type=Permute name=permute_73 vulkan=1 metadata=0
+FINE_MAP index=241 type=SDPA name=sdpa_229 vulkan=1 metadata=0
+FINE_MAP index=242 type=Permute name=permute_74 vulkan=1 metadata=0
+FINE_MAP index=243 type=Reshape name=reshape_139 vulkan=1 metadata=0
+FINE_MAP index=244 type=Gemm name=gemm_16 vulkan=1 metadata=0
+FINE_MAP index=245 type=Reshape name=reshape_140 vulkan=1 metadata=0
+FINE_MAP index=246 type=BinaryOp name=add_60 vulkan=1 metadata=0
+FINE_MAP index=247 type=Split name=splitncnn_27 vulkan=1 metadata=1
+FINE_MAP index=248 type=LayerNorm name=ln_44 vulkan=1 metadata=0
+FINE_MAP index=249 type=Reshape name=reshape_141 vulkan=1 metadata=0
+FINE_MAP index=250 type=Gemm name=gemm_17 vulkan=1 metadata=0
+FINE_MAP index=251 type=Reshape name=reshape_142 vulkan=1 metadata=0
+FINE_MAP index=252 type=Permute name=permute_75 vulkan=1 metadata=0
+FINE_MAP index=253 type=Reshape name=reshape_143 vulkan=1 metadata=0
+FINE_MAP index=254 type=Slice name=unbind_9 vulkan=1 metadata=0
+FINE_MAP index=255 type=Reshape name=unbind_9_ncnnreshape1 vulkan=1 metadata=0
+FINE_MAP index=256 type=Split name=splitncnn_28 vulkan=1 metadata=1
+FINE_MAP index=257 type=Reshape name=unbind_9_ncnnreshape0 vulkan=1 metadata=0
+FINE_MAP index=258 type=Split name=splitncnn_29 vulkan=1 metadata=1
+FINE_MAP index=259 type=BinaryOp name=mul_61 vulkan=1 metadata=0
+FINE_MAP index=260 type=BinaryOp name=mul_62 vulkan=1 metadata=0
+FINE_MAP index=261 type=BinaryOp name=add_63 vulkan=1 metadata=0
+FINE_MAP index=262 type=Reshape name=unsqueeze_213 vulkan=1 metadata=0
+FINE_MAP index=263 type=BinaryOp name=mul_64 vulkan=1 metadata=0
+FINE_MAP index=264 type=BinaryOp name=mul_65 vulkan=1 metadata=0
+FINE_MAP index=265 type=BinaryOp name=sub_66 vulkan=1 metadata=0
+FINE_MAP index=266 type=Reshape name=unsqueeze_214 vulkan=1 metadata=0
+FINE_MAP index=267 type=Concat name=cat_13 vulkan=1 metadata=0
+FINE_MAP index=268 type=Reshape name=reshape_144 vulkan=1 metadata=0
+FINE_MAP index=269 type=Gemm name=gemm_18 vulkan=1 metadata=0
+FINE_MAP index=270 type=Reshape name=reshape_145 vulkan=1 metadata=0
+FINE_MAP index=271 type=Permute name=permute_76 vulkan=1 metadata=0
+FINE_MAP index=272 type=SDPA name=sdpa_230 vulkan=1 metadata=0
+FINE_MAP index=273 type=Permute name=permute_77 vulkan=1 metadata=0
+FINE_MAP index=274 type=Reshape name=reshape_146 vulkan=1 metadata=0
+FINE_MAP index=275 type=Gemm name=gemm_19 vulkan=1 metadata=0
+FINE_MAP index=276 type=Reshape name=reshape_147 vulkan=1 metadata=0
+FINE_MAP index=277 type=BinaryOp name=add_67 vulkan=1 metadata=0
+FINE_MAP index=278 type=Split name=splitncnn_30 vulkan=1 metadata=1
+FINE_MAP index=279 type=LayerNorm name=ln_45 vulkan=1 metadata=0
+FINE_MAP index=280 type=Reshape name=reshape_148 vulkan=1 metadata=0
+FINE_MAP index=281 type=Gemm name=gemm_20 vulkan=1 metadata=0
+FINE_MAP index=282 type=Reshape name=reshape_149 vulkan=1 metadata=0
+FINE_MAP index=283 type=ReLU name=relu_54 vulkan=1 metadata=0
+FINE_MAP index=284 type=Reshape name=reshape_150 vulkan=1 metadata=0
+FINE_MAP index=285 type=Gemm name=gemm_21 vulkan=1 metadata=0
+FINE_MAP index=286 type=Reshape name=reshape_151 vulkan=1 metadata=0
+FINE_MAP index=287 type=BinaryOp name=add_68 vulkan=1 metadata=0
+FINE_MAP index=288 type=Split name=splitncnn_31 vulkan=1 metadata=1
+FINE_MAP index=289 type=LayerNorm name=ln_46 vulkan=1 metadata=0
+FINE_MAP index=290 type=Reshape name=reshape_152 vulkan=1 metadata=0
+FINE_MAP index=291 type=Split name=splitncnn_32 vulkan=1 metadata=1
+FINE_MAP index=292 type=Gemm name=gemm_22 vulkan=1 metadata=0
+FINE_MAP index=293 type=Reshape name=reshape_153 vulkan=1 metadata=0
+FINE_MAP index=294 type=Permute name=permute_78 vulkan=1 metadata=0
+FINE_MAP index=295 type=Reshape name=reshape_154 vulkan=1 metadata=0
+FINE_MAP index=296 type=Slice name=unbind_10 vulkan=1 metadata=0
+FINE_MAP index=297 type=Reshape name=unbind_10_ncnnreshape1 vulkan=1 metadata=0
+FINE_MAP index=298 type=Split name=splitncnn_33 vulkan=1 metadata=1
+FINE_MAP index=299 type=Reshape name=unbind_10_ncnnreshape0 vulkan=1 metadata=0
+FINE_MAP index=300 type=Split name=splitncnn_34 vulkan=1 metadata=1
+FINE_MAP index=301 type=BinaryOp name=mul_69 vulkan=1 metadata=0
+FINE_MAP index=302 type=BinaryOp name=mul_70 vulkan=1 metadata=0
+FINE_MAP index=303 type=BinaryOp name=add_71 vulkan=1 metadata=0
+FINE_MAP index=304 type=Reshape name=unsqueeze_215 vulkan=1 metadata=0
+FINE_MAP index=305 type=BinaryOp name=mul_72 vulkan=1 metadata=0
+FINE_MAP index=306 type=BinaryOp name=mul_73 vulkan=1 metadata=0
+FINE_MAP index=307 type=BinaryOp name=sub_74 vulkan=1 metadata=0
+FINE_MAP index=308 type=Reshape name=unsqueeze_216 vulkan=1 metadata=0
+FINE_MAP index=309 type=Concat name=cat_14 vulkan=1 metadata=0
+FINE_MAP index=310 type=Reshape name=reshape_155 vulkan=1 metadata=0
+FINE_MAP index=311 type=Gemm name=gemm_23 vulkan=1 metadata=0
+FINE_MAP index=312 type=Reshape name=reshape_156 vulkan=1 metadata=0
+FINE_MAP index=313 type=Permute name=permute_79 vulkan=1 metadata=0
+FINE_MAP index=314 type=Reshape name=reshape_157 vulkan=1 metadata=0
+FINE_MAP index=315 type=Slice name=unbind_11 vulkan=1 metadata=0
+FINE_MAP index=316 type=Reshape name=unbind_11_ncnnreshape1 vulkan=1 metadata=0
+FINE_MAP index=317 type=Split name=splitncnn_35 vulkan=1 metadata=1
+FINE_MAP index=318 type=Reshape name=unbind_11_ncnnreshape0 vulkan=1 metadata=0
+FINE_MAP index=319 type=Split name=splitncnn_36 vulkan=1 metadata=1
+FINE_MAP index=320 type=BinaryOp name=mul_75 vulkan=1 metadata=0
+FINE_MAP index=321 type=BinaryOp name=mul_76 vulkan=1 metadata=0
+FINE_MAP index=322 type=BinaryOp name=add_77 vulkan=1 metadata=0
+FINE_MAP index=323 type=Reshape name=unsqueeze_217 vulkan=1 metadata=0
+FINE_MAP index=324 type=BinaryOp name=mul_78 vulkan=1 metadata=0
+FINE_MAP index=325 type=BinaryOp name=mul_79 vulkan=1 metadata=0
+FINE_MAP index=326 type=BinaryOp name=sub_80 vulkan=1 metadata=0
+FINE_MAP index=327 type=Reshape name=unsqueeze_218 vulkan=1 metadata=0
+FINE_MAP index=328 type=Concat name=cat_15 vulkan=1 metadata=0
+FINE_MAP index=329 type=Reshape name=reshape_158 vulkan=1 metadata=0
+FINE_MAP index=330 type=Gemm name=gemm_24 vulkan=1 metadata=0
+FINE_MAP index=331 type=Reshape name=reshape_159 vulkan=1 metadata=0
+FINE_MAP index=332 type=Permute name=permute_80 vulkan=1 metadata=0
+FINE_MAP index=333 type=SDPA name=sdpa_231 vulkan=1 metadata=0
+FINE_MAP index=334 type=Permute name=permute_81 vulkan=1 metadata=0
+FINE_MAP index=335 type=Reshape name=reshape_160 vulkan=1 metadata=0
+FINE_MAP index=336 type=Gemm name=gemm_25 vulkan=1 metadata=0
+FINE_MAP index=337 type=Reshape name=reshape_161 vulkan=1 metadata=0
+FINE_MAP index=338 type=BinaryOp name=add_81 vulkan=1 metadata=0
+FINE_MAP index=339 type=Split name=splitncnn_37 vulkan=1 metadata=1
+FINE_MAP index=340 type=LayerNorm name=ln_47 vulkan=1 metadata=0
+FINE_MAP index=341 type=Reshape name=reshape_162 vulkan=1 metadata=0
+FINE_MAP index=342 type=Gemm name=gemm_26 vulkan=1 metadata=0
+FINE_MAP index=343 type=Reshape name=reshape_163 vulkan=1 metadata=0
+FINE_MAP index=344 type=Permute name=permute_82 vulkan=1 metadata=0
+FINE_MAP index=345 type=Reshape name=reshape_164 vulkan=1 metadata=0
+FINE_MAP index=346 type=Slice name=unbind_12 vulkan=1 metadata=0
+FINE_MAP index=347 type=Reshape name=unbind_12_ncnnreshape1 vulkan=1 metadata=0
+FINE_MAP index=348 type=Split name=splitncnn_38 vulkan=1 metadata=1
+FINE_MAP index=349 type=Reshape name=unbind_12_ncnnreshape0 vulkan=1 metadata=0
+FINE_MAP index=350 type=Split name=splitncnn_39 vulkan=1 metadata=1
+FINE_MAP index=351 type=BinaryOp name=mul_82 vulkan=1 metadata=0
+FINE_MAP index=352 type=BinaryOp name=mul_83 vulkan=1 metadata=0
+FINE_MAP index=353 type=BinaryOp name=add_84 vulkan=1 metadata=0
+FINE_MAP index=354 type=Reshape name=unsqueeze_219 vulkan=1 metadata=0
+FINE_MAP index=355 type=BinaryOp name=mul_85 vulkan=1 metadata=0
+FINE_MAP index=356 type=BinaryOp name=mul_86 vulkan=1 metadata=0
+FINE_MAP index=357 type=BinaryOp name=sub_87 vulkan=1 metadata=0
+FINE_MAP index=358 type=Reshape name=unsqueeze_220 vulkan=1 metadata=0
+FINE_MAP index=359 type=Concat name=cat_16 vulkan=1 metadata=0
+FINE_MAP index=360 type=Reshape name=reshape_165 vulkan=1 metadata=0
+FINE_MAP index=361 type=Gemm name=gemm_27 vulkan=1 metadata=0
+FINE_MAP index=362 type=Reshape name=reshape_166 vulkan=1 metadata=0
+FINE_MAP index=363 type=Permute name=permute_83 vulkan=1 metadata=0
+FINE_MAP index=364 type=SDPA name=sdpa_232 vulkan=1 metadata=0
+FINE_MAP index=365 type=Permute name=permute_84 vulkan=1 metadata=0
+FINE_MAP index=366 type=Reshape name=reshape_167 vulkan=1 metadata=0
+FINE_MAP index=367 type=Gemm name=gemm_28 vulkan=1 metadata=0
+FINE_MAP index=368 type=Reshape name=reshape_168 vulkan=1 metadata=0
+FINE_MAP index=369 type=BinaryOp name=add_88 vulkan=1 metadata=0
+FINE_MAP index=370 type=Split name=splitncnn_40 vulkan=1 metadata=1
+FINE_MAP index=371 type=LayerNorm name=ln_48 vulkan=1 metadata=0
+FINE_MAP index=372 type=Reshape name=reshape_169 vulkan=1 metadata=0
+FINE_MAP index=373 type=Gemm name=gemm_29 vulkan=1 metadata=0
+FINE_MAP index=374 type=Reshape name=reshape_170 vulkan=1 metadata=0
+FINE_MAP index=375 type=ReLU name=relu_55 vulkan=1 metadata=0
+FINE_MAP index=376 type=Reshape name=reshape_171 vulkan=1 metadata=0
+FINE_MAP index=377 type=Gemm name=gemm_30 vulkan=1 metadata=0
+FINE_MAP index=378 type=Reshape name=reshape_172 vulkan=1 metadata=0
+FINE_MAP index=379 type=BinaryOp name=add_89 vulkan=1 metadata=0
+FINE_MAP index=380 type=Split name=splitncnn_41 vulkan=1 metadata=1
+FINE_MAP index=381 type=LayerNorm name=ln_49 vulkan=1 metadata=0
+FINE_MAP index=382 type=Reshape name=reshape_173 vulkan=1 metadata=0
+FINE_MAP index=383 type=Split name=splitncnn_42 vulkan=1 metadata=1
+FINE_MAP index=384 type=Gemm name=gemm_31 vulkan=1 metadata=0
+FINE_MAP index=385 type=Reshape name=reshape_174 vulkan=1 metadata=0
+FINE_MAP index=386 type=Permute name=permute_85 vulkan=1 metadata=0
+FINE_MAP index=387 type=Reshape name=reshape_175 vulkan=1 metadata=0
+FINE_MAP index=388 type=Slice name=unbind_13 vulkan=1 metadata=0
+FINE_MAP index=389 type=Reshape name=unbind_13_ncnnreshape1 vulkan=1 metadata=0
+FINE_MAP index=390 type=Split name=splitncnn_43 vulkan=1 metadata=1
+FINE_MAP index=391 type=Reshape name=unbind_13_ncnnreshape0 vulkan=1 metadata=0
+FINE_MAP index=392 type=Split name=splitncnn_44 vulkan=1 metadata=1
+FINE_MAP index=393 type=BinaryOp name=mul_90 vulkan=1 metadata=0
+FINE_MAP index=394 type=BinaryOp name=mul_91 vulkan=1 metadata=0
+FINE_MAP index=395 type=BinaryOp name=add_92 vulkan=1 metadata=0
+FINE_MAP index=396 type=Reshape name=unsqueeze_221 vulkan=1 metadata=0
+FINE_MAP index=397 type=BinaryOp name=mul_93 vulkan=1 metadata=0
+FINE_MAP index=398 type=BinaryOp name=mul_94 vulkan=1 metadata=0
+FINE_MAP index=399 type=BinaryOp name=sub_95 vulkan=1 metadata=0
+FINE_MAP index=400 type=Reshape name=unsqueeze_222 vulkan=1 metadata=0
+FINE_MAP index=401 type=Concat name=cat_17 vulkan=1 metadata=0
+FINE_MAP index=402 type=Reshape name=reshape_176 vulkan=1 metadata=0
+FINE_MAP index=403 type=Gemm name=gemm_32 vulkan=1 metadata=0
+FINE_MAP index=404 type=Reshape name=reshape_177 vulkan=1 metadata=0
+FINE_MAP index=405 type=Permute name=permute_86 vulkan=1 metadata=0
+FINE_MAP index=406 type=Reshape name=reshape_178 vulkan=1 metadata=0
+FINE_MAP index=407 type=Slice name=unbind_14 vulkan=1 metadata=0
+FINE_MAP index=408 type=Reshape name=unbind_14_ncnnreshape1 vulkan=1 metadata=0
+FINE_MAP index=409 type=Split name=splitncnn_45 vulkan=1 metadata=1
+FINE_MAP index=410 type=Reshape name=unbind_14_ncnnreshape0 vulkan=1 metadata=0
+FINE_MAP index=411 type=Split name=splitncnn_46 vulkan=1 metadata=1
+FINE_MAP index=412 type=BinaryOp name=mul_96 vulkan=1 metadata=0
+FINE_MAP index=413 type=BinaryOp name=mul_97 vulkan=1 metadata=0
+FINE_MAP index=414 type=BinaryOp name=add_98 vulkan=1 metadata=0
+FINE_MAP index=415 type=Reshape name=unsqueeze_223 vulkan=1 metadata=0
+FINE_MAP index=416 type=BinaryOp name=mul_99 vulkan=1 metadata=0
+FINE_MAP index=417 type=BinaryOp name=mul_100 vulkan=1 metadata=0
+FINE_MAP index=418 type=BinaryOp name=sub_101 vulkan=1 metadata=0
+FINE_MAP index=419 type=Reshape name=unsqueeze_224 vulkan=1 metadata=0
+FINE_MAP index=420 type=Concat name=cat_18 vulkan=1 metadata=0
+FINE_MAP index=421 type=Reshape name=reshape_179 vulkan=1 metadata=0
+FINE_MAP index=422 type=Gemm name=gemm_33 vulkan=1 metadata=0
+FINE_MAP index=423 type=Reshape name=reshape_180 vulkan=1 metadata=0
+FINE_MAP index=424 type=Permute name=permute_87 vulkan=1 metadata=0
+FINE_MAP index=425 type=SDPA name=sdpa_233 vulkan=1 metadata=0
+FINE_MAP index=426 type=Permute name=permute_88 vulkan=1 metadata=0
+FINE_MAP index=427 type=Reshape name=reshape_181 vulkan=1 metadata=0
+FINE_MAP index=428 type=Gemm name=gemm_34 vulkan=1 metadata=0
+FINE_MAP index=429 type=Reshape name=reshape_182 vulkan=1 metadata=0
+FINE_MAP index=430 type=BinaryOp name=add_102 vulkan=1 metadata=0
+FINE_MAP index=431 type=Split name=splitncnn_47 vulkan=1 metadata=1
+FINE_MAP index=432 type=LayerNorm name=ln_50 vulkan=1 metadata=0
+FINE_MAP index=433 type=Reshape name=reshape_183 vulkan=1 metadata=0
+FINE_MAP index=434 type=Gemm name=gemm_35 vulkan=1 metadata=0
+FINE_MAP index=435 type=Reshape name=reshape_184 vulkan=1 metadata=0
+FINE_MAP index=436 type=Permute name=permute_89 vulkan=1 metadata=0
+FINE_MAP index=437 type=Reshape name=reshape_185 vulkan=1 metadata=0
+FINE_MAP index=438 type=Slice name=unbind_15 vulkan=1 metadata=0
+FINE_MAP index=439 type=Reshape name=unbind_15_ncnnreshape1 vulkan=1 metadata=0
+FINE_MAP index=440 type=Split name=splitncnn_48 vulkan=1 metadata=1
+FINE_MAP index=441 type=Reshape name=unbind_15_ncnnreshape0 vulkan=1 metadata=0
+FINE_MAP index=442 type=Split name=splitncnn_49 vulkan=1 metadata=1
+FINE_MAP index=443 type=BinaryOp name=mul_103 vulkan=1 metadata=0
+FINE_MAP index=444 type=BinaryOp name=mul_104 vulkan=1 metadata=0
+FINE_MAP index=445 type=BinaryOp name=add_105 vulkan=1 metadata=0
+FINE_MAP index=446 type=Reshape name=unsqueeze_225 vulkan=1 metadata=0
+FINE_MAP index=447 type=BinaryOp name=mul_106 vulkan=1 metadata=0
+FINE_MAP index=448 type=BinaryOp name=mul_107 vulkan=1 metadata=0
+FINE_MAP index=449 type=BinaryOp name=sub_108 vulkan=1 metadata=0
+FINE_MAP index=450 type=Reshape name=unsqueeze_226 vulkan=1 metadata=0
+FINE_MAP index=451 type=Concat name=cat_19 vulkan=1 metadata=0
+FINE_MAP index=452 type=Reshape name=reshape_186 vulkan=1 metadata=0
+FINE_MAP index=453 type=Gemm name=gemm_36 vulkan=1 metadata=0
+FINE_MAP index=454 type=Reshape name=reshape_187 vulkan=1 metadata=0
+FINE_MAP index=455 type=Permute name=permute_90 vulkan=1 metadata=0
+FINE_MAP index=456 type=SDPA name=sdpa_234 vulkan=1 metadata=0
+FINE_MAP index=457 type=Permute name=permute_91 vulkan=1 metadata=0
+FINE_MAP index=458 type=Reshape name=reshape_188 vulkan=1 metadata=0
+FINE_MAP index=459 type=Gemm name=gemm_37 vulkan=1 metadata=0
+FINE_MAP index=460 type=Reshape name=reshape_189 vulkan=1 metadata=0
+FINE_MAP index=461 type=BinaryOp name=add_109 vulkan=1 metadata=0
+FINE_MAP index=462 type=Split name=splitncnn_50 vulkan=1 metadata=1
+FINE_MAP index=463 type=LayerNorm name=ln_51 vulkan=1 metadata=0
+FINE_MAP index=464 type=Reshape name=reshape_190 vulkan=1 metadata=0
+FINE_MAP index=465 type=Gemm name=gemm_38 vulkan=1 metadata=0
+FINE_MAP index=466 type=Reshape name=reshape_191 vulkan=1 metadata=0
+FINE_MAP index=467 type=ReLU name=relu_56 vulkan=1 metadata=0
+FINE_MAP index=468 type=Reshape name=reshape_192 vulkan=1 metadata=0
+FINE_MAP index=469 type=Gemm name=gemm_39 vulkan=1 metadata=0
+FINE_MAP index=470 type=Reshape name=reshape_193 vulkan=1 metadata=0
+FINE_MAP index=471 type=BinaryOp name=add_110 vulkan=1 metadata=0
+FINE_MAP index=472 type=LayerNorm name=ln_52 vulkan=1 metadata=0
+FINE_MAP index=473 type=Permute name=permute_92 vulkan=1 metadata=0
+FINE_MAP index=474 type=Reshape name=reshape_194 vulkan=1 metadata=0
+FINE_LOAD ms=2563.300938
+FINE_RUNTIME_SDPA layer=sdpa_227 flash=0 coopmat=0 qk_local=8,8,1 qkv_local=8,8,1 softmax=
+FINE_RUNTIME_SDPA layer=sdpa_228 flash=0 coopmat=0 qk_local=8,8,1 qkv_local=8,8,1 softmax=
+FINE_RUNTIME_SDPA layer=sdpa_229 flash=0 coopmat=0 qk_local=8,8,1 qkv_local=8,8,1 softmax=
+FINE_RUNTIME_SDPA layer=sdpa_230 flash=0 coopmat=0 qk_local=8,8,1 qkv_local=8,8,1 softmax=
+FINE_RUNTIME_SDPA layer=sdpa_231 flash=0 coopmat=0 qk_local=8,8,1 qkv_local=8,8,1 softmax=
+FINE_RUNTIME_SDPA layer=sdpa_232 flash=0 coopmat=0 qk_local=8,8,1 qkv_local=8,8,1 softmax=
+FINE_RUNTIME_SDPA layer=sdpa_233 flash=0 coopmat=0 qk_local=8,8,1 qkv_local=8,8,1 softmax=
+FINE_RUNTIME_SDPA layer=sdpa_234 flash=0 coopmat=0 qk_local=8,8,1 qkv_local=8,8,1 softmax=
+FINE_EMPTY iteration=0 phase=correctness gpu_ms=0.00359375 encode_ms=0.026094 submit_wait_ms=0.717969
+FINE_EMPTY iteration=1 phase=correctness gpu_ms=0.00359375 encode_ms=0.007812 submit_wait_ms=0.536250
+FINE_EMPTY iteration=2 phase=warmup gpu_ms=0.00296875 encode_ms=0.007344 submit_wait_ms=0.506563
+FINE_EMPTY iteration=3 phase=warmup gpu_ms=0.003125 encode_ms=0.006094 submit_wait_ms=0.566563
+FINE_EMPTY iteration=4 phase=warmup gpu_ms=0.00328125 encode_ms=0.005937 submit_wait_ms=0.494531
+FINE_EMPTY iteration=5 phase=warmup gpu_ms=0.00390625 encode_ms=0.005781 submit_wait_ms=0.536094
+FINE_EMPTY iteration=6 phase=measured gpu_ms=0.00328125 encode_ms=0.006094 submit_wait_ms=0.607188
+FINE_EMPTY iteration=7 phase=measured gpu_ms=0.00296875 encode_ms=0.007188 submit_wait_ms=0.733281
+FINE_EMPTY iteration=8 phase=measured gpu_ms=0.00375 encode_ms=0.006875 submit_wait_ms=0.523125
+FINE_EMPTY iteration=9 phase=measured gpu_ms=0.00375 encode_ms=0.008125 submit_wait_ms=0.557657
+FINE_EMPTY iteration=10 phase=measured gpu_ms=0.00328125 encode_ms=0.006875 submit_wait_ms=0.484531
+FINE_EMPTY iteration=11 phase=measured gpu_ms=0.003125 encode_ms=0.006875 submit_wait_ms=0.447500
+FINE_EMPTY iteration=12 phase=measured gpu_ms=0.003125 encode_ms=0.010157 submit_wait_ms=0.628906
+FINE_EMPTY iteration=13 phase=measured gpu_ms=0.003125 encode_ms=0.006562 submit_wait_ms=0.509218
+FINE_INPUT name=in0 dims=2 w=256 h=4096 d=1 c=1 batch=1 dtype=float32
+FINE_INPUT name=in1 dims=2 w=256 h=4096 d=1 c=1 batch=1 dtype=float32
+FINE_INPUT name=in2 dims=3 w=64 h=1 d=1 c=4100 batch=1 dtype=float32
+FINE_INPUT name=in3 dims=3 w=64 h=1 d=1 c=4100 batch=1 dtype=float32
+FINE_UPLOAD ms=28.337813 bytes=10487808 includes_file_read=1
+FINE_ITERATION_BEGIN graph=p4_memattn_k01 iteration=0 phase=correctness
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=5 name=add_0 type=BinaryOp gpu_ms=0.43734375 encode_ms=0.095157 submit_wait_ms=1.490468 query_read_ms=0.008906 workgroups=0 dispatches=1 barriers=3 live=22025216 peak=22025216
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=6 name=permute_57 type=Permute gpu_ms=0.36984375 encode_ms=0.060468 submit_wait_ms=1.321094 query_read_ms=0.010000 workgroups=0 dispatches=1 barriers=2 live=22025216 peak=22025216
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=9 name=gemm_0 type=Gemm gpu_ms=9.572812 encode_ms=0.053125 submit_wait_ms=10.544687 query_read_ms=0.006250 workgroups=0 dispatches=3 barriers=11 live=25174016 peak=29372416
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=11 name=permute_58 type=Permute gpu_ms=1.6646875 encode_ms=0.017812 submit_wait_ms=2.476563 query_read_ms=0.009844 workgroups=0 dispatches=1 barriers=2 live=29372416 peak=29372416
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=12 name=tensor_split_0 type=Slice gpu_ms=1.8484375 encode_ms=0.035938 submit_wait_ms=2.569844 query_read_ms=0.007344 workgroups=0 dispatches=2 barriers=4 live=29372416 peak=29372416
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=14 name=unbind_0 type=Slice gpu_ms=1.506875 encode_ms=0.024219 submit_wait_ms=2.167031 query_read_ms=0.007500 workgroups=0 dispatches=1 barriers=3 live=29368320 peak=29372416
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=19 name=/ma/layers.0/cross_attn_image/Tile_output_0 type=MemoryData gpu_ms=0.00625 encode_ms=0.014844 submit_wait_ms=2.252813 query_read_ms=0.008281 workgroups=0 dispatches=0 barriers=0 live=27271168 peak=29372416
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=21 name=/ma/layers.0/cross_attn_image/Tile_1_output_0 type=MemoryData gpu_ms=0.0090625 encode_ms=0.016250 submit_wait_ms=2.094844 query_read_ms=0.008125 workgroups=0 dispatches=0 barriers=0 live=29368320 peak=29372416
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=23 name=mul_1 type=BinaryOp gpu_ms=0.80234375 encode_ms=0.028907 submit_wait_ms=1.472812 query_read_ms=0.008282 workgroups=0 dispatches=1 barriers=3 live=31465472 peak=31465472
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=24 name=mul_2 type=BinaryOp gpu_ms=0.80671875 encode_ms=2.717344 submit_wait_ms=2.595781 query_read_ms=0.011875 workgroups=0 dispatches=1 barriers=3 live=33562624 peak=33562624
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=25 name=add_3 type=BinaryOp gpu_ms=0.80515625 encode_ms=0.029062 submit_wait_ms=1.540937 query_read_ms=0.008594 workgroups=0 dispatches=1 barriers=3 live=35659776 peak=35659776
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=27 name=mul_4 type=BinaryOp gpu_ms=0.81234375 encode_ms=0.022344 submit_wait_ms=1.538594 query_read_ms=0.007031 workgroups=0 dispatches=1 barriers=3 live=33562624 peak=35659776
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=28 name=mul_5 type=BinaryOp gpu_ms=0.800625 encode_ms=0.018125 submit_wait_ms=1.485469 query_read_ms=0.008750 workgroups=0 dispatches=1 barriers=3 live=33562624 peak=35659776
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=29 name=sub_6 type=BinaryOp gpu_ms=0.8015625 encode_ms=0.022968 submit_wait_ms=1.524687 query_read_ms=0.010468 workgroups=0 dispatches=1 barriers=3 live=33562624 peak=35659776
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=31 name=cat_0 type=Concat gpu_ms=0.93078125 encode_ms=0.024219 submit_wait_ms=1.600000 query_read_ms=0.007813 workgroups=0 dispatches=1 barriers=3 live=33562624 peak=35659776
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=33 name=cat_1 type=Concat gpu_ms=1.36890625 encode_ms=0.035469 submit_wait_ms=2.050313 query_read_ms=0.009844 workgroups=0 dispatches=2 barriers=4 live=33566720 peak=35659776
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=34 name=gemm_1 type=Gemm gpu_ms=8.960625 encode_ms=2.800782 submit_wait_ms=10.229687 query_read_ms=0.007968 workgroups=0 dispatches=3 barriers=11 live=33566720 peak=37765120
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=36 name=permute_59 type=Permute gpu_ms=1.46203125 encode_ms=0.025156 submit_wait_ms=2.198750 query_read_ms=0.012031 workgroups=0 dispatches=1 barriers=2 live=37765120 peak=37765120
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=37 name=tensor_split_1 type=Slice gpu_ms=1.71953125 encode_ms=0.065625 submit_wait_ms=2.597500 query_read_ms=0.011406 workgroups=0 dispatches=2 barriers=4 live=37765120 peak=37765120
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=39 name=unbind_1 type=Slice gpu_ms=0.85671875 encode_ms=0.039687 submit_wait_ms=1.655312 query_read_ms=0.011563 workgroups=0 dispatches=1 barriers=3 live=37761024 peak=37765120
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=44 name=mul_7 type=BinaryOp gpu_ms=0.8521875 encode_ms=0.104063 submit_wait_ms=1.650313 query_read_ms=0.011563 workgroups=0 dispatches=1 barriers=3 live=35663872 peak=37765120
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=45 name=mul_8 type=BinaryOp gpu_ms=0.84296875 encode_ms=0.043594 submit_wait_ms=2.251094 query_read_ms=0.011250 workgroups=0 dispatches=1 barriers=3 live=37761024 peak=37765120
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=46 name=add_9 type=BinaryOp gpu_ms=0.90375 encode_ms=0.042656 submit_wait_ms=3.167500 query_read_ms=0.031562 workgroups=0 dispatches=1 barriers=3 live=39858176 peak=39858176
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=48 name=mul_10 type=BinaryOp gpu_ms=0.8378125 encode_ms=0.110312 submit_wait_ms=2.788437 query_read_ms=0.026406 workgroups=0 dispatches=1 barriers=3 live=37761024 peak=39858176
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=49 name=mul_11 type=BinaryOp gpu_ms=0.82328125 encode_ms=0.166875 submit_wait_ms=2.035938 query_read_ms=0.024688 workgroups=0 dispatches=1 barriers=3 live=37761024 peak=39858176
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=50 name=sub_12 type=BinaryOp gpu_ms=0.83921875 encode_ms=0.139219 submit_wait_ms=1.755625 query_read_ms=0.009843 workgroups=0 dispatches=1 barriers=3 live=37761024 peak=39858176
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=52 name=cat_2 type=Concat gpu_ms=0.9646875 encode_ms=0.098281 submit_wait_ms=1.888438 query_read_ms=0.018907 workgroups=0 dispatches=1 barriers=3 live=37761024 peak=39858176
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=54 name=cat_3 type=Concat gpu_ms=1.46046875 encode_ms=0.130157 submit_wait_ms=2.359375 query_read_ms=0.009688 workgroups=0 dispatches=2 barriers=4 live=37765120 peak=39858176
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=55 name=gemm_2 type=Gemm gpu_ms=8.338594 encode_ms=0.176406 submit_wait_ms=9.247813 query_read_ms=0.013438 workgroups=0 dispatches=3 barriers=11 live=37765120 peak=41963520
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=57 name=permute_60 type=Permute gpu_ms=1.44125 encode_ms=0.092813 submit_wait_ms=2.468594 query_read_ms=0.008750 workgroups=0 dispatches=1 barriers=2 live=41963520 peak=41963520
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=58 name=tensor_split_2 type=Slice gpu_ms=1.7084375 encode_ms=0.118125 submit_wait_ms=2.595781 query_read_ms=0.010000 workgroups=0 dispatches=2 barriers=4 live=41963520 peak=41963520
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=60 name=unbind_2 type=Slice gpu_ms=0.87515625 encode_ms=0.091093 submit_wait_ms=1.782031 query_read_ms=0.008906 workgroups=0 dispatches=1 barriers=3 live=41959424 peak=41963520
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=65 name=mul_13 type=BinaryOp gpu_ms=0.9403125 encode_ms=0.084531 submit_wait_ms=1.725937 query_read_ms=0.010000 workgroups=0 dispatches=1 barriers=3 live=39862272 peak=41963520
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=66 name=mul_14 type=BinaryOp gpu_ms=0.835 encode_ms=0.084688 submit_wait_ms=1.669219 query_read_ms=0.009531 workgroups=0 dispatches=1 barriers=3 live=41959424 peak=41963520
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=67 name=add_15 type=BinaryOp gpu_ms=0.8328125 encode_ms=0.078750 submit_wait_ms=1.763437 query_read_ms=0.017656 workgroups=0 dispatches=1 barriers=3 live=44056576 peak=44056576
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=69 name=mul_16 type=BinaryOp gpu_ms=0.83296875 encode_ms=0.125469 submit_wait_ms=1.984688 query_read_ms=0.011875 workgroups=0 dispatches=1 barriers=3 live=41959424 peak=44056576
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=70 name=mul_17 type=BinaryOp gpu_ms=0.82 encode_ms=0.112188 submit_wait_ms=1.908907 query_read_ms=0.011875 workgroups=0 dispatches=1 barriers=3 live=41959424 peak=44056576
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=71 name=sub_18 type=BinaryOp gpu_ms=0.83828125 encode_ms=0.101563 submit_wait_ms=2.037813 query_read_ms=0.012656 workgroups=0 dispatches=1 barriers=3 live=41959424 peak=44056576
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=73 name=cat_4 type=Concat gpu_ms=0.94375 encode_ms=0.098125 submit_wait_ms=2.038281 query_read_ms=0.013281 workgroups=0 dispatches=1 barriers=3 live=41959424 peak=44056576
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=75 name=cat_5 type=Concat gpu_ms=1.7096875 encode_ms=0.126406 submit_wait_ms=2.752656 query_read_ms=0.012656 workgroups=0 dispatches=2 barriers=4 live=41963520 peak=44056576
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=76 name=gemm_3 type=Gemm gpu_ms=8.986875 encode_ms=0.191094 submit_wait_ms=10.170938 query_read_ms=0.019688 workgroups=0 dispatches=3 barriers=11 live=41963520 peak=46161920
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=78 name=permute_61 type=Permute gpu_ms=1.445 encode_ms=0.123906 submit_wait_ms=2.598907 query_read_ms=0.017656 workgroups=0 dispatches=1 barriers=2 live=45112320 peak=46161920
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=79 name=tensor_split_3 type=Slice gpu_ms=1.47328125 encode_ms=0.157188 submit_wait_ms=2.700156 query_read_ms=0.015938 workgroups=0 dispatches=2 barriers=4 live=45112320 peak=46161920
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=81 name=unbind_3 type=Slice gpu_ms=0.87234375 encode_ms=0.124531 submit_wait_ms=2.086875 query_read_ms=0.012969 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=46161920
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=86 name=mul_19 type=BinaryOp gpu_ms=0.82046875 encode_ms=0.125625 submit_wait_ms=1.865157 query_read_ms=0.014688 workgroups=0 dispatches=1 barriers=3 live=43011072 peak=46161920
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=87 name=mul_20 type=BinaryOp gpu_ms=0.83421875 encode_ms=0.103437 submit_wait_ms=1.869375 query_read_ms=0.010625 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=46161920
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=88 name=add_21 type=BinaryOp gpu_ms=0.83234375 encode_ms=0.102343 submit_wait_ms=1.860000 query_read_ms=0.013281 workgroups=0 dispatches=1 barriers=3 live=47205376 peak=47205376
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=90 name=mul_22 type=BinaryOp gpu_ms=0.82703125 encode_ms=0.099531 submit_wait_ms=1.831250 query_read_ms=0.012656 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=47205376
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=91 name=mul_23 type=BinaryOp gpu_ms=0.91609375 encode_ms=0.101719 submit_wait_ms=2.038125 query_read_ms=0.013906 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=47205376
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=92 name=sub_24 type=BinaryOp gpu_ms=0.93109375 encode_ms=0.100313 submit_wait_ms=2.009063 query_read_ms=0.011563 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=47205376
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=94 name=cat_6 type=Concat gpu_ms=0.9453125 encode_ms=0.095938 submit_wait_ms=2.149532 query_read_ms=0.013906 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=47205376
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=96 name=cat_7 type=Concat gpu_ms=1.710625 encode_ms=0.132813 submit_wait_ms=2.795781 query_read_ms=0.012187 workgroups=0 dispatches=2 barriers=4 live=45112320 peak=47205376
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=99 name=weighted_sum_0 type=Eltwise gpu_ms=1.1653125 encode_ms=0.112813 submit_wait_ms=2.574844 query_read_ms=0.021094 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=47205376
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=102 name=ln_40 type=LayerNorm gpu_ms=5.699844 encode_ms=0.210937 submit_wait_ms=8.081875 query_read_ms=0.023907 workgroups=0 dispatches=3 barriers=8 live=40913920 peak=47205376
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=105 name=gemm_4 type=Gemm gpu_ms=23.610938 encode_ms=0.535468 submit_wait_ms=26.127969 query_read_ms=0.024844 workgroups=0 dispatches=3 barriers=11 live=45108224 peak=49302528
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=107 name=permute_63 type=Permute gpu_ms=1.4503125 encode_ms=0.180157 submit_wait_ms=2.635938 query_read_ms=0.012969 workgroups=0 dispatches=1 barriers=2 live=49302528 peak=49302528
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=109 name=unbind_4 type=Slice gpu_ms=1.4753125 encode_ms=0.114063 submit_wait_ms=2.717188 query_read_ms=0.014375 workgroups=0 dispatches=1 barriers=3 live=49302528 peak=49302528
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=114 name=mul_27 type=BinaryOp gpu_ms=1.1234375 encode_ms=0.107969 submit_wait_ms=2.294062 query_read_ms=0.012031 workgroups=0 dispatches=1 barriers=3 live=47205376 peak=49302528
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=115 name=mul_28 type=BinaryOp gpu_ms=1.13671875 encode_ms=0.112812 submit_wait_ms=2.276250 query_read_ms=0.014062 workgroups=0 dispatches=1 barriers=3 live=49302528 peak=49302528
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=116 name=add_29 type=BinaryOp gpu_ms=1.1215625 encode_ms=0.110625 submit_wait_ms=2.495468 query_read_ms=0.013281 workgroups=0 dispatches=1 barriers=3 live=51399680 peak=51399680
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=118 name=mul_30 type=BinaryOp gpu_ms=1.12046875 encode_ms=0.115313 submit_wait_ms=2.240156 query_read_ms=0.013594 workgroups=0 dispatches=1 barriers=3 live=49302528 peak=51399680
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=119 name=mul_31 type=BinaryOp gpu_ms=1.1340625 encode_ms=0.110938 submit_wait_ms=2.344063 query_read_ms=0.013281 workgroups=0 dispatches=1 barriers=3 live=49302528 peak=51399680
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=120 name=sub_32 type=BinaryOp gpu_ms=1.11796875 encode_ms=0.102031 submit_wait_ms=2.187344 query_read_ms=0.017969 workgroups=0 dispatches=1 barriers=3 live=49302528 peak=51399680
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=122 name=cat_8 type=Concat gpu_ms=1.6703125 encode_ms=0.124843 submit_wait_ms=2.975000 query_read_ms=0.013281 workgroups=0 dispatches=1 barriers=3 live=49302528 peak=51399680
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=124 name=gemm_5 type=Gemm gpu_ms=25.596562 encode_ms=0.198750 submit_wait_ms=26.882031 query_read_ms=0.023750 workgroups=0 dispatches=3 barriers=11 live=49302528 peak=53496832
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=126 name=permute_64 type=Permute gpu_ms=1.46703125 encode_ms=0.136875 submit_wait_ms=2.752969 query_read_ms=0.014688 workgroups=0 dispatches=1 barriers=2 live=53496832 peak=53496832
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=128 name=unbind_5 type=Slice gpu_ms=1.508125 encode_ms=0.116719 submit_wait_ms=2.668907 query_read_ms=0.014532 workgroups=0 dispatches=1 barriers=3 live=53496832 peak=53496832
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=133 name=mul_33 type=BinaryOp gpu_ms=1.16078125 encode_ms=0.214375 submit_wait_ms=3.919375 query_read_ms=0.012812 workgroups=0 dispatches=1 barriers=3 live=51399680 peak=53496832
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=134 name=mul_34 type=BinaryOp gpu_ms=1.15515625 encode_ms=0.123750 submit_wait_ms=2.396719 query_read_ms=0.014843 workgroups=0 dispatches=1 barriers=3 live=53496832 peak=53496832
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=135 name=add_35 type=BinaryOp gpu_ms=1.1409375 encode_ms=0.104532 submit_wait_ms=2.297500 query_read_ms=0.013437 workgroups=0 dispatches=1 barriers=3 live=55593984 peak=55593984
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=137 name=mul_36 type=BinaryOp gpu_ms=1.1790625 encode_ms=0.111563 submit_wait_ms=2.575156 query_read_ms=0.018281 workgroups=0 dispatches=1 barriers=3 live=53496832 peak=55593984
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=138 name=mul_37 type=BinaryOp gpu_ms=1.20765625 encode_ms=0.128282 submit_wait_ms=4.330313 query_read_ms=0.024375 workgroups=0 dispatches=1 barriers=3 live=53496832 peak=55593984
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=139 name=sub_38 type=BinaryOp gpu_ms=1.19046875 encode_ms=0.141094 submit_wait_ms=2.530625 query_read_ms=0.017344 workgroups=0 dispatches=1 barriers=3 live=53496832 peak=55593984
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=141 name=cat_9 type=Concat gpu_ms=1.70609375 encode_ms=0.135625 submit_wait_ms=2.937344 query_read_ms=0.015000 workgroups=0 dispatches=1 barriers=3 live=53496832 peak=55593984
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=143 name=gemm_6 type=Gemm gpu_ms=27.081562 encode_ms=9.618906 submit_wait_ms=29.359688 query_read_ms=0.023282 workgroups=0 dispatches=3 barriers=11 live=53496832 peak=57691136
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=145 name=permute_65 type=Permute gpu_ms=1.48484375 encode_ms=0.216250 submit_wait_ms=4.331250 query_read_ms=0.013593 workgroups=0 dispatches=1 barriers=2 live=53496832 peak=57691136
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=146 name=sdpa_227 type=SDPA gpu_ms=873.19232 encode_ms=28.385312 submit_wait_ms=875.376563 query_read_ms=0.031407 workgroups=0 dispatches=6 barriers=16 live=53496832 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=147 name=permute_66 type=Permute gpu_ms=0.860625 encode_ms=0.217031 submit_wait_ms=3.522969 query_read_ms=0.016406 workgroups=0 dispatches=2 barriers=6 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=149 name=gemm_7 type=Gemm gpu_ms=14.365469 encode_ms=0.228437 submit_wait_ms=17.848593 query_read_ms=0.028282 workgroups=0 dispatches=3 barriers=11 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=151 name=add_39 type=BinaryOp gpu_ms=1.1675 encode_ms=0.349844 submit_wait_ms=3.618906 query_read_ms=0.015157 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=153 name=ln_41 type=LayerNorm gpu_ms=4.317344 encode_ms=0.214843 submit_wait_ms=7.639375 query_read_ms=0.025157 workgroups=0 dispatches=3 barriers=8 live=40913920 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=155 name=gemm_8 type=Gemm gpu_ms=19.766406 encode_ms=0.255938 submit_wait_ms=21.161250 query_read_ms=0.031719 workgroups=0 dispatches=3 barriers=11 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=157 name=permute_67 type=Permute gpu_ms=1.52875 encode_ms=0.195938 submit_wait_ms=3.914532 query_read_ms=0.019688 workgroups=0 dispatches=1 barriers=2 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=159 name=unbind_6 type=Slice gpu_ms=1.525 encode_ms=0.138750 submit_wait_ms=2.643438 query_read_ms=0.016094 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=164 name=mul_40 type=BinaryOp gpu_ms=1.18234375 encode_ms=0.133125 submit_wait_ms=2.383750 query_read_ms=0.015468 workgroups=0 dispatches=1 barriers=3 live=43011072 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=165 name=mul_41 type=BinaryOp gpu_ms=1.17375 encode_ms=0.120937 submit_wait_ms=2.335937 query_read_ms=0.012343 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=166 name=add_42 type=BinaryOp gpu_ms=1.16203125 encode_ms=0.116875 submit_wait_ms=2.189218 query_read_ms=0.068594 workgroups=0 dispatches=1 barriers=3 live=47205376 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=168 name=mul_43 type=BinaryOp gpu_ms=1.1640625 encode_ms=0.105313 submit_wait_ms=2.272969 query_read_ms=0.018437 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=169 name=mul_44 type=BinaryOp gpu_ms=0.7825 encode_ms=0.125937 submit_wait_ms=2.053125 query_read_ms=0.014375 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=170 name=sub_45 type=BinaryOp gpu_ms=0.77 encode_ms=0.112656 submit_wait_ms=1.791094 query_read_ms=0.012656 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=172 name=cat_10 type=Concat gpu_ms=0.97734375 encode_ms=0.109688 submit_wait_ms=2.050000 query_read_ms=0.016719 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=174 name=permute_68 type=Permute gpu_ms=0.29953125 encode_ms=0.128125 submit_wait_ms=1.594532 query_read_ms=0.020625 workgroups=0 dispatches=1 barriers=2 live=41963520 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=177 name=gemm_9 type=Gemm gpu_ms=7.569219 encode_ms=0.245937 submit_wait_ms=11.063594 query_read_ms=0.020781 workgroups=0 dispatches=3 barriers=11 live=45112320 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=179 name=permute_69 type=Permute gpu_ms=1.265625 encode_ms=0.164062 submit_wait_ms=2.489531 query_read_ms=0.017656 workgroups=0 dispatches=1 barriers=2 live=49310720 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=180 name=sdpa_228 type=SDPA gpu_ms=872.176896 encode_ms=26.432187 submit_wait_ms=875.072500 query_read_ms=0.035782 workgroups=0 dispatches=6 barriers=16 live=49306624 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=181 name=permute_70 type=Permute gpu_ms=0.83625 encode_ms=0.239844 submit_wait_ms=3.430313 query_read_ms=0.017188 workgroups=0 dispatches=2 barriers=6 live=40909824 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=183 name=gemm_10 type=Gemm gpu_ms=14.615156 encode_ms=0.298906 submit_wait_ms=17.595312 query_read_ms=0.020000 workgroups=0 dispatches=3 barriers=11 live=40909824 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=185 name=add_46 type=BinaryOp gpu_ms=1.35640625 encode_ms=0.146719 submit_wait_ms=2.669688 query_read_ms=0.024844 workgroups=0 dispatches=1 barriers=3 live=40909824 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=187 name=ln_42 type=LayerNorm gpu_ms=3.90203125 encode_ms=0.218906 submit_wait_ms=5.137812 query_read_ms=0.013906 workgroups=0 dispatches=3 barriers=8 live=36715520 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=189 name=gemm_11 type=Gemm gpu_ms=109.007032 encode_ms=0.218750 submit_wait_ms=110.422656 query_read_ms=0.030469 workgroups=0 dispatches=3 barriers=11 live=70269952 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=191 name=relu_53 type=ReLU gpu_ms=20.75625 encode_ms=0.226250 submit_wait_ms=23.342969 query_read_ms=0.027656 workgroups=0 dispatches=1 barriers=1 live=99630080 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=193 name=gemm_12 type=Gemm gpu_ms=100.562656 encode_ms=0.290469 submit_wait_ms=104.113594 query_read_ms=0.042968 workgroups=0 dispatches=3 barriers=11 live=70269952 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=195 name=add_47 type=BinaryOp gpu_ms=2.20296875 encode_ms=0.234532 submit_wait_ms=4.782344 query_read_ms=0.018437 workgroups=0 dispatches=1 barriers=3 live=40909824 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=197 name=ln_43 type=LayerNorm gpu_ms=4.69375 encode_ms=0.248750 submit_wait_ms=6.407500 query_read_ms=0.112187 workgroups=0 dispatches=3 barriers=8 live=36715520 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=200 name=gemm_13 type=Gemm gpu_ms=14.275781 encode_ms=0.446562 submit_wait_ms=16.652187 query_read_ms=0.022343 workgroups=0 dispatches=3 barriers=11 live=40909824 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=202 name=permute_71 type=Permute gpu_ms=1.45859375 encode_ms=0.153281 submit_wait_ms=2.743281 query_read_ms=0.013750 workgroups=0 dispatches=1 barriers=2 live=45104128 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=204 name=unbind_7 type=Slice gpu_ms=1.5196875 encode_ms=0.121875 submit_wait_ms=2.606563 query_read_ms=0.012813 workgroups=0 dispatches=1 barriers=3 live=45104128 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=209 name=mul_48 type=BinaryOp gpu_ms=1.1153125 encode_ms=0.128906 submit_wait_ms=2.168438 query_read_ms=0.013281 workgroups=0 dispatches=1 barriers=3 live=43006976 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=210 name=mul_49 type=BinaryOp gpu_ms=1.12265625 encode_ms=0.102656 submit_wait_ms=2.154218 query_read_ms=0.012656 workgroups=0 dispatches=1 barriers=3 live=45104128 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=211 name=add_50 type=BinaryOp gpu_ms=0.6965625 encode_ms=0.168281 submit_wait_ms=1.922969 query_read_ms=0.022656 workgroups=0 dispatches=1 barriers=3 live=47201280 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=213 name=mul_51 type=BinaryOp gpu_ms=0.68984375 encode_ms=0.114063 submit_wait_ms=1.855469 query_read_ms=0.022188 workgroups=0 dispatches=1 barriers=3 live=45104128 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=214 name=mul_52 type=BinaryOp gpu_ms=0.698125 encode_ms=0.128437 submit_wait_ms=1.831094 query_read_ms=0.012656 workgroups=0 dispatches=1 barriers=3 live=45104128 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=215 name=sub_53 type=BinaryOp gpu_ms=0.7040625 encode_ms=0.152812 submit_wait_ms=1.911562 query_read_ms=0.016406 workgroups=0 dispatches=1 barriers=3 live=45104128 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=217 name=cat_11 type=Concat gpu_ms=0.9571875 encode_ms=0.124062 submit_wait_ms=2.083906 query_read_ms=0.011719 workgroups=0 dispatches=1 barriers=3 live=45104128 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=219 name=gemm_14 type=Gemm gpu_ms=18.190624 encode_ms=0.228125 submit_wait_ms=19.497656 query_read_ms=0.026406 workgroups=0 dispatches=3 barriers=11 live=45104128 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=221 name=permute_72 type=Permute gpu_ms=1.63625 encode_ms=0.163750 submit_wait_ms=3.271093 query_read_ms=0.018750 workgroups=0 dispatches=1 barriers=2 live=49298432 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=223 name=unbind_8 type=Slice gpu_ms=1.579375 encode_ms=0.196250 submit_wait_ms=4.785625 query_read_ms=0.021719 workgroups=0 dispatches=1 barriers=3 live=49298432 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=228 name=mul_54 type=BinaryOp gpu_ms=1.1334375 encode_ms=0.126563 submit_wait_ms=2.273282 query_read_ms=0.021719 workgroups=0 dispatches=1 barriers=3 live=47201280 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=229 name=mul_55 type=BinaryOp gpu_ms=1.14109375 encode_ms=0.143438 submit_wait_ms=2.321719 query_read_ms=0.024532 workgroups=0 dispatches=1 barriers=3 live=49298432 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=230 name=add_56 type=BinaryOp gpu_ms=1.15015625 encode_ms=0.147656 submit_wait_ms=2.328594 query_read_ms=0.022500 workgroups=0 dispatches=1 barriers=3 live=51395584 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=232 name=mul_57 type=BinaryOp gpu_ms=1.1428125 encode_ms=0.128750 submit_wait_ms=2.341406 query_read_ms=0.022657 workgroups=0 dispatches=1 barriers=3 live=49298432 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=233 name=mul_58 type=BinaryOp gpu_ms=1.19046875 encode_ms=0.128125 submit_wait_ms=2.879063 query_read_ms=0.023438 workgroups=0 dispatches=1 barriers=3 live=49298432 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=234 name=sub_59 type=BinaryOp gpu_ms=1.18421875 encode_ms=0.137812 submit_wait_ms=2.443906 query_read_ms=0.110937 workgroups=0 dispatches=1 barriers=3 live=49298432 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=236 name=cat_12 type=Concat gpu_ms=0.999375 encode_ms=0.137032 submit_wait_ms=2.248906 query_read_ms=0.022031 workgroups=0 dispatches=1 barriers=3 live=49298432 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=238 name=gemm_15 type=Gemm gpu_ms=23.7225 encode_ms=0.241719 submit_wait_ms=26.359218 query_read_ms=0.033438 workgroups=0 dispatches=3 barriers=11 live=49298432 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=240 name=permute_73 type=Permute gpu_ms=1.69453125 encode_ms=0.204375 submit_wait_ms=6.159844 query_read_ms=0.021875 workgroups=0 dispatches=1 barriers=2 live=49298432 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=241 name=sdpa_229 type=SDPA gpu_ms=891.452352 encode_ms=0.711562 submit_wait_ms=893.925937 query_read_ms=0.030000 workgroups=0 dispatches=6 barriers=16 live=49298432 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=242 name=permute_74 type=Permute gpu_ms=1.1240625 encode_ms=0.263750 submit_wait_ms=3.791406 query_read_ms=0.018906 workgroups=0 dispatches=2 barriers=6 live=40909824 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=244 name=gemm_16 type=Gemm gpu_ms=14.634062 encode_ms=0.249531 submit_wait_ms=17.700000 query_read_ms=0.026093 workgroups=0 dispatches=3 barriers=11 live=40909824 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=246 name=add_60 type=BinaryOp gpu_ms=1.345625 encode_ms=0.146719 submit_wait_ms=2.553750 query_read_ms=0.015781 workgroups=0 dispatches=1 barriers=3 live=40909824 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=248 name=ln_44 type=LayerNorm gpu_ms=3.88203125 encode_ms=0.219375 submit_wait_ms=5.100625 query_read_ms=0.024219 workgroups=0 dispatches=3 barriers=8 live=36715520 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=250 name=gemm_17 type=Gemm gpu_ms=15.86375 encode_ms=0.232656 submit_wait_ms=17.085781 query_read_ms=0.018907 workgroups=0 dispatches=3 barriers=11 live=40909824 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=252 name=permute_75 type=Permute gpu_ms=1.455 encode_ms=0.125000 submit_wait_ms=2.643750 query_read_ms=0.016250 workgroups=0 dispatches=1 barriers=2 live=40909824 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=254 name=unbind_9 type=Slice gpu_ms=1.50203125 encode_ms=0.140156 submit_wait_ms=2.759687 query_read_ms=0.016250 workgroups=0 dispatches=1 barriers=3 live=40909824 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=259 name=mul_61 type=BinaryOp gpu_ms=1.12453125 encode_ms=0.145625 submit_wait_ms=2.250781 query_read_ms=0.024687 workgroups=0 dispatches=1 barriers=3 live=38812672 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=260 name=mul_62 type=BinaryOp gpu_ms=1.1003125 encode_ms=0.128125 submit_wait_ms=2.220000 query_read_ms=0.017969 workgroups=0 dispatches=1 barriers=3 live=40909824 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=261 name=add_63 type=BinaryOp gpu_ms=1.09890625 encode_ms=0.141250 submit_wait_ms=2.237500 query_read_ms=0.014844 workgroups=0 dispatches=1 barriers=3 live=43006976 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=263 name=mul_64 type=BinaryOp gpu_ms=1.0971875 encode_ms=0.118750 submit_wait_ms=2.325625 query_read_ms=0.012813 workgroups=0 dispatches=1 barriers=3 live=40909824 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=264 name=mul_65 type=BinaryOp gpu_ms=1.100625 encode_ms=0.103906 submit_wait_ms=2.235000 query_read_ms=0.016562 workgroups=0 dispatches=1 barriers=3 live=40909824 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=265 name=sub_66 type=BinaryOp gpu_ms=1.1196875 encode_ms=0.112031 submit_wait_ms=2.261250 query_read_ms=0.011250 workgroups=0 dispatches=1 barriers=3 live=40909824 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=267 name=cat_13 type=Concat gpu_ms=1.6846875 encode_ms=0.114688 submit_wait_ms=2.822656 query_read_ms=0.018750 workgroups=0 dispatches=1 barriers=3 live=40909824 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=269 name=gemm_18 type=Gemm gpu_ms=6.8665625 encode_ms=0.210000 submit_wait_ms=8.138437 query_read_ms=0.013906 workgroups=0 dispatches=3 barriers=11 live=40913920 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=271 name=permute_76 type=Permute gpu_ms=1.51015625 encode_ms=0.106875 submit_wait_ms=2.552187 query_read_ms=0.013906 workgroups=0 dispatches=1 barriers=2 live=45112320 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=272 name=sdpa_230 type=SDPA gpu_ms=877.496896 encode_ms=0.889844 submit_wait_ms=879.917031 query_read_ms=0.028125 workgroups=0 dispatches=6 barriers=16 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=273 name=permute_77 type=Permute gpu_ms=0.84203125 encode_ms=0.201718 submit_wait_ms=3.519531 query_read_ms=0.014688 workgroups=0 dispatches=2 barriers=6 live=36711424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=275 name=gemm_19 type=Gemm gpu_ms=14.612031 encode_ms=0.223125 submit_wait_ms=17.896094 query_read_ms=0.025625 workgroups=0 dispatches=3 barriers=11 live=36711424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=277 name=add_67 type=BinaryOp gpu_ms=1.34984375 encode_ms=0.255313 submit_wait_ms=2.583907 query_read_ms=0.014063 workgroups=0 dispatches=1 barriers=3 live=36711424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=279 name=ln_45 type=LayerNorm gpu_ms=3.9015625 encode_ms=0.218281 submit_wait_ms=5.137500 query_read_ms=0.012656 workgroups=0 dispatches=3 barriers=8 live=32517120 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=281 name=gemm_20 type=Gemm gpu_ms=108.882184 encode_ms=0.210625 submit_wait_ms=111.036250 query_read_ms=0.029218 workgroups=0 dispatches=3 barriers=11 live=66071552 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=283 name=relu_54 type=ReLU gpu_ms=20.922812 encode_ms=0.160625 submit_wait_ms=23.567656 query_read_ms=0.029531 workgroups=0 dispatches=1 barriers=1 live=95431680 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=285 name=gemm_21 type=Gemm gpu_ms=100.754064 encode_ms=0.297344 submit_wait_ms=105.519219 query_read_ms=0.034843 workgroups=0 dispatches=3 barriers=11 live=66071552 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=287 name=add_68 type=BinaryOp gpu_ms=2.17078125 encode_ms=0.212500 submit_wait_ms=5.192657 query_read_ms=0.025313 workgroups=0 dispatches=1 barriers=3 live=36711424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=289 name=ln_46 type=LayerNorm gpu_ms=5.001719 encode_ms=0.239062 submit_wait_ms=8.783906 query_read_ms=0.121875 workgroups=0 dispatches=3 barriers=8 live=32517120 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=292 name=gemm_22 type=Gemm gpu_ms=16.388281 encode_ms=0.353125 submit_wait_ms=18.710000 query_read_ms=0.024531 workgroups=0 dispatches=3 barriers=11 live=36711424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=294 name=permute_78 type=Permute gpu_ms=1.44078125 encode_ms=0.162031 submit_wait_ms=4.136094 query_read_ms=0.017500 workgroups=0 dispatches=1 barriers=2 live=40905728 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=296 name=unbind_10 type=Slice gpu_ms=1.49625 encode_ms=0.143750 submit_wait_ms=2.736875 query_read_ms=0.016875 workgroups=0 dispatches=1 barriers=3 live=40905728 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=301 name=mul_69 type=BinaryOp gpu_ms=1.101875 encode_ms=0.161093 submit_wait_ms=3.930625 query_read_ms=0.016094 workgroups=0 dispatches=1 barriers=3 live=38808576 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=302 name=mul_70 type=BinaryOp gpu_ms=1.116875 encode_ms=0.129375 submit_wait_ms=2.260000 query_read_ms=0.015625 workgroups=0 dispatches=1 barriers=3 live=40905728 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=303 name=add_71 type=BinaryOp gpu_ms=1.09984375 encode_ms=0.113593 submit_wait_ms=2.247500 query_read_ms=0.013594 workgroups=0 dispatches=1 barriers=3 live=43002880 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=305 name=mul_72 type=BinaryOp gpu_ms=1.2121875 encode_ms=0.102969 submit_wait_ms=2.292500 query_read_ms=0.012969 workgroups=0 dispatches=1 barriers=3 live=40905728 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=306 name=mul_73 type=BinaryOp gpu_ms=0.72546875 encode_ms=0.105938 submit_wait_ms=1.756407 query_read_ms=0.014219 workgroups=0 dispatches=1 barriers=3 live=40905728 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=307 name=sub_74 type=BinaryOp gpu_ms=0.744375 encode_ms=0.106406 submit_wait_ms=1.937188 query_read_ms=0.014532 workgroups=0 dispatches=1 barriers=3 live=40905728 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=309 name=cat_14 type=Concat gpu_ms=0.9596875 encode_ms=0.100782 submit_wait_ms=4.207969 query_read_ms=0.019063 workgroups=0 dispatches=1 barriers=3 live=40905728 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=311 name=gemm_23 type=Gemm gpu_ms=21.760156 encode_ms=0.228906 submit_wait_ms=23.127344 query_read_ms=0.016563 workgroups=0 dispatches=3 barriers=11 live=40905728 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=313 name=permute_79 type=Permute gpu_ms=1.46890625 encode_ms=0.136563 submit_wait_ms=2.525313 query_read_ms=0.017187 workgroups=0 dispatches=1 barriers=2 live=45100032 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=315 name=unbind_11 type=Slice gpu_ms=1.5246875 encode_ms=0.119687 submit_wait_ms=2.582812 query_read_ms=0.023593 workgroups=0 dispatches=1 barriers=3 live=45100032 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=320 name=mul_75 type=BinaryOp gpu_ms=1.11265625 encode_ms=0.131875 submit_wait_ms=2.237344 query_read_ms=0.017188 workgroups=0 dispatches=1 barriers=3 live=43002880 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=321 name=mul_76 type=BinaryOp gpu_ms=0.74171875 encode_ms=0.122813 submit_wait_ms=1.810938 query_read_ms=0.013907 workgroups=0 dispatches=1 barriers=3 live=45100032 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=322 name=add_77 type=BinaryOp gpu_ms=0.73359375 encode_ms=0.110469 submit_wait_ms=1.920781 query_read_ms=0.016562 workgroups=0 dispatches=1 barriers=3 live=47197184 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=324 name=mul_78 type=BinaryOp gpu_ms=0.73171875 encode_ms=0.117344 submit_wait_ms=1.709688 query_read_ms=0.010938 workgroups=0 dispatches=1 barriers=3 live=45100032 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=325 name=mul_79 type=BinaryOp gpu_ms=0.75046875 encode_ms=0.085469 submit_wait_ms=1.544844 query_read_ms=0.009688 workgroups=0 dispatches=1 barriers=3 live=45100032 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=326 name=sub_80 type=BinaryOp gpu_ms=0.7503125 encode_ms=0.081875 submit_wait_ms=1.662187 query_read_ms=0.017031 workgroups=0 dispatches=1 barriers=3 live=45100032 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=328 name=cat_15 type=Concat gpu_ms=0.93765625 encode_ms=0.094375 submit_wait_ms=1.777656 query_read_ms=0.010313 workgroups=0 dispatches=1 barriers=3 live=45100032 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=330 name=gemm_24 type=Gemm gpu_ms=23.725938 encode_ms=0.165312 submit_wait_ms=25.044531 query_read_ms=0.022188 workgroups=0 dispatches=3 barriers=11 live=45100032 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=332 name=permute_80 type=Permute gpu_ms=1.50703125 encode_ms=0.110938 submit_wait_ms=2.650781 query_read_ms=0.012968 workgroups=0 dispatches=1 barriers=2 live=45100032 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=333 name=sdpa_231 type=SDPA gpu_ms=856.568 encode_ms=0.740313 submit_wait_ms=860.433125 query_read_ms=0.030937 workgroups=0 dispatches=6 barriers=16 live=45100032 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=334 name=permute_81 type=Permute gpu_ms=1.12390625 encode_ms=0.250468 submit_wait_ms=3.766562 query_read_ms=0.014531 workgroups=0 dispatches=2 barriers=6 live=36711424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=336 name=gemm_25 type=Gemm gpu_ms=14.596406 encode_ms=0.207812 submit_wait_ms=17.533125 query_read_ms=0.027344 workgroups=0 dispatches=3 barriers=11 live=36711424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=338 name=add_81 type=BinaryOp gpu_ms=2.1646875 encode_ms=0.153593 submit_wait_ms=3.646562 query_read_ms=0.016719 workgroups=0 dispatches=1 barriers=3 live=36711424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=340 name=ln_47 type=LayerNorm gpu_ms=5.266719 encode_ms=0.329219 submit_wait_ms=8.119219 query_read_ms=0.024063 workgroups=0 dispatches=3 barriers=8 live=32517120 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=342 name=gemm_26 type=Gemm gpu_ms=21.700624 encode_ms=0.238906 submit_wait_ms=24.787187 query_read_ms=0.027969 workgroups=0 dispatches=3 barriers=11 live=36711424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=344 name=permute_82 type=Permute gpu_ms=1.5575 encode_ms=0.179687 submit_wait_ms=2.822812 query_read_ms=0.011875 workgroups=0 dispatches=1 barriers=2 live=36711424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=346 name=unbind_12 type=Slice gpu_ms=1.61765625 encode_ms=0.098125 submit_wait_ms=2.363907 query_read_ms=0.007812 workgroups=0 dispatches=1 barriers=3 live=36711424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=351 name=mul_82 type=BinaryOp gpu_ms=1.12875 encode_ms=0.073125 submit_wait_ms=1.704219 query_read_ms=0.008750 workgroups=0 dispatches=1 barriers=3 live=34614272 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=352 name=mul_83 type=BinaryOp gpu_ms=1.13140625 encode_ms=0.070000 submit_wait_ms=1.658750 query_read_ms=0.006562 workgroups=0 dispatches=1 barriers=3 live=36711424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=353 name=add_84 type=BinaryOp gpu_ms=0.76125 encode_ms=0.053906 submit_wait_ms=1.204687 query_read_ms=0.004844 workgroups=0 dispatches=1 barriers=3 live=38808576 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=355 name=mul_85 type=BinaryOp gpu_ms=0.8565625 encode_ms=0.040312 submit_wait_ms=1.254532 query_read_ms=0.004375 workgroups=0 dispatches=1 barriers=3 live=36711424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=356 name=mul_86 type=BinaryOp gpu_ms=0.785625 encode_ms=0.040469 submit_wait_ms=1.727343 query_read_ms=0.024531 workgroups=0 dispatches=1 barriers=3 live=36711424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=357 name=sub_87 type=BinaryOp gpu_ms=0.63734375 encode_ms=0.137657 submit_wait_ms=1.949688 query_read_ms=0.394844 workgroups=0 dispatches=1 barriers=3 live=36711424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=359 name=cat_16 type=Concat gpu_ms=0.65015625 encode_ms=0.093594 submit_wait_ms=1.563125 query_read_ms=0.014219 workgroups=0 dispatches=1 barriers=3 live=36711424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=361 name=gemm_27 type=Gemm gpu_ms=6.5040625 encode_ms=0.186718 submit_wait_ms=7.699844 query_read_ms=0.020469 workgroups=0 dispatches=3 barriers=11 live=36715520 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=363 name=permute_83 type=Permute gpu_ms=1.5315625 encode_ms=0.124375 submit_wait_ms=2.643438 query_read_ms=0.013907 workgroups=0 dispatches=1 barriers=2 live=40913920 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=364 name=sdpa_232 type=SDPA gpu_ms=893.955456 encode_ms=0.717032 submit_wait_ms=897.175000 query_read_ms=0.032812 workgroups=0 dispatches=6 barriers=16 live=40909824 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=365 name=permute_84 type=Permute gpu_ms=0.83390625 encode_ms=0.287969 submit_wait_ms=3.226250 query_read_ms=0.012187 workgroups=0 dispatches=2 barriers=6 live=32513024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=367 name=gemm_28 type=Gemm gpu_ms=14.606562 encode_ms=0.220938 submit_wait_ms=17.953125 query_read_ms=0.022187 workgroups=0 dispatches=3 barriers=11 live=32513024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=369 name=add_88 type=BinaryOp gpu_ms=1.335625 encode_ms=0.134063 submit_wait_ms=2.550625 query_read_ms=0.013437 workgroups=0 dispatches=1 barriers=3 live=32513024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=371 name=ln_48 type=LayerNorm gpu_ms=3.90234375 encode_ms=0.219062 submit_wait_ms=5.210781 query_read_ms=0.018437 workgroups=0 dispatches=3 barriers=8 live=28318720 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=373 name=gemm_29 type=Gemm gpu_ms=108.860624 encode_ms=0.215313 submit_wait_ms=110.251250 query_read_ms=0.037344 workgroups=0 dispatches=3 barriers=11 live=61873152 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=375 name=relu_55 type=ReLU gpu_ms=20.764688 encode_ms=0.202656 submit_wait_ms=23.420781 query_read_ms=0.018282 workgroups=0 dispatches=1 barriers=1 live=91233280 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=377 name=gemm_30 type=Gemm gpu_ms=100.064688 encode_ms=0.252500 submit_wait_ms=101.604844 query_read_ms=0.038750 workgroups=0 dispatches=3 barriers=11 live=61873152 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=379 name=add_89 type=BinaryOp gpu_ms=2.16203125 encode_ms=0.218593 submit_wait_ms=4.823906 query_read_ms=0.017656 workgroups=0 dispatches=1 barriers=3 live=32513024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=381 name=ln_49 type=LayerNorm gpu_ms=4.821094 encode_ms=0.239062 submit_wait_ms=6.001094 query_read_ms=0.014375 workgroups=0 dispatches=3 barriers=8 live=28318720 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=384 name=gemm_31 type=Gemm gpu_ms=14.096094 encode_ms=0.359219 submit_wait_ms=15.710000 query_read_ms=0.025937 workgroups=0 dispatches=3 barriers=11 live=32513024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=386 name=permute_85 type=Permute gpu_ms=1.43421875 encode_ms=0.157500 submit_wait_ms=3.855313 query_read_ms=0.019219 workgroups=0 dispatches=1 barriers=2 live=36707328 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=388 name=unbind_13 type=Slice gpu_ms=1.53265625 encode_ms=0.109532 submit_wait_ms=2.539688 query_read_ms=0.013594 workgroups=0 dispatches=1 barriers=3 live=36707328 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=393 name=mul_90 type=BinaryOp gpu_ms=0.68 encode_ms=0.132813 submit_wait_ms=1.588437 query_read_ms=0.011406 workgroups=0 dispatches=1 barriers=3 live=34610176 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=394 name=mul_91 type=BinaryOp gpu_ms=0.693125 encode_ms=0.125781 submit_wait_ms=3.703750 query_read_ms=0.020312 workgroups=0 dispatches=1 barriers=3 live=36707328 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=395 name=add_92 type=BinaryOp gpu_ms=0.71796875 encode_ms=0.120313 submit_wait_ms=1.633125 query_read_ms=0.011875 workgroups=0 dispatches=1 barriers=3 live=38804480 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=397 name=mul_93 type=BinaryOp gpu_ms=0.71375 encode_ms=0.089844 submit_wait_ms=1.756406 query_read_ms=0.017813 workgroups=0 dispatches=1 barriers=3 live=36707328 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=398 name=mul_94 type=BinaryOp gpu_ms=0.69109375 encode_ms=0.092969 submit_wait_ms=1.559063 query_read_ms=0.012656 workgroups=0 dispatches=1 barriers=3 live=36707328 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=399 name=sub_95 type=BinaryOp gpu_ms=0.6928125 encode_ms=0.098594 submit_wait_ms=1.576094 query_read_ms=0.018907 workgroups=0 dispatches=1 barriers=3 live=36707328 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=401 name=cat_17 type=Concat gpu_ms=0.9459375 encode_ms=0.092812 submit_wait_ms=1.922656 query_read_ms=0.011719 workgroups=0 dispatches=1 barriers=3 live=36707328 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=403 name=gemm_32 type=Gemm gpu_ms=17.76375 encode_ms=0.178750 submit_wait_ms=18.776250 query_read_ms=0.018437 workgroups=0 dispatches=3 barriers=11 live=36707328 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=405 name=permute_86 type=Permute gpu_ms=1.469375 encode_ms=0.106250 submit_wait_ms=2.523906 query_read_ms=0.014218 workgroups=0 dispatches=1 barriers=2 live=40901632 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=407 name=unbind_14 type=Slice gpu_ms=1.52171875 encode_ms=0.130469 submit_wait_ms=2.742813 query_read_ms=0.017344 workgroups=0 dispatches=1 barriers=3 live=40901632 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=412 name=mul_96 type=BinaryOp gpu_ms=1.29328125 encode_ms=0.123907 submit_wait_ms=2.534375 query_read_ms=0.015157 workgroups=0 dispatches=1 barriers=3 live=38804480 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=413 name=mul_97 type=BinaryOp gpu_ms=1.0884375 encode_ms=0.138750 submit_wait_ms=2.316562 query_read_ms=0.195000 workgroups=0 dispatches=1 barriers=3 live=40901632 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=414 name=add_98 type=BinaryOp gpu_ms=1.094375 encode_ms=0.123907 submit_wait_ms=2.225625 query_read_ms=0.022032 workgroups=0 dispatches=1 barriers=3 live=42998784 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=416 name=mul_99 type=BinaryOp gpu_ms=1.1246875 encode_ms=0.126719 submit_wait_ms=2.225782 query_read_ms=0.011875 workgroups=0 dispatches=1 barriers=3 live=40901632 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=417 name=mul_100 type=BinaryOp gpu_ms=1.1334375 encode_ms=0.116875 submit_wait_ms=2.197968 query_read_ms=0.017343 workgroups=0 dispatches=1 barriers=3 live=40901632 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=418 name=sub_101 type=BinaryOp gpu_ms=1.1403125 encode_ms=0.103125 submit_wait_ms=2.468281 query_read_ms=0.022968 workgroups=0 dispatches=1 barriers=3 live=40901632 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=420 name=cat_18 type=Concat gpu_ms=1.7846875 encode_ms=0.117188 submit_wait_ms=3.094531 query_read_ms=0.022656 workgroups=0 dispatches=1 barriers=3 live=40901632 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=422 name=gemm_33 type=Gemm gpu_ms=22.702032 encode_ms=0.817031 submit_wait_ms=25.755313 query_read_ms=0.029062 workgroups=0 dispatches=3 barriers=11 live=40901632 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=424 name=permute_87 type=Permute gpu_ms=1.479375 encode_ms=0.157500 submit_wait_ms=4.189687 query_read_ms=0.022500 workgroups=0 dispatches=1 barriers=2 live=40901632 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=425 name=sdpa_233 type=SDPA gpu_ms=860.395136 encode_ms=0.905157 submit_wait_ms=866.005625 query_read_ms=0.031094 workgroups=0 dispatches=6 barriers=16 live=40901632 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=426 name=permute_88 type=Permute gpu_ms=1.12328125 encode_ms=0.273750 submit_wait_ms=3.609844 query_read_ms=0.028438 workgroups=0 dispatches=2 barriers=6 live=32513024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=428 name=gemm_34 type=Gemm gpu_ms=14.597812 encode_ms=0.252969 submit_wait_ms=17.695937 query_read_ms=0.019531 workgroups=0 dispatches=3 barriers=11 live=32513024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=430 name=add_102 type=BinaryOp gpu_ms=1.35140625 encode_ms=0.162812 submit_wait_ms=2.592344 query_read_ms=0.026407 workgroups=0 dispatches=1 barriers=3 live=32513024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=432 name=ln_50 type=LayerNorm gpu_ms=3.91515625 encode_ms=0.237969 submit_wait_ms=5.135781 query_read_ms=0.015313 workgroups=0 dispatches=3 barriers=8 live=28318720 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=434 name=gemm_35 type=Gemm gpu_ms=15.229531 encode_ms=0.219063 submit_wait_ms=16.346250 query_read_ms=0.015938 workgroups=0 dispatches=3 barriers=11 live=32513024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=436 name=permute_89 type=Permute gpu_ms=0.953125 encode_ms=0.123281 submit_wait_ms=2.285937 query_read_ms=0.022343 workgroups=0 dispatches=1 barriers=2 live=32513024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=438 name=unbind_15 type=Slice gpu_ms=0.85125 encode_ms=0.131718 submit_wait_ms=2.062656 query_read_ms=0.023125 workgroups=0 dispatches=1 barriers=3 live=32513024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=443 name=mul_103 type=BinaryOp gpu_ms=0.71953125 encode_ms=0.140781 submit_wait_ms=1.965157 query_read_ms=0.021250 workgroups=0 dispatches=1 barriers=3 live=30415872 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=444 name=mul_104 type=BinaryOp gpu_ms=0.7159375 encode_ms=0.136406 submit_wait_ms=1.984375 query_read_ms=0.020782 workgroups=0 dispatches=1 barriers=3 live=32513024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=445 name=add_105 type=BinaryOp gpu_ms=0.7121875 encode_ms=0.132500 submit_wait_ms=1.903750 query_read_ms=0.013125 workgroups=0 dispatches=1 barriers=3 live=34610176 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=447 name=mul_106 type=BinaryOp gpu_ms=0.70734375 encode_ms=0.105625 submit_wait_ms=1.851718 query_read_ms=0.011719 workgroups=0 dispatches=1 barriers=3 live=32513024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=448 name=mul_107 type=BinaryOp gpu_ms=0.70359375 encode_ms=0.159063 submit_wait_ms=1.896250 query_read_ms=0.012500 workgroups=0 dispatches=1 barriers=3 live=30415872 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=449 name=sub_108 type=BinaryOp gpu_ms=0.713125 encode_ms=0.106562 submit_wait_ms=1.727968 query_read_ms=0.013281 workgroups=0 dispatches=1 barriers=3 live=28318720 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=451 name=cat_19 type=Concat gpu_ms=0.946875 encode_ms=0.151562 submit_wait_ms=2.091718 query_read_ms=0.014062 workgroups=0 dispatches=1 barriers=3 live=28318720 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=453 name=gemm_36 type=Gemm gpu_ms=6.279219 encode_ms=0.187500 submit_wait_ms=7.921719 query_read_ms=0.023906 workgroups=0 dispatches=3 barriers=11 live=28322816 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=455 name=permute_90 type=Permute gpu_ms=1.0128125 encode_ms=0.128281 submit_wait_ms=3.627188 query_read_ms=0.022657 workgroups=0 dispatches=1 barriers=2 live=31471616 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=456 name=sdpa_234 type=SDPA gpu_ms=875.229824 encode_ms=0.972813 submit_wait_ms=877.605157 query_read_ms=0.131407 workgroups=0 dispatches=6 barriers=16 live=31467520 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=457 name=permute_91 type=Permute gpu_ms=0.84171875 encode_ms=0.240937 submit_wait_ms=3.574532 query_read_ms=0.023125 workgroups=0 dispatches=2 barriers=6 live=23070720 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=459 name=gemm_37 type=Gemm gpu_ms=14.650938 encode_ms=0.242187 submit_wait_ms=17.756406 query_read_ms=0.016406 workgroups=0 dispatches=3 barriers=11 live=23070720 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=461 name=add_109 type=BinaryOp gpu_ms=1.348125 encode_ms=0.137500 submit_wait_ms=2.559063 query_read_ms=0.012500 workgroups=0 dispatches=1 barriers=3 live=23070720 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=463 name=ln_51 type=LayerNorm gpu_ms=3.8934375 encode_ms=0.218594 submit_wait_ms=5.177656 query_read_ms=0.013282 workgroups=0 dispatches=3 barriers=8 live=18876416 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=465 name=gemm_38 type=Gemm gpu_ms=108.890312 encode_ms=0.209531 submit_wait_ms=110.196250 query_read_ms=0.033437 workgroups=0 dispatches=3 barriers=11 live=52430848 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=467 name=relu_56 type=ReLU gpu_ms=20.657656 encode_ms=0.171718 submit_wait_ms=22.152344 query_read_ms=0.018594 workgroups=0 dispatches=1 barriers=1 live=81790976 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=469 name=gemm_39 type=Gemm gpu_ms=99.411248 encode_ms=0.280156 submit_wait_ms=102.383593 query_read_ms=0.027969 workgroups=0 dispatches=3 barriers=11 live=52430848 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=471 name=add_110 type=BinaryOp gpu_ms=2.15828125 encode_ms=0.206250 submit_wait_ms=4.918594 query_read_ms=0.018438 workgroups=0 dispatches=1 barriers=3 live=23070720 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=472 name=ln_52 type=LayerNorm gpu_ms=4.821406 encode_ms=0.220156 submit_wait_ms=6.309063 query_read_ms=0.013281 workgroups=0 dispatches=3 barriers=8 live=18876416 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=0 phase=correctness index=473 name=permute_92 type=Permute gpu_ms=2.07671875 encode_ms=0.165469 submit_wait_ms=3.193281 query_read_ms=0.015468 workgroups=0 dispatches=2 barriers=6 live=18876416 peak=120605696
+FINE_COMPARE graph=p4_memattn_k01 iteration=0 phase=correctness label=reshape_194/ONNX_REFERENCE maxabs=3.76701355e-05 maxrel=21.5714286 rel_l2=1.58126081e-06 rms=1.2164335e-06 violations=0 total=1048576 nonfinite=0 pass=1
+FINE_READBACK graph=p4_memattn_k01 iteration=0 blob=out0 bytes=4194304 ms=127.722656
+FINE_ITERATION_SUMMARY graph=p4_memattn_k01 iteration=0 phase=correctness input_prepare_ms=9.805938 sum_layer_gpu_ms=8689.17969 encode_ms=111.573283 submit_wait_ms=9086.039381 readback_ms=127.722656 compare_save_ms=52.208907 wall_ms=9519.687344 peak=120605696 checkpoints=1 result=0
+FINE_ITERATION_BEGIN graph=p4_memattn_k01 iteration=1 phase=correctness
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=5 name=add_0 type=BinaryOp gpu_ms=0.36453125 encode_ms=0.075000 submit_wait_ms=1.221719 query_read_ms=0.011094 workgroups=0 dispatches=1 barriers=3 live=22025216 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=6 name=permute_57 type=Permute gpu_ms=0.26015625 encode_ms=0.027500 submit_wait_ms=0.972969 query_read_ms=0.008125 workgroups=0 dispatches=1 barriers=2 live=22025216 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=9 name=gemm_0 type=Gemm gpu_ms=5.80625 encode_ms=0.062344 submit_wait_ms=6.500000 query_read_ms=0.007656 workgroups=0 dispatches=3 barriers=11 live=25174016 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=11 name=permute_58 type=Permute gpu_ms=1.4990625 encode_ms=0.024843 submit_wait_ms=2.200781 query_read_ms=0.007187 workgroups=0 dispatches=1 barriers=2 live=29372416 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=12 name=tensor_split_0 type=Slice gpu_ms=1.554375 encode_ms=0.031250 submit_wait_ms=2.370625 query_read_ms=0.022813 workgroups=0 dispatches=2 barriers=4 live=29372416 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=14 name=unbind_0 type=Slice gpu_ms=0.88625 encode_ms=0.194219 submit_wait_ms=1.628125 query_read_ms=0.012032 workgroups=0 dispatches=1 barriers=3 live=29368320 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=19 name=/ma/layers.0/cross_attn_image/Tile_output_0 type=MemoryData gpu_ms=0.0046875 encode_ms=0.055937 submit_wait_ms=1.865782 query_read_ms=0.007500 workgroups=0 dispatches=0 barriers=0 live=27271168 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=21 name=/ma/layers.0/cross_attn_image/Tile_1_output_0 type=MemoryData gpu_ms=0.00484375 encode_ms=0.038437 submit_wait_ms=1.749844 query_read_ms=0.007968 workgroups=0 dispatches=0 barriers=0 live=29368320 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=23 name=mul_1 type=BinaryOp gpu_ms=0.75484375 encode_ms=0.077969 submit_wait_ms=1.387812 query_read_ms=0.005781 workgroups=0 dispatches=1 barriers=3 live=31465472 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=24 name=mul_2 type=BinaryOp gpu_ms=0.72109375 encode_ms=0.053906 submit_wait_ms=1.576406 query_read_ms=0.008906 workgroups=0 dispatches=1 barriers=3 live=33562624 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=25 name=add_3 type=BinaryOp gpu_ms=0.64140625 encode_ms=0.066250 submit_wait_ms=1.152031 query_read_ms=0.006250 workgroups=0 dispatches=1 barriers=3 live=35659776 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=27 name=mul_4 type=BinaryOp gpu_ms=0.60546875 encode_ms=0.059532 submit_wait_ms=1.140625 query_read_ms=0.008281 workgroups=0 dispatches=1 barriers=3 live=33562624 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=28 name=mul_5 type=BinaryOp gpu_ms=0.6396875 encode_ms=0.057187 submit_wait_ms=1.201093 query_read_ms=0.006250 workgroups=0 dispatches=1 barriers=3 live=33562624 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=29 name=sub_6 type=BinaryOp gpu_ms=0.71234375 encode_ms=0.051719 submit_wait_ms=1.251875 query_read_ms=0.006094 workgroups=0 dispatches=1 barriers=3 live=33562624 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=31 name=cat_0 type=Concat gpu_ms=0.9425 encode_ms=0.054375 submit_wait_ms=1.557188 query_read_ms=0.006250 workgroups=0 dispatches=1 barriers=3 live=33562624 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=33 name=cat_1 type=Concat gpu_ms=1.24890625 encode_ms=0.076562 submit_wait_ms=1.805625 query_read_ms=0.006250 workgroups=0 dispatches=2 barriers=4 live=33566720 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=34 name=gemm_1 type=Gemm gpu_ms=6.266719 encode_ms=0.109843 submit_wait_ms=6.904062 query_read_ms=0.006719 workgroups=0 dispatches=3 barriers=11 live=33566720 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=36 name=permute_59 type=Permute gpu_ms=1.17 encode_ms=0.048906 submit_wait_ms=1.704062 query_read_ms=0.006094 workgroups=0 dispatches=1 barriers=2 live=37765120 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=37 name=tensor_split_1 type=Slice gpu_ms=1.36625 encode_ms=0.074375 submit_wait_ms=1.933594 query_read_ms=0.005625 workgroups=0 dispatches=2 barriers=4 live=37765120 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=39 name=unbind_1 type=Slice gpu_ms=0.86296875 encode_ms=0.049375 submit_wait_ms=1.407187 query_read_ms=0.005469 workgroups=0 dispatches=1 barriers=3 live=37761024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=44 name=mul_7 type=BinaryOp gpu_ms=0.8209375 encode_ms=0.055625 submit_wait_ms=1.369843 query_read_ms=0.005312 workgroups=0 dispatches=1 barriers=3 live=35663872 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=45 name=mul_8 type=BinaryOp gpu_ms=0.8084375 encode_ms=0.053281 submit_wait_ms=1.365625 query_read_ms=0.006094 workgroups=0 dispatches=1 barriers=3 live=37761024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=46 name=add_9 type=BinaryOp gpu_ms=0.795625 encode_ms=0.052344 submit_wait_ms=1.494844 query_read_ms=0.007187 workgroups=0 dispatches=1 barriers=3 live=39858176 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=48 name=mul_10 type=BinaryOp gpu_ms=0.8028125 encode_ms=0.064062 submit_wait_ms=1.431094 query_read_ms=0.006250 workgroups=0 dispatches=1 barriers=3 live=37761024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=49 name=mul_11 type=BinaryOp gpu_ms=0.78875 encode_ms=0.057812 submit_wait_ms=1.424219 query_read_ms=0.008125 workgroups=0 dispatches=1 barriers=3 live=37761024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=50 name=sub_12 type=BinaryOp gpu_ms=0.829375 encode_ms=0.056406 submit_wait_ms=1.468438 query_read_ms=0.006406 workgroups=0 dispatches=1 barriers=3 live=37761024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=52 name=cat_2 type=Concat gpu_ms=0.9371875 encode_ms=0.053906 submit_wait_ms=1.572032 query_read_ms=0.007500 workgroups=0 dispatches=1 barriers=3 live=37761024 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=54 name=cat_3 type=Concat gpu_ms=1.2575 encode_ms=0.073125 submit_wait_ms=1.911875 query_read_ms=0.008750 workgroups=0 dispatches=2 barriers=4 live=37765120 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=55 name=gemm_2 type=Gemm gpu_ms=6.26875 encode_ms=0.127343 submit_wait_ms=7.045313 query_read_ms=0.015781 workgroups=0 dispatches=3 barriers=11 live=37765120 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=57 name=permute_60 type=Permute gpu_ms=1.0909375 encode_ms=0.096875 submit_wait_ms=2.160313 query_read_ms=0.025156 workgroups=0 dispatches=1 barriers=2 live=41963520 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=58 name=tensor_split_2 type=Slice gpu_ms=1.2940625 encode_ms=0.153282 submit_wait_ms=2.354219 query_read_ms=0.023125 workgroups=0 dispatches=2 barriers=4 live=41963520 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=60 name=unbind_2 type=Slice gpu_ms=0.86359375 encode_ms=0.130312 submit_wait_ms=1.990781 query_read_ms=0.014375 workgroups=0 dispatches=1 barriers=3 live=41959424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=65 name=mul_13 type=BinaryOp gpu_ms=0.823125 encode_ms=0.130938 submit_wait_ms=1.904844 query_read_ms=0.013750 workgroups=0 dispatches=1 barriers=3 live=39862272 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=66 name=mul_14 type=BinaryOp gpu_ms=0.80625 encode_ms=0.111094 submit_wait_ms=1.857343 query_read_ms=0.012031 workgroups=0 dispatches=1 barriers=3 live=41959424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=67 name=add_15 type=BinaryOp gpu_ms=0.8003125 encode_ms=0.110469 submit_wait_ms=1.852031 query_read_ms=0.013437 workgroups=0 dispatches=1 barriers=3 live=44056576 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=69 name=mul_16 type=BinaryOp gpu_ms=0.79828125 encode_ms=0.103125 submit_wait_ms=1.853750 query_read_ms=0.014063 workgroups=0 dispatches=1 barriers=3 live=41959424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=70 name=mul_17 type=BinaryOp gpu_ms=0.79671875 encode_ms=0.099844 submit_wait_ms=2.150156 query_read_ms=0.014843 workgroups=0 dispatches=1 barriers=3 live=41959424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=71 name=sub_18 type=BinaryOp gpu_ms=0.785625 encode_ms=0.109688 submit_wait_ms=2.022188 query_read_ms=0.023594 workgroups=0 dispatches=1 barriers=3 live=41959424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=73 name=cat_4 type=Concat gpu_ms=0.93078125 encode_ms=0.161250 submit_wait_ms=2.173125 query_read_ms=0.012657 workgroups=0 dispatches=1 barriers=3 live=41959424 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=75 name=cat_5 type=Concat gpu_ms=1.24515625 encode_ms=0.127968 submit_wait_ms=2.411562 query_read_ms=0.020781 workgroups=0 dispatches=2 barriers=4 live=41963520 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=76 name=gemm_3 type=Gemm gpu_ms=6.270781 encode_ms=0.252031 submit_wait_ms=7.488125 query_read_ms=0.017656 workgroups=0 dispatches=3 barriers=11 live=41963520 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=78 name=permute_61 type=Permute gpu_ms=1.24609375 encode_ms=0.120312 submit_wait_ms=2.372500 query_read_ms=0.012969 workgroups=0 dispatches=1 barriers=2 live=45112320 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=79 name=tensor_split_3 type=Slice gpu_ms=1.4646875 encode_ms=0.136719 submit_wait_ms=2.751094 query_read_ms=0.015313 workgroups=0 dispatches=2 barriers=4 live=45112320 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=81 name=unbind_3 type=Slice gpu_ms=0.86484375 encode_ms=0.117188 submit_wait_ms=1.982812 query_read_ms=0.013906 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=86 name=mul_19 type=BinaryOp gpu_ms=0.825625 encode_ms=0.113281 submit_wait_ms=1.844843 query_read_ms=0.018750 workgroups=0 dispatches=1 barriers=3 live=43011072 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=87 name=mul_20 type=BinaryOp gpu_ms=0.845 encode_ms=0.247657 submit_wait_ms=2.138906 query_read_ms=0.013750 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=88 name=add_21 type=BinaryOp gpu_ms=0.8425 encode_ms=0.112969 submit_wait_ms=1.934375 query_read_ms=0.014218 workgroups=0 dispatches=1 barriers=3 live=47205376 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=90 name=mul_22 type=BinaryOp gpu_ms=0.83171875 encode_ms=0.120625 submit_wait_ms=1.921562 query_read_ms=0.011406 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=91 name=mul_23 type=BinaryOp gpu_ms=0.8321875 encode_ms=0.122344 submit_wait_ms=2.175937 query_read_ms=0.020000 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=92 name=sub_24 type=BinaryOp gpu_ms=0.83859375 encode_ms=0.116406 submit_wait_ms=2.097500 query_read_ms=0.012187 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=94 name=cat_6 type=Concat gpu_ms=0.93671875 encode_ms=0.106875 submit_wait_ms=2.056406 query_read_ms=0.011094 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=96 name=cat_7 type=Concat gpu_ms=1.466875 encode_ms=0.125313 submit_wait_ms=2.652969 query_read_ms=0.010781 workgroups=0 dispatches=2 barriers=4 live=45112320 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=99 name=weighted_sum_0 type=Eltwise gpu_ms=1.17171875 encode_ms=0.103906 submit_wait_ms=2.247657 query_read_ms=0.012969 workgroups=0 dispatches=1 barriers=3 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=102 name=ln_40 type=LayerNorm gpu_ms=5.1815625 encode_ms=0.323281 submit_wait_ms=6.342657 query_read_ms=0.012032 workgroups=0 dispatches=3 barriers=8 live=40913920 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=105 name=gemm_4 type=Gemm gpu_ms=23.143594 encode_ms=0.180469 submit_wait_ms=25.811719 query_read_ms=0.027813 workgroups=0 dispatches=3 barriers=11 live=45108224 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=107 name=permute_63 type=Permute gpu_ms=1.51390625 encode_ms=0.147188 submit_wait_ms=4.481875 query_read_ms=0.015157 workgroups=0 dispatches=1 barriers=2 live=49302528 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=109 name=unbind_4 type=Slice gpu_ms=1.50546875 encode_ms=0.125156 submit_wait_ms=3.049062 query_read_ms=0.237187 workgroups=0 dispatches=1 barriers=3 live=49302528 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=114 name=mul_27 type=BinaryOp gpu_ms=1.1259375 encode_ms=0.130938 submit_wait_ms=3.832813 query_read_ms=0.026250 workgroups=0 dispatches=1 barriers=3 live=47205376 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=115 name=mul_28 type=BinaryOp gpu_ms=1.12015625 encode_ms=0.134063 submit_wait_ms=2.296563 query_read_ms=0.014219 workgroups=0 dispatches=1 barriers=3 live=49302528 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=116 name=add_29 type=BinaryOp gpu_ms=1.115 encode_ms=0.125157 submit_wait_ms=2.345625 query_read_ms=0.024531 workgroups=0 dispatches=1 barriers=3 live=51399680 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=118 name=mul_30 type=BinaryOp gpu_ms=1.1228125 encode_ms=0.128125 submit_wait_ms=2.478906 query_read_ms=0.013437 workgroups=0 dispatches=1 barriers=3 live=49302528 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=119 name=mul_31 type=BinaryOp gpu_ms=1.16203125 encode_ms=0.122500 submit_wait_ms=2.308125 query_read_ms=0.025938 workgroups=0 dispatches=1 barriers=3 live=49302528 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=120 name=sub_32 type=BinaryOp gpu_ms=1.13203125 encode_ms=0.139687 submit_wait_ms=2.746875 query_read_ms=0.018125 workgroups=0 dispatches=1 barriers=3 live=49302528 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=122 name=cat_8 type=Concat gpu_ms=1.8153125 encode_ms=0.123750 submit_wait_ms=3.023906 query_read_ms=0.012657 workgroups=0 dispatches=1 barriers=3 live=49302528 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=124 name=gemm_5 type=Gemm gpu_ms=24.056562 encode_ms=0.200000 submit_wait_ms=25.527968 query_read_ms=0.032344 workgroups=0 dispatches=3 barriers=11 live=49302528 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=126 name=permute_64 type=Permute gpu_ms=1.55109375 encode_ms=0.187031 submit_wait_ms=4.086875 query_read_ms=0.017969 workgroups=0 dispatches=1 barriers=2 live=53496832 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=128 name=unbind_5 type=Slice gpu_ms=1.5415625 encode_ms=0.217656 submit_wait_ms=2.777344 query_read_ms=0.013750 workgroups=0 dispatches=1 barriers=3 live=53496832 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=133 name=mul_33 type=BinaryOp gpu_ms=1.1115625 encode_ms=0.130313 submit_wait_ms=2.368438 query_read_ms=0.013438 workgroups=0 dispatches=1 barriers=3 live=51399680 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=134 name=mul_34 type=BinaryOp gpu_ms=1.1290625 encode_ms=0.124375 submit_wait_ms=2.229688 query_read_ms=0.013281 workgroups=0 dispatches=1 barriers=3 live=53496832 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=135 name=add_35 type=BinaryOp gpu_ms=1.1228125 encode_ms=0.107031 submit_wait_ms=2.067344 query_read_ms=0.009063 workgroups=0 dispatches=1 barriers=3 live=55593984 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=137 name=mul_36 type=BinaryOp gpu_ms=0.739375 encode_ms=0.092343 submit_wait_ms=1.793125 query_read_ms=0.014688 workgroups=0 dispatches=1 barriers=3 live=53496832 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=138 name=mul_37 type=BinaryOp gpu_ms=0.9365625 encode_ms=0.111563 submit_wait_ms=2.031406 query_read_ms=0.009531 workgroups=0 dispatches=1 barriers=3 live=53496832 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=139 name=sub_38 type=BinaryOp gpu_ms=0.921875 encode_ms=0.094688 submit_wait_ms=1.771562 query_read_ms=0.013437 workgroups=0 dispatches=1 barriers=3 live=53496832 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=141 name=cat_9 type=Concat gpu_ms=0.969375 encode_ms=0.096563 submit_wait_ms=1.929375 query_read_ms=0.010468 workgroups=0 dispatches=1 barriers=3 live=53496832 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=143 name=gemm_6 type=Gemm gpu_ms=24.4975 encode_ms=0.197500 submit_wait_ms=25.668125 query_read_ms=0.025000 workgroups=0 dispatches=3 barriers=11 live=53496832 peak=120605696
+FINE_OP graph=p4_memattn_k01 iteration=1 phase=correctness index=145 name=permute_65 type=Permute gpu_ms=1.45859375 encode_ms=0.143437 submit_wait_ms=2.827969 query_read_ms=0.017813 workgroups=0 dispatches=1 barriers=2 live=53496832 peak=120605696
+FINE_FAILURE graph=p4_memattn_k01 reason=dispatch_queries
+FINE_EXIT=20
+APP_FINE_PROBE_EXIT=20

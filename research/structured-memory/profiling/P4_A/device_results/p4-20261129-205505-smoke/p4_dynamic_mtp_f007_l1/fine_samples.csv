@@ -1,0 +1,5 @@
+graph,layer_index,layer_name,layer_type,iteration,phase,gpu_ms,host_encode_ms,host_submit_wait_ms,query_read_ms,timestamp0,timestamp1,timestamp_period_ns,timestamp_valid_bits,workgroups,dispatch_count,barrier_count,command_buffer_count,queue_submit_count,fence_wait_count,alloc_live_bytes,alloc_peak_bytes,scope
+p4_dynamic_mtp_f007_l1,3,sdpa_3,SDPA,0,correctness,3161.309952,80.194375,3164.366562,0.028437,3899978482599,3899998714982,156.25,64,0,6,16,1,1,1,73068544,315011072,VULKAN_FORWARD_PLUS_UNPACK
+p4_dynamic_mtp_f007_l1,4,permute_1,Permute,0,correctness,1.02671875,0.372187,3.967031,0.03625,3899998743260,3899998749831,156.25,64,0,2,6,1,1,1,42825728,315011072,VULKAN_FORWARD_PLUS_UNPACK
+p4_dynamic_mtp_f007_l1,5,reshape_2,Reshape,0,correctness,0,0.016562,0,0,,,156.25,64,0,0,0,0,0,0,38631424,315011072,GPU_BUFFER_METADATA_ALIAS
+p4_dynamic_mtp_f007_l1,6,gemm_0,Gemm,0,correctness,14.635469,0.312656,18.577343,0.020938,3899998784719,3899998878386,156.25,64,0,3,11,1,1,1,42825728,315011072,VULKAN_FORWARD_PLUS_UNPACK

@@ -1,0 +1,169 @@
+FINE_BASE=/data/storage/el2/base/haps/entry/files/p4-profile/p4_dynamic_topk_f017_l1
+FINE_DEVICE name=Maleoon 920 driver=3104880233 api=4206901 vendor=6629 device=536875008
+FINE_TIMESTAMP period_ns=156.25 valid_bits=64 compute_queue_family=0 compute_queue_count=2 iterations=14 cold=1 warmup=3 measured=10
+FINE_MAP index=0 type=Input name=in0 vulkan=1 metadata=1
+FINE_MAP index=1 type=Input name=in1 vulkan=1 metadata=1
+FINE_MAP index=2 type=Input name=in2 vulkan=1 metadata=1
+FINE_MAP index=3 type=SDPA name=sdpa_3 vulkan=1 metadata=0
+FINE_MAP index=4 type=Permute name=permute_1 vulkan=1 metadata=0
+FINE_MAP index=5 type=Reshape name=reshape_2 vulkan=1 metadata=0
+FINE_MAP index=6 type=Gemm name=gemm_0 vulkan=1 metadata=0
+FINE_LOAD ms=235.355937
+P4_OPTIONS slm=0 subgroup=1 packing=0 fp16storage=0 fp16arith=0
+FINE_RUNTIME_SDPA layer=sdpa_3 flash=0 coopmat=0 qk_local=8,8,1 qkv_local=8,8,1 softmax=
+FINE_EMPTY iteration=0 phase=correctness gpu_ms=0.0028125 encode_ms=0.022657 submit_wait_ms=1.140781
+FINE_EMPTY iteration=1 phase=correctness gpu_ms=0.0034375 encode_ms=0.006718 submit_wait_ms=1.015469
+FINE_EMPTY iteration=2 phase=warmup gpu_ms=0.00296875 encode_ms=0.006719 submit_wait_ms=1.038437
+FINE_EMPTY iteration=3 phase=warmup gpu_ms=0.00328125 encode_ms=0.010000 submit_wait_ms=0.701250
+FINE_EMPTY iteration=4 phase=warmup gpu_ms=0.00296875 encode_ms=0.004531 submit_wait_ms=0.531406
+FINE_EMPTY iteration=5 phase=warmup gpu_ms=0.00328125 encode_ms=0.004375 submit_wait_ms=0.635469
+FINE_EMPTY iteration=6 phase=measured gpu_ms=0.0034375 encode_ms=0.004375 submit_wait_ms=0.633281
+FINE_EMPTY iteration=7 phase=measured gpu_ms=0.00375 encode_ms=0.004062 submit_wait_ms=0.689688
+FINE_EMPTY iteration=8 phase=measured gpu_ms=0.003125 encode_ms=0.006719 submit_wait_ms=0.668437
+FINE_EMPTY iteration=9 phase=measured gpu_ms=0.00296875 encode_ms=0.004219 submit_wait_ms=0.529219
+FINE_EMPTY iteration=10 phase=measured gpu_ms=0.00390625 encode_ms=0.003750 submit_wait_ms=0.624375
+FINE_EMPTY iteration=11 phase=measured gpu_ms=0.00328125 encode_ms=0.005156 submit_wait_ms=0.769531
+FINE_EMPTY iteration=12 phase=measured gpu_ms=0.0040625 encode_ms=0.004532 submit_wait_ms=0.611562
+FINE_EMPTY iteration=13 phase=measured gpu_ms=0.00359375 encode_ms=0.006250 submit_wait_ms=0.763750
+FINE_INPUT name=in0 dims=3 w=256 h=4096 d=1 c=1 batch=1 dtype=float32
+FINE_INPUT name=in1 dims=3 w=256 h=9276 d=1 c=1 batch=1 dtype=float32
+FINE_INPUT name=in2 dims=3 w=256 h=9276 d=1 c=1 batch=1 dtype=float32
+FINE_UPLOAD ms=57.951563 bytes=23191552 includes_file_read=1
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=0 phase=correctness
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=0 phase=correctness index=3 name=sdpa_3 type=SDPA gpu_ms=1939.69293 encode_ms=40.318281 submit_wait_ms=1942.083594 query_read_ms=0.015469 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=0 phase=correctness index=4 name=permute_1 type=Permute gpu_ms=1.11140625 encode_ms=0.450156 submit_wait_ms=4.213750 query_read_ms=0.017500 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=0 phase=correctness index=6 name=gemm_0 type=Gemm gpu_ms=15.768438 encode_ms=0.255000 submit_wait_ms=18.499063 query_read_ms=0.015313 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_COMPARE graph=p4_dynamic_topk_f017_l1 iteration=0 phase=correctness label=gemm_0/ONNX_REFERENCE maxabs=2.2649765e-05 maxrel=1396896.55 rel_l2=6.78115427e-06 rms=1.33282668e-06 violations=0 total=1048576 nonfinite=0 pass=1
+FINE_READBACK graph=p4_dynamic_topk_f017_l1 iteration=0 blob=out0 bytes=4194304 ms=110.763282
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=0 phase=correctness input_prepare_ms=17.007344 sum_layer_gpu_ms=1956.57277 encode_ms=41.023437 submit_wait_ms=1964.796407 readback_ms=110.763282 compare_save_ms=54.942188 wall_ms=2190.536563 peak=202555392 checkpoints=1 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=1 phase=correctness
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=1 phase=correctness index=3 name=sdpa_3 type=SDPA gpu_ms=1944.28966 encode_ms=0.494843 submit_wait_ms=1947.120313 query_read_ms=0.034218 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=1 phase=correctness index=4 name=permute_1 type=Permute gpu_ms=1.11 encode_ms=0.384843 submit_wait_ms=3.113125 query_read_ms=0.012187 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=1 phase=correctness index=6 name=gemm_0 type=Gemm gpu_ms=12.882344 encode_ms=0.157500 submit_wait_ms=14.318594 query_read_ms=0.018593 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_COMPARE graph=p4_dynamic_topk_f017_l1 iteration=1 phase=correctness label=gemm_0/ONNX_REFERENCE maxabs=2.2649765e-05 maxrel=1396896.55 rel_l2=6.78115427e-06 rms=1.33282668e-06 violations=0 total=1048576 nonfinite=0 pass=1
+FINE_READBACK graph=p4_dynamic_topk_f017_l1 iteration=1 blob=out0 bytes=4194304 ms=119.429375
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=1 phase=correctness input_prepare_ms=14.886875 sum_layer_gpu_ms=1958.28201 encode_ms=1.037186 submit_wait_ms=1964.552032 readback_ms=119.429375 compare_save_ms=62.804063 wall_ms=2164.604688 peak=202555392 checkpoints=1 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=2 phase=warmup
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=2 phase=warmup index=3 name=sdpa_3 type=SDPA gpu_ms=1945.14266 encode_ms=0.240312 submit_wait_ms=1950.118438 query_read_ms=0.032969 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=2 phase=warmup index=4 name=permute_1 type=Permute gpu_ms=0.82671875 encode_ms=0.477031 submit_wait_ms=3.346562 query_read_ms=0.017500 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=2 phase=warmup index=6 name=gemm_0 type=Gemm gpu_ms=14.322188 encode_ms=0.228125 submit_wait_ms=17.466250 query_read_ms=0.013750 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=2 phase=warmup input_prepare_ms=10.044375 sum_layer_gpu_ms=1960.29156 encode_ms=0.945468 submit_wait_ms=1970.931250 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1984.180782 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=3 phase=warmup
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=3 phase=warmup index=3 name=sdpa_3 type=SDPA gpu_ms=1944.80154 encode_ms=0.862813 submit_wait_ms=1948.180938 query_read_ms=0.038125 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=3 phase=warmup index=4 name=permute_1 type=Permute gpu_ms=1.58359375 encode_ms=0.556562 submit_wait_ms=4.030313 query_read_ms=0.017813 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=3 phase=warmup index=6 name=gemm_0 type=Gemm gpu_ms=15.232656 encode_ms=0.260782 submit_wait_ms=18.194218 query_read_ms=0.016875 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=3 phase=warmup input_prepare_ms=12.406562 sum_layer_gpu_ms=1961.61779 encode_ms=1.680157 submit_wait_ms=1970.405469 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1986.524687 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=4 phase=warmup
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=4 phase=warmup index=3 name=sdpa_3 type=SDPA gpu_ms=1922.32013 encode_ms=0.889687 submit_wait_ms=1925.254218 query_read_ms=0.037187 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=4 phase=warmup index=4 name=permute_1 type=Permute gpu_ms=0.82125 encode_ms=0.478750 submit_wait_ms=3.089219 query_read_ms=0.018750 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=4 phase=warmup index=6 name=gemm_0 type=Gemm gpu_ms=14.6075 encode_ms=0.231719 submit_wait_ms=17.716406 query_read_ms=0.022031 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=4 phase=warmup input_prepare_ms=14.811407 sum_layer_gpu_ms=1937.74888 encode_ms=1.600156 submit_wait_ms=1946.059843 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1964.463750 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=5 phase=warmup
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=5 phase=warmup index=3 name=sdpa_3 type=SDPA gpu_ms=1914.42394 encode_ms=0.877969 submit_wait_ms=1918.145000 query_read_ms=0.044843 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=5 phase=warmup index=4 name=permute_1 type=Permute gpu_ms=1.11265625 encode_ms=0.500781 submit_wait_ms=3.732812 query_read_ms=0.013125 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=5 phase=warmup index=6 name=gemm_0 type=Gemm gpu_ms=14.634688 encode_ms=0.215625 submit_wait_ms=18.098438 query_read_ms=0.026875 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=5 phase=warmup input_prepare_ms=12.931562 sum_layer_gpu_ms=1930.17128 encode_ms=1.594375 submit_wait_ms=1939.976250 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1957.257969 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=6 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=6 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1912.74355 encode_ms=0.896563 submit_wait_ms=1915.872032 query_read_ms=0.032031 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=6 phase=measured index=4 name=permute_1 type=Permute gpu_ms=1.11140625 encode_ms=0.474062 submit_wait_ms=3.551250 query_read_ms=0.018438 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=6 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=14.542656 encode_ms=0.252500 submit_wait_ms=17.582500 query_read_ms=0.014375 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=6 phase=measured input_prepare_ms=14.078281 sum_layer_gpu_ms=1928.39761 encode_ms=1.623125 submit_wait_ms=1937.005782 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1954.926563 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=7 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=7 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1948.82317 encode_ms=0.859843 submit_wait_ms=1952.113125 query_read_ms=0.031875 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=7 phase=measured index=4 name=permute_1 type=Permute gpu_ms=0.825625 encode_ms=0.507343 submit_wait_ms=4.445937 query_read_ms=0.026719 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=7 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=14.599062 encode_ms=0.250312 submit_wait_ms=19.015000 query_read_ms=0.027657 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=7 phase=measured input_prepare_ms=12.842188 sum_layer_gpu_ms=1964.24785 encode_ms=1.617498 submit_wait_ms=1975.574062 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1992.023437 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=8 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=8 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1947.56877 encode_ms=0.924219 submit_wait_ms=1950.766875 query_read_ms=0.035625 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=8 phase=measured index=4 name=permute_1 type=Permute gpu_ms=1.11203125 encode_ms=0.505937 submit_wait_ms=3.482656 query_read_ms=0.017656 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=8 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=14.622812 encode_ms=0.254062 submit_wait_ms=17.663594 query_read_ms=0.015156 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=8 phase=measured input_prepare_ms=14.531250 sum_layer_gpu_ms=1963.30361 encode_ms=1.684218 submit_wait_ms=1971.913125 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1990.115781 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=9 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=9 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1936.37952 encode_ms=0.849688 submit_wait_ms=1939.646094 query_read_ms=0.036718 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=9 phase=measured index=4 name=permute_1 type=Permute gpu_ms=1.11234375 encode_ms=0.466407 submit_wait_ms=3.598906 query_read_ms=0.019688 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=9 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=14.587031 encode_ms=0.237188 submit_wait_ms=17.662656 query_read_ms=0.015625 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=9 phase=measured input_prepare_ms=12.765313 sum_layer_gpu_ms=1952.07889 encode_ms=1.553283 submit_wait_ms=1960.907656 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1977.541875 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=10 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=10 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1910.3415 encode_ms=0.964688 submit_wait_ms=1913.885000 query_read_ms=0.012812 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=10 phase=measured index=4 name=permute_1 type=Permute gpu_ms=1.1175 encode_ms=0.218906 submit_wait_ms=2.724532 query_read_ms=0.007344 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=10 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=12.852656 encode_ms=0.103593 submit_wait_ms=14.007031 query_read_ms=0.028593 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=10 phase=measured input_prepare_ms=12.731875 sum_layer_gpu_ms=1924.31166 encode_ms=1.287187 submit_wait_ms=1930.616563 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1946.004844 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=11 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=11 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1929.09901 encode_ms=0.946875 submit_wait_ms=1933.346719 query_read_ms=0.051718 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=11 phase=measured index=4 name=permute_1 type=Permute gpu_ms=1.114375 encode_ms=0.538125 submit_wait_ms=5.026563 query_read_ms=0.032031 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=11 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=14.62 encode_ms=0.243437 submit_wait_ms=19.055000 query_read_ms=0.027656 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=11 phase=measured input_prepare_ms=14.157344 sum_layer_gpu_ms=1944.83338 encode_ms=1.728437 submit_wait_ms=1957.428282 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1975.606719 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=12 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=12 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1935.48557 encode_ms=1.010469 submit_wait_ms=1939.711719 query_read_ms=0.031094 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=12 phase=measured index=4 name=permute_1 type=Permute gpu_ms=0.82859375 encode_ms=0.463906 submit_wait_ms=3.144063 query_read_ms=0.020000 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=12 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=14.35125 encode_ms=0.245157 submit_wait_ms=17.507812 query_read_ms=0.023750 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=12 phase=measured input_prepare_ms=14.273438 sum_layer_gpu_ms=1950.66541 encode_ms=1.719532 submit_wait_ms=1960.363594 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1978.280156 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=13 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=13 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1930.14566 encode_ms=0.915469 submit_wait_ms=1933.521875 query_read_ms=0.034062 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=13 phase=measured index=4 name=permute_1 type=Permute gpu_ms=1.1115625 encode_ms=0.459531 submit_wait_ms=3.504531 query_read_ms=0.017031 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=13 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=14.601719 encode_ms=0.253281 submit_wait_ms=18.772812 query_read_ms=0.027656 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=13 phase=measured input_prepare_ms=13.567187 sum_layer_gpu_ms=1945.85895 encode_ms=1.628281 submit_wait_ms=1955.799218 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1973.393125 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=14 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=14 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1968.85261 encode_ms=1.020937 submit_wait_ms=1972.004375 query_read_ms=0.026875 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=14 phase=measured index=4 name=permute_1 type=Permute gpu_ms=1.10859375 encode_ms=0.443594 submit_wait_ms=3.511094 query_read_ms=0.019531 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=14 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=13.368438 encode_ms=0.243437 submit_wait_ms=16.454531 query_read_ms=0.015937 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=14 phase=measured input_prepare_ms=14.309687 sum_layer_gpu_ms=1983.32964 encode_ms=1.707968 submit_wait_ms=1991.970000 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=2010.347656 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=15 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=15 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1972.59699 encode_ms=0.920781 submit_wait_ms=1975.520781 query_read_ms=0.034375 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=15 phase=measured index=4 name=permute_1 type=Permute gpu_ms=1.11046875 encode_ms=0.856406 submit_wait_ms=3.473593 query_read_ms=0.014687 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=15 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=14.598125 encode_ms=0.216406 submit_wait_ms=17.805156 query_read_ms=0.020312 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=15 phase=measured input_prepare_ms=12.665781 sum_layer_gpu_ms=1988.30559 encode_ms=1.993593 submit_wait_ms=1996.799530 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=2013.307500 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=16 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=16 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1921.09786 encode_ms=0.837344 submit_wait_ms=1924.638906 query_read_ms=0.037656 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=16 phase=measured index=4 name=permute_1 type=Permute gpu_ms=1.11375 encode_ms=0.524687 submit_wait_ms=3.488125 query_read_ms=0.016875 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=16 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=13.62625 encode_ms=0.221093 submit_wait_ms=18.186875 query_read_ms=0.026406 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=16 phase=measured input_prepare_ms=12.952812 sum_layer_gpu_ms=1935.83786 encode_ms=1.583124 submit_wait_ms=1946.313906 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1962.749844 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=17 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=17 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1890.75482 encode_ms=0.890000 submit_wait_ms=1894.030469 query_read_ms=0.036250 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=17 phase=measured index=4 name=permute_1 type=Permute gpu_ms=1.106875 encode_ms=0.478438 submit_wait_ms=3.509375 query_read_ms=0.025469 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=17 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=15.767656 encode_ms=0.237657 submit_wait_ms=19.020313 query_read_ms=0.027188 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=17 phase=measured input_prepare_ms=16.230000 sum_layer_gpu_ms=1907.62935 encode_ms=1.606095 submit_wait_ms=1916.560157 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1936.787969 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=18 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=18 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1917.03104 encode_ms=1.120938 submit_wait_ms=1920.905000 query_read_ms=0.033437 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=18 phase=measured index=4 name=permute_1 type=Permute gpu_ms=0.823125 encode_ms=0.606719 submit_wait_ms=3.410469 query_read_ms=0.023437 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=18 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=14.606719 encode_ms=0.250000 submit_wait_ms=17.717188 query_read_ms=0.027188 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=18 phase=measured input_prepare_ms=13.234531 sum_layer_gpu_ms=1932.46088 encode_ms=1.977657 submit_wait_ms=1942.032657 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1959.624532 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=19 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=19 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1946.27213 encode_ms=1.028438 submit_wait_ms=1949.321407 query_read_ms=0.034688 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=19 phase=measured index=4 name=permute_1 type=Permute gpu_ms=0.8265625 encode_ms=0.474219 submit_wait_ms=3.170781 query_read_ms=0.017343 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=19 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=14.355 encode_ms=0.235938 submit_wait_ms=17.443438 query_read_ms=0.019063 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=19 phase=measured input_prepare_ms=12.842656 sum_layer_gpu_ms=1961.45369 encode_ms=1.738595 submit_wait_ms=1969.935626 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1986.527344 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=20 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=20 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1910.87693 encode_ms=0.926407 submit_wait_ms=1913.889063 query_read_ms=0.026563 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=20 phase=measured index=4 name=permute_1 type=Permute gpu_ms=0.81984375 encode_ms=0.423281 submit_wait_ms=1.817969 query_read_ms=0.015469 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=20 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=13.113281 encode_ms=0.188750 submit_wait_ms=14.623282 query_read_ms=0.009531 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=20 phase=measured input_prepare_ms=12.333750 sum_layer_gpu_ms=1924.81005 encode_ms=1.538438 submit_wait_ms=1930.330314 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1945.518438 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=21 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=21 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1929.0647 encode_ms=0.666406 submit_wait_ms=1932.238750 query_read_ms=0.034688 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=21 phase=measured index=4 name=permute_1 type=Permute gpu_ms=1.11640625 encode_ms=0.413906 submit_wait_ms=1.886406 query_read_ms=0.012187 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=21 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=12.859844 encode_ms=0.129843 submit_wait_ms=14.040781 query_read_ms=0.010313 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=21 phase=measured input_prepare_ms=12.184062 sum_layer_gpu_ms=1943.04095 encode_ms=1.210155 submit_wait_ms=1948.165937 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1962.803125 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=22 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=22 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1916.75968 encode_ms=0.702500 submit_wait_ms=1920.023125 query_read_ms=0.033594 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=22 phase=measured index=4 name=permute_1 type=Permute gpu_ms=0.82265625 encode_ms=0.517656 submit_wait_ms=3.054688 query_read_ms=0.017812 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=22 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=14.357656 encode_ms=0.339844 submit_wait_ms=17.281094 query_read_ms=0.023907 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=22 phase=measured input_prepare_ms=11.530469 sum_layer_gpu_ms=1931.93999 encode_ms=1.560000 submit_wait_ms=1940.358907 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1955.784062 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=23 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=23 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1909.84397 encode_ms=0.833906 submit_wait_ms=1913.070468 query_read_ms=0.031875 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=23 phase=measured index=4 name=permute_1 type=Permute gpu_ms=0.8303125 encode_ms=0.439688 submit_wait_ms=3.102344 query_read_ms=0.012188 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=23 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=12.847812 encode_ms=0.178593 submit_wait_ms=14.175312 query_read_ms=0.017656 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=23 phase=measured input_prepare_ms=12.255781 sum_layer_gpu_ms=1923.52209 encode_ms=1.452187 submit_wait_ms=1930.348124 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1945.616406 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=24 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=24 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1932.60506 encode_ms=0.742812 submit_wait_ms=1935.296562 query_read_ms=0.032031 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=24 phase=measured index=4 name=permute_1 type=Permute gpu_ms=1.01625 encode_ms=0.594688 submit_wait_ms=3.453906 query_read_ms=0.024531 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=24 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=14.609219 encode_ms=0.223906 submit_wait_ms=17.562969 query_read_ms=0.018125 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=24 phase=measured input_prepare_ms=10.663750 sum_layer_gpu_ms=1948.23052 encode_ms=1.561406 submit_wait_ms=1956.313437 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1970.374688 peak=202555392 checkpoints=0 result=0
+FINE_ITERATION_BEGIN graph=p4_dynamic_topk_f017_l1 iteration=25 phase=measured
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=25 phase=measured index=3 name=sdpa_3 type=SDPA gpu_ms=1933.02822 encode_ms=0.930000 submit_wait_ms=1936.954063 query_read_ms=0.033437 workgroups=0 dispatches=6 barriers=16 live=50577408 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=25 phase=measured index=4 name=permute_1 type=Permute gpu_ms=0.97421875 encode_ms=0.710312 submit_wait_ms=3.067500 query_read_ms=0.018282 workgroups=0 dispatches=2 barriers=6 live=31580160 peak=202555392
+FINE_OP graph=p4_dynamic_topk_f017_l1 iteration=25 phase=measured index=6 name=gemm_0 type=Gemm gpu_ms=14.619844 encode_ms=0.353906 submit_wait_ms=17.639062 query_read_ms=0.013125 workgroups=0 dispatches=3 barriers=11 live=31580160 peak=202555392
+FINE_ITERATION_SUMMARY graph=p4_dynamic_topk_f017_l1 iteration=25 phase=measured input_prepare_ms=13.208594 sum_layer_gpu_ms=1948.62229 encode_ms=1.994218 submit_wait_ms=1957.660625 readback_ms=0.000000 compare_save_ms=0.000000 wall_ms=1975.147500 peak=202555392 checkpoints=0 result=0
+FINE_PROCESS VmHWM:	  263732 kB
+FINE_PROCESS VmRSS:	  203640 kB
+FINE_EXIT=0
+APP_FINE_PROBE_EXIT=0

@@ -1,0 +1,8 @@
+CONFIG M=4096 N=9240 K=256 T=1 scale=0.0625 bits=1031798784 legacy_decimal=0.0625\nC2_DEVICE Maleoon 920 api=4206901 driver=3104880233 prefer_slm=0 timestamp=156.25
+INPUT_LAYOUT A=256x4096x1 pack=1 B=256x9240x1 pack=1
+CAP shared_limit=32768 required_slm_bytes=2304 enabled_diagnostic=0
+GEMM subgroup=1 coop=0 slm=0
+C2_CORRECT variant=0 pass=0
+C2_CORRECT variant=2 pass=0
+C2_MATRIX_COMPLETE
+APP_FINE_PROBE_EXIT=10

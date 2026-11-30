@@ -1,0 +1,3 @@
+graph,iteration,phase,label,elements,dtype,maxabs,maxrel,relative_l2,rms,nonfinite,violations,violation_ratio,pass,reference
+p4_dynamic_mtp_f017_l3,0,correctness,gemm_0/ONNX_REFERENCE,1048576,float32,5.60283660889e-06,0.163845486111,1.41299716046e-06,3.20619427608e-07,0,0,0,1,/data/storage/el2/base/haps/entry/files/p4-profile/p4_dynamic_mtp_f017_l3/ref_0.bin
+p4_dynamic_mtp_f017_l3,1,correctness,gemm_0/ONNX_REFERENCE,1048576,float32,5.60283660889e-06,0.163845486111,1.41299716046e-06,3.20619427608e-07,0,0,0,1,/data/storage/el2/base/haps/entry/files/p4-profile/p4_dynamic_mtp_f017_l3/ref_0.bin

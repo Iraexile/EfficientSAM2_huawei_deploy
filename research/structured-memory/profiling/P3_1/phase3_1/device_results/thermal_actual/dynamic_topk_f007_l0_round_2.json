@@ -1,0 +1,21 @@
+{
+  "label": "dynamic_topk_f007_l0_round_2",
+  "pc_time": "2026-11-27T23:46:33.224689+08:00",
+  "queries": {
+    "thermal_zones": {
+      "returncode": 0,
+      "stdout": "\n-------------------------------[ability]-------------------------------\n\n\n----------------------------------ThermalService----------------------------------\nType: Battery\nTemperature: 37000\nType: ambient\nTemperature: 24439\nType: charger\nTemperature: 41470\nType: modem\nTemperature: 0\nType: pa_s\nTemperature: 38111\nType: rfboard\nTemperature: 34600\nType: shell_back\nTemperature: 38771\nType: shell_frame\nTemperature: 38271\nType: shell_front\nTemperature: 38271\nType: system_h\nTemperature: 39888\n",
+      "stderr": ""
+    },
+    "thermal_level": {
+      "returncode": 0,
+      "stdout": "\n-------------------------------[ability]-------------------------------\n\n\n----------------------------------ThermalService----------------------------------\n",
+      "stderr": ""
+    },
+    "battery": {
+      "returncode": 0,
+      "stdout": "\n-------------------------------[ability]-------------------------------\n\n\n----------------------------------BatteryService----------------------------------\nCurrent time: 2026-11-27 23:46:48.036\ncapacity: 100 \nbatteryLevel: 1 \nchargingStatus: 3 \nhealthState: 1 \npluggedType: 2 \nvoltage: 4434562 \npresent: 1 \ntechnology: Li-poly \nnowCurrent: -7 \ncurrentAverage: -330 \ntotalEnergy: 5501 \nremainingEnergy: 5437 \nremainingChargeTime: 0 \ntemperature: 370 \nchargeType: 1 \n",
+      "stderr": ""
+    }
+  }
+}

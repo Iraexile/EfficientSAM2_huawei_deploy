@@ -1,0 +1,3 @@
+graph,iteration,phase,label,elements,dtype,maxabs,maxrel,relative_l2,rms,nonfinite,violations,violation_ratio,pass,reference
+p4_dynamic_topk_f017_l2,0,correctness,gemm_0/ONNX_REFERENCE,1048576,float32,2.62260437012e-05,0.225123569199,2.43512997215e-06,5.95468759145e-07,0,0,0,1,/data/storage/el2/base/haps/entry/files/p4-profile/p4_dynamic_topk_f017_l2/ref_0.bin
+p4_dynamic_topk_f017_l2,1,correctness,gemm_0/ONNX_REFERENCE,1048576,float32,2.62260437012e-05,0.225123569199,2.43512997215e-06,5.95468759145e-07,0,0,0,1,/data/storage/el2/base/haps/entry/files/p4-profile/p4_dynamic_topk_f017_l2/ref_0.bin

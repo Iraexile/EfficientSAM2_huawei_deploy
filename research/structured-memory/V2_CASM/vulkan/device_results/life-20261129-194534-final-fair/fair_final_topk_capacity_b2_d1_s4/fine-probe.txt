@@ -1,0 +1,768 @@
+CAPACITY_TRIAL pages=1949
+DEVICE name=Maleoon 920 api=4206901 driver=3104880233 vendor=6629 device=536875008 compute_queue=0
+LIMITS storage_range=1073741824 storage_offset_alignment=256 noncoherent_atom=64 timestamp_period=156.25 timestamp_bits=64 workgroup_invocations=512 max_x=512 fence_core=1
+HEAP 0 bytes=16015036416 flags=1
+HEAP 1 bytes=671088640 flags=1
+MEMORY_TYPE 0 heap=0 flags=7
+MEMORY_TYPE 1 heap=0 flags=11
+MEMORY_TYPE 2 heap=0 flags=17
+MEMORY_TYPE 3 heap=1 flags=33
+SUBGROUP size=64 stages=48 operations=511
+TIMELINE supported=1 enabled=0
+BUFFER logical=7983104 allocation_request=7983104 binding_alignment=256 type=0 flags=7
+BUFFER logical=4194304 allocation_request=4194304 binding_alignment=256 type=0 flags=7
+BUFFER logical=67108864 allocation_request=67108864 binding_alignment=256 type=0 flags=7
+BUFFER logical=67108864 allocation_request=67108864 binding_alignment=256 type=0 flags=7
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+BUFFER logical=1792 allocation_request=1792 binding_alignment=256 type=0 flags=7
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+BUFFER logical=1792 allocation_request=1792 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=0 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=131456 allocation_request=131456 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=0 generation=1
+SUBMIT leases=4
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=256 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=262912 allocation_request=262912 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+SUBMIT leases=8
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=512 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=394368 allocation_request=394368 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+SUBMIT leases=12
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=768 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=525824 allocation_request=525824 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+SUBMIT leases=16
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=1024 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=657280 allocation_request=657280 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=1024 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=1024 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=1024 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=1024 generation=1
+SUBMIT leases=20
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=1280 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=788736 allocation_request=788736 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=1024 generation=1
+LEASE phase=recorded block=1280 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=1024 generation=1
+LEASE phase=recorded block=1280 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=1024 generation=1
+LEASE phase=recorded block=1280 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=1024 generation=1
+LEASE phase=recorded block=1280 generation=1
+SUBMIT leases=24
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=1536 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=307900 allocation_request=307900 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=1792 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=1825 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=1857 generation=1
+LEASE phase=recorded block=1024 generation=1
+LEASE phase=recorded block=1888 generation=1
+LEASE phase=recorded block=1280 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1792 generation=1
+LEASE phase=recorded block=1825 generation=1
+LEASE phase=recorded block=1857 generation=1
+LEASE phase=recorded block=1888 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=1536 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1792 generation=1
+LEASE phase=recorded block=1825 generation=1
+LEASE phase=recorded block=1857 generation=1
+LEASE phase=recorded block=1888 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=1536 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1792 generation=1
+LEASE phase=recorded block=1825 generation=1
+LEASE phase=recorded block=1857 generation=1
+LEASE phase=recorded block=1888 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=1536 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1792 generation=1
+LEASE phase=recorded block=1825 generation=1
+LEASE phase=recorded block=1857 generation=1
+LEASE phase=recorded block=1888 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=1536 generation=1
+SUBMIT leases=38
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=256 generation=2
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=299456 allocation_request=299456 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=1536 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1825 generation=1
+LEASE phase=recorded block=1857 generation=1
+LEASE phase=recorded block=1888 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=256 generation=2
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1825 generation=1
+LEASE phase=recorded block=1857 generation=1
+LEASE phase=recorded block=1888 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=256 generation=2
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1825 generation=1
+LEASE phase=recorded block=1857 generation=1
+LEASE phase=recorded block=1888 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=256 generation=2
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1825 generation=1
+LEASE phase=recorded block=1857 generation=1
+LEASE phase=recorded block=1888 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=256 generation=2
+SUBMIT leases=30
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=542 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=299440 allocation_request=299440 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=256 generation=2
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1857 generation=1
+LEASE phase=recorded block=1888 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=542 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1857 generation=1
+LEASE phase=recorded block=1888 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=542 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1857 generation=1
+LEASE phase=recorded block=1888 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=542 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1857 generation=1
+LEASE phase=recorded block=1888 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=542 generation=1
+SUBMIT leases=30
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=256 generation=3
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=299468 allocation_request=299468 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=542 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1888 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=256 generation=3
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1888 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=256 generation=3
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1888 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=256 generation=3
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1888 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=256 generation=3
+SUBMIT leases=30
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=542 generation=2
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=299492 allocation_request=299492 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=256 generation=3
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=542 generation=2
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=542 generation=2
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=542 generation=2
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=1919 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=542 generation=2
+SUBMIT leases=30
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=256 generation=4
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=299448 allocation_request=299448 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=542 generation=2
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=256 generation=4
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=256 generation=4
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=256 generation=4
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=512 generation=2
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=256 generation=4
+SUBMIT leases=30
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=542 generation=3
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=299428 allocation_request=299428 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=256 generation=4
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=542 generation=3
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=542 generation=3
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=542 generation=3
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=798 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=542 generation=3
+SUBMIT leases=30
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=256 generation=5
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=299404 allocation_request=299404 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=542 generation=3
+LEASE phase=recorded block=798 generation=2
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=798 generation=2
+LEASE phase=recorded block=256 generation=5
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=798 generation=2
+LEASE phase=recorded block=256 generation=5
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=798 generation=2
+LEASE phase=recorded block=256 generation=5
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=828 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=798 generation=2
+LEASE phase=recorded block=256 generation=5
+SUBMIT leases=30
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=542 generation=4
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=299516 allocation_request=299516 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=256 generation=5
+LEASE phase=recorded block=827 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=798 generation=2
+LEASE phase=recorded block=827 generation=1
+LEASE phase=recorded block=542 generation=4
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=798 generation=2
+LEASE phase=recorded block=827 generation=1
+LEASE phase=recorded block=542 generation=4
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=798 generation=2
+LEASE phase=recorded block=827 generation=1
+LEASE phase=recorded block=542 generation=4
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=858 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=798 generation=2
+LEASE phase=recorded block=827 generation=1
+LEASE phase=recorded block=542 generation=4
+SUBMIT leases=30
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=256 generation=6
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=299468 allocation_request=299468 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=542 generation=4
+LEASE phase=recorded block=858 generation=2
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=798 generation=2
+LEASE phase=recorded block=827 generation=1
+LEASE phase=recorded block=858 generation=2
+LEASE phase=recorded block=256 generation=6
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=798 generation=2
+LEASE phase=recorded block=827 generation=1
+LEASE phase=recorded block=858 generation=2
+LEASE phase=recorded block=256 generation=6
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=798 generation=2
+LEASE phase=recorded block=827 generation=1
+LEASE phase=recorded block=858 generation=2
+LEASE phase=recorded block=256 generation=6
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=889 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=798 generation=2
+LEASE phase=recorded block=827 generation=1
+LEASE phase=recorded block=858 generation=2
+LEASE phase=recorded block=256 generation=6
+SUBMIT leases=30
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=542 generation=5
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=299496 allocation_request=299496 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=256 generation=6
+LEASE phase=recorded block=888 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=798 generation=2
+LEASE phase=recorded block=827 generation=1
+LEASE phase=recorded block=858 generation=2
+LEASE phase=recorded block=888 generation=1
+LEASE phase=recorded block=542 generation=5
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=798 generation=2
+LEASE phase=recorded block=827 generation=1
+LEASE phase=recorded block=858 generation=2
+LEASE phase=recorded block=888 generation=1
+LEASE phase=recorded block=542 generation=5
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=798 generation=2
+LEASE phase=recorded block=827 generation=1
+LEASE phase=recorded block=858 generation=2
+LEASE phase=recorded block=888 generation=1
+LEASE phase=recorded block=542 generation=5
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=512 generation=3
+LEASE phase=recorded block=798 generation=2
+LEASE phase=recorded block=827 generation=1
+LEASE phase=recorded block=858 generation=2
+LEASE phase=recorded block=888 generation=1
+LEASE phase=recorded block=542 generation=5
+SUBMIT leases=30
+FENCE_COMPLETE
+LIFECYCLE_CORRECTNESS_PASS baseline=2 depth=1
+PROCESS VmHWM:	  247060 kB
+PROCESS VmRSS:	  169324 kB
+CAPACITY_TRIAL pages=1948
+DEVICE name=Maleoon 920 api=4206901 driver=3104880233 vendor=6629 device=536875008 compute_queue=0
+LIMITS storage_range=1073741824 storage_offset_alignment=256 noncoherent_atom=64 timestamp_period=156.25 timestamp_bits=64 workgroup_invocations=512 max_x=512 fence_core=1
+HEAP 0 bytes=16015036416 flags=1
+HEAP 1 bytes=671088640 flags=1
+MEMORY_TYPE 0 heap=0 flags=7
+MEMORY_TYPE 1 heap=0 flags=11
+MEMORY_TYPE 2 heap=0 flags=17
+MEMORY_TYPE 3 heap=1 flags=33
+SUBGROUP size=64 stages=48 operations=511
+TIMELINE supported=1 enabled=0
+BUFFER logical=7979008 allocation_request=7979008 binding_alignment=256 type=0 flags=7
+BUFFER logical=4194304 allocation_request=4194304 binding_alignment=256 type=0 flags=7
+BUFFER logical=67108864 allocation_request=67108864 binding_alignment=256 type=0 flags=7
+BUFFER logical=67108864 allocation_request=67108864 binding_alignment=256 type=0 flags=7
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+BUFFER logical=1792 allocation_request=1792 binding_alignment=256 type=0 flags=7
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+BUFFER logical=1792 allocation_request=1792 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=0 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=131456 allocation_request=131456 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=0 generation=1
+SUBMIT leases=4
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=256 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=262912 allocation_request=262912 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+SUBMIT leases=8
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=512 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=394368 allocation_request=394368 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+SUBMIT leases=12
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=768 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=525824 allocation_request=525824 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+SUBMIT leases=16
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=1024 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=657280 allocation_request=657280 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=1024 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=1024 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=1024 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=1024 generation=1
+SUBMIT leases=20
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=1280 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+BUFFER logical=788736 allocation_request=788736 binding_alignment=256 type=0 flags=7
+SUBMIT leases=0
+FENCE_COMPLETE
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=1024 generation=1
+LEASE phase=recorded block=1280 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=1024 generation=1
+LEASE phase=recorded block=1280 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=1024 generation=1
+LEASE phase=recorded block=1280 generation=1
+LEASE phase=recorded block=0 generation=1
+LEASE phase=recorded block=256 generation=1
+LEASE phase=recorded block=512 generation=1
+LEASE phase=recorded block=768 generation=1
+LEASE phase=recorded block=1024 generation=1
+LEASE phase=recorded block=1280 generation=1
+SUBMIT leases=24
+FENCE_COMPLETE
+BUFFER logical=1048576 allocation_request=1048576 binding_alignment=256 type=0 flags=7
+LEASE phase=recorded block=1536 generation=1
+SUBMIT leases=1
+FENCE_COMPLETE
+CAPACITY_ORACLE_BOUNDARY_PASS baseline=2 depth=1 min_feature_bytes=7983104 granularity=4096 exhaustive_oracle_candidates=8192
+APP_CASM_EXIT=0

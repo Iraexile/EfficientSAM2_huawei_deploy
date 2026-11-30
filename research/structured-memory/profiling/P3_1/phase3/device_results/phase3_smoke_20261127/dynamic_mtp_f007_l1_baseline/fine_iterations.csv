@@ -1,0 +1,3 @@
+graph,iteration,phase,input_prepare_ms,sum_layer_gpu_ms,host_encode_ms,host_submit_wait_ms,readback_ms,compare_save_ms,diagnostic_wall_ms,peak_requested_bytes,checkpoints,iteration_result
+dynamic_mtp_f007_l1_baseline,0,cold,33.814062,3145.29260225,89.512032,3152.668594,17.920938,320.254063,3635.624531,315011072,2,0
+dynamic_mtp_f007_l1_baseline,1,warmup,24.285313,3138.49300625,0.490156,3149.658594,36.850625,392.640312,3625.39,315011072,2,0

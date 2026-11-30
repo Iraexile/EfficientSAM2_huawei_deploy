@@ -1,0 +1,9 @@
+graph,layer_index,layer_name,layer_type,iteration,phase,gpu_ms,host_encode_ms,host_submit_wait_ms,query_read_ms,timestamp0,timestamp1,timestamp_period_ns,timestamp_valid_bits,workgroups,dispatch_count,barrier_count,command_buffer_count,queue_submit_count,fence_wait_count,alloc_live_bytes,alloc_peak_bytes,scope
+dynamic_topk_f007_l0_baseline,3,sdpa_3,SDPA,0,cold,1883.351296,24.782344,1885.322188,0.019844,3172763082433,3172775135881,156.25,64,0,6,16,1,1,1,50429952,201818112,VULKAN_FORWARD_PLUS_UNPACK
+dynamic_topk_f007_l0_baseline,4,permute_1,Permute,0,cold,2.77703125,0.16375,6.529063,0.053594,3172777258130,3172777275903,156.25,64,0,2,6,1,1,1,31506432,201818112,VULKAN_FORWARD_PLUS_UNPACK
+dynamic_topk_f007_l0_baseline,5,reshape_2,Reshape,0,cold,0,0.035156,0,0,,,156.25,64,0,0,0,0,0,0,27312128,201818112,GPU_BUFFER_METADATA_ALIAS
+dynamic_topk_f007_l0_baseline,6,gemm_0,Gemm,0,cold,16.399844,0.400938,22.658907,0.020625,3172777323280,3172777428239,156.25,64,0,3,11,1,1,1,31506432,201818112,VULKAN_FORWARD_PLUS_UNPACK
+dynamic_topk_f007_l0_baseline,3,sdpa_3,SDPA,1,warmup,1909.478016,0.449531,1912.691406,0.02,3172778814865,3172791035524,156.25,64,0,6,16,1,1,1,50429952,201818112,VULKAN_FORWARD_PLUS_UNPACK
+dynamic_topk_f007_l0_baseline,4,permute_1,Permute,1,warmup,2.78234375,0.14625,6.411406,0.044531,3172792743466,3172792761273,156.25,64,0,2,6,1,1,1,31506432,201818112,VULKAN_FORWARD_PLUS_UNPACK
+dynamic_topk_f007_l0_baseline,5,reshape_2,Reshape,1,warmup,0,0.030156,0,0,,,156.25,64,0,0,0,0,0,0,27312128,201818112,GPU_BUFFER_METADATA_ALIAS
+dynamic_topk_f007_l0_baseline,6,gemm_0,Gemm,1,warmup,17.96875,0.265157,21.864219,0.025313,3172792788355,3172792903355,156.25,64,0,3,11,1,1,1,31506432,201818112,VULKAN_FORWARD_PLUS_UNPACK
