@@ -1,0 +1,54 @@
+{
+  "figures": [
+    {
+      "figure": "C01_layer_to_layer_error_propagation_matrix.pdf",
+      "text_returncode": 0,
+      "text_output": "{\n  \"pdf\": \"C:\\\\Users\\\\hp\\\\EfficientSAM2\\\\pc\\\\structured_memory\\\\v3_layer_sensitivity\\\\figures\\\\C01_layer_to_layer_error_propagation_matrix.pdf\",\n  \"auditable\": true,\n  \"minimum_required_pt\": 5.0,\n  \"minimum_found_pt\": 5.5,\n  \"text_run_count\": 17,\n  \"below_minimum_count\": 0,\n  \"below_minimum\": [],\n  \"warnings\": []\n}",
+      "text_stderr": "",
+      "collision_returncode": 0,
+      "collision_verdict": "PASS",
+      "collision_summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      },
+      "collision_stdout": "Nature Figure Rendered Collision Audit\npdf: C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_layer_sensitivity\\figures\\C01_layer_to_layer_error_propagation_matrix.pdf\npages: 1\nvisible text boxes: 75\nstroke paths: 39\n\n\nsummary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays\nverdict: PASS\nnote: contained overlays can be intentional; WARN findings need final-size visual review",
+      "collision_stderr": ""
+    },
+    {
+      "figure": "C02_intervention_layer_mask_agreement.pdf",
+      "text_returncode": 0,
+      "text_output": "{\n  \"pdf\": \"C:\\\\Users\\\\hp\\\\EfficientSAM2\\\\pc\\\\structured_memory\\\\v3_layer_sensitivity\\\\figures\\\\C02_intervention_layer_mask_agreement.pdf\",\n  \"auditable\": true,\n  \"minimum_required_pt\": 5.0,\n  \"minimum_found_pt\": 6.0,\n  \"text_run_count\": 17,\n  \"below_minimum_count\": 0,\n  \"below_minimum\": [],\n  \"warnings\": []\n}",
+      "text_stderr": "",
+      "collision_returncode": 0,
+      "collision_verdict": "PASS",
+      "collision_summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 2,
+        "contained_image_overlays": 0
+      },
+      "collision_stdout": "Nature Figure Rendered Collision Audit\npdf: C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_layer_sensitivity\\figures\\C02_intervention_layer_mask_agreement.pdf\npages: 1\nvisible text boxes: 40\nstroke paths: 67\n\n\nsummary: 0 fail, 0 warn, 2 contained fill overlays, 0 contained image overlays\nverdict: PASS\nnote: contained overlays can be intentional; WARN findings need final-size visual review",
+      "collision_stderr": ""
+    },
+    {
+      "figure": "C03_intermediate_feature_error_trajectories.pdf",
+      "text_returncode": 0,
+      "text_output": "{\n  \"pdf\": \"C:\\\\Users\\\\hp\\\\EfficientSAM2\\\\pc\\\\structured_memory\\\\v3_layer_sensitivity\\\\figures\\\\C03_intermediate_feature_error_trajectories.pdf\",\n  \"auditable\": true,\n  \"minimum_required_pt\": 5.0,\n  \"minimum_found_pt\": 5.5,\n  \"text_run_count\": 13,\n  \"below_minimum_count\": 0,\n  \"below_minimum\": [],\n  \"warnings\": []\n}",
+      "text_stderr": "",
+      "collision_returncode": 0,
+      "collision_verdict": "PASS",
+      "collision_summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      },
+      "collision_stdout": "Nature Figure Rendered Collision Audit\npdf: C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_layer_sensitivity\\figures\\C03_intermediate_feature_error_trajectories.pdf\npages: 1\nvisible text boxes: 72\nstroke paths: 169\n\n\nsummary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays\nverdict: PASS\nnote: contained overlays can be intentional; WARN findings need final-size visual review",
+      "collision_stderr": ""
+    }
+  ],
+  "all_pass": true,
+  "note": "Automated QA complements, but does not replace, final-size visual inspection."
+}

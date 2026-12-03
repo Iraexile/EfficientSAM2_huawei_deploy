@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "intervention_count": 8,
+  "ordinary_detailed_controls_bitwise": true,
+  "all_pre_intervention_features_bitwise": true,
+  "all_condition_memory_unmodified": true,
+  "all_event_counts_four": true,
+  "all_oracle_counts_one_at_target": true,
+  "no_empty_or_new_target_loss": true,
+  "L0_lowest_iou_both_frames": true,
+  "L0_largest_logits_relative_l2_both_frames": true,
+  "F14_F7_L0_local_ca_ratio": 1.010686460683575,
+  "F14_F7_L0_memory_attention_ratio": 1.030301059160979,
+  "F14_F7_L0_logits_relative_l2_ratio": 9.589850120651603,
+  "c4_equal_amplitude_injection": "NOT RUN",
+  "scope": "Two frames in one video; one run per intervention; E0 agreement, no ground truth or statistical generalization.",
+  "phase_d": "NOT EXECUTED / NOT AUTHORIZED",
+  "source_validation_status": "PASS"
+}
