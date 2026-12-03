@@ -1,0 +1,28 @@
+{
+  "experiment": "V3-MVP02",
+  "created_utc": "2026-12-03T14:51:38.261407+00:00",
+  "git_branch": "research/v3-layer-sensitivity-mvp02",
+  "git_head_at_phase_a": "e6b330e5eb49ba955982d806d0b70f757f08a3d4",
+  "base_commit": "e6b330e5eb49ba955982d806d0b70f757f08a3d4",
+  "target_remote": "https://github.com/Iraexile/EfficientSAM2_huawei_deploy.git",
+  "scope": "Phases A/B/C only; Phase D not authorized",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "gpu_capability": [
+      12,
+      0
+    ],
+    "gpu_memory_bytes": 12792365056,
+    "torch_num_threads": 24,
+    "tf32_matmul": false,
+    "tf32_cudnn": false,
+    "deterministic_algorithms": false
+  },
+  "evidence_input_count": 147,
+  "ground_truth_available": false
+}

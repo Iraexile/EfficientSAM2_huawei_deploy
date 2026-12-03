@@ -1,0 +1,55 @@
+{
+  "run_id": "topk_O1_F7_budgets_128_192_160_256",
+  "event_count": 4,
+  "target_event_count": 4,
+  "events": [
+    {
+      "layer": 0,
+      "block_budget": 128,
+      "pre_smr_input_nk": 28700,
+      "history_token_count": 1020,
+      "actual_nk": 7192,
+      "expected_nk": 7192,
+      "original_path": false,
+      "oracle_probe_count": 1,
+      "ok": true
+    },
+    {
+      "layer": 1,
+      "block_budget": 192,
+      "pre_smr_input_nk": 28700,
+      "history_token_count": 1020,
+      "actual_nk": 8216,
+      "expected_nk": 8216,
+      "original_path": false,
+      "oracle_probe_count": 1,
+      "ok": true
+    },
+    {
+      "layer": 2,
+      "block_budget": 160,
+      "pre_smr_input_nk": 28700,
+      "history_token_count": 1020,
+      "actual_nk": 7704,
+      "expected_nk": 7704,
+      "original_path": false,
+      "oracle_probe_count": 1,
+      "ok": true
+    },
+    {
+      "layer": 3,
+      "block_budget": 256,
+      "pre_smr_input_nk": 28700,
+      "history_token_count": 1020,
+      "actual_nk": 9240,
+      "expected_nk": 9240,
+      "original_path": true,
+      "oracle_probe_count": 0,
+      "ok": true
+    }
+  ],
+  "finite_outputs": true,
+  "full_layer_direct_recompute_bitwise": true,
+  "full_layer_output_sink_bitwise": true,
+  "status": "PASS"
+}

@@ -1,0 +1,119 @@
+{
+  "layer_count": 4,
+  "same_config_template": true,
+  "layer_specific_structural_branch": false,
+  "layer_idx_role": "selects mem_masks[layer_idx] and propagates the sequential layer index; not a network-structure switch",
+  "independent_parameter_storage": true,
+  "parameter_hash_checks": [
+    {
+      "parameter_suffix": "self_attn.q_proj.weight",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "self_attn.q_proj.bias",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "self_attn.k_proj.weight",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "self_attn.k_proj.bias",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "self_attn.v_proj.weight",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "self_attn.v_proj.bias",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "self_attn.out_proj.weight",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "self_attn.out_proj.bias",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "cross_attn_image.q_proj.weight",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "cross_attn_image.q_proj.bias",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "cross_attn_image.k_proj.weight",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "cross_attn_image.k_proj.bias",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "cross_attn_image.v_proj.weight",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "cross_attn_image.v_proj.bias",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "cross_attn_image.out_proj.weight",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "cross_attn_image.out_proj.bias",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "linear1.weight",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "linear1.bias",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "linear2.weight",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "linear2.bias",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "norm1.weight",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "norm1.bias",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "norm2.weight",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "norm2.bias",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "norm3.weight",
+      "distinct_hash_count": 4
+    },
+    {
+      "parameter_suffix": "norm3.bias",
+      "distinct_hash_count": 4
+    }
+  ],
+  "query_state": "current visual feature + 0.1*curr_pos, then sequential self-attention, cross-attention residual and FFN; layer l+1 receives layer l output",
+  "memory_sharing": "the same detached memory and memory_pos tensors are passed to every layer",
+  "projection_rope": "each layer has independent trained projections and identical configured RoPE dimensions; spatial+temporal memory PE is shared, object pointers are tail tokens excluded from RoPE",
+  "smr_fifo": "four recent-frame attention maps generate four masks; per-object stack retains five entries and each layer consumes its own mask",
+  "decoder_and_feedback": "fourth-layer output is final-normed and reshaped into pix_feat for SAM mask decoder; predicted masks then enter memory encoder and later-frame FIFO/state",
+  "functional_role_caution": "No source evidence assigns identity recognition to L0 or refinement to L1-L3."
+}

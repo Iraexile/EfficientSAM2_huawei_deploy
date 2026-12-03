@@ -1,0 +1,5 @@
+layer_id,layer_class,cross_attention_class,self_attention_class,d_model,dim_feedforward,num_heads,head_dim,q_proj_shape,k_proj_shape,v_proj_shape,out_proj_shape,rope_k_repeat,rope_theta,rope_feat_sizes,pos_enc_at_attn,pos_enc_at_cross_attn_keys,pos_enc_at_cross_attn_queries,activation
+0,WB_MemoryAttentionLayer,WB_RoPEAttention_ca,WB_RoPEAttention_sa,256,2048,1,256,"[256, 256]","[256, 64]","[256, 64]","[256, 256]",True,10000.0,"[64, 64]",False,True,False,relu
+1,WB_MemoryAttentionLayer,WB_RoPEAttention_ca,WB_RoPEAttention_sa,256,2048,1,256,"[256, 256]","[256, 64]","[256, 64]","[256, 256]",True,10000.0,"[64, 64]",False,True,False,relu
+2,WB_MemoryAttentionLayer,WB_RoPEAttention_ca,WB_RoPEAttention_sa,256,2048,1,256,"[256, 256]","[256, 64]","[256, 64]","[256, 256]",True,10000.0,"[64, 64]",False,True,False,relu
+3,WB_MemoryAttentionLayer,WB_RoPEAttention_ca,WB_RoPEAttention_sa,256,2048,1,256,"[256, 256]","[256, 64]","[256, 64]","[256, 256]",True,10000.0,"[64, 64]",False,True,False,relu

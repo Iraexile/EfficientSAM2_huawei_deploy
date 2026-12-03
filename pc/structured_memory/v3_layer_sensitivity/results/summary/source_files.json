@@ -1,0 +1,44 @@
+[
+  {
+    "path": "pc/vendor/Efficient-SAM2/sam2/modeling/memory_attention.py",
+    "lines": "18-120,124-185",
+    "scope": "cloned layer structure; sequential state; shared memory",
+    "sha256": "0dee241ad93a5070f42d3985adfb83dabe5b57300c7905485c67e2c706b62901"
+  },
+  {
+    "path": "pc/vendor/Efficient-SAM2/sam2/modeling/sam/transformer.py",
+    "lines": "191-258,321-389",
+    "scope": "Q/K/V/output projections and RoPE attention",
+    "sha256": "a93d5f263c337a71c4f96d7c96083987030008bafb11839a4e2b6496da1012e3"
+  },
+  {
+    "path": "pc/vendor/Efficient-SAM2/build_model/window_bypass.py",
+    "lines": "1191-1255,1305-1404,1661-1705,1710-1838",
+    "scope": "actual SMR path, layer_idx, per-layer masks and RoPE",
+    "sha256": "a750612a24aedf96e7de2bb733f455efb2ed0882199ace5481c4e979e42e19db"
+  },
+  {
+    "path": "pc/vendor/Efficient-SAM2/sam2/modeling/sam2_base.py",
+    "lines": "795-1023,1075-1308",
+    "scope": "memory concat, temporal/object positions, mask decoder, FIFO update",
+    "sha256": "76746db7be106fadd004070337c456a988da2574fa62c92d443aa9220f1369b3"
+  },
+  {
+    "path": "pc/vendor/Efficient-SAM2/sam2/modeling/sam2_utils.py",
+    "lines": "19-61,64-89",
+    "scope": "conditioning-frame selection, temporal PE and deep clones",
+    "sha256": "e35bbf13bc2e544a0272cd3f9539af38a752676ac3cd744be31cd8220afee804"
+  },
+  {
+    "path": "pc/vendor/Efficient-SAM2/sam2/configs/sam2.1/sam2.1_hiera_t.yaml",
+    "lines": "29-60,87-108",
+    "scope": "four-layer Tiny configuration and common dimensions",
+    "sha256": "f932eac1c6241e910031b2f000a81cd9f8a8d4896e2277ab5ffb721f378b188d"
+  },
+  {
+    "path": "pc/structured_memory/v3_selector/src/runtime.py",
+    "lines": "126-234",
+    "scope": "MVP01 online Oracle and hard-coded 128-block issue",
+    "sha256": "f3eaafea3072e8f1ab9ea475100e7294ee4e4859f7f758c2478b29a3845e3681"
+  }
+]

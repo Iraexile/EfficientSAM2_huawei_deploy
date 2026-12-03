@@ -1,0 +1,187 @@
+{
+  "phase": "A",
+  "status": "PASS",
+  "layer_count": 4,
+  "weight_module_rows": 52,
+  "spectrum_rows": 8716,
+  "supported_budget_probe": [
+    256,
+    192,
+    160,
+    128
+  ],
+  "full_control": {
+    "run_id": "topk_E0_layer_budgets_256",
+    "frames": 18,
+    "p0_final_masks_bitwise": true,
+    "generated_fifo_count": 64,
+    "generated_fifo_bitwise": true,
+    "consumed_fifo_count": 44,
+    "consumed_fifo_bitwise": true,
+    "selector_event_count": 44,
+    "all_256_layers_use_original_path": true,
+    "condition_memory_unmodified": true,
+    "condition_memory_sha256_before": "966a7860fdce213fade63fb06ccefb5dfd82439d9db472b7e700fb6371ef8e94",
+    "condition_memory_sha256_after": "966a7860fdce213fade63fb06ccefb5dfd82439d9db472b7e700fb6371ef8e94"
+  },
+  "frozen_budget_cases": [
+    {
+      "case": "topk_f007_l0",
+      "layer": 0,
+      "block_budget": 128,
+      "selected_token_count": 2048,
+      "actual_nk": 7192,
+      "expected_nk": 7192,
+      "nk_reduced_by": 2048,
+      "history_frame_token_counts": [
+        204,
+        204,
+        204,
+        204,
+        204
+      ],
+      "history_mask_mapping_ok": true,
+      "finite_output": true,
+      "relative_l2_to_frozen_reference": 0.27111247181892395,
+      "full_path_bitwise_reference": null,
+      "status": "PASS"
+    },
+    {
+      "case": "topk_f007_l1",
+      "layer": 1,
+      "block_budget": 192,
+      "selected_token_count": 3072,
+      "actual_nk": 8216,
+      "expected_nk": 8216,
+      "nk_reduced_by": 1024,
+      "history_frame_token_counts": [
+        204,
+        204,
+        204,
+        204,
+        204
+      ],
+      "history_mask_mapping_ok": true,
+      "finite_output": true,
+      "relative_l2_to_frozen_reference": 0.023458560928702354,
+      "full_path_bitwise_reference": null,
+      "status": "PASS"
+    },
+    {
+      "case": "topk_f007_l2",
+      "layer": 2,
+      "block_budget": 160,
+      "selected_token_count": 2560,
+      "actual_nk": 7704,
+      "expected_nk": 7704,
+      "nk_reduced_by": 1536,
+      "history_frame_token_counts": [
+        204,
+        204,
+        204,
+        204,
+        204
+      ],
+      "history_mask_mapping_ok": true,
+      "finite_output": true,
+      "relative_l2_to_frozen_reference": 0.023705773055553436,
+      "full_path_bitwise_reference": null,
+      "status": "PASS"
+    },
+    {
+      "case": "topk_f007_l3",
+      "layer": 3,
+      "block_budget": 256,
+      "selected_token_count": 4096,
+      "actual_nk": 9240,
+      "expected_nk": 9240,
+      "nk_reduced_by": 0,
+      "history_frame_token_counts": [
+        204,
+        204,
+        204,
+        204,
+        204
+      ],
+      "history_mask_mapping_ok": true,
+      "finite_output": true,
+      "relative_l2_to_frozen_reference": 0.0,
+      "full_path_bitwise_reference": true,
+      "status": "PASS"
+    }
+  ],
+  "online_mixed_budget": {
+    "run_id": "topk_O1_F7_budgets_128_192_160_256",
+    "event_count": 4,
+    "target_event_count": 4,
+    "events": [
+      {
+        "layer": 0,
+        "block_budget": 128,
+        "pre_smr_input_nk": 28700,
+        "history_token_count": 1020,
+        "actual_nk": 7192,
+        "expected_nk": 7192,
+        "original_path": false,
+        "oracle_probe_count": 1,
+        "ok": true
+      },
+      {
+        "layer": 1,
+        "block_budget": 192,
+        "pre_smr_input_nk": 28700,
+        "history_token_count": 1020,
+        "actual_nk": 8216,
+        "expected_nk": 8216,
+        "original_path": false,
+        "oracle_probe_count": 1,
+        "ok": true
+      },
+      {
+        "layer": 2,
+        "block_budget": 160,
+        "pre_smr_input_nk": 28700,
+        "history_token_count": 1020,
+        "actual_nk": 7704,
+        "expected_nk": 7704,
+        "original_path": false,
+        "oracle_probe_count": 1,
+        "ok": true
+      },
+      {
+        "layer": 3,
+        "block_budget": 256,
+        "pre_smr_input_nk": 28700,
+        "history_token_count": 1020,
+        "actual_nk": 9240,
+        "expected_nk": 9240,
+        "original_path": true,
+        "oracle_probe_count": 0,
+        "ok": true
+      }
+    ],
+    "finite_outputs": true,
+    "full_layer_direct_recompute_bitwise": true,
+    "full_layer_output_sink_bitwise": true,
+    "status": "PASS"
+  },
+  "phase_d": "NOT EXECUTED / NOT AUTHORIZED",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "gpu_capability": [
+      12,
+      0
+    ],
+    "gpu_memory_bytes": 12792365056,
+    "torch_num_threads": 24,
+    "tf32_matmul": false,
+    "tf32_cudnn": false,
+    "deterministic_algorithms": false
+  },
+  "wall_time_s_quality_only_not_profiling": 8.983788967132568
+}
