@@ -35,8 +35,8 @@ def explicit_attention(module, q, k, v, return_probs=False):
     return out, attn
 
 
-def gather_condition(k, v, token_indices: torch.Tensor):
-    index = token_indices.to(device=k.device, dtype=torch.long)
+def gather_condition(k, v, token_indices):
+    index = torch.as_tensor(token_indices, device=k.device, dtype=torch.long)
     k_cond = k[:, :, :4096, :].index_select(2, index)
     v_cond = v[:, :, :4096, :].index_select(2, index)
     return (
@@ -61,7 +61,7 @@ def oracle_scores(probs: torch.Tensor, v: torch.Tensor, query_chunk: int = 32) -
     cond_mass_parts = []
     min_denominator = float("inf")
     permutation = torch.from_numpy(BLOCK_TOKENS.reshape(-1)).to(probs.device)
-    v_blocks = v[0, 0, :NUM_TOKENS].index_select(0, permutation)
+    v_blocks = v[0, 0, :NUM_TOKENS].index_select(0, permutation).reshape(NUM_BLOCKS, 16, v.shape[-1])
     for start in range(0, nq, query_chunk):
         end = min(start + query_chunk, nq)
         p = probs[0, 0, start:end]
@@ -70,7 +70,7 @@ def oracle_scores(probs: torch.Tensor, v: torch.Tensor, query_chunk: int = 32) -
         cond_mass_parts.append(p_cond.sum(dim=1))
         p_blocks = p_cond.index_select(1, permutation).reshape(end - start, NUM_BLOCKS, 16)
         mass = p_blocks.sum(dim=-1)
-        contribution = torch.einsum("qbt,td->qbd", p_blocks, v_blocks)
+        contribution = torch.einsum("qbt,btd->qbd", p_blocks, v_blocks)
         output = torch.einsum("qk,kd->qd", p, v[0, 0])
         denominator = 1.0 - mass
         min_denominator = min(min_denominator, float(denominator.min()))
@@ -99,7 +99,7 @@ def validate_ablation_identity(module, case: dict, baseline_attn, block_ids, blo
         removed = torch.from_numpy(BLOCK_TOKENS[int(block_id)]).to(case["q"].device)
         keep_np = np.setdiff1d(np.arange(NUM_TOKENS), removed.cpu().numpy(), assume_unique=True)
         direct_attn = replay_selection(module, case, keep_np)[1]
-        direct_rms = torch.sqrt((baseline_attn - direct_attn).square().mean()).item()
+        direct_rms = torch.sqrt((baseline_attn - direct_attn).square().sum() / nq).item()
         predicted = float(block_scores[int(block_id)])
         records.append({
             "block_id": int(block_id),
@@ -141,21 +141,21 @@ def error_metrics(candidate: torch.Tensor, reference: torch.Tensor) -> dict:
     }
 
 
-def mass_metrics(scores: dict, token_indices: np.ndarray) -> dict:
+def mass_metrics(scores: dict, probs: torch.Tensor, token_indices: np.ndarray) -> dict:
     token_mass = scores["token_mass"]
     indices = torch.as_tensor(token_indices, dtype=torch.long, device=token_mass.device)
     cond_mass = scores["query_cond_mass"]
     cond_mean = float(cond_mass.mean())
     selected = float(token_mass[indices].sum())
-    excluded_query = cond_mass - cond_mass.new_tensor(token_mass[indices]).expand_as(cond_mass) * 0  # shape anchor
-    # Per-query selected mass requires probabilities; it is filled by run_phase_b.
+    selected_per_query = probs[0, 0].index_select(1, indices).sum(dim=1)
+    query_loss = (cond_mass - selected_per_query).detach().float().cpu().numpy()
     return {
         "condition_attention_mass": cond_mean,
         "selected_attention_mass": selected,
         "condition_mass_retention": selected / cond_mean if cond_mean > 0 else None,
         "excluded_global_attention_mass": cond_mean - selected,
-        "query_loss_mass_p50": None,
-        "query_loss_mass_p90": None,
-        "query_loss_mass_p99": None,
-        "query_loss_mass_max": None,
+        "query_loss_mass_p50": float(np.quantile(query_loss, 0.5, method="linear")),
+        "query_loss_mass_p90": float(np.quantile(query_loss, 0.9, method="linear")),
+        "query_loss_mass_p99": float(np.quantile(query_loss, 0.99, method="linear")),
+        "query_loss_mass_max": float(query_loss.max()),
     }

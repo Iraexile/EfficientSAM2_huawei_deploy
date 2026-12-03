@@ -1,0 +1,26 @@
+{
+  "phase": "B3b",
+  "status": "PASS",
+  "row_count": 36,
+  "expected_row_count": 36,
+  "scope": "S1 B50 for Top-K/MTP; O1 B50 for Top-K only",
+  "all_b3b_b3a_bitwise": true,
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "gpu_capability": [
+      12,
+      0
+    ],
+    "gpu_memory_bytes": 12792365056,
+    "torch_num_threads": 24,
+    "tf32_matmul": false,
+    "tf32_cudnn": false,
+    "deterministic_algorithms": false
+  },
+  "wall_time_s": 7.589959621429443
+}

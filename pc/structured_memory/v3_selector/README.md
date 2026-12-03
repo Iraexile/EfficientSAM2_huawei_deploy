@@ -16,7 +16,9 @@ This directory contains the isolated PC/PyTorch experiment for fixed 4×4 select
 
 Phase A: **PASS** — 24/24 frozen full controls bitwise equal; both 18-frame Top-K/MTP full-control runs preserve final masks, generated/consumed SMR masks, and conditioning-memory bits.
 
-See `reports/V3A_BASELINE_REPORT.md` and `validation_summary.json`.
+Phase B: **PASS** — 528 frozen-replay rows (24 E0 + 504 compact candidates), exact budgets, finite outputs, and 96/96 direct O2 identity checks. Thirty-six B3b full-path checks for the follow-up candidates are bitwise equal to B3a. Oracle O1/O2 outperform random at B50 in 12/12 paired cases for each policy; the low-cost S1 spatial prior does not. Adjacent-frame locality and latency remain unmeasured.
+
+See `reports/V3A_BASELINE_REPORT.md`, `reports/V3B_SELECTOR_REPORT.md`, and `validation_summary.json`. The strict analysis bundle is under `results/analysis/`; all six Phase B figures have PNG/PDF/SVG exports under `figures/`.
 
 ## Layout
 

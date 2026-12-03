@@ -1,21 +1,15 @@
 {
-  "phase": "A",
+  "phase": "B",
   "status": "PASS",
-  "offline_cases": 24,
-  "offline_pass": 24,
-  "offline_bitwise": 24,
-  "closed": {
-    "topk": {
-      "pass": true,
-      "mask_bitwise": true,
-      "fifo_all_bitwise": true
-    },
-    "mtp": {
-      "pass": true,
-      "mask_bitwise": true,
-      "fifo_all_bitwise": true
-    }
-  },
+  "case_count": 24,
+  "row_count": 528,
+  "candidate_replay_count": 504,
+  "ablation_identity_checks": 96,
+  "ablation_identity_pass": true,
+  "ablation_max_absolute_difference": 1.4901161193847656e-08,
+  "all_budgets_exact": true,
+  "all_outputs_finite": true,
+  "adjacent_temporal_locality": "NOT EXECUTED: frames 7/12/17 are nonadjacent",
   "environment": {
     "python": "3.12.16",
     "platform": "Windows-11-10.0.26200-SP0",
@@ -33,5 +27,5 @@
     "tf32_cudnn": false,
     "deterministic_algorithms": false
   },
-  "wall_time_s": 11.772326946258545
+  "wall_time_s": 25.73641538619995
 }

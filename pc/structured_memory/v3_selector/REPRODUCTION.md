@@ -8,6 +8,15 @@ pc/.venv/Scripts/python.exe -m unittest discover -s pc/structured_memory/v3_sele
 
 # Phase A: 24 full controls, then Top-K/MTP 18-frame closed loops
 pc/.venv/Scripts/python.exe pc/structured_memory/v3_selector/run_phase_a.py
+
+# Phase B: 24 cases, 504 compact candidate replays
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_selector/run_phase_b.py
+
+# Phase B3b: full pre-projection path for the 36 follow-up configurations
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_selector/run_phase_b3b.py
+
+# Strict analysis and PNG/PDF/SVG figures; uses the managed analysis Python
+python pc/structured_memory/v3_selector/analyze_phase_b.py
 ```
 
 The scripts create outputs only below `pc/structured_memory/v3_selector/`. Phase A exits nonzero on a failed dependency gate. Console logs may contain local paths and are therefore excluded from publication; structured CSV/JSON files are the canonical results.

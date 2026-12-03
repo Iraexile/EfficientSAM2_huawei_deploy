@@ -1,0 +1,218 @@
+{
+  "experiment": "V3B-MVP01",
+  "case_count": 24,
+  "raw_row_count": 528,
+  "candidate_replay_count": 504,
+  "primary_question": "At equal conditioning-token budgets, which fixed 4x4 block selector preserves full-attention outputs better than random, and does the low-cost spatial prior suffice?",
+  "unit_of_analysis": "one frozen policy \u00d7 frame \u00d7 layer case; n=12 cases per policy; R0 seeds averaged within case",
+  "primary_metric": "post-output-projection Relative L2 versus E0; lower is better; epsilon=1e-12",
+  "b50_means": [
+    {
+      "smr_policy": "mtp",
+      "selector_method": "O1",
+      "block_budget": 128,
+      "relative_l2_mean": 0.09584216447547074,
+      "relative_l2_min": 0.0234575625509023,
+      "relative_l2_max": 0.2690130770206451,
+      "condition_mass_retention_mean": 0.8242868279496918,
+      "kv_reduction_mean": 0.18867310310492677
+    },
+    {
+      "smr_policy": "mtp",
+      "selector_method": "O2",
+      "block_budget": 128,
+      "relative_l2_mean": 0.09404014578709995,
+      "relative_l2_min": 0.0234363079071044,
+      "relative_l2_max": 0.2751510143280029,
+      "condition_mass_retention_mean": 0.806203407226295,
+      "kv_reduction_mean": 0.18867310310492677
+    },
+    {
+      "smr_policy": "mtp",
+      "selector_method": "R0",
+      "block_budget": 128,
+      "relative_l2_mean": 0.1595846196222636,
+      "relative_l2_min": 0.06128095338741934,
+      "relative_l2_max": 0.31776291131973267,
+      "condition_mass_retention_mean": 0.5175414608214952,
+      "kv_reduction_mean": 0.18867310310492677
+    },
+    {
+      "smr_policy": "mtp",
+      "selector_method": "S1",
+      "block_budget": 128,
+      "relative_l2_mean": 0.18735754148413733,
+      "relative_l2_min": 0.0431880541145801,
+      "relative_l2_max": 0.54017174243927,
+      "condition_mass_retention_mean": 0.7130508968984323,
+      "kv_reduction_mean": 0.18867310310492677
+    },
+    {
+      "smr_policy": "mtp",
+      "selector_method": "T0",
+      "block_budget": 128,
+      "relative_l2_mean": 0.0647186838711301,
+      "relative_l2_min": 0.020085409283638,
+      "relative_l2_max": 0.1651778817176818,
+      "condition_mass_retention_mean": 0.8647676196874284,
+      "kv_reduction_mean": 0.18867310310492677
+    },
+    {
+      "smr_policy": "topk",
+      "selector_method": "O1",
+      "block_budget": 128,
+      "relative_l2_mean": 0.10513934229190147,
+      "relative_l2_min": 0.022098459303379,
+      "relative_l2_max": 0.2824454605579376,
+      "condition_mass_retention_mean": 0.8228731984135019,
+      "kv_reduction_mean": 0.22119871646134637
+    },
+    {
+      "smr_policy": "topk",
+      "selector_method": "O2",
+      "block_budget": 128,
+      "relative_l2_mean": 0.10118430030221737,
+      "relative_l2_min": 0.0221866443753242,
+      "relative_l2_max": 0.2726909518241882,
+      "condition_mass_retention_mean": 0.8045846207233188,
+      "kv_reduction_mean": 0.22119871646134637
+    },
+    {
+      "smr_policy": "topk",
+      "selector_method": "R0",
+      "block_budget": 128,
+      "relative_l2_mean": 0.16955658193263737,
+      "relative_l2_min": 0.07307576139767959,
+      "relative_l2_max": 0.3334484001000722,
+      "condition_mass_retention_mean": 0.51782056241011,
+      "kv_reduction_mean": 0.22119871646134637
+    },
+    {
+      "smr_policy": "topk",
+      "selector_method": "S1",
+      "block_budget": 128,
+      "relative_l2_mean": 0.2109035365283489,
+      "relative_l2_min": 0.0405189506709575,
+      "relative_l2_max": 0.5730667114257812,
+      "condition_mass_retention_mean": 0.7084749349528529,
+      "kv_reduction_mean": 0.22119871646134637
+    },
+    {
+      "smr_policy": "topk",
+      "selector_method": "T0",
+      "block_budget": 128,
+      "relative_l2_mean": 0.06976496474817391,
+      "relative_l2_min": 0.0189173370599746,
+      "relative_l2_max": 0.1720962822437286,
+      "condition_mass_retention_mean": 0.8639384860388915,
+      "kv_reduction_mean": 0.22119871646134637
+    }
+  ],
+  "condition_attention_mass_range": [
+    0.2040420472621917,
+    0.7743955254554749
+  ],
+  "spearman_by_layer": {
+    "0": {
+      "mean": 0.58720030327306,
+      "min": 0.5816491187914854,
+      "max": 0.5959322785534447
+    },
+    "1": {
+      "mean": 0.912813406004425,
+      "min": 0.8983484493018996,
+      "max": 0.9235043774319064
+    },
+    "2": {
+      "mean": 0.9588685912108033,
+      "min": 0.9521279182879376,
+      "max": 0.9637080853742276
+    },
+    "3": {
+      "mean": 0.9749768730449376,
+      "min": 0.9742432478828104,
+      "max": 0.9764527065690088
+    }
+  },
+  "ablation_identity_checks": 96,
+  "ablation_max_absolute_difference": 1.4901161193847656e-08,
+  "ablation_min_denominator_range": [
+    0.0279738903045654,
+    0.9024232625961304
+  ],
+  "cross_layer_b50_pairwise_jaccard": [
+    {
+      "smr_policy": "mtp",
+      "selector_method": "O1",
+      "mean": 0.48588326045603,
+      "min": 0.4783609329434505,
+      "max": 0.4902722353054624
+    },
+    {
+      "smr_policy": "mtp",
+      "selector_method": "O2",
+      "mean": 0.5572292971148401,
+      "min": 0.5525471150375197,
+      "max": 0.5627673119025361
+    },
+    {
+      "smr_policy": "mtp",
+      "selector_method": "S1",
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    {
+      "smr_policy": "topk",
+      "selector_method": "O1",
+      "mean": 0.4911671794942097,
+      "min": 0.4833365930654161,
+      "max": 0.500551216447819
+    },
+    {
+      "smr_policy": "topk",
+      "selector_method": "O2",
+      "mean": 0.5646221423644685,
+      "min": 0.5584355254848049,
+      "max": 0.5702948159247279
+    },
+    {
+      "smr_policy": "topk",
+      "selector_method": "S1",
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    }
+  ],
+  "nonadjacent_oracle_jaccard_by_gap": [
+    {
+      "selector_method": "O1",
+      "frame_gap": 5,
+      "mean": 0.8850976106180024,
+      "min": 0.6410256410256411,
+      "max": 1.0
+    },
+    {
+      "selector_method": "O1",
+      "frame_gap": 10,
+      "mean": 0.8553025829598099,
+      "min": 0.620253164556962,
+      "max": 0.9692307692307692
+    },
+    {
+      "selector_method": "O2",
+      "frame_gap": 5,
+      "mean": 0.8796525515619296,
+      "min": 0.6410256410256411,
+      "max": 0.9692307692307692
+    },
+    {
+      "selector_method": "O2",
+      "frame_gap": 10,
+      "mean": 0.8464435342341236,
+      "min": 0.6410256410256411,
+      "max": 0.949238578680203
+    }
+  ],
+  "pubfig": "0.3.0"
+}
