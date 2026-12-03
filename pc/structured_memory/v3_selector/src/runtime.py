@@ -14,7 +14,10 @@ import torch
 import torch.nn.functional as F
 
 from .assets import SM_ROOT
-from .block_selection import NUM_TOKENS, SelectionResult
+from .block_selection import (
+    NUM_TOKENS, SelectionResult, indices_from_blocks, make_result, select_scores,
+)
+from .replay import explicit_attention, oracle_scores
 
 import sys
 sys.path.insert(0, str(SM_ROOT))
@@ -115,15 +118,27 @@ def condition_forward(
             "num_obj_ptr_tokens": int(num_k_exclude_rope),
             "condition_mask": condition_mask,
             "combined_position_mask": combined_position_mask,
+            "probabilities": probabilities,
         }
     return out, (recent_scores, recent_values), details
 
 
 def install_condition_selector(
-    predictor, selector: Callable[[int, int, int], SelectionResult], events: list,
-    frame_state: dict,
+    predictor, selector: Optional[Callable[[int, int, int], SelectionResult]], events: list,
+    frame_state: dict, *, oracle_method: Optional[str] = None, output_sink: Optional[list] = None,
+    capture_block_ids: bool = False,
 ):
-    """Install independent wrappers; return a restore callback."""
+    """Install independent wrappers; return a restore callback.
+
+    If oracle_method is O1/O2, scores are computed from a full attention probe of
+    the candidate's own current q/k/v. The selected compact path is then executed
+    normally. No reference-run state is read. Oracle probe cost is not a low-cost
+    selector measurement and must never be omitted from any future timing claim.
+    """
+    if oracle_method not in (None, "O1", "O2"):
+        raise ValueError(f"Unsupported online oracle: {oracle_method}")
+    if oracle_method is None and selector is None:
+        raise ValueError("A selector is required when oracle_method is not set")
     originals = []
 
     for layer_id, layer in enumerate(predictor.memory_attention.layers):
@@ -144,11 +159,36 @@ def install_condition_selector(
                 layer_idx = args[4] if len(args) > 4 else kwargs.get("layer_idx", li)
                 frame = int(frame_state["frame"])
                 non_conditioning = int(mem_masks[layer_idx].sum()) + 4096 + int(num_excl)
-                selection = selector(frame, li, non_conditioning)
+                probe_out = None
+                probe_condition_mass = None
+                if oracle_method is None:
+                    selection = selector(frame, li, non_conditioning)
+                else:
+                    full_blocks = np.arange(256, dtype=np.int64)
+                    full_selection = make_result(
+                        inference_frame_id=frame, layer_id=li, method="Oracle-Full-Probe",
+                        block_budget=256, token_indices=indices_from_blocks(full_blocks),
+                        block_ids=full_blocks, block_scores=None,
+                        non_conditioning_tokens=non_conditioning,
+                    )
+                    probe_out, _, details = condition_forward(
+                        mod, q, k, v, num_excl, layer_idx, full_selection, capture_details=True,
+                    )
+                    scores = oracle_scores(details["probabilities"], details["v_post_rope"])
+                    block_scores = scores[oracle_method.lower()].detach().cpu().numpy()
+                    blocks = select_scores(block_scores, 128)
+                    probe_condition_mass = float(scores["query_cond_mass"].mean())
+                    selection = make_result(
+                        inference_frame_id=frame, layer_id=li, method=oracle_method,
+                        block_budget=128, token_indices=indices_from_blocks(blocks),
+                        block_ids=blocks, block_scores=block_scores,
+                        non_conditioning_tokens=non_conditioning,
+                    )
+                    del details, scores
                 if selection.actual_nk != selection.selected_token_count + int(mem_masks[layer_idx].sum()) + 4096 + num_excl:
                     raise RuntimeError("Selector actual_nk does not match frozen non-condition memory")
                 out, recent, _ = condition_forward(mod, q, k, v, num_excl, layer_idx, selection)
-                events.append({
+                event = {
                     "event": "condition_select",
                     "frame": frame,
                     "layer": li,
@@ -165,7 +205,23 @@ def install_condition_selector(
                     "smr_mask_sha256": __import__("hashlib").sha256(
                         mem_masks[layer_idx].detach().cpu().numpy().tobytes(order="C")
                     ).hexdigest(),
-                })
+                }
+                if capture_block_ids and selection.block_ids is not None:
+                    event["block_ids"] = selection.block_ids.tolist()
+                if probe_out is not None:
+                    event["oracle_uses_candidate_current_state"] = True
+                    event["oracle_full_attention_probes"] = 1
+                    event["oracle_condition_attention_mass"] = probe_condition_mass
+                    event["oracle_probe_relative_l2"] = float(
+                        torch.linalg.vector_norm(out - probe_out)
+                        / (torch.linalg.vector_norm(probe_out) + 1e-12)
+                    )
+                events.append(event)
+                if output_sink is not None:
+                    output_sink.append({
+                        "frame": frame, "layer": li,
+                        "output": out.detach().float().cpu().numpy().copy(),
+                    })
                 return out, recent
             return wrapper
 

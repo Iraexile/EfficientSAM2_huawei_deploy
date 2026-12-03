@@ -1,0 +1,38 @@
+[
+  {
+    "run_id": "full_G0",
+    "p0_final_masks_bitwise": true,
+    "condition_memory_unmodified": true
+  },
+  {
+    "run_id": "topk_E0_B100",
+    "p0_final_masks_bitwise": true,
+    "condition_memory_unmodified": true,
+    "p0_generated_fifo_bitwise": true,
+    "p0_consumed_fifo_bitwise": true,
+    "selector_event_count": 44
+  },
+  {
+    "run_id": "topk_S1_B50",
+    "condition_memory_unmodified": true,
+    "selector_event_count": 44
+  },
+  {
+    "run_id": "topk_O1_B50",
+    "condition_memory_unmodified": true,
+    "selector_event_count": 44
+  },
+  {
+    "run_id": "mtp_E0_B100",
+    "p0_final_masks_bitwise": true,
+    "condition_memory_unmodified": true,
+    "p0_generated_fifo_bitwise": true,
+    "p0_consumed_fifo_bitwise": true,
+    "selector_event_count": 44
+  },
+  {
+    "run_id": "mtp_S1_B50",
+    "condition_memory_unmodified": true,
+    "selector_event_count": 44
+  }
+]

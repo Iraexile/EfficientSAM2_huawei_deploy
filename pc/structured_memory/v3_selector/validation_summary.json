@@ -1,15 +1,37 @@
 {
-  "phase": "B",
+  "phase": "C",
   "status": "PASS",
-  "case_count": 24,
-  "row_count": 528,
-  "candidate_replay_count": 504,
-  "ablation_identity_checks": 96,
-  "ablation_identity_pass": true,
-  "ablation_max_absolute_difference": 1.4901161193847656e-08,
-  "all_budgets_exact": true,
-  "all_outputs_finite": true,
-  "adjacent_temporal_locality": "NOT EXECUTED: frames 7/12/17 are nonadjacent",
+  "runs": 6,
+  "candidate_runs": 3,
+  "scope": "S1 B50 Top-K/MTP and one candidate-state O1 B50 Top-K diagnostic",
+  "gt_metrics": "N/A: no ground truth; IoU/Dice are reference agreement only",
+  "boundary_tolerance_pixels": 2,
+  "mask_threshold": "logits > 0",
+  "empty_iou_dice_convention": "both empty=1; exactly one empty=0",
+  "quality_gate": "selector F7-F17 mean IoU>=0.98, min IoU>=0.90, no >=2-frame new target loss",
+  "candidates": [
+    {
+      "run_id": "topk_S1_B50",
+      "selector_interval_mean_iou": 0.8788667678951515,
+      "selector_interval_min_iou": 0.7472582445068688,
+      "exploratory_quality_gate_pass": false,
+      "worst_selector_frame": 14
+    },
+    {
+      "run_id": "topk_O1_B50",
+      "selector_interval_mean_iou": 0.8780999062027007,
+      "selector_interval_min_iou": 0.7165642767199604,
+      "exploratory_quality_gate_pass": false,
+      "worst_selector_frame": 14
+    },
+    {
+      "run_id": "mtp_S1_B50",
+      "selector_interval_mean_iou": 0.8826357443263281,
+      "selector_interval_min_iou": 0.761677059026051,
+      "exploratory_quality_gate_pass": false,
+      "worst_selector_frame": 14
+    }
+  ],
   "environment": {
     "python": "3.12.16",
     "platform": "Windows-11-10.0.26200-SP0",
@@ -27,5 +49,5 @@
     "tf32_cudnn": false,
     "deterministic_algorithms": false
   },
-  "wall_time_s": 25.73641538619995
+  "wall_time_s": 39.023502826690674
 }

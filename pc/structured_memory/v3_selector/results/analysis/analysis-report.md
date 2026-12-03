@@ -3,22 +3,25 @@ type: results-analysis
 date: 2026-12-03
 experiment_line: structured-memory
 round: 3
-purpose: v3b-selector-analysis
+purpose: v3-mvp01-selector-and-closed-loop-analysis
 status: complete
 ---
 
-# V3B 严格分析
+# V3-MVP01 严格分析
 
 ## 1. 主比较问题与证据契约
 
-**主问题：** 在相同条件帧 Token 预算下，固定 4×4 Block Selector 是否比随机选择更好地保持原始完整 Attention 输出，低成本前景／距离先验 S1 是否足够？
+**Phase B 主问题：** 在相同条件帧 Token 预算下，固定 4×4 Block Selector 是否比随机选择更好地保持原始完整 Attention 输出，低成本前景／距离先验 S1 是否足够？
 
-- 分析单元：一个冻结的 `policy × frame × layer` Case；每种 SMR 策略有 12 个 Case。
-- 主指标：原始 Output Projection 后的 Relative L2，相对于同 Case 的 E0，越低越好，epsilon=`1e-12`。
-- 数据规模：24 个 Case，528 条记录，其中 504 条是真实紧凑候选重放。
+**Phase C 主问题：** 在真实 18 帧在线闭环中，B50 的低成本 S1 与候选状态 O1 诊断能否在 F7–F17 相对同策略 E0 达到 Mean IoU≥0.98、Min IoU≥0.90，且无持续目标丢失？
+
+- Phase B 分析单元：一个冻结的 `policy × frame × layer` Case；每种 SMR 策略有 12 个 Case。
+- Phase B 主指标：原始 Output Projection 后的 Relative L2，相对于同 Case 的 E0，越低越好，epsilon=`1e-12`。
+- Phase B 数据规模：24 个 Case，528 条记录，其中 504 条是真实紧凑候选重放。
 - R0 的 42、123、2026 三个种子先在 Case 内求均值；36 条 R0 记录不作为 36 个独立样本。
 - 比较块完整，无缺失候选单元。E0 只在 B100 执行一次，不伪造成每个 Selector 的重复测量。
-- 本阶段没有 Mask IoU、相邻帧 Temporal Jaccard、Working Set 或 Latency 数据。
+- Phase C 分析单元：一次确定性的 18 帧在线运行；主要质量统计在 Selector 实际启用的 F7–F17 共 11 帧上计算，全视频 18 帧指标另列。
+- Phase C 的 IoU/Dice 只是相对同策略 E0 的输出一致性；G0 仅作辅助参考。没有 GT，不能解释为真实分割准确率。
 
 ## 2. 正确性与数值完整性
 
@@ -27,8 +30,10 @@ status: complete
 - O2 最小分母在 24 个 Case 中的范围为 `[0.0279739, 0.9024233]`，未触发直接重算回退阈值。
 - B3b 对 S1 B50（Top-K/MTP）和 O1 B50（Top-K）共 36 项执行投影前 Gather→Projection→RoPE→Attention；全部通过，且输出与 B3a 逐位一致。
 - 曾经失败的 O2 检查使用了错误的全元素均值口径，恰好产生 16 倍差异；正式结果使用协议规定的 `sqrt(sum_{query,channel} error²/Nq)`。失败日志不进入正式 CSV。
+- Phase C 的 G0/E0 与 P0 最终 Mask 逐位一致；Top-K/MTP E0 的 64 项生成 FIFO 与 44 项消费 FIFO 全部逐位一致。
+- 三条候选各产生 44 个 Selector 事件，条件帧原始 Memory 在传播前后均保持不变。早期 FIFO 采集漏记原地更新已修复，并由单独 Top-K E0 控制探针再次确认。
 
-## 3. B50 主结果
+## 3. Phase B：B50 主结果
 
 | 策略 | 方法 | Relative L2 均值 | Case 最小–最大 | 条件帧 Mass 保留均值 | 完整 K/V 减少均值 |
 |---|---|---:|---:|---:|---:|
@@ -45,7 +50,7 @@ status: complete
 
 B50 将条件帧从 4096 降至 2048 Token，但完整 Nk 还包含历史、最近帧和对象指针，因此完整 K/V 平均只减少 Top-K 22.12%、MTP 18.87%。
 
-## 4. 配对比较
+## 4. Phase B：配对比较
 
 每种策略在每个预算下有 12 个配对 Case；区间为对 Case 做 10,000 次百分位 Bootstrap 的描述性 95% 区间。
 
@@ -55,7 +60,7 @@ B50 将条件帧从 4096 降至 2048 Token，但完整 Nk 还包含历史、最�
 - B50 O2−O1：Top-K `-0.003955`，MTP `-0.001802`；差异远小于二者相对随机的改善，不支持“Value-aware O2 明显优于 O1”。
 - B50 T0−O1：Top-K `-0.035374`，MTP `-0.031123`；12/12 Case 均为 T0 更低。固定 Block 相对逐 Token Mass 选择存在一致的信息保持代价。
 
-## 5. 重要性、空间与层级结构
+## 5. Phase B：重要性、空间与层级结构
 
 - O1/O2 Spearman 均值随层变化：L0 `0.5872`、L1 `0.9128`、L2 `0.9589`、L3 `0.9750`。Attention Mass 与实际单 Block Ablation 的关系具有强层间依赖，不能只展示 L2/L3。
 - 条件帧占总 Attention Mass 的 Case 范围为 `0.2040–0.7744`，说明仅按条件帧预算推断整段 Attention 误差或算力收益并不充分。
@@ -63,20 +68,44 @@ B50 将条件帧从 4096 降至 2048 Token，但完整 Nk 还包含历史、最�
 - B50 跨层平均两两 Jaccard：Top-K O1 `0.4912`、O2 `0.5646`；MTP O1 `0.4859`、O2 `0.5572`。S1 为 1 是静态集合的定义结果，不能作为动态局部性证据。
 - F7/F12/F17 的 O1/O2 非相邻集合呈现一定重合，但帧间隔为 5 或 10，H4 的相邻帧局部性仍未验证。
 
-## 6. 假设判定边界
+## 6. Phase C：闭环主比较
 
-- **H1：获得离线诊断支持。** Oracle 在真实紧凑重放中显示可利用冗余，但尚未证明闭环质量或实际部署可行性。
+| 候选 | 全视频 Mean IoU | F7–F17 Mean IoU | F7–F17 Min IoU | F7–F17 Mean Dice | Mean Logits L2 | Mean Boundary F1 | 质量门槛 |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Top-K S1 B50 | 0.925974 | 0.878867 | 0.747258 | 0.934027 | 0.401862 | 0.635702 | FAIL |
+| Top-K O1 B50 | 0.925505 | 0.878100 | 0.716564 | 0.932705 | 0.306647 | 0.659796 | FAIL |
+| MTP S1 B50 | 0.928277 | 0.882636 | 0.761677 | 0.936239 | 0.361728 | 0.632502 | FAIL |
+
+- 三条候选的 F7–F17 Mean IoU 均远低于 0.98，Min IoU 均低于 0.90；因此全部未通过预设探索性质量门槛。
+- 三条候选的最差帧均为 Frame 14。Top-K S1、Top-K O1、MTP S1 的 Frame 14 IoU 分别为 0.747258、0.716564、0.761677。
+- 每条候选在 F7–F17 的 11/11 帧均低于 0.98。后段虽从 Frame 14 的低点回升，但到 Frame 17 仍未恢复至 0.98，恢复帧数记为 N/A，而不是零。
+- 全视频 Mean IoU 高于启用区间均值，是因为 F0–F6 尚未启用 Selector；主判定只使用 F7–F17，避免被未修改帧稀释。
+- Top-K O1 的在线评分来自候选自身当前 q/k/v：每次先做完整 Attention probe，再执行真实 Gather 与紧凑重放。44 次 probe 均有记录，未读取 P0 后续状态；其额外成本不属于低成本候选。
+- G0 辅助一致性中，Top-K E0 与 MTP E0 在 F7–F17 相对 G0 的 Mean IoU 分别为 0.978717 和 0.984315。候选主要与同策略 E0 比较，不把 Full 与动态 SMR 的固有差异归因于 Selector。
+
+## 7. Phase C：反馈漂移与失败形态
+
+- Attention Relative L2 均值：Top-K S1 0.435536、Top-K O1 0.170105、MTP S1 0.361939。
+- 生成 SMR Mask 的四层 Jaccard 均值：Top-K S1 0.692484、Top-K O1 0.854107、MTP S1 0.776361；最小值分别为 0.392491、0.494505、0.296875。
+- Memory Encoder 输出 Relative L2 的逐帧范围：Top-K S1 0.113267–0.173548、Top-K O1 0.055227–0.130173、MTP S1 0.077647–0.164314。
+- 候选没有新增空 Mask，新增目标丢失计数和连续目标丢失均为零。因此失败形态是持续的输出／边界／Memory 漂移，而不是目标完全消失。
+- 在线闭环允许当前误差自然影响后续状态。结果证明“离线 frozen replay 中误差较小”不能推出“闭环 Mask 一致性足够”，O1 是最重要的反例。
+
+## 8. 假设判定边界
+
+- **H1：获得离线诊断支持，但 B50 闭环不成立。** Oracle 在真实紧凑重放中显示可利用冗余；当前预算与固定 Block 路线未保持闭环质量。不能据此证明条件帧绝对不存在冗余。
 - **H2：有观察性支持，未形成低成本规则。** 重要性有空间聚集，但前景／背景不能充分解释它。
 - **H3：部分支持。** O1/O2 排名在 L1–L3 高度相关，在 L0 仅中等相关；质量不能仅由 Mass 推断。
-- **H4：未验证。** 当前 Temporal 文件只含非相邻描述性比较。
-- **H5：被削弱。** S1 在 B50 的平均误差高于随机，且前景先验遗漏了重要背景。
-- **H6：未验证。** 本阶段没有性能测量。
+- **H4：未验证。** 当前 Temporal 文件只含非相邻描述性比较，未扩展 88 组相邻帧实验。
+- **H5：被削弱。** S1 在 B50 离线平均误差高于随机，且两条在线闭环均未通过质量门槛。
+- **H6：未验证。** Phase D 未执行，没有 Latency 或净加速结论。
 
-## 7. 决策
+## 9. 停止决策
 
-1. 进入最小 Phase C：Top-K S1 B50、MTP S1 B50，各跑一次 18 帧真实闭环。
-2. 仅增加 Top-K O1 B50 一个 Oracle 闭环诊断；其完整 Attention 评分成本不得计入低成本净加速。
-3. 暂不运行 S1 B25；只有 B50 达到预设 Mask 一致性门槛，或显示明确的误差定位价值时才扩展。
-4. Phase C 前不启动正式 Profiling；若 S1 无合格候选且 Oracle 无定位价值，则保留负面结果并停止扩大实现。
+1. 不执行正式 Phase D Profiling：没有候选达到 Mean IoU≥0.98、Min IoU≥0.90 的质量门槛，测量其速度不能改变本轮质量判定。
+2. 不运行 S1 B25，不扩展全部预算在线闭环，也不执行 88 组相邻帧扩展。
+3. 质量运行 NPZ 中的 wall time 字段明确标为 `quality_only_not_profiling`，不得用于速度、延迟或加速比宣称。
+4. 当前不扩大 V2 Storage、Working Set、Router 或 Kernel 实现。若后续获得单独授权，最小诊断仅为 Top-K O1 B75 一条闭环，用于区分预算不足与固定 Block 路线本身的问题；本轮不执行。
+5. 若该 B75 诊断仍失败，应停止当前固定 Block 路线；只有通过质量门槛后，才研究低成本 Query/state-aware Selector 近似及其性能。
 
-所有结论均限于 bedroom18、冻结的 24 个 Case 和当前 FP32 PC 路径，不外推到其他视频、真实 GT 准确率或移动设备。
+所有结论均限于 bedroom18、冻结的 24 个 Case、三条 B50 闭环和当前 FP32 PC 路径，不外推到其他视频、真实 GT 准确率或移动设备。
