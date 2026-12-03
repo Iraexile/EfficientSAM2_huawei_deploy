@@ -1,0 +1,120 @@
+{
+  "pdf": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_layer_sensitivity\\figures\\B07_attention_error_decomposition.pdf",
+  "auditable": true,
+  "verdict": "REVIEW REQUIRED",
+  "page_count": 1,
+  "visible_text_box_count": 54,
+  "text_trace_count": 54,
+  "stroke_path_count": 104,
+  "filled_region_count": 94,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 0,
+    "warn": 4,
+    "contained_fill_overlays": 6,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "B50 actual",
+      "text_bbox": [
+        132.2292022705078,
+        212.4807891845703,
+        158.21762084960938,
+        217.9807891845703
+      ],
+      "other_text": null,
+      "other_bbox": [
+        46.408287048339844,
+        214.28607177734375,
+        248.3865509033203,
+        339.04400634765625
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        58
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "Identity: δ × value difference",
+      "text_bbox": [
+        184.64483642578125,
+        212.4807891845703,
+        253.49990844726562,
+        217.9807891845703
+      ],
+      "other_text": null,
+      "other_bbox": [
+        46.408287048339844,
+        214.28607177734375,
+        248.3865509033203,
+        339.04400634765625
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        58
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "B50",
+      "text_bbox": [
+        242.39796447753906,
+        24.347492218017578,
+        253.0728759765625,
+        30.347492218017578
+      ],
+      "other_text": null,
+      "other_bbox": [
+        46.408287048339844,
+        26.186065673828125,
+        248.3865509033203,
+        155.55519104003906
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        2
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "B75",
+      "text_bbox": [
+        242.39796447753906,
+        32.83186721801758,
+        253.0728759765625,
+        38.83186721801758
+      ],
+      "other_text": null,
+      "other_bbox": [
+        46.408287048339844,
+        26.186065673828125,
+        248.3865509033203,
+        155.55519104003906
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        2
+      ]
+    }
+  ]
+}

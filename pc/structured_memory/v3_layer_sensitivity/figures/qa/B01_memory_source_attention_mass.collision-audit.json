@@ -1,0 +1,96 @@
+{
+  "pdf": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_layer_sensitivity\\figures\\B01_memory_source_attention_mass.pdf",
+  "auditable": true,
+  "verdict": "REVIEW REQUIRED",
+  "page_count": 1,
+  "visible_text_box_count": 34,
+  "text_trace_count": 34,
+  "stroke_path_count": 75,
+  "filled_region_count": 70,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 0,
+    "warn": 3,
+    "contained_fill_overlays": 1,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "Conditioning",
+      "text_bbox": [
+        152.05889892578125,
+        24.425617218017578,
+        185.40782165527344,
+        30.425617218017578
+      ],
+      "other_text": null,
+      "other_bbox": [
+        43.15154266357422,
+        26.656143188476562,
+        246.86985778808594,
+        132.04739379882812
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        2
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "Recent",
+      "text_bbox": [
+        214.24952697753906,
+        24.425617218017578,
+        233.2565155029297,
+        30.425617218017578
+      ],
+      "other_text": null,
+      "other_bbox": [
+        43.15154266357422,
+        26.656143188476562,
+        246.86985778808594,
+        132.04739379882812
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        2
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "Object pointer",
+      "text_bbox": [
+        214.24952697753906,
+        32.98811721801758,
+        251.59957885742188,
+        38.98811721801758
+      ],
+      "other_text": null,
+      "other_bbox": [
+        43.15154266357422,
+        26.656143188476562,
+        246.86985778808594,
+        132.04739379882812
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        2
+      ]
+    }
+  ]
+}

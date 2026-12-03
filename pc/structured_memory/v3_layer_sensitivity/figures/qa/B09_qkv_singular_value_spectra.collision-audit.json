@@ -1,0 +1,76 @@
+{
+  "pdf": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_layer_sensitivity\\figures\\B09_qkv_singular_value_spectra.pdf",
+  "auditable": true,
+  "verdict": "REVIEW REQUIRED",
+  "page_count": 1,
+  "visible_text_box_count": 47,
+  "text_trace_count": 47,
+  "stroke_path_count": 134,
+  "filled_region_count": 128,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 0,
+    "warn": 2,
+    "contained_fill_overlays": 12,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 3 filled region(s)",
+      "text": "L0",
+      "text_bbox": [
+        124.47747802734375,
+        24.347492218017578,
+        131.150390625,
+        30.347492218017578
+      ],
+      "other_text": null,
+      "other_bbox": [
+        41.63750076293945,
+        26.337966918945312,
+        172.05247497558594,
+        157.95130920410156
+      ],
+      "object_count": 3,
+      "object_indexes": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 3 filled region(s)",
+      "text": "L2",
+      "text_bbox": [
+        159.96498107910156,
+        24.347492218017578,
+        166.6378936767578,
+        30.347492218017578
+      ],
+      "other_text": null,
+      "other_bbox": [
+        41.63750076293945,
+        26.337966918945312,
+        172.05247497558594,
+        157.95130920410156
+      ],
+      "object_count": 3,
+      "object_indexes": [
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}

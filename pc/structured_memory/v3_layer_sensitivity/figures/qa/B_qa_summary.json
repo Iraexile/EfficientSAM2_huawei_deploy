@@ -1,0 +1,166 @@
+{
+  "figures": [
+    {
+      "figure": "B01_memory_source_attention_mass.pdf",
+      "text_returncode": 0,
+      "text_output": "{\n  \"pdf\": \"C:\\\\Users\\\\hp\\\\EfficientSAM2\\\\pc\\\\structured_memory\\\\v3_layer_sensitivity\\\\figures\\\\B01_memory_source_attention_mass.pdf\",\n  \"auditable\": true,\n  \"minimum_required_pt\": 5.0,\n  \"minimum_found_pt\": 6.0,\n  \"text_run_count\": 11,\n  \"below_minimum_count\": 0,\n  \"below_minimum\": [],\n  \"warnings\": []\n}",
+      "text_stderr": "",
+      "collision_returncode": 0,
+      "collision_verdict": "REVIEW REQUIRED",
+      "collision_summary": {
+        "fail": 0,
+        "warn": 3,
+        "contained_fill_overlays": 1,
+        "contained_image_overlays": 0
+      },
+      "collision_stdout": "Nature Figure Rendered Collision Audit\npdf: C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_layer_sensitivity\\figures\\B01_memory_source_attention_mass.pdf\npages: 1\nvisible text boxes: 34\nstroke paths: 75\n\n[WARN] page 1 text-fill-edge: Text partially overlaps the edge of 1 filled region(s) \u2014 'Conditioning'\n  text bbox: (152.05889892578125, 24.425617218017578, 185.40782165527344, 30.425617218017578)\n[WARN] page 1 text-fill-edge: Text partially overlaps the edge of 1 filled region(s) \u2014 'Recent'\n  text bbox: (214.24952697753906, 24.425617218017578, 233.2565155029297, 30.425617218017578)\n[WARN] page 1 text-fill-edge: Text partially overlaps the edge of 1 filled region(s) \u2014 'Object pointer'\n  text bbox: (214.24952697753906, 32.98811721801758, 251.59957885742188, 38.98811721801758)\n\nsummary: 0 fail, 3 warn, 1 contained fill overlays, 0 contained image overlays\nverdict: REVIEW REQUIRED\nnote: contained overlays can be intentional; WARN findings need final-size visual review",
+      "collision_stderr": ""
+    },
+    {
+      "figure": "B02_token_block_entropy.pdf",
+      "text_returncode": 0,
+      "text_output": "{\n  \"pdf\": \"C:\\\\Users\\\\hp\\\\EfficientSAM2\\\\pc\\\\structured_memory\\\\v3_layer_sensitivity\\\\figures\\\\B02_token_block_entropy.pdf\",\n  \"auditable\": true,\n  \"minimum_required_pt\": 5.0,\n  \"minimum_found_pt\": 6.0,\n  \"text_run_count\": 11,\n  \"below_minimum_count\": 0,\n  \"below_minimum\": [],\n  \"warnings\": []\n}",
+      "text_stderr": "",
+      "collision_returncode": 0,
+      "collision_verdict": "PASS",
+      "collision_summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      },
+      "collision_stdout": "Nature Figure Rendered Collision Audit\npdf: C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_layer_sensitivity\\figures\\B02_token_block_entropy.pdf\npages: 1\nvisible text boxes: 31\nstroke paths: 50\n\n\nsummary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays\nverdict: PASS\nnote: contained overlays can be intentional; WARN findings need final-size visual review",
+      "collision_stderr": ""
+    },
+    {
+      "figure": "B03_block_budget_retained_mass.pdf",
+      "text_returncode": 0,
+      "text_output": "{\n  \"pdf\": \"C:\\\\Users\\\\hp\\\\EfficientSAM2\\\\pc\\\\structured_memory\\\\v3_layer_sensitivity\\\\figures\\\\B03_block_budget_retained_mass.pdf\",\n  \"auditable\": true,\n  \"minimum_required_pt\": 5.0,\n  \"minimum_found_pt\": 6.0,\n  \"text_run_count\": 25,\n  \"below_minimum_count\": 0,\n  \"below_minimum\": [],\n  \"warnings\": []\n}",
+      "text_stderr": "",
+      "collision_returncode": 0,
+      "collision_verdict": "PASS",
+      "collision_summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      },
+      "collision_stdout": "Nature Figure Rendered Collision Audit\npdf: C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_layer_sensitivity\\figures\\B03_block_budget_retained_mass.pdf\npages: 1\nvisible text boxes: 63\nstroke paths: 70\n\n\nsummary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays\nverdict: PASS\nnote: contained overlays can be intentional; WARN findings need final-size visual review",
+      "collision_stderr": ""
+    },
+    {
+      "figure": "B04_query_wise_block_demand.pdf",
+      "text_returncode": 0,
+      "text_output": "{\n  \"pdf\": \"C:\\\\Users\\\\hp\\\\EfficientSAM2\\\\pc\\\\structured_memory\\\\v3_layer_sensitivity\\\\figures\\\\B04_query_wise_block_demand.pdf\",\n  \"auditable\": true,\n  \"minimum_required_pt\": 5.0,\n  \"minimum_found_pt\": 6.0,\n  \"text_run_count\": 27,\n  \"below_minimum_count\": 0,\n  \"below_minimum\": [],\n  \"warnings\": []\n}",
+      "text_stderr": "",
+      "collision_returncode": 0,
+      "collision_verdict": "PASS",
+      "collision_summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      },
+      "collision_stdout": "Nature Figure Rendered Collision Audit\npdf: C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_layer_sensitivity\\figures\\B04_query_wise_block_demand.pdf\npages: 1\nvisible text boxes: 82\nstroke paths: 115\n\n\nsummary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays\nverdict: PASS\nnote: contained overlays can be intentional; WARN findings need final-size visual review",
+      "collision_stderr": ""
+    },
+    {
+      "figure": "B05_query_group_overlap_matrix.pdf",
+      "text_returncode": 0,
+      "text_output": "{\n  \"pdf\": \"C:\\\\Users\\\\hp\\\\EfficientSAM2\\\\pc\\\\structured_memory\\\\v3_layer_sensitivity\\\\figures\\\\B05_query_group_overlap_matrix.pdf\",\n  \"auditable\": true,\n  \"minimum_required_pt\": 5.0,\n  \"minimum_found_pt\": 6.0,\n  \"text_run_count\": 51,\n  \"below_minimum_count\": 0,\n  \"below_minimum\": [],\n  \"warnings\": []\n}",
+      "text_stderr": "",
+      "collision_returncode": 0,
+      "collision_verdict": "PASS",
+      "collision_summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      },
+      "collision_stdout": "Nature Figure Rendered Collision Audit\npdf: C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_layer_sensitivity\\figures\\B05_query_group_overlap_matrix.pdf\npages: 1\nvisible text boxes: 88\nstroke paths: 71\n\n\nsummary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays\nverdict: PASS\nnote: contained overlays can be intentional; WARN findings need final-size visual review",
+      "collision_stderr": ""
+    },
+    {
+      "figure": "B06_mass_loss_value_difference.pdf",
+      "text_returncode": 0,
+      "text_output": "{\n  \"pdf\": \"C:\\\\Users\\\\hp\\\\EfficientSAM2\\\\pc\\\\structured_memory\\\\v3_layer_sensitivity\\\\figures\\\\B06_mass_loss_value_difference.pdf\",\n  \"auditable\": true,\n  \"minimum_required_pt\": 5.0,\n  \"minimum_found_pt\": 6.0,\n  \"text_run_count\": 37,\n  \"below_minimum_count\": 0,\n  \"below_minimum\": [],\n  \"warnings\": []\n}",
+      "text_stderr": "",
+      "collision_returncode": 0,
+      "collision_verdict": "PASS",
+      "collision_summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      },
+      "collision_stdout": "Nature Figure Rendered Collision Audit\npdf: C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_layer_sensitivity\\figures\\B06_mass_loss_value_difference.pdf\npages: 1\nvisible text boxes: 75\nstroke paths: 100\n\n\nsummary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays\nverdict: PASS\nnote: contained overlays can be intentional; WARN findings need final-size visual review",
+      "collision_stderr": ""
+    },
+    {
+      "figure": "B07_attention_error_decomposition.pdf",
+      "text_returncode": 0,
+      "text_output": "{\n  \"pdf\": \"C:\\\\Users\\\\hp\\\\EfficientSAM2\\\\pc\\\\structured_memory\\\\v3_layer_sensitivity\\\\figures\\\\B07_attention_error_decomposition.pdf\",\n  \"auditable\": true,\n  \"minimum_required_pt\": 5.0,\n  \"minimum_found_pt\": 5.5,\n  \"text_run_count\": 22,\n  \"below_minimum_count\": 0,\n  \"below_minimum\": [],\n  \"warnings\": []\n}",
+      "text_stderr": "",
+      "collision_returncode": 0,
+      "collision_verdict": "REVIEW REQUIRED",
+      "collision_summary": {
+        "fail": 0,
+        "warn": 4,
+        "contained_fill_overlays": 6,
+        "contained_image_overlays": 0
+      },
+      "collision_stdout": "Nature Figure Rendered Collision Audit\npdf: C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_layer_sensitivity\\figures\\B07_attention_error_decomposition.pdf\npages: 1\nvisible text boxes: 54\nstroke paths: 104\n\n[WARN] page 1 text-fill-edge: Text partially overlaps the edge of 1 filled region(s) \u2014 'B50 actual'\n  text bbox: (132.2292022705078, 212.4807891845703, 158.21762084960938, 217.9807891845703)\n[WARN] page 1 text-fill-edge: Text partially overlaps the edge of 1 filled region(s) \u2014 'Identity: \u03b4 \u00d7 value difference'\n  text bbox: (184.64483642578125, 212.4807891845703, 253.49990844726562, 217.9807891845703)\n[WARN] page 1 text-fill-edge: Text partially overlaps the edge of 1 filled region(s) \u2014 'B50'\n  text bbox: (242.39796447753906, 24.347492218017578, 253.0728759765625, 30.347492218017578)\n[WARN] page 1 text-fill-edge: Text partially overlaps the edge of 1 filled region(s) \u2014 'B75'\n  text bbox: (242.39796447753906, 32.83186721801758, 253.0728759765625, 38.83186721801758)\n\nsummary: 0 fail, 4 warn, 6 contained fill overlays, 0 contained image overlays\nverdict: REVIEW REQUIRED\nnote: contained overlays can be intentional; WARN findings need final-size visual review",
+      "collision_stderr": ""
+    },
+    {
+      "figure": "B08_projection_error_comparison.pdf",
+      "text_returncode": 0,
+      "text_output": "{\n  \"pdf\": \"C:\\\\Users\\\\hp\\\\EfficientSAM2\\\\pc\\\\structured_memory\\\\v3_layer_sensitivity\\\\figures\\\\B08_projection_error_comparison.pdf\",\n  \"auditable\": true,\n  \"minimum_required_pt\": 5.0,\n  \"minimum_found_pt\": 5.5,\n  \"text_run_count\": 22,\n  \"below_minimum_count\": 0,\n  \"below_minimum\": [],\n  \"warnings\": []\n}",
+      "text_stderr": "",
+      "collision_returncode": 0,
+      "collision_verdict": "REVIEW REQUIRED",
+      "collision_summary": {
+        "fail": 0,
+        "warn": 2,
+        "contained_fill_overlays": 5,
+        "contained_image_overlays": 0
+      },
+      "collision_stdout": "Nature Figure Rendered Collision Audit\npdf: C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_layer_sensitivity\\figures\\B08_projection_error_comparison.pdf\npages: 1\nvisible text boxes: 60\nstroke paths: 105\n\n[WARN] page 1 text-fill-edge: Text partially overlaps the edge of 1 filled region(s) \u2014 'B50'\n  text bbox: (244.31202697753906, 24.347492218017578, 254.9869384765625, 30.347492218017578)\n[WARN] page 1 text-fill-edge: Text partially overlaps the edge of 1 filled region(s) \u2014 'B75'\n  text bbox: (244.31202697753906, 32.83186721801758, 254.9869384765625, 38.83186721801758)\n\nsummary: 0 fail, 2 warn, 5 contained fill overlays, 0 contained image overlays\nverdict: REVIEW REQUIRED\nnote: contained overlays can be intentional; WARN findings need final-size visual review",
+      "collision_stderr": ""
+    },
+    {
+      "figure": "B09_qkv_singular_value_spectra.pdf",
+      "text_returncode": 0,
+      "text_output": "{\n  \"pdf\": \"C:\\\\Users\\\\hp\\\\EfficientSAM2\\\\pc\\\\structured_memory\\\\v3_layer_sensitivity\\\\figures\\\\B09_qkv_singular_value_spectra.pdf\",\n  \"auditable\": true,\n  \"minimum_required_pt\": 5.0,\n  \"minimum_found_pt\": 6.0,\n  \"text_run_count\": 19,\n  \"below_minimum_count\": 0,\n  \"below_minimum\": [],\n  \"warnings\": []\n}",
+      "text_stderr": "",
+      "collision_returncode": 0,
+      "collision_verdict": "REVIEW REQUIRED",
+      "collision_summary": {
+        "fail": 0,
+        "warn": 2,
+        "contained_fill_overlays": 12,
+        "contained_image_overlays": 0
+      },
+      "collision_stdout": "Nature Figure Rendered Collision Audit\npdf: C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_layer_sensitivity\\figures\\B09_qkv_singular_value_spectra.pdf\npages: 1\nvisible text boxes: 47\nstroke paths: 134\n\n[WARN] page 1 text-fill-edge: Text partially overlaps the edge of 3 filled region(s) \u2014 'L0'\n  text bbox: (124.47747802734375, 24.347492218017578, 131.150390625, 30.347492218017578)\n[WARN] page 1 text-fill-edge: Text partially overlaps the edge of 3 filled region(s) \u2014 'L2'\n  text bbox: (159.96498107910156, 24.347492218017578, 166.6378936767578, 30.347492218017578)\n\nsummary: 0 fail, 2 warn, 12 contained fill overlays, 0 contained image overlays\nverdict: REVIEW REQUIRED\nnote: contained overlays can be intentional; WARN findings need final-size visual review",
+      "collision_stderr": ""
+    },
+    {
+      "figure": "B10_worst_query_spatial_distribution.pdf",
+      "text_returncode": 0,
+      "text_output": "{\n  \"pdf\": \"C:\\\\Users\\\\hp\\\\EfficientSAM2\\\\pc\\\\structured_memory\\\\v3_layer_sensitivity\\\\figures\\\\B10_worst_query_spatial_distribution.pdf\",\n  \"auditable\": true,\n  \"minimum_required_pt\": 5.0,\n  \"minimum_found_pt\": 6.0,\n  \"text_run_count\": 51,\n  \"below_minimum_count\": 0,\n  \"below_minimum\": [],\n  \"warnings\": []\n}",
+      "text_stderr": "",
+      "collision_returncode": 0,
+      "collision_verdict": "PASS",
+      "collision_summary": {
+        "fail": 0,
+        "warn": 0,
+        "contained_fill_overlays": 0,
+        "contained_image_overlays": 0
+      },
+      "collision_stdout": "Nature Figure Rendered Collision Audit\npdf: C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_layer_sensitivity\\figures\\B10_worst_query_spatial_distribution.pdf\npages: 1\nvisible text boxes: 89\nstroke paths: 72\n\n\nsummary: 0 fail, 0 warn, 0 contained fill overlays, 0 contained image overlays\nverdict: PASS\nnote: contained overlays can be intentional; WARN findings need final-size visual review",
+      "collision_stderr": ""
+    }
+  ],
+  "all_pass": true,
+  "note": "Automated QA complements, but does not replace, final-size visual inspection."
+}

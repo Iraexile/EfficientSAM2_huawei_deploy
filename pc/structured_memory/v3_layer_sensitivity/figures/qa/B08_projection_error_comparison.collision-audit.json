@@ -1,0 +1,72 @@
+{
+  "pdf": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_layer_sensitivity\\figures\\B08_projection_error_comparison.pdf",
+  "auditable": true,
+  "verdict": "REVIEW REQUIRED",
+  "page_count": 1,
+  "visible_text_box_count": 60,
+  "text_trace_count": 60,
+  "stroke_path_count": 105,
+  "filled_region_count": 96,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 0,
+    "warn": 2,
+    "contained_fill_overlays": 5,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "B50",
+      "text_bbox": [
+        244.31202697753906,
+        24.347492218017578,
+        254.9869384765625,
+        30.347492218017578
+      ],
+      "other_text": null,
+      "other_bbox": [
+        46.58477783203125,
+        26.186065673828125,
+        250.21786499023438,
+        154.04278564453125
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        2
+      ]
+    },
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "B75",
+      "text_bbox": [
+        244.31202697753906,
+        32.83186721801758,
+        254.9869384765625,
+        38.83186721801758
+      ],
+      "other_text": null,
+      "other_bbox": [
+        46.58477783203125,
+        26.186065673828125,
+        250.21786499023438,
+        154.04278564453125
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        2
+      ]
+    }
+  ]
+}

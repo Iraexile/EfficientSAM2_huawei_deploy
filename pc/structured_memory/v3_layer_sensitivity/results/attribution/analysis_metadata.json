@@ -1,0 +1,55 @@
+{
+  "phase": "B",
+  "case_count": 24,
+  "expected_case_count": 24,
+  "policies": [
+    "topk",
+    "mtp"
+  ],
+  "frames": [
+    7,
+    12,
+    17
+  ],
+  "layers": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "budgets": {
+    "B50": 128,
+    "B75": 192
+  },
+  "query_count_per_case": 4096,
+  "query_independence_warning": "Queries, frames and layers come from one video and are not independent video samples.",
+  "shared_selector": "Global O1: mean per-query conditioning token mass summed over fixed 4x4 blocks.",
+  "independent_selector": "Per-query offline diagnostic only; not deployable and no kernel is proposed.",
+  "source_mass_definition": "Full-key softmax mass, including all non-conditioning keys in the denominator.",
+  "normalized_mass_definition": "Per-query source mass divided by source token count.",
+  "entropy_definition": "Natural-log Shannon entropy after conditioning-internal normalization; zero-mass queries excluded from finite summaries.",
+  "history_mapping": "P0 consumed 20480-bit mask reshaped as 5x4096; compact history order preserves boolean mask order.",
+  "group_definition": "Fixed nonoverlapping 8x8 query windows; 64 groups.",
+  "cosine_definition": "Deterministic every-eighth-token 512-token sample, upper triangle excluding self-similarity.",
+  "ground_truth_available": false,
+  "phase_d": "NOT EXECUTED / NOT AUTHORIZED",
+  "wall_time_s_quality_only_not_profiling": 25.74703574180603,
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "gpu_capability": [
+      12,
+      0
+    ],
+    "gpu_memory_bytes": 12792365056,
+    "torch_num_threads": 24,
+    "tf32_matmul": false,
+    "tf32_cudnn": false,
+    "deterministic_algorithms": false
+  },
+  "status": "PASS"
+}

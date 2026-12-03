@@ -1,0 +1,31 @@
+{
+  "core_conclusion": "Frozen traces show strong layer-wise differences in conditioning dependence and error factors, while per-query concentration and global dispersion provide complementary rather than interchangeable explanations.",
+  "results_question": "Which observable attention and feature factors accompany the layer-wise B50/B75 errors without assuming downstream causal sensitivity?",
+  "archetype": "quantitative grid",
+  "output": "Research report; no target-journal claim",
+  "backend": "Python matplotlib only",
+  "final_width": "183 mm (7.2 in) before tight bounding-box export",
+  "glyph_floor_pt": 5,
+  "statistics": "Six frozen cases per layer from two SMR policies and three frames; mean and min-max bands. Queries, frames and layers are technical observations from one video, not independent video replicates; no p-values.",
+  "source_data": "Phase B aggregated CSV files and locally regenerated per-query NPZ files",
+  "figure_map": {
+    "B01": "Establish layer-wise memory-source dependence and token-count normalization.",
+    "B02": "Distinguish per-query concentration from aggregated-query dispersion.",
+    "B03": "Compare shared global O1 with offline query-independent upper-reference retention.",
+    "B04": "Localize block demand across all query positions using six-case means.",
+    "B05": "Show fixed 8x8 query-group Top-K overlap for B50 and B75.",
+    "B06": "Relate dropped full-softmax mass to value difference using all queries.",
+    "B07": "Validate the delta-times-value-difference identity and compare factor magnitudes.",
+    "B08": "Compare pre/post-projection errors, denominators and the operator-norm bound.",
+    "B09": "Describe Q/K/V singular-value spectra without equating energy with selector accuracy.",
+    "B10": "Show spatial recurrence of worst-1% queries across all six cases."
+  },
+  "review_risks": [
+    "Single-video observations cannot support cross-video statistical generalization.",
+    "Local replay error is not a downstream causal effect.",
+    "Condition-normalized retention and full-softmax mass loss have different denominators.",
+    "Averaged heatmaps can hide case-specific extrema; per-query local files and worst-case tables remain available.",
+    "SVD energy is not evidence of Attention Score prediction accuracy."
+  ],
+  "phase_d": "NOT EXECUTED / NOT AUTHORIZED"
+}

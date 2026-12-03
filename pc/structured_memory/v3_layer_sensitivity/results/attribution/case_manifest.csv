@@ -1,0 +1,25 @@
+case,policy,frame,layer,nq,nk,mask_kept,history_counts,num_object_pointer_tokens,source_mass_sum_max_absolute_error,frozen_full_output_bitwise,raw_query_file
+dynamic_topk_f007_l0,topk,7,0,4096,9240,1020,"[204, 204, 204, 204, 204]",28,3.5762786865234375e-07,True,results/attribution/raw/dynamic_topk_f007_l0.npz
+dynamic_topk_f007_l1,topk,7,1,4096,9240,1020,"[204, 204, 204, 204, 204]",28,3.5762786865234375e-07,True,results/attribution/raw/dynamic_topk_f007_l1.npz
+dynamic_topk_f007_l2,topk,7,2,4096,9240,1020,"[204, 204, 204, 204, 204]",28,2.384185791015625e-07,True,results/attribution/raw/dynamic_topk_f007_l2.npz
+dynamic_topk_f007_l3,topk,7,3,4096,9240,1020,"[204, 204, 204, 204, 204]",28,2.384185791015625e-07,True,results/attribution/raw/dynamic_topk_f007_l3.npz
+dynamic_topk_f012_l0,topk,12,0,4096,9260,1020,"[204, 204, 204, 204, 204]",48,4.76837158203125e-07,True,results/attribution/raw/dynamic_topk_f012_l0.npz
+dynamic_topk_f012_l1,topk,12,1,4096,9260,1020,"[204, 204, 204, 204, 204]",48,4.76837158203125e-07,True,results/attribution/raw/dynamic_topk_f012_l1.npz
+dynamic_topk_f012_l2,topk,12,2,4096,9260,1020,"[204, 204, 204, 204, 204]",48,2.384185791015625e-07,True,results/attribution/raw/dynamic_topk_f012_l2.npz
+dynamic_topk_f012_l3,topk,12,3,4096,9260,1020,"[204, 204, 204, 204, 204]",48,2.384185791015625e-07,True,results/attribution/raw/dynamic_topk_f012_l3.npz
+dynamic_topk_f017_l0,topk,17,0,4096,9276,1020,"[204, 204, 204, 204, 204]",64,4.76837158203125e-07,True,results/attribution/raw/dynamic_topk_f017_l0.npz
+dynamic_topk_f017_l1,topk,17,1,4096,9276,1020,"[204, 204, 204, 204, 204]",64,2.980232238769531e-07,True,results/attribution/raw/dynamic_topk_f017_l1.npz
+dynamic_topk_f017_l2,topk,17,2,4096,9276,1020,"[204, 204, 204, 204, 204]",64,2.384185791015625e-07,True,results/attribution/raw/dynamic_topk_f017_l2.npz
+dynamic_topk_f017_l3,topk,17,3,4096,9276,1020,"[204, 204, 204, 204, 204]",64,2.384185791015625e-07,True,results/attribution/raw/dynamic_topk_f017_l3.npz
+dynamic_mtp_f007_l0,mtp,7,0,4096,11088,2868,"[587, 575, 552, 602, 552]",28,4.172325134277344e-07,True,results/attribution/raw/dynamic_mtp_f007_l0.npz
+dynamic_mtp_f007_l1,mtp,7,1,4096,14767,6547,"[1330, 1320, 1283, 1301, 1313]",28,2.980232238769531e-07,True,results/attribution/raw/dynamic_mtp_f007_l1.npz
+dynamic_mtp_f007_l2,mtp,7,2,4096,8736,516,"[114, 105, 116, 104, 77]",28,2.384185791015625e-07,True,results/attribution/raw/dynamic_mtp_f007_l2.npz
+dynamic_mtp_f007_l3,mtp,7,3,4096,10590,2370,"[501, 490, 463, 458, 458]",28,2.384185791015625e-07,True,results/attribution/raw/dynamic_mtp_f007_l3.npz
+dynamic_mtp_f012_l0,mtp,12,0,4096,10988,2748,"[609, 585, 517, 531, 506]",48,3.5762786865234375e-07,True,results/attribution/raw/dynamic_mtp_f012_l0.npz
+dynamic_mtp_f012_l1,mtp,12,1,4096,14725,6485,"[1310, 1315, 1279, 1295, 1286]",48,3.5762786865234375e-07,True,results/attribution/raw/dynamic_mtp_f012_l1.npz
+dynamic_mtp_f012_l2,mtp,12,2,4096,8642,402,"[91, 96, 72, 74, 69]",48,2.384185791015625e-07,True,results/attribution/raw/dynamic_mtp_f012_l2.npz
+dynamic_mtp_f012_l3,mtp,12,3,4096,10457,2217,"[487, 449, 442, 427, 412]",48,2.384185791015625e-07,True,results/attribution/raw/dynamic_mtp_f012_l3.npz
+dynamic_mtp_f017_l0,mtp,17,0,4096,11276,3020,"[547, 569, 583, 655, 666]",64,4.172325134277344e-07,True,results/attribution/raw/dynamic_mtp_f017_l0.npz
+dynamic_mtp_f017_l1,mtp,17,1,4096,14713,6457,"[1291, 1310, 1311, 1270, 1275]",64,3.5762786865234375e-07,True,results/attribution/raw/dynamic_mtp_f017_l1.npz
+dynamic_mtp_f017_l2,mtp,17,2,4096,8639,383,"[76, 75, 63, 83, 86]",64,2.384185791015625e-07,True,results/attribution/raw/dynamic_mtp_f017_l2.npz
+dynamic_mtp_f017_l3,mtp,17,3,4096,10413,2157,"[402, 417, 393, 477, 468]",64,2.384185791015625e-07,True,results/attribution/raw/dynamic_mtp_f017_l3.npz
