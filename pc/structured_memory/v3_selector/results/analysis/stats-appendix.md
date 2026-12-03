@@ -64,7 +64,7 @@ Spearman 在 256 个 Block 的 O1/O2 分数上逐 Case 计算。层级均值为 
 
 - 最终 Mask 由 `mask_logits > 0` 二值化；IoU 为交集／并集，Dice 为 `2×intersection/(candidate_area+reference_area)`。
 - IoU/Dice 双空约定为 1，仅一者为空约定为 0。所有结果按此同一约定计算。
-- 新增目标丢失定义为本帧候选 Mask 为空而同策略 E0 非空；持续目标丢失定义为至少连续 2 帧发生新增目标丢失。三条候选均无新增空 Mask或持续目标丢失。
+- 新增目标丢失定义为本帧候选 Mask 为空而同策略 E0 非空；持续目标丢失定义为至少连续 2 帧发生新增目标丢失。三条候选均无新增空 Mask 或持续目标丢失。
 - Boundary F1 使用二值 Mask 边界，距离容差为 2 像素；双空边界为 1，仅一空边界为 0。它是相对参考的一致性指标，不是 GT Boundary F。
 - Mask Logits Relative L2 为 `||logits_candidate-logits_E0||_2/(||logits_E0||_2+1e-12)`；Attention 与 Memory Encoder 输出漂移采用相同 Relative L2 形式。
 - 面积误差保留 `candidate_area-reference_area` 的符号及相对值，避免绝对误差掩盖扩张与收缩方向。

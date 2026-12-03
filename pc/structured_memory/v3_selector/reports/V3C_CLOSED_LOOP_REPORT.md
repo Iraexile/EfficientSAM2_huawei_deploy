@@ -23,7 +23,7 @@ linked_results:
 
 Phase C 的实验执行和控制检查通过，但三条 B50 候选全部未通过预设闭环质量门槛。Top-K S1、Top-K O1、MTP S1 在 Selector 实际启用的 F7–F17 上，Mean IoU 分别为 0.878867、0.878100、0.882636，Min IoU 分别为 0.747258、0.716564、0.761677；门槛要求 Mean IoU≥0.98 且 Min IoU≥0.90。
 
-三条候选的最差帧均为 Frame 14，且从 F7 到 F17 的 11/11 帧都低于 0.98。后段虽然从最低点回升，但没有一条在视频结束前恢复到门槛。失败形态不是目标完全消失：三条候选均无新增空 Mask或持续目标丢失；主要问题是 Mask、Logits、Attention、Memory Encoder 输出及后续 SMR 集合的持续漂移。
+三条候选的最差帧均为 Frame 14，且从 F7 到 F17 的 11/11 帧都低于 0.98。后段虽然从最低点回升，但没有一条在视频结束前恢复到门槛。失败形态不是目标完全消失：三条候选均无新增空 Mask 或持续目标丢失；主要问题是 Mask、Logits、Attention、Memory Encoder 输出及后续 SMR 集合的持续漂移。
 
 因此正式 Phase D Profiling 按预设质量门槛停止，不生成加速结论。这里的 IoU/Dice 均是相对同策略 E0 的一致性，不是真实 GT 分割准确率。
 
