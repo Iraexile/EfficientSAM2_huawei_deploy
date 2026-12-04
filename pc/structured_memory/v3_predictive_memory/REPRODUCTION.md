@@ -82,9 +82,22 @@ C:/Users/hp/EfficientSAM2/pc/.venv/Scripts/python.exe -m unittest discover -s te
 
 Phase A 总体验证为 `results/correctness/phase_a_validation.json`，报告为 `reports/V3_MVP03_A_PC_PROFILING.md`。
 
+## Phase B
+
+以下命令均从 `pc/structured_memory/v3_predictive_memory` 执行。模型诊断使用项目环境，汇总和图件使用托管 `python`。
+
+```bash
+C:/Users/hp/EfficientSAM2/pc/.venv/Scripts/python.exe -m src.phase_b_skewing
+python src/analyze_phase_b.py
+python src/plot_phase_b.py
+```
+
+第一个命令补采或读取 F7–F9 校准与 F12–F17 评价的 30 个 RoPE 后状态，固定 L1–L3、B0/B1/B2、r=32/64。大型 Tensor 和基写入未提交的 `results/raw/`；评价结果为 108 行，完整变换检查为 21 项。
+
+图件输出到 `figures/phase_b_skewing.*`，严格分析包位于 `reports/phase_b/`，主报告为 `reports/V3_MVP03_B_SKEWING.md`。条件内部 Softmax 仅为诊断，不是完整 O1 Mass；本阶段没有真实紧凑 Replay 或耗时结论。
+
 ## 后续阶段的强制顺序
 
-1. Phase B：F7–F9 校准、F12–F17 评价；仅 L1–L3、r=32/64、B0/B1/B2。
-2. Phase C：先验证条件帧投影 Key/Metadata 的跨帧不变性，再执行 QUEST 与低维残差实验。
-3. Phase D：分离 O1 与低成本 Selector Trace，仅做严格因果预测与缓存仿真。
-4. 每阶段独立验证、提交、推送并回读远程 SHA；不执行 Phase E。
+1. Phase C：先验证条件帧投影 Key/Metadata 的跨帧不变性，再执行 QUEST 与低维残差实验。
+2. Phase D：分离 O1 与低成本 Selector Trace，仅做严格因果预测与缓存仿真。
+3. 每阶段独立验证、提交、推送并回读远程 SHA；不执行 Phase E。

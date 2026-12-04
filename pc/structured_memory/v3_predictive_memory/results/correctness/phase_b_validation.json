@@ -1,0 +1,36 @@
+{
+  "phase": "B",
+  "evaluation_case_count": 18,
+  "expected_evaluation_case_count": 18,
+  "metric_row_count": 108,
+  "expected_metric_row_count": 108,
+  "methods": [
+    "B0",
+    "B1",
+    "B2"
+  ],
+  "ranks": [
+    32,
+    64
+  ],
+  "calibration_frames": [
+    7,
+    8,
+    9
+  ],
+  "evaluation_frames": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "evaluation_frames_never_used_for_basis_or_ranking": true,
+  "same_video_exploratory_validation_not_cross_video_generalization": true,
+  "all_transforms_finite": true,
+  "all_transforms_allclose_1e-4": true,
+  "all_metrics_finite": true,
+  "condition_internal_softmax_not_global_o1": true,
+  "status": "PASS"
+}

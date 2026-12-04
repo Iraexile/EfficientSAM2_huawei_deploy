@@ -1,0 +1,4 @@
+layer,calibration_frames,calibration_query_count,basis_shape,orthogonality_max_absolute_error,orthogonality_allclose_1e-5,saliency_formula,infigen_original_formula_claimed
+1,"[7, 8, 9]",12288,"[256, 256]",2.980232238769531e-07,True,sqrt(sum_q Q_ij^2) * sqrt(sum_k K_ij^2); calibration only,False
+2,"[7, 8, 9]",12288,"[256, 256]",2.384185791015625e-07,True,sqrt(sum_q Q_ij^2) * sqrt(sum_k K_ij^2); calibration only,False
+3,"[7, 8, 9]",12288,"[256, 256]",2.980232238769531e-07,True,sqrt(sum_q Q_ij^2) * sqrt(sum_k K_ij^2); calibration only,False
