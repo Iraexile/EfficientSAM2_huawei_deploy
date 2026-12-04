@@ -1,0 +1,21 @@
+{
+  "phase": "C-cost",
+  "formal_case": "F7-L1/L2/L3",
+  "methods": [
+    "Q1_Q4096",
+    "Q1_Q64",
+    "Q2_B2r64_Q64",
+    "Q3_B2r64_Q64"
+  ],
+  "samples_per_method_layer": 10,
+  "warmups_per_method_layer": 3,
+  "formal_samples_include_query_projection_upper_softmax_topk_index_d2h_and_final_sync": true,
+  "metadata_read_included_in_upper_bound": true,
+  "metadata_initialization_measured_separately": true,
+  "metadata_amortization_frames": 9,
+  "held_out_selection_implementation_match": true,
+  "standalone_condition_key_projection_rope_bitwise_match": true,
+  "stage_diagnostic_not_additive_to_formal_timing": true,
+  "logical_bytes_not_dram_traffic": true,
+  "status": "PASS"
+}

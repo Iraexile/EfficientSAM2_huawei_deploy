@@ -96,8 +96,24 @@ python src/plot_phase_b.py
 
 图件输出到 `figures/phase_b_skewing.*`，严格分析包位于 `reports/phase_b/`，主报告为 `reports/V3_MVP03_B_SKEWING.md`。条件内部 Softmax 仅为诊断，不是完整 O1 Mass；本阶段没有真实紧凑 Replay 或耗时结论。
 
-## 后续阶段的强制顺序
+## Phase C
 
-1. Phase C：先验证条件帧投影 Key/Metadata 的跨帧不变性，再执行 QUEST 与低维残差实验。
-2. Phase D：分离 O1 与低成本 Selector Trace，仅做严格因果预测与缓存仿真。
+以下命令均从 `pc/structured_memory/v3_predictive_memory` 执行。必须先完成正确性与真实 Replay，再执行正式成本和严格汇总。
+
+```bash
+C:/Users/hp/EfficientSAM2/pc/.venv/Scripts/python.exe -m src.phase_c_quest
+C:/Users/hp/EfficientSAM2/pc/.venv/Scripts/python.exe -m src.phase_c_cost
+python -m src.analyze_phase_c
+```
+
+- `phase_c_quest` 先检查 27 项跨帧 Key 不变性，再比较 O1、R0、X1、Q1、Q2、Q3，共 18 Case、144 次真实紧凑 Replay；大型 Metadata 与集合写入未提交的 `results/raw/`。
+- `phase_c_cost` 固定 F7-L1/L2/L3、Q1/Q2/Q3，3 次预热和 10 次正式采样；Metadata 初始化与九帧摊销单独记录，独立 Stage Diagnostic 不可与正式样本相加。
+- `analyze_phase_c` 使用项目外的托管 `python` 和 pandas，输出完整描述统计、配对集合分解与机器可读事实，不执行推断统计。
+- 验证门为 `results/correctness/phase_c_validation.json` 和 `phase_c_cost_validation.json`；主报告为 `reports/V3_MVP03_C_QUEST.md`。
+- 按当前交付要求不新增 Phase C 图件，不需要运行绘图脚本。
+
+## Phase D 与停止规则
+
+1. 分离 O1 与 Q2_B2r64_Q64 低成本 Selector Trace，补齐 F7–F11 的必要数据。
+2. 仅做严格因果 T0/T1/T2 预测、层间可用性诊断和固定容量 C0/C1/C2 缓存仿真。
 3. 每阶段独立验证、提交、推送并回读远程 SHA；不执行 Phase E。

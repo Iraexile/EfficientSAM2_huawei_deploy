@@ -16,8 +16,16 @@
 | Phase 0 | 完成 | 1047 个资产的路径、大小和 SHA-256；8 项数学契约测试 |
 | Phase A | 完成 | 固定 ID 逐位等价；360 个快速 + 360 个正式单层样本；9 次真实视频运行；独立阶段诊断与 Profiler |
 | Phase B | 完成 | 18 个评价 Case、108 行指标；21 项完整正交变换检查全部通过；B1/B2 显著优于 B0 |
-| Phase C | 未执行 | QUEST、低维残差和真实紧凑 Replay |
+| Phase C | 完成；成本 FAIL | 27 项 Key 不变性检查；18 Case、144 次真实紧凑 Replay；12 个成本组合全部超预算 |
 | Phase D | 未执行 | 仅因果 Trace 诊断与缓存仿真 |
+
+## Phase C 结论边界
+
+- 原始条件 K 与 RoPE 后投影 K 在已观测九帧中逐位不变，Metadata 复用仅限该验证范围。
+- Q1/Q3 未观测到上界违反；Q2 仅保证低维子空间上界，Q64 仅保证均值代表向量。
+- Q3 相对 Q2 没有平均集合或输出增益；目标失配、QUEST 松弛和低维表示均贡献误差。
+- 当前 Selector 的全部 Method×Layer 组合超过 Phase A 预算，不支持实际加速宣称。
+- 详见 `reports/V3_MVP03_C_QUEST.md`；按当前交付要求不新增 Phase C 图件。
 
 ## Phase A 结论边界
 

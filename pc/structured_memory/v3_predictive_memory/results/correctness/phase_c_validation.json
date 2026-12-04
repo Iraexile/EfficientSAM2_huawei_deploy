@@ -1,0 +1,29 @@
+{
+  "phase": "C",
+  "evaluation_case_count": 18,
+  "expected_evaluation_case_count": 18,
+  "candidate_methods": [
+    "O1",
+    "R0",
+    "X1_Q4096",
+    "X1_Q64",
+    "Q1_Q4096",
+    "Q1_Q64",
+    "Q2_B2r64_Q64",
+    "Q3_B2r64_Q64"
+  ],
+  "replay_row_count": 144,
+  "expected_replay_row_count": 144,
+  "metadata_reuse_allowed_by_bitwise_invariance": true,
+  "all_selections_exactly_128_unique_blocks": true,
+  "all_outputs_finite": true,
+  "all_o1_replays_bitwise_historical": true,
+  "guaranteed_upper_bound_violations": 0,
+  "q2_low_space_upper_bound_violations": 0,
+  "q2_is_not_full_space_bound": true,
+  "q64_bounds_apply_only_to_mean_representatives": true,
+  "q2_q3_fixed_b2_r64_q64_budget128": true,
+  "condition_frame_original_memory_preserved": true,
+  "phase_e_closed_loop_executed": false,
+  "status": "PASS"
+}
