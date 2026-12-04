@@ -17,7 +17,17 @@
 | Phase A | 完成 | 固定 ID 逐位等价；360 个快速 + 360 个正式单层样本；9 次真实视频运行；独立阶段诊断与 Profiler |
 | Phase B | 完成 | 18 个评价 Case、108 行指标；21 项完整正交变换检查全部通过；B1/B2 显著优于 B0 |
 | Phase C | 完成；成本 FAIL | 27 项 Key 不变性检查；18 Case、144 次真实紧凑 Replay；12 个成本组合全部超预算 |
-| Phase D | 未执行 | 仅因果 Trace 诊断与缓存仿真 |
+| Phase D | 完成；H6 未支持 | 33 个 Trace Case、198 行时间预测、99 行层间诊断、1584 行缓存仿真；12 项数学与缓存契约测试通过 |
+
+Phase 0–D 已全部完成，总报告见 `reports/V3_MVP03_FINAL_REPORT.md`。Phase C 的 Selector 成本 FAIL 与 Phase D 的净准备量无收益同时满足停止条件，本轮止于 Phase D，不进入 Phase E。
+
+## Phase D 结论边界
+
+- 热启动 Q2-T0/T1 的 Recall@128 为 0.992448/0.989062，O1-T0/T1 为 0.983333/0.970052；F7 冷启动单列，不能据此推广到跨视频泛化。
+- E1 使用目标层 `q_proj(norm2(layer_input))` 与 RoPE，在目标 Self-Attention 前有结构提前量，对实际 Q2 的 Recall 为 0.967330；未测延迟或可重叠时长。
+- 128 容量下，预取的小幅命中提升伴随更多总准备事件；192 容量下 Q2 的各预取模式与无预取相同，H6 的净准备量收益未获支持。
+- Active Set 始终为真实需求的 128 Blocks；每帧完整 Repack 仍存在，逻辑字节不等于 DRAM 流量。
+- 详见 `reports/V3_MVP03_D_ACCESS_PREDICTION.md`；按当前交付要求不新增 Phase D 图件。
 
 ## Phase C 结论边界
 

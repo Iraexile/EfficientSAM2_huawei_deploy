@@ -112,8 +112,29 @@ python -m src.analyze_phase_c
 - 验证门为 `results/correctness/phase_c_validation.json` 和 `phase_c_cost_validation.json`；主报告为 `reports/V3_MVP03_C_QUEST.md`。
 - 按当前交付要求不新增 Phase C 图件，不需要运行绘图脚本。
 
-## Phase D 与停止规则
+## Phase D
 
-1. 分离 O1 与 Q2_B2r64_Q64 低成本 Selector Trace，补齐 F7–F11 的必要数据。
-2. 仅做严格因果 T0/T1/T2 预测、层间可用性诊断和固定容量 C0/C1/C2 缓存仿真。
-3. 每阶段独立验证、提交、推送并回读远程 SHA；不执行 Phase E。
+以下命令均从 `pc/structured_memory/v3_predictive_memory` 执行，必须保持顺序。前三个命令使用项目模型环境，严格汇总使用项目外的托管 `python`。
+
+```bash
+C:/Users/hp/EfficientSAM2/pc/.venv/Scripts/python.exe -m src.phase_d_access
+C:/Users/hp/EfficientSAM2/pc/.venv/Scripts/python.exe -m src.phase_d_cache
+C:/Users/hp/EfficientSAM2/pc/.venv/Scripts/python.exe -m src.phase_d_layers
+python -m src.analyze_phase_d
+```
+
+- `phase_d_access` 分离 O1 与 Q2_B2r64_Q64 Trace，覆盖 F7–F17 × L1–L3 共 33 Case，产生 198 行严格因果 T0/T1/T2 预测；F7 空预测计为 128 Miss，不读取未来 Query 或 Score。F12–F17 的 Q2 与 Phase C 逐位核对。
+- `phase_d_cache` 对 2 条 Trace × 2 种容量 × 3 种策略 × 4 种 Prefetch 模式 × 33 Case 产生 1584 行结果；Active Set 始终为真实需求 128 Blocks，完整 Repack 逐帧计数。
+- `phase_d_layers` 对 E0/E1/E2 产生 99 行层间诊断；E2 是零提前量控制，不能与有结构提前量的 E0/E1 混作性能候选。
+- `analyze_phase_d` 输出完整描述统计和机器可读事实，不执行推断统计。
+- 验证门依次为 `results/correctness/phase_d_access_validation.json`、`phase_d_cache_validation.json`、`phase_d_layer_validation.json` 和 `phase_d_validation.json`，均须为 PASS；主报告为 `reports/V3_MVP03_D_ACCESS_PREDICTION.md`。
+- 大型 Trace、预测集合及补采 Tensor 保存在未提交的 `results/raw/`。本阶段不运行绘图脚本，不生成图件或视觉审计。
+
+## 总体验证与停止
+
+```bash
+C:/Users/hp/EfficientSAM2/pc/.venv/Scripts/python.exe -m unittest discover -s tests -t . -v
+python -m src.phase_a_validate
+```
+
+全部 12 项数学与缓存契约测试须通过，Phase A 跨结果一致性验证须完成。H1–H6 结论见 `reports/V3_MVP03_FINAL_REPORT.md`。本轮不执行 Phase E、新候选视频闭环、真实异步 Prefetch、V2 Storage、新 Kernel、移动端部署、训练或参数穷举。

@@ -1,0 +1,21 @@
+{
+  "phase": "D-layer-prediction",
+  "row_count": 99,
+  "expected_row_count": 99,
+  "case_count": 33,
+  "variants": [
+    "E0_raw_projection",
+    "E1_norm2_projection",
+    "E2_self_attention_control"
+  ],
+  "all_outputs_finite": true,
+  "control_preprojection_all_bitwise": true,
+  "control_postrope_all_allclose_1e_4": true,
+  "control_has_zero_lead": true,
+  "early_variants_skip_self_attention": true,
+  "target_layer_projection_and_rope_used": true,
+  "query_position_encoding_added": false,
+  "real_prefetch_or_latency_measured": false,
+  "phase_e_closed_loop_executed": false,
+  "status": "PASS"
+}

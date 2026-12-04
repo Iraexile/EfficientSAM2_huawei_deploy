@@ -1,0 +1,35 @@
+{
+  "phase": "D-cache",
+  "row_count": 1584,
+  "expected_row_count": 1584,
+  "trace_count": 2,
+  "capacities": [
+    128,
+    192
+  ],
+  "policies": [
+    "C0",
+    "C1",
+    "C2"
+  ],
+  "prefetch_modes": [
+    "none",
+    "T0",
+    "T1",
+    "T2"
+  ],
+  "heat_decay": 0.8,
+  "heat_saturation": 1000000.0,
+  "c2_heat_updates": "demand only; prefetch never increments heat",
+  "all_active_sets_unchanged": true,
+  "all_active_sets_128": true,
+  "all_resident_counts_within_capacity": true,
+  "c0_without_prefetch_always_misses": true,
+  "full_compact_repack_counted_every_frame": true,
+  "memory64_bytes_per_block": 4096,
+  "projected_kv_bytes_per_block_per_layer": 32768,
+  "logical_bytes_not_dram_traffic": true,
+  "real_async_prefetch_executed": false,
+  "phase_e_closed_loop_executed": false,
+  "status": "PASS"
+}

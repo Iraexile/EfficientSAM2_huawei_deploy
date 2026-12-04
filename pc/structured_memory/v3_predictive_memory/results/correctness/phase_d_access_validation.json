@@ -1,0 +1,35 @@
+{
+  "phase": "D-access",
+  "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "layers": [
+    1,
+    2,
+    3
+  ],
+  "trace_case_count": 33,
+  "expected_trace_case_count": 33,
+  "prediction_row_count": 198,
+  "expected_prediction_row_count": 198,
+  "all_o1_events_match": true,
+  "all_existing_post_rope_bitwise_match": true,
+  "all_existing_q2_bitwise_match": true,
+  "cold_start_empty_and_counted": true,
+  "no_future_query_or_score_history": true,
+  "o1_and_q2_traces_separate": true,
+  "ema_decay": 0.8,
+  "real_async_prefetch_executed": false,
+  "phase_e_closed_loop_executed": false,
+  "status": "PASS"
+}

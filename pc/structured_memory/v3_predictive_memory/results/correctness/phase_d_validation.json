@@ -1,0 +1,21 @@
+{
+  "phase": "D",
+  "access_gate": "PASS",
+  "cache_gate": "PASS",
+  "layer_gate": "PASS",
+  "prediction_summary_scopes": [
+    "all_f7_f17_including_cold",
+    "warm_f8_f17"
+  ],
+  "t2_equals_t0_for_q2_trace": true,
+  "o1_and_q2_cache_results_never_mixed": true,
+  "active_set_independent_of_resident_and_prefetch": true,
+  "compact_repack_counted_every_frame": true,
+  "logical_bytes_not_dram_traffic": true,
+  "real_async_prefetch_or_latency_measured": false,
+  "d3_quality_gate_pass": false,
+  "d3_quality_source": "V3-MVP02 frozen quality FAIL; Phase D does not reevaluate segmentation",
+  "same_video_exploratory_validation_only": true,
+  "phase_e_closed_loop_executed": false,
+  "status": "PASS"
+}
