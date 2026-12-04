@@ -1,0 +1,6623 @@
+{
+  "header_only": true,
+  "files": [
+    {
+      "path": "pc/structured_memory/v3_layer_sensitivity/results/closed_loop/raw/D3_Protect_L0.npz",
+      "array_count": 227,
+      "arrays": {
+        "masks": {
+          "shape": [
+            18,
+            540,
+            960
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 9331328,
+          "compressed_bytes": 29288
+        },
+        "logits": {
+          "shape": [
+            18,
+            540,
+            960
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 37324928,
+          "compressed_bytes": 32377191
+        },
+        "f007_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893053
+        },
+        "f007_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3889365
+        },
+        "f007_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893644
+        },
+        "f007_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894415
+        },
+        "f007_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3889597
+        },
+        "f007_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894848
+        },
+        "f007_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3887976
+        },
+        "f007_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3890304
+        },
+        "f007_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902170
+        },
+        "f008_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893588
+        },
+        "f008_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3888957
+        },
+        "f008_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893579
+        },
+        "f008_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894299
+        },
+        "f008_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3890168
+        },
+        "f008_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894562
+        },
+        "f008_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3888215
+        },
+        "f008_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3890169
+        },
+        "f008_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902558
+        },
+        "f009_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893421
+        },
+        "f009_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3888876
+        },
+        "f009_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893716
+        },
+        "f009_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894609
+        },
+        "f009_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3891693
+        },
+        "f009_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894135
+        },
+        "f009_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3887730
+        },
+        "f009_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3890146
+        },
+        "f009_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902461
+        },
+        "f010_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3892863
+        },
+        "f010_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3888835
+        },
+        "f010_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893359
+        },
+        "f010_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894745
+        },
+        "f010_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3892842
+        },
+        "f010_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894271
+        },
+        "f010_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3887864
+        },
+        "f010_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3889767
+        },
+        "f010_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902380
+        },
+        "f011_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3892523
+        },
+        "f011_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3888807
+        },
+        "f011_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893692
+        },
+        "f011_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894638
+        },
+        "f011_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893829
+        },
+        "f011_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893496
+        },
+        "f011_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3887692
+        },
+        "f011_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3890123
+        },
+        "f011_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902196
+        },
+        "f012_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3892503
+        },
+        "f012_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3888766
+        },
+        "f012_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893891
+        },
+        "f012_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894758
+        },
+        "f012_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894041
+        },
+        "f012_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893534
+        },
+        "f012_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3887686
+        },
+        "f012_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3890239
+        },
+        "f012_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902392
+        },
+        "f013_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3892465
+        },
+        "f013_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3888900
+        },
+        "f013_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893973
+        },
+        "f013_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894710
+        },
+        "f013_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894148
+        },
+        "f013_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893689
+        },
+        "f013_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3887678
+        },
+        "f013_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3890340
+        },
+        "f013_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902601
+        },
+        "f014_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3892460
+        },
+        "f014_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3888765
+        },
+        "f014_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893729
+        },
+        "f014_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894913
+        },
+        "f014_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894599
+        },
+        "f014_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894063
+        },
+        "f014_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3887750
+        },
+        "f014_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3890256
+        },
+        "f014_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902566
+        },
+        "f015_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3892811
+        },
+        "f015_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3889222
+        },
+        "f015_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893833
+        },
+        "f015_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894855
+        },
+        "f015_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894513
+        },
+        "f015_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893775
+        },
+        "f015_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3887197
+        },
+        "f015_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3889859
+        },
+        "f015_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902605
+        },
+        "f016_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3892417
+        },
+        "f016_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3889004
+        },
+        "f016_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893755
+        },
+        "f016_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894968
+        },
+        "f016_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894951
+        },
+        "f016_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894145
+        },
+        "f016_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3886791
+        },
+        "f016_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3890368
+        },
+        "f016_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902896
+        },
+        "f017_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3892475
+        },
+        "f017_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3889024
+        },
+        "f017_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893995
+        },
+        "f017_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894522
+        },
+        "f017_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894367
+        },
+        "f017_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894431
+        },
+        "f017_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3886244
+        },
+        "f017_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3890735
+        },
+        "f017_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902901
+        },
+        "f000_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 482325
+        },
+        "f001_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 482011
+        },
+        "f002_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 482037
+        },
+        "f003_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481596
+        },
+        "f004_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481077
+        },
+        "f005_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 480830
+        },
+        "f006_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 480658
+        },
+        "f007_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 480739
+        },
+        "f008_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481220
+        },
+        "f009_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481259
+        },
+        "f010_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481408
+        },
+        "f011_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481068
+        },
+        "f012_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481242
+        },
+        "f013_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481542
+        },
+        "f014_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481277
+        },
+        "f015_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481725
+        },
+        "f016_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481963
+        },
+        "f017_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481880
+        },
+        "f002_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 224
+        },
+        "f002_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 345
+        },
+        "f002_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 197
+        },
+        "f002_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 194
+        },
+        "f003_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 227
+        },
+        "f003_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 360
+        },
+        "f003_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 197
+        },
+        "f003_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 195
+        },
+        "f004_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 216
+        },
+        "f004_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 357
+        },
+        "f004_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 225
+        },
+        "f004_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 195
+        },
+        "f005_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 222
+        },
+        "f005_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 356
+        },
+        "f005_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 205
+        },
+        "f005_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 203
+        },
+        "f006_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 202
+        },
+        "f006_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 360
+        },
+        "f006_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 192
+        },
+        "f006_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 185
+        },
+        "f007_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 217
+        },
+        "f007_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 367
+        },
+        "f007_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 208
+        },
+        "f007_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 188
+        },
+        "f008_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 212
+        },
+        "f008_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 357
+        },
+        "f008_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 203
+        },
+        "f008_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 182
+        },
+        "f009_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 213
+        },
+        "f009_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 358
+        },
+        "f009_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 201
+        },
+        "f009_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 193
+        },
+        "f010_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 223
+        },
+        "f010_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 365
+        },
+        "f010_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 203
+        },
+        "f010_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 191
+        },
+        "f011_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 217
+        },
+        "f011_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 355
+        },
+        "f011_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 190
+        },
+        "f011_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 191
+        },
+        "f012_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 225
+        },
+        "f012_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 362
+        },
+        "f012_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 205
+        },
+        "f012_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 188
+        },
+        "f013_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 231
+        },
+        "f013_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 372
+        },
+        "f013_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 207
+        },
+        "f013_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 195
+        },
+        "f014_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 236
+        },
+        "f014_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 372
+        },
+        "f014_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 219
+        },
+        "f014_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 189
+        },
+        "f015_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 235
+        },
+        "f015_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 367
+        },
+        "f015_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 197
+        },
+        "f015_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 198
+        },
+        "f016_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 237
+        },
+        "f016_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 366
+        },
+        "f016_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 230
+        },
+        "f016_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 214
+        },
+        "f017_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 253
+        },
+        "f017_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 369
+        },
+        "f017_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 237
+        },
+        "f017_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 229
+        },
+        "f007_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 660
+        },
+        "f007_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1285
+        },
+        "f007_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 578
+        },
+        "f007_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 559
+        },
+        "f008_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 667
+        },
+        "f008_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1294
+        },
+        "f008_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 592
+        },
+        "f008_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 548
+        },
+        "f009_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 655
+        },
+        "f009_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1284
+        },
+        "f009_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 609
+        },
+        "f009_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 539
+        },
+        "f010_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 660
+        },
+        "f010_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1289
+        },
+        "f010_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 583
+        },
+        "f010_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 541
+        },
+        "f011_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 672
+        },
+        "f011_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1296
+        },
+        "f011_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 586
+        },
+        "f011_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 523
+        },
+        "f012_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 675
+        },
+        "f012_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1310
+        },
+        "f012_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 596
+        },
+        "f012_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 534
+        },
+        "f013_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 681
+        },
+        "f013_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1314
+        },
+        "f013_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 593
+        },
+        "f013_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 534
+        },
+        "f014_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 685
+        },
+        "f014_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1316
+        },
+        "f014_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 582
+        },
+        "f014_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 547
+        },
+        "f015_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 701
+        },
+        "f015_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1316
+        },
+        "f015_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 590
+        },
+        "f015_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 537
+        },
+        "f016_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 703
+        },
+        "f016_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1315
+        },
+        "f016_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 589
+        },
+        "f016_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 535
+        },
+        "f017_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 724
+        },
+        "f017_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1334
+        },
+        "f017_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 627
+        },
+        "f017_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 567
+        }
+      }
+    },
+    {
+      "path": "pc/structured_memory/v3_layer_sensitivity/results/closed_loop/raw/D0_E0.npz",
+      "array_count": 227,
+      "arrays": {
+        "masks": {
+          "shape": [
+            18,
+            540,
+            960
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 9331328,
+          "compressed_bytes": 29051
+        },
+        "logits": {
+          "shape": [
+            18,
+            540,
+            960
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 37324928,
+          "compressed_bytes": 32389491
+        },
+        "f007_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893053
+        },
+        "f007_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3889365
+        },
+        "f007_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893368
+        },
+        "f007_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894244
+        },
+        "f007_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3889600
+        },
+        "f007_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894383
+        },
+        "f007_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3888139
+        },
+        "f007_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3889994
+        },
+        "f007_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902161
+        },
+        "f008_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893400
+        },
+        "f008_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3888601
+        },
+        "f008_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893392
+        },
+        "f008_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894520
+        },
+        "f008_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3890298
+        },
+        "f008_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894416
+        },
+        "f008_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3888002
+        },
+        "f008_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3889979
+        },
+        "f008_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902353
+        },
+        "f009_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893324
+        },
+        "f009_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3888617
+        },
+        "f009_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893261
+        },
+        "f009_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894620
+        },
+        "f009_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3891714
+        },
+        "f009_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894220
+        },
+        "f009_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3887544
+        },
+        "f009_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3890184
+        },
+        "f009_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902243
+        },
+        "f010_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3892840
+        },
+        "f010_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3888963
+        },
+        "f010_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893162
+        },
+        "f010_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894771
+        },
+        "f010_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3892432
+        },
+        "f010_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894063
+        },
+        "f010_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3887502
+        },
+        "f010_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3889685
+        },
+        "f010_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902209
+        },
+        "f011_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3892623
+        },
+        "f011_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3889051
+        },
+        "f011_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893544
+        },
+        "f011_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894633
+        },
+        "f011_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893254
+        },
+        "f011_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893528
+        },
+        "f011_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3887675
+        },
+        "f011_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3890076
+        },
+        "f011_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902176
+        },
+        "f012_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3892450
+        },
+        "f012_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3889206
+        },
+        "f012_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893949
+        },
+        "f012_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894665
+        },
+        "f012_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893387
+        },
+        "f012_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893357
+        },
+        "f012_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3887976
+        },
+        "f012_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3889754
+        },
+        "f012_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902193
+        },
+        "f013_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3892486
+        },
+        "f013_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3888876
+        },
+        "f013_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893610
+        },
+        "f013_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894733
+        },
+        "f013_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893468
+        },
+        "f013_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893402
+        },
+        "f013_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3887665
+        },
+        "f013_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3890207
+        },
+        "f013_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902746
+        },
+        "f014_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3892366
+        },
+        "f014_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3888869
+        },
+        "f014_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893489
+        },
+        "f014_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894829
+        },
+        "f014_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894403
+        },
+        "f014_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893736
+        },
+        "f014_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3887389
+        },
+        "f014_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3890261
+        },
+        "f014_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3902358
+        },
+        "f015_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3892879
+        },
+        "f015_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3889018
+        },
+        "f015_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893794
+        },
+        "f015_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894656
+        },
+        "f015_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894114
+        },
+        "f015_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894076
+        },
+        "f015_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3887039
+        },
+        "f015_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3890217
+        },
+        "f015_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3903020
+        },
+        "f016_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3892499
+        },
+        "f016_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3888671
+        },
+        "f016_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893727
+        },
+        "f016_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894814
+        },
+        "f016_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894471
+        },
+        "f016_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894563
+        },
+        "f016_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3886346
+        },
+        "f016_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3890483
+        },
+        "f016_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3903292
+        },
+        "f017_l0_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3892733
+        },
+        "f017_l0_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3888939
+        },
+        "f017_l1_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893710
+        },
+        "f017_l1_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894431
+        },
+        "f017_l2_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3893742
+        },
+        "f017_l2_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894631
+        },
+        "f017_l3_ca_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3886378
+        },
+        "f017_l3_layer_output": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3891049
+        },
+        "f017_memory_attention_output": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3903064
+        },
+        "f000_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 482325
+        },
+        "f001_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 482011
+        },
+        "f002_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 482037
+        },
+        "f003_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481596
+        },
+        "f004_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481077
+        },
+        "f005_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 480830
+        },
+        "f006_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 480658
+        },
+        "f007_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 480605
+        },
+        "f008_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481112
+        },
+        "f009_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481222
+        },
+        "f010_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481516
+        },
+        "f011_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481200
+        },
+        "f012_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481316
+        },
+        "f013_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481527
+        },
+        "f014_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481428
+        },
+        "f015_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481491
+        },
+        "f016_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481568
+        },
+        "f017_memory_encoder_output": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1048704,
+          "compressed_bytes": 481812
+        },
+        "f002_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 224
+        },
+        "f002_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 345
+        },
+        "f002_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 197
+        },
+        "f002_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 194
+        },
+        "f003_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 227
+        },
+        "f003_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 360
+        },
+        "f003_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 197
+        },
+        "f003_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 195
+        },
+        "f004_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 216
+        },
+        "f004_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 357
+        },
+        "f004_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 225
+        },
+        "f004_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 195
+        },
+        "f005_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 222
+        },
+        "f005_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 356
+        },
+        "f005_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 205
+        },
+        "f005_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 203
+        },
+        "f006_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 202
+        },
+        "f006_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 360
+        },
+        "f006_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 192
+        },
+        "f006_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 185
+        },
+        "f007_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 217
+        },
+        "f007_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 367
+        },
+        "f007_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 211
+        },
+        "f007_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 188
+        },
+        "f008_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 205
+        },
+        "f008_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 358
+        },
+        "f008_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 203
+        },
+        "f008_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 178
+        },
+        "f009_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 212
+        },
+        "f009_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 362
+        },
+        "f009_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 199
+        },
+        "f009_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 191
+        },
+        "f010_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 220
+        },
+        "f010_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 362
+        },
+        "f010_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 207
+        },
+        "f010_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 188
+        },
+        "f011_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 219
+        },
+        "f011_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 352
+        },
+        "f011_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 188
+        },
+        "f011_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 190
+        },
+        "f012_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 226
+        },
+        "f012_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 358
+        },
+        "f012_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 203
+        },
+        "f012_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 190
+        },
+        "f013_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 227
+        },
+        "f013_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 370
+        },
+        "f013_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 209
+        },
+        "f013_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 194
+        },
+        "f014_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 236
+        },
+        "f014_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 373
+        },
+        "f014_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 212
+        },
+        "f014_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 191
+        },
+        "f015_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 236
+        },
+        "f015_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 365
+        },
+        "f015_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 222
+        },
+        "f015_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 229
+        },
+        "f016_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 239
+        },
+        "f016_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 366
+        },
+        "f016_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 226
+        },
+        "f016_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 202
+        },
+        "f017_l0_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 242
+        },
+        "f017_l1_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 363
+        },
+        "f017_l2_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 240
+        },
+        "f017_l3_generated_fifo_mask": {
+          "shape": [
+            4096
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 217
+        },
+        "f007_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 660
+        },
+        "f007_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1285
+        },
+        "f007_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 578
+        },
+        "f007_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 559
+        },
+        "f008_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 667
+        },
+        "f008_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1294
+        },
+        "f008_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 599
+        },
+        "f008_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 548
+        },
+        "f009_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 654
+        },
+        "f009_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1285
+        },
+        "f009_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 625
+        },
+        "f009_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 543
+        },
+        "f010_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 639
+        },
+        "f010_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1293
+        },
+        "f010_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 582
+        },
+        "f010_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 551
+        },
+        "f011_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 653
+        },
+        "f011_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1298
+        },
+        "f011_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 585
+        },
+        "f011_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 520
+        },
+        "f012_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 650
+        },
+        "f012_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1305
+        },
+        "f012_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 591
+        },
+        "f012_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 530
+        },
+        "f013_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 648
+        },
+        "f013_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1294
+        },
+        "f013_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 585
+        },
+        "f013_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 536
+        },
+        "f014_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 677
+        },
+        "f014_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1298
+        },
+        "f014_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 576
+        },
+        "f014_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 538
+        },
+        "f015_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 687
+        },
+        "f015_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1297
+        },
+        "f015_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 585
+        },
+        "f015_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 539
+        },
+        "f016_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 710
+        },
+        "f016_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1300
+        },
+        "f016_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 613
+        },
+        "f016_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 559
+        },
+        "f017_l0_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 731
+        },
+        "f017_l1_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 1321
+        },
+        "f017_l2_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 652
+        },
+        "f017_l3_consumed_fifo_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 577
+        }
+      }
+    },
+    {
+      "path": "pc/structured_memory/v3_selector/results/raw/importance/dynamic_topk_f007_l1.npz",
+      "array_count": 8,
+      "arrays": {
+        "mask_area": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 641
+        },
+        "mask_binary": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 138
+        },
+        "boundary": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 4224,
+          "compressed_bytes": 149
+        },
+        "o1_token_mass": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14867
+        },
+        "o1_block": {
+          "shape": [
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1152,
+          "compressed_bytes": 1050
+        },
+        "o2_block": {
+          "shape": [
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1152,
+          "compressed_bytes": 1055
+        },
+        "spatial_coverage": {
+          "shape": [
+            16,
+            16
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 1152,
+          "compressed_bytes": 182
+        },
+        "spatial_distance": {
+          "shape": [
+            16,
+            16
+          ],
+          "dtype": "float64",
+          "fortran_order": false,
+          "uncompressed_bytes": 2176,
+          "compressed_bytes": 1426
+        }
+      }
+    },
+    {
+      "path": "pc/structured_memory/p1/layer_io/topk/layerio_f007_l1.npz",
+      "array_count": 6,
+      "arrays": {
+        "q": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 4194432
+        },
+        "k": {
+          "shape": [
+            1,
+            28700,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 7347328,
+          "compressed_bytes": 7347328
+        },
+        "v": {
+          "shape": [
+            1,
+            28700,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 7347328,
+          "compressed_bytes": 7347328
+        },
+        "out": {
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 4194432
+        },
+        "num_k_exclude_rope": {
+          "shape": [],
+          "dtype": "int64",
+          "fortran_order": false,
+          "uncompressed_bytes": 136,
+          "compressed_bytes": 136
+        },
+        "mem_mask": {
+          "shape": [
+            20480
+          ],
+          "dtype": "bool",
+          "fortran_order": false,
+          "uncompressed_bytes": 20608,
+          "compressed_bytes": 20608
+        }
+      }
+    },
+    {
+      "path": "pc/structured_memory/v3_layer_sensitivity/results/attribution/raw/dynamic_topk_f007_l0.npz",
+      "array_count": 50,
+      "arrays": {
+        "source_mass": {
+          "shape": [
+            4096,
+            8
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 131200,
+          "compressed_bytes": 119846
+        },
+        "source_token_counts": {
+          "shape": [
+            8
+          ],
+          "dtype": "int64",
+          "fortran_order": false,
+          "uncompressed_bytes": 192,
+          "compressed_bytes": 82
+        },
+        "block_mass": {
+          "shape": [
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": true,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3894688
+        },
+        "condition_mass": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14085
+        },
+        "query_token_entropy": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14016
+        },
+        "query_block_entropy": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14345
+        },
+        "query_effective_tokens": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14845
+        },
+        "query_effective_blocks": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14684
+        },
+        "query_group": {
+          "shape": [
+            4096
+          ],
+          "dtype": "int16",
+          "fortran_order": false,
+          "uncompressed_bytes": 8320,
+          "compressed_bytes": 253
+        },
+        "shared_blocks_B50": {
+          "shape": [
+            128
+          ],
+          "dtype": "int16",
+          "fortran_order": false,
+          "uncompressed_bytes": 384,
+          "compressed_bytes": 292
+        },
+        "query_overlap_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 3525
+        },
+        "query_jaccard_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 3603
+        },
+        "shared_coverage_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14507
+        },
+        "independent_coverage_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 12347
+        },
+        "shared_mass_loss_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14921
+        },
+        "independent_mass_loss_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14967
+        },
+        "group_mass_B50": {
+          "shape": [
+            64,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 65664,
+          "compressed_bytes": 60830
+        },
+        "group_overlap_B50": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 4792
+        },
+        "group_jaccard_B50": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 5047
+        },
+        "delta_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14721
+        },
+        "value_difference_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14536
+        },
+        "actual_error_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14982
+        },
+        "identity_error_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 5234
+        },
+        "original_pre_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14376
+        },
+        "original_post_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14161
+        },
+        "projected_error_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14969
+        },
+        "query_relative_l2_pre_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15045
+        },
+        "query_relative_l2_post_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15041
+        },
+        "shared_blocks_B75": {
+          "shape": [
+            192
+          ],
+          "dtype": "int16",
+          "fortran_order": false,
+          "uncompressed_bytes": 512,
+          "compressed_bytes": 367
+        },
+        "query_overlap_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 3913
+        },
+        "query_jaccard_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 3710
+        },
+        "shared_coverage_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13866
+        },
+        "independent_coverage_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 11318
+        },
+        "shared_mass_loss_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15029
+        },
+        "independent_mass_loss_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15040
+        },
+        "group_mass_B75": {
+          "shape": [
+            64,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 65664,
+          "compressed_bytes": 60830
+        },
+        "group_overlap_B75": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 4703
+        },
+        "group_jaccard_B75": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 4519
+        },
+        "delta_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14367
+        },
+        "value_difference_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14450
+        },
+        "actual_error_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15061
+        },
+        "identity_error_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 6741
+        },
+        "original_pre_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14376
+        },
+        "original_post_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14161
+        },
+        "projected_error_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15078
+        },
+        "query_relative_l2_pre_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15102
+        },
+        "query_relative_l2_post_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15108
+        },
+        "q_feature_norm": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13589
+        },
+        "k_feature_norm": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13970
+        },
+        "v_feature_norm": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13611
+        }
+      }
+    },
+    {
+      "path": "pc/structured_memory/v3_layer_sensitivity/results/attribution/raw/dynamic_topk_f007_l1.npz",
+      "array_count": 50,
+      "arrays": {
+        "source_mass": {
+          "shape": [
+            4096,
+            8
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 131200,
+          "compressed_bytes": 122463
+        },
+        "source_token_counts": {
+          "shape": [
+            8
+          ],
+          "dtype": "int64",
+          "fortran_order": false,
+          "uncompressed_bytes": 192,
+          "compressed_bytes": 82
+        },
+        "block_mass": {
+          "shape": [
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": true,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3946236
+        },
+        "condition_mass": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14800
+        },
+        "query_token_entropy": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14224
+        },
+        "query_block_entropy": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14618
+        },
+        "query_effective_tokens": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15011
+        },
+        "query_effective_blocks": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14869
+        },
+        "query_group": {
+          "shape": [
+            4096
+          ],
+          "dtype": "int16",
+          "fortran_order": false,
+          "uncompressed_bytes": 8320,
+          "compressed_bytes": 253
+        },
+        "shared_blocks_B50": {
+          "shape": [
+            128
+          ],
+          "dtype": "int16",
+          "fortran_order": false,
+          "uncompressed_bytes": 384,
+          "compressed_bytes": 294
+        },
+        "query_overlap_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 4510
+        },
+        "query_jaccard_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 4753
+        },
+        "shared_coverage_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14601
+        },
+        "independent_coverage_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 11766
+        },
+        "shared_mass_loss_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15054
+        },
+        "independent_mass_loss_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15335
+        },
+        "group_mass_B50": {
+          "shape": [
+            64,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 65664,
+          "compressed_bytes": 61206
+        },
+        "group_overlap_B50": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 4835
+        },
+        "group_jaccard_B50": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 5144
+        },
+        "delta_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14725
+        },
+        "value_difference_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14780
+        },
+        "actual_error_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15036
+        },
+        "identity_error_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 7449
+        },
+        "original_pre_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14186
+        },
+        "original_post_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13896
+        },
+        "projected_error_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15050
+        },
+        "query_relative_l2_pre_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15062
+        },
+        "query_relative_l2_post_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15095
+        },
+        "shared_blocks_B75": {
+          "shape": [
+            192
+          ],
+          "dtype": "int16",
+          "fortran_order": false,
+          "uncompressed_bytes": 512,
+          "compressed_bytes": 365
+        },
+        "query_overlap_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 4427
+        },
+        "query_jaccard_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 4239
+        },
+        "shared_coverage_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13811
+        },
+        "independent_coverage_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 10222
+        },
+        "shared_mass_loss_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15420
+        },
+        "independent_mass_loss_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15375
+        },
+        "group_mass_B75": {
+          "shape": [
+            64,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 65664,
+          "compressed_bytes": 61206
+        },
+        "group_overlap_B75": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 4719
+        },
+        "group_jaccard_B75": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 4503
+        },
+        "delta_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14122
+        },
+        "value_difference_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14748
+        },
+        "actual_error_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15214
+        },
+        "identity_error_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 9223
+        },
+        "original_pre_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14186
+        },
+        "original_post_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13896
+        },
+        "projected_error_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15203
+        },
+        "query_relative_l2_pre_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15218
+        },
+        "query_relative_l2_post_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 15219
+        },
+        "q_feature_norm": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13745
+        },
+        "k_feature_norm": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13672
+        },
+        "v_feature_norm": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13704
+        }
+      }
+    },
+    {
+      "path": "pc/structured_memory/v3_layer_sensitivity/results/attribution/raw/dynamic_topk_f007_l2.npz",
+      "array_count": 50,
+      "arrays": {
+        "source_mass": {
+          "shape": [
+            4096,
+            8
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 131200,
+          "compressed_bytes": 116443
+        },
+        "source_token_counts": {
+          "shape": [
+            8
+          ],
+          "dtype": "int64",
+          "fortran_order": false,
+          "uncompressed_bytes": 192,
+          "compressed_bytes": 82
+        },
+        "block_mass": {
+          "shape": [
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": true,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3808311
+        },
+        "condition_mass": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14318
+        },
+        "query_token_entropy": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13794
+        },
+        "query_block_entropy": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13848
+        },
+        "query_effective_tokens": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14642
+        },
+        "query_effective_blocks": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14556
+        },
+        "query_group": {
+          "shape": [
+            4096
+          ],
+          "dtype": "int16",
+          "fortran_order": false,
+          "uncompressed_bytes": 8320,
+          "compressed_bytes": 253
+        },
+        "shared_blocks_B50": {
+          "shape": [
+            128
+          ],
+          "dtype": "int16",
+          "fortran_order": false,
+          "uncompressed_bytes": 384,
+          "compressed_bytes": 293
+        },
+        "query_overlap_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 3253
+        },
+        "query_jaccard_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 3324
+        },
+        "shared_coverage_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13422
+        },
+        "independent_coverage_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 12933
+        },
+        "shared_mass_loss_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14752
+        },
+        "independent_mass_loss_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14742
+        },
+        "group_mass_B50": {
+          "shape": [
+            64,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 65664,
+          "compressed_bytes": 60608
+        },
+        "group_overlap_B50": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 4234
+        },
+        "group_jaccard_B50": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 4423
+        },
+        "delta_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13696
+        },
+        "value_difference_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13668
+        },
+        "actual_error_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14726
+        },
+        "identity_error_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 5926
+        },
+        "original_pre_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14421
+        },
+        "original_post_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13904
+        },
+        "projected_error_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14725
+        },
+        "query_relative_l2_pre_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14753
+        },
+        "query_relative_l2_post_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14754
+        },
+        "shared_blocks_B75": {
+          "shape": [
+            192
+          ],
+          "dtype": "int16",
+          "fortran_order": false,
+          "uncompressed_bytes": 512,
+          "compressed_bytes": 368
+        },
+        "query_overlap_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 2997
+        },
+        "query_jaccard_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 2908
+        },
+        "shared_coverage_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 12883
+        },
+        "independent_coverage_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 11892
+        },
+        "shared_mass_loss_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14872
+        },
+        "independent_mass_loss_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14748
+        },
+        "group_mass_B75": {
+          "shape": [
+            64,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 65664,
+          "compressed_bytes": 60608
+        },
+        "group_overlap_B75": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 4573
+        },
+        "group_jaccard_B75": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 4364
+        },
+        "delta_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13009
+        },
+        "value_difference_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13505
+        },
+        "actual_error_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14783
+        },
+        "identity_error_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 7048
+        },
+        "original_pre_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14421
+        },
+        "original_post_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13904
+        },
+        "projected_error_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14809
+        },
+        "query_relative_l2_pre_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14782
+        },
+        "query_relative_l2_post_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14792
+        },
+        "q_feature_norm": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13603
+        },
+        "k_feature_norm": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14051
+        },
+        "v_feature_norm": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13762
+        }
+      }
+    },
+    {
+      "path": "pc/structured_memory/v3_layer_sensitivity/results/attribution/raw/dynamic_topk_f007_l3.npz",
+      "array_count": 50,
+      "arrays": {
+        "source_mass": {
+          "shape": [
+            4096,
+            8
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 131200,
+          "compressed_bytes": 118453
+        },
+        "source_token_counts": {
+          "shape": [
+            8
+          ],
+          "dtype": "int64",
+          "fortran_order": false,
+          "uncompressed_bytes": 192,
+          "compressed_bytes": 82
+        },
+        "block_mass": {
+          "shape": [
+            4096,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": true,
+          "uncompressed_bytes": 4194432,
+          "compressed_bytes": 3839740
+        },
+        "condition_mass": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14385
+        },
+        "query_token_entropy": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13764
+        },
+        "query_block_entropy": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13809
+        },
+        "query_effective_tokens": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14511
+        },
+        "query_effective_blocks": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14543
+        },
+        "query_group": {
+          "shape": [
+            4096
+          ],
+          "dtype": "int16",
+          "fortran_order": false,
+          "uncompressed_bytes": 8320,
+          "compressed_bytes": 253
+        },
+        "shared_blocks_B50": {
+          "shape": [
+            128
+          ],
+          "dtype": "int16",
+          "fortran_order": false,
+          "uncompressed_bytes": 384,
+          "compressed_bytes": 289
+        },
+        "query_overlap_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 2983
+        },
+        "query_jaccard_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 3139
+        },
+        "shared_coverage_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13732
+        },
+        "independent_coverage_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13409
+        },
+        "shared_mass_loss_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14571
+        },
+        "independent_mass_loss_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14702
+        },
+        "group_mass_B50": {
+          "shape": [
+            64,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 65664,
+          "compressed_bytes": 60341
+        },
+        "group_overlap_B50": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 4973
+        },
+        "group_jaccard_B50": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 5297
+        },
+        "delta_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14274
+        },
+        "value_difference_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14086
+        },
+        "actual_error_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14788
+        },
+        "identity_error_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 5285
+        },
+        "original_pre_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14139
+        },
+        "original_post_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13918
+        },
+        "projected_error_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14626
+        },
+        "query_relative_l2_pre_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14689
+        },
+        "query_relative_l2_post_B50": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14643
+        },
+        "shared_blocks_B75": {
+          "shape": [
+            192
+          ],
+          "dtype": "int16",
+          "fortran_order": false,
+          "uncompressed_bytes": 512,
+          "compressed_bytes": 368
+        },
+        "query_overlap_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 3087
+        },
+        "query_jaccard_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 2961
+        },
+        "shared_coverage_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13336
+        },
+        "independent_coverage_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 12638
+        },
+        "shared_mass_loss_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14588
+        },
+        "independent_mass_loss_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14788
+        },
+        "group_mass_B75": {
+          "shape": [
+            64,
+            256
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 65664,
+          "compressed_bytes": 60341
+        },
+        "group_overlap_B75": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 4828
+        },
+        "group_jaccard_B75": {
+          "shape": [
+            64,
+            64
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 4641
+        },
+        "delta_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13769
+        },
+        "value_difference_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14008
+        },
+        "actual_error_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14744
+        },
+        "identity_error_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 6383
+        },
+        "original_pre_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14139
+        },
+        "original_post_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13918
+        },
+        "projected_error_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14768
+        },
+        "query_relative_l2_pre_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14796
+        },
+        "query_relative_l2_post_B75": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 14770
+        },
+        "q_feature_norm": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13598
+        },
+        "k_feature_norm": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13755
+        },
+        "v_feature_norm": {
+          "shape": [
+            4096
+          ],
+          "dtype": "float32",
+          "fortran_order": false,
+          "uncompressed_bytes": 16512,
+          "compressed_bytes": 13877
+        }
+      }
+    }
+  ]
+}

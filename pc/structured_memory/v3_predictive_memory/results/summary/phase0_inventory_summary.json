@@ -1,0 +1,143 @@
+{
+  "phase": "0",
+  "inventory": {
+    "asset_count": 1047,
+    "total_bytes": 5559285195,
+    "categories": {
+      "model_vendor": {
+        "files": 8,
+        "bytes": 156191310
+      },
+      "bedroom18_video": {
+        "files": 18,
+        "bytes": 1194814
+      },
+      "p4_profile": {
+        "files": 14,
+        "bytes": 833249
+      },
+      "frozen_dynamic_case": {
+        "files": 72,
+        "bytes": 37714
+      },
+      "p0_raw": {
+        "files": 180,
+        "bytes": 1289706555
+      },
+      "p1_closed_loop": {
+        "files": 12,
+        "bytes": 56009915
+      },
+      "p1_frozen_replay": {
+        "files": 88,
+        "bytes": 2034122448
+      },
+      "mvp02_attribution_raw": {
+        "files": 24,
+        "bytes": 111002938
+      },
+      "mvp02_closed_loop": {
+        "files": 29,
+        "bytes": 1707328405
+      },
+      "mvp02_correctness": {
+        "files": 3,
+        "bytes": 3831
+      },
+      "mvp02_provenance": {
+        "files": 5,
+        "bytes": 713783
+      },
+      "mvp02_source": {
+        "files": 8,
+        "bytes": 47163
+      },
+      "mvp03_protocol": {
+        "files": 1,
+        "bytes": 20976
+      },
+      "mvp01_quality": {
+        "files": 17,
+        "bytes": 194864061
+      },
+      "mvp01_raw": {
+        "files": 562,
+        "bytes": 7174077
+      },
+      "mvp01_source": {
+        "files": 6,
+        "bytes": 33956
+      }
+    },
+    "inventory_file": "results/summary/phase0_asset_inventory.jsonl",
+    "hash_method": "SHA-256 over streamed file bytes; 8 MiB chunks"
+  },
+  "schemas": {
+    "schema_file_count": 8,
+    "d3_array_count": 227,
+    "d3_has_q_post_rope": false,
+    "d3_has_k_post_rope": false,
+    "d3_has_v_post_rope": false,
+    "d3_has_block_min_max": false
+  },
+  "d3": {
+    "event_count": 44,
+    "per_layer_event_count": {
+      "0": 11,
+      "1": 11,
+      "2": 11,
+      "3": 11
+    },
+    "frames": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "distinct_recorded_block_counts": [
+      128,
+      256
+    ],
+    "budgets": [
+      256,
+      128,
+      128,
+      128
+    ],
+    "mean_iou": 0.9478029342653448,
+    "median_iou": 0.9818430300663804,
+    "min_iou": 0.6947801986296097,
+    "quality_gate_pass": false,
+    "quality_reference": "E0 agreement, not ground-truth accuracy"
+  },
+  "required_assets": {
+    "checkpoint": true,
+    "vendor_actual_wb_source": true,
+    "bedroom18_18_frames": true,
+    "d3_events": true,
+    "d3_raw": true,
+    "24_dynamic_case_statuses": true,
+    "mvp01_e0_quality": true
+  },
+  "gaps": {
+    "independent_calibration_video_found_in_pc_golden": false,
+    "video_directories": [
+      "video18"
+    ],
+    "d3_candidate_qkv_requires_recapture": true,
+    "d3_block_metadata_requires_recapture": true,
+    "fixed_id_replay_equivalence_verified": false,
+    "fixed_id_replay_status": "NOT RUN in Phase 0; required before Phase A timing",
+    "metadata_cross_frame_validity_verified": false,
+    "actual_adjacent_frame_low_rank_query_availability": "NOT RUN; requires causal capture",
+    "pc_profiling_tools": "PyTorch CUDA Event and torch.profiler available; no reusable D3 PC timing result found"
+  },
+  "scope": "Read-only inventory; no historical experiment rerun and no Phase A-E execution"
+}
