@@ -1,7 +1,8 @@
 {
   "experiment": "V3-MVP02",
-  "phase": "A/B/C",
+  "phase": "A/B/C/D",
   "status": "PASS",
+  "status_meaning": "Execution, correctness, artifact integrity and figure QA only; not candidate quality.",
   "branch": "research/v3-layer-sensitivity-mvp02",
   "base_commit": "e6b330e5eb49ba955982d806d0b70f757f08a3d4",
   "phase_a": {
@@ -195,6 +196,80 @@
     "phase_d": "NOT EXECUTED / NOT AUTHORIZED",
     "source_validation_status": "PASS"
   },
+  "phase_d": "EXECUTED / ALL CANDIDATES FAILED QUALITY GATE",
+  "phase_d_validation": {
+    "status": "PASS",
+    "execution_validation_status": "PASS",
+    "candidate_runs": [
+      "D1_Uniform_B75",
+      "D2_Uniform_B62_5",
+      "D3_Protect_L0"
+    ],
+    "candidate_count": 3,
+    "per_frame_row_count": 72,
+    "layer_row_count": 176,
+    "compute_row_count": 44,
+    "paired_frame_count": 11,
+    "d2_d3_condition_tokens_10240_every_frame": true,
+    "d3_l0_original_path_no_probe": true,
+    "d3_l0_local_compression_error_zero": true,
+    "d3_l0_overall_drift_nonzero_frames": 10,
+    "d3_l0_overall_drift_max": 0.0329787693917751,
+    "d2_d3_main_nk_sum_equal_every_frame": true,
+    "d2_d3_total_flops_including_probe_equal_every_frame": false,
+    "oracle_quality_reference_obtained": false,
+    "quality_gate": "mean IoU>=0.98; min IoU>=0.90; no >=2-frame new target loss",
+    "quality_metrics": "E0 agreement, no ground truth",
+    "c4": "NOT RUN",
+    "profiling_or_speedup": "NOT RUN / NO CONCLUSION",
+    "d0_control_pass": true,
+    "execution_pass": true,
+    "strict_artifact_pass": true,
+    "quality_gate_pass": false,
+    "candidate_quality": [
+      {
+        "run_id": "D1_Uniform_B75",
+        "budgets": "[192, 192, 192, 192]",
+        "mean_iou": 0.9405185633174131,
+        "min_iou": 0.6927215433095073,
+        "quality_gate_pass": false
+      },
+      {
+        "run_id": "D2_Uniform_B62_5",
+        "budgets": "[160, 160, 160, 160]",
+        "mean_iou": 0.8805336907045291,
+        "min_iou": 0.7028242074927954,
+        "quality_gate_pass": false
+      },
+      {
+        "run_id": "D3_Protect_L0",
+        "budgets": "[256, 128, 128, 128]",
+        "mean_iou": 0.9478029342653449,
+        "min_iou": 0.6947801986296097,
+        "quality_gate_pass": false
+      }
+    ],
+    "paired_comparison": {
+      "comparison": "D3 Protect-L0 minus D2 Uniform-B62.5, matched by frame",
+      "mean_iou_difference": 0.06726924356081565,
+      "mean_paired_iou_difference": 0.06726924356081544,
+      "min_iou_difference": -0.008044008863185681,
+      "d3_better_frame_count": 9,
+      "d3_worse_frame_count": 2,
+      "d3_equal_frame_count": 0,
+      "maximum_improvement_frame": 15,
+      "maximum_improvement_iou": 0.2555554725939293,
+      "maximum_degradation_frame": 14,
+      "maximum_degradation_iou": -0.008044008863185681,
+      "mean_logits_relative_l2_difference": -0.20527176355773752,
+      "mean_memory_encoder_relative_l2_difference": -0.03444503789598292,
+      "mean_memory_attention_relative_l2_difference": -0.10576176711104135,
+      "mean_fifo_drift_difference": -0.056318601851276504,
+      "d2_quality_gate_pass": false,
+      "d3_quality_gate_pass": false,
+      "scope": "Descriptive paired comparison in one video; 11 frames are not 11 independent videos."
+    }
+  },
   "unit_tests": {
     "status": "PASS",
     "count": 3,
@@ -205,6 +280,7 @@
     "status": "PASS",
     "phase_b_figures": 10,
     "phase_c_figures": 3,
+    "phase_d_figures": 8,
     "phase_b_reviewed_warning_figures": [
       "B01_memory_source_attention_mass.pdf",
       "B07_attention_error_decomposition.pdf",
@@ -212,16 +288,19 @@
       "B09_qkv_singular_value_spectra.pdf"
     ],
     "phase_c_reviewed_warning_figures": [],
+    "phase_d_reviewed_warning_figures": [],
     "visual_reports": [
       "figures/qa/B_VISUAL_QA.md",
-      "figures/qa/C_VISUAL_QA.md"
+      "figures/qa/C_VISUAL_QA.md",
+      "figures/qa/D_VISUAL_QA.md"
     ]
   },
   "c4_equal_amplitude_injection": "NOT RUN",
-  "phase_d": "NOT EXECUTED / NOT AUTHORIZED",
+  "c4": "NOT RUN",
   "profiling_or_speedup_conclusion": "NONE",
+  "research_decision": "PAUSE FOR REVIEW / NO QUALIFIED ORACLE REFERENCE / NO LOW-COST SELECTOR GO",
   "ground_truth_available": false,
-  "scope": "Source/weight audit, 24 frozen replay cases, and 8 isolated single-layer interventions in one video; no cross-video statistical claim.",
+  "scope": "Source/weight audit, 24 frozen replay cases, 8 isolated single-layer interventions, and 3 authorized 18-frame closed-loop candidates in one video; no cross-video statistical claim.",
   "environment": {
     "python": "3.12.16",
     "platform": "Windows-11-10.0.26200-SP0",

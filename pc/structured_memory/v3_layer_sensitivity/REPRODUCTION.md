@@ -5,9 +5,10 @@
 - 工作区根目录：`C:\Users\hp\EfficientSAM2`
 - 分支：`research/v3-layer-sensitivity-mvp02`
 - MVP01 基线：`e6b330e5eb49ba955982d806d0b70f757f08a3d4`
-- 授权范围：Phase A/B/C；Phase D 未授权、未执行。
+- Phase D 起始远程基准：`6b43da8839da67808b8004f1971d8f80360e3d74`
+- 授权范围：Phase A/B/C，以及 Phase D 的 D1 `[192,192,192,192]`、D2 `[160,160,160,160]`、D3 `[256,128,128,128]` 三条闭环；D0 复用 E0 基线。
 
-不得修改 MVP01 归档文件。本流程没有 Profiling、训练、Selector 开发、Kernel 或移动端步骤。
+不得修改 MVP01 归档文件或 A/B/C 原始报告及数据。本流程没有 C4、Profiling、训练、Selector 开发、Kernel 或移动端步骤。
 
 ## 2. 本地输入
 
@@ -92,18 +93,51 @@ python "$NATURE_FIGURE_SCRIPTS/validate_figure.py" \
 
 预期：普通／详细 E0 控制逐位一致；8/8 候选的干预前特征逐位一致、条件 Memory 不变；每次恰有一个目标层 O1 probe；F7/F14 实际 Nk 为 7192/7220；无空 Mask 或新增完全目标丢失。
 
-## 8. 最终汇总
+## 8. Phase D：三条授权闭环
 
-Phase A 脚本会写 Phase A 根摘要，因此完整复现的最后一步必须重新聚合 A/B/C：
+执行 D0 控制和 D1/D2/D3，不添加其他预算：
+
+```bash
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_layer_sensitivity/run_phase_d.py
+```
+
+固定 Top-K SMR、O1、4×4 Block、bedroom18、18 帧。大型原始数组写入本地 `results/closed_loop/raw/`，由 `.gitignore` 排除，不上传。
+
+在 Git Bash 中生成严格分析、D01–D08 并复检：
+
+```bash
+export NATURE_FIGURE_SCRIPTS="C:\Users\hp\AppData\Roaming\kimi-desktop\daimon-share\daimon\skills\nature-figure\scripts"
+python pc/structured_memory/v3_layer_sensitivity/analyze_phase_d.py
+python "$NATURE_FIGURE_SCRIPTS/validate_figure.py" \
+  pc/structured_memory/v3_layer_sensitivity/analyze_phase_d.py --strict
+python pc/structured_memory/v3_layer_sensitivity/qa_figures.py D
+```
+
+关键预期：
+
+- 执行／正确性为 PASS，但 D1/D2/D3 的质量门槛均为 FAIL；两者不可混用。
+- D0 与 P0 的最终 Mask、与 MVP01 E0 的 Mask/Logits 逐位一致；64 项生成 FIFO、44 项消费 FIFO 逐位一致，条件 Memory 不变。
+- D0/D1/D2/D3 的 O1 probes 为 0/44/44/33；D2/D3 每帧条件 Token 都严格为 10240。
+- 三条候选 Mean IoU 为 0.940519、0.880534、0.947803，Min IoU 为 0.692722、0.702824、0.694780，均未达到 Mean≥0.98、Min≥0.90。
+- D3−D2 Mean IoU 差为 +0.0672692436，Min IoU 差为 -0.0080440089；平均改善不代表质量合格。
+- 严格数据包含 72 个逐帧行、176 个层行、44 个计算行和 11 个配对帧；八张 D 图 QA 全部通过。
+
+完整数值见 `results/closed_loop/validation.json`、`strict_d_validation.json` 和 `paired_comparison.json`。没有 Profiling 或加速结论。
+
+## 9. 最终汇总
+
+Phase A 脚本会写 Phase A 根摘要，因此完整复现的最后一步必须重新聚合 A/B/C/D：
 
 ```bash
 pc/.venv/Scripts/python.exe pc/structured_memory/v3_layer_sensitivity/validate_all.py
 ```
 
-预期 JSON：A、B、C、figure_qa、unit_tests 全为 true，根 `validation_summary.json::status` 为 `PASS`。
+预期 JSON：A、B、C、D、figure_qa、unit_tests 全为 true，根 `validation_summary.json::status` 为 `PASS`。该根 PASS 只表示执行、正确性、数据完整性和 QA 通过；`phase_d` 必须为 `EXECUTED / ALL CANDIDATES FAILED QUALITY GATE`，`c4` 为 `NOT RUN`，`profiling_or_speedup_conclusion` 为 `NONE`。
 
-图件目视检查说明位于 `figures/qa/B_VISUAL_QA.md` 和 `C_VISUAL_QA.md`。超过 3 MB 的 PNG 只能先生成临时小体积副本再目视读取，不能覆盖原图；辅助脚本为 `figures/qa/prepare_visual_previews.py`。
+图件目视检查说明位于 `figures/qa/B_VISUAL_QA.md`、`C_VISUAL_QA.md` 和 `D_VISUAL_QA.md`。超过 3 MB 的 PNG 只能先生成临时小体积副本再目视读取，不能覆盖原图；辅助脚本为 `figures/qa/prepare_visual_previews.py`，临时 previews 不提交。
 
-## 9. 停止条件
+## 10. 停止条件
 
-不要执行 Phase D B75、等预算 Layer-aware 闭环或 C4，除非审核后明确授权。当前所有质量数值是相对 E0 的一致性，不是 GT 准确率；wall time 仅用于运行记录，不是 Profiling。任何后续提交只暂存本任务文件，并在 push 后使用 `git ls-remote` 核对远程 SHA。
+Phase D 三条授权候选已完成，全部质量失败。当前没有值得直接进入低成本 Selector 开发的质量合格 Oracle 参考。不要自动增加预算组合、执行 C4 或进入 Profiling／Selector／系统阶段；后续工作必须重新授权。
+
+所有质量数值是相对 E0 的一致性，不是 GT 准确率；wall time 仅用于运行记录，不是 Profiling。任何后续提交只暂存本任务文件，并在 push 后使用 `git ls-remote` 核对远程 SHA。

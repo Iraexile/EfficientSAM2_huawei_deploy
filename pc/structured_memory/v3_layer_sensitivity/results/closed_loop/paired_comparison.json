@@ -1,0 +1,20 @@
+{
+  "comparison": "D3 Protect-L0 minus D2 Uniform-B62.5, matched by frame",
+  "mean_iou_difference": 0.06726924356081565,
+  "mean_paired_iou_difference": 0.06726924356081544,
+  "min_iou_difference": -0.008044008863185681,
+  "d3_better_frame_count": 9,
+  "d3_worse_frame_count": 2,
+  "d3_equal_frame_count": 0,
+  "maximum_improvement_frame": 15,
+  "maximum_improvement_iou": 0.2555554725939293,
+  "maximum_degradation_frame": 14,
+  "maximum_degradation_iou": -0.008044008863185681,
+  "mean_logits_relative_l2_difference": -0.20527176355773752,
+  "mean_memory_encoder_relative_l2_difference": -0.03444503789598292,
+  "mean_memory_attention_relative_l2_difference": -0.10576176711104135,
+  "mean_fifo_drift_difference": -0.056318601851276504,
+  "d2_quality_gate_pass": false,
+  "d3_quality_gate_pass": false,
+  "scope": "Descriptive paired comparison in one video; 11 frames are not 11 independent videos."
+}

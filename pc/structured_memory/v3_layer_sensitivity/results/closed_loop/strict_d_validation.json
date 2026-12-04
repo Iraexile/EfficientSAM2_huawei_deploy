@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "execution_validation_status": "PASS",
+  "candidate_runs": [
+    "D1_Uniform_B75",
+    "D2_Uniform_B62_5",
+    "D3_Protect_L0"
+  ],
+  "candidate_count": 3,
+  "per_frame_row_count": 72,
+  "layer_row_count": 176,
+  "compute_row_count": 44,
+  "paired_frame_count": 11,
+  "d2_d3_condition_tokens_10240_every_frame": true,
+  "d3_l0_original_path_no_probe": true,
+  "d3_l0_local_compression_error_zero": true,
+  "d3_l0_overall_drift_nonzero_frames": 10,
+  "d3_l0_overall_drift_max": 0.0329787693917751,
+  "d2_d3_main_nk_sum_equal_every_frame": true,
+  "d2_d3_total_flops_including_probe_equal_every_frame": false,
+  "oracle_quality_reference_obtained": false,
+  "quality_gate": "mean IoU>=0.98; min IoU>=0.90; no >=2-frame new target loss",
+  "quality_metrics": "E0 agreement, no ground truth",
+  "c4": "NOT RUN",
+  "profiling_or_speedup": "NOT RUN / NO CONCLUSION"
+}

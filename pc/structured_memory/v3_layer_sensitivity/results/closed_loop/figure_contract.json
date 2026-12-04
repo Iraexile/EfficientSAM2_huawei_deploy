@@ -1,0 +1,17 @@
+{
+  "core_conclusion": "Executed layer-aware and uniform budgets can be compared by mask agreement, local error, overall drift, feedback, and actual compute accounting without implying speedup.",
+  "evidence_chain": [
+    "D01-D03 quality and equal-budget pairing",
+    "D04-D05 local mechanisms and mass loss",
+    "D06 feedback",
+    "D07 real masks/logits/selections",
+    "D08 Nk/FLOPs boundary"
+  ],
+  "archetypes": {
+    "D01-D06-D08": "quantitative grid",
+    "D07": "image plate + quant"
+  },
+  "backend": "python",
+  "export": "PNG 600 dpi, PDF, SVG, TIFF; 5 pt glyph floor; 1.5 pt alignment gate",
+  "statistics": "One video; matched-frame descriptive comparison; no independent-video significance claim"
+}
