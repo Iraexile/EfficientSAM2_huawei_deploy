@@ -1,0 +1,17 @@
+asset,path,exists,bytes,sha256,role
+cpu_device_runbook,experiments/DEVICE_RUNBOOK.md,True,5994,53afe20caf8b9104a240c5893ec32dc0b8ad592cd97e02fcd7e7170b4531b4aa,Historical/reusable asset only; not a current compact-shape performance result
+cpu_historical_error_audit,experiments/CPU_AUDIT.md,True,2303,30a5791a02b959b05129f6f0559d53457d0747a1207a77336fee2cea070e1c83,Historical/reusable asset only; not a current compact-shape performance result
+cpu_mslite_runner,entry/src/main/cpp/mslite_runner.cpp,True,46152,1c57fa5c831962a4e7bbccf62f82c3874b33454145ff55d8ee675506185ba706,Historical/reusable asset only; not a current compact-shape performance result
+cpu_p2a_native_benchmark,experiments/native/p2a_bench.cpp,True,23872,0104c64a4ada74ff12f64e281dd648871c0886b722a82eab108d294089f35a90,Historical/reusable asset only; not a current compact-shape performance result
+cpu_p2a_runner,experiments/p2a_run.sh,True,3596,a4ad1d4d77470e61dd9edab2e214c683e1d3b4c8a66fb963a09a8cf149824fc6,Historical/reusable asset only; not a current compact-shape performance result
+p4_replay_readme,pc/p4/P4_REPRODUCTION.md,True,1249,2fcb81ff0e1f973c86d7f2b67c87cf1160755793698423927e24e4af52864f9f,Historical/reusable asset only; not a current compact-shape performance result
+p4_shape_scan,pc/p4/checkpoint2/analysis/equal_flops_shape_scan.csv,True,7063,53f2f232569e988f71b8da12c3bd2e682410e4974ac920bce6cf7397cb028351,Historical/reusable asset only; not a current compact-shape performance result
+p4_numerical_validation,pc/p4/results/independent_numerical_validation.csv,True,5483,7eb1869bdb736285f6664f388c2d3fcd6a5db1ddb592a6e646a59f241882bc92,Historical/reusable asset only; not a current compact-shape performance result
+p4_dynamic_assets,pc/p4/checkpoint2/assets/dynamic_topk_f007_l0_qk/meta.json,True,369,a1b39a859fa6d873bad0a3b7c739a1364551ef98cb3e66a860208c3587f7d434,Historical/reusable asset only; not a current compact-shape performance result
+npu_cann_probe,experiments/native/npu_cann_probe.cpp,True,10053,cf1abe434373b137ec67e41517fe18dd24bea112ef4ebdf9a9fc95e141da7c17,Historical/reusable asset only; not a current compact-shape performance result
+npu_cann_inventory,experiments/npu_cann_inventory.py,True,3216,dc71ed2d84cfd153838e98b7390e9c53fd40f6ab2b994453325d40d2ccf4a037,Historical/reusable asset only; not a current compact-shape performance result
+npu_cann_batch_runner,experiments/run_npu_cann_batch.sh,True,913,bd800c0d7d71f91e553e7e79862a8fb1d83f54011484020da8a1918cd1aa33f9,Historical/reusable asset only; not a current compact-shape performance result
+npu_conversion_report,experiments/NPU_21_GRAPH_CONVERSION_REPORT.md,True,3677,b589b3f30a8f9f4cb1ac900b9997d476016c285b02a65db4c2e0fb28e62888ee,Historical/reusable asset only; not a current compact-shape performance result
+npu_device_report,experiments/NPU_21_GRAPH_REPORT.md,True,2775,960bf725328a9566082da4f8f65bba7043b4919af370171b22d17685c7050b16,Historical/reusable asset only; not a current compact-shape performance result
+npu_warm_diagnostic_report,experiments/NPU_DIAG_STAGE_REPORT.md,True,6935,bbbfd54f97bf9abf6933f5537899bd9a9226fc83917c956efee963a628d9b5e2,Historical/reusable asset only; not a current compact-shape performance result
+npu_warm_raw_summary,experiments/logs/npu_diag_summary.csv,True,554,25d569d93f6a037cc181e843c2a31e1409e86b44062293ff225850bdeba0d086,Historical/reusable asset only; not a current compact-shape performance result

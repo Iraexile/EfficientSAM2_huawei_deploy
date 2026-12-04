@@ -1,0 +1,154 @@
+{
+  "stage": "TrackA-DAVIS-Val",
+  "status": "PASS",
+  "status_meaning": "Runtime and evidence correctness only; official DAVIS quality is evaluated separately.",
+  "task": {
+    "phase": "TrackA",
+    "config_id": "E0",
+    "subset": "val",
+    "sequence": "loading",
+    "object_ids": [
+      1,
+      2,
+      3
+    ],
+    "frame_count": 50,
+    "config": {
+      "path": "topk",
+      "budgets": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "selector": null
+    },
+    "config_sha256": "eb4eeec5d9af13a4d38852537c05bbf7568a62b1dc6a4e5a86a01ba7be64dc49",
+    "source_sha256": {
+      "protocol": "833e6d9c579302bb6ee127cfb2cfded9a7c47d57d8184e4d8f325215b071b0c1",
+      "runner": "842f8abcac98f61976916f14cce98381fa1bc715f7b286f38644e27f48847323",
+      "adapter": "0f49123b769c83e729218918852b0e22c902d2b120aa56435a4d0db99611d6a6",
+      "development_gates": "1e79061f9509cb69ab3026d774e9f5f17c7822822c3209ebcb7aa9a5082060ec",
+      "historical_selector": "015c5c45b8a1cb3b2eb88125b8f8bb226071a094c34c5822d3ff64a7da24a4c7",
+      "historical_runtime": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+      "historical_block_selection": "99fb6e2515d404e18b82c078e73225f546d324ed6cee7f8e92e0e289f4684ad1",
+      "historical_replay": "ec5f872ab1462a2ec9342aadfb7143259883e3119af43dfa0df425b0ff5761e7"
+    },
+    "input_manifest_sha256": "2a12395fe00289f6ca536106eb054e421ad48e330ac80eb538b58206d1536d22",
+    "task_id": "TrackA__E0__loading__7778f4bf04ecb0fc"
+  },
+  "config_id": "E0",
+  "sequence": "loading",
+  "frames": 50,
+  "object_ids": [
+    1,
+    2,
+    3
+  ],
+  "budgets": [
+    256,
+    256,
+    256,
+    256
+  ],
+  "checks": {
+    "complete_video": true,
+    "object_identity": true,
+    "native_multiobject_shape": true,
+    "all_logits_finite": true,
+    "all_memory_finite": true,
+    "condition_memory_unmodified": true,
+    "prediction_png_hash_valid": true,
+    "expected_attention_call_count": true,
+    "expected_active_event_count": true,
+    "expected_online_o1_probe_count": true,
+    "non_overlap_packed_output": true
+  },
+  "prediction": {
+    "valid": true,
+    "file_count": 50,
+    "bytes": 230045,
+    "sha256": "3acbebada32e8891ebebc09406d2a311f522329d307a6b84e54b34953e84ddd6",
+    "path": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_feasibility_first\\results\\predictions\\track_a\\E0\\loading"
+  },
+  "condition_memory_sha256_before": {
+    "0": "37865382681c3ebe70df93a08229e2d8abce3d71c4aea4ab9e543ffc45ce3060",
+    "1": "d9c035ef3fd14783ca1f318cd2ef7d7f2f0309e56f8af9232b3ab4137ddf71c6",
+    "2": "98b5fb3e2c8f6f991f7fdece7e9d0f5e4f108081a1c29caa4bc028e630027413"
+  },
+  "condition_memory_sha256_after": {
+    "0": "37865382681c3ebe70df93a08229e2d8abce3d71c4aea4ab9e543ffc45ce3060",
+    "1": "d9c035ef3fd14783ca1f318cd2ef7d7f2f0309e56f8af9232b3ab4137ddf71c6",
+    "2": "98b5fb3e2c8f6f991f7fdece7e9d0f5e4f108081a1c29caa4bc028e630027413"
+  },
+  "selector_events": 516,
+  "online_o1_full_attention_probes": 0,
+  "attention_scope": "F7 to final frame; real main-path Nk; G0 uses full-memory input Nk.",
+  "main_qk_flops_f7_to_end": 10033312038912,
+  "main_pv_flops_f7_to_end": 10033312038912,
+  "online_o1_probe_qk_flops_f7_to_end": 0,
+  "online_o1_probe_pv_flops_f7_to_end": 0,
+  "per_layer_attention": {
+    "0": {
+      "calls": 129,
+      "actual_nk_mean": 9271.813953488372,
+      "actual_nk_min": 9240,
+      "actual_nk_max": 9276,
+      "main_qk_flops": 2508328009728,
+      "main_pv_flops": 2508328009728
+    },
+    "1": {
+      "calls": 129,
+      "actual_nk_mean": 9271.813953488372,
+      "actual_nk_min": 9240,
+      "actual_nk_max": 9276,
+      "main_qk_flops": 2508328009728,
+      "main_pv_flops": 2508328009728
+    },
+    "2": {
+      "calls": 129,
+      "actual_nk_mean": 9271.813953488372,
+      "actual_nk_min": 9240,
+      "actual_nk_max": 9276,
+      "main_qk_flops": 2508328009728,
+      "main_pv_flops": 2508328009728
+    },
+    "3": {
+      "calls": 129,
+      "actual_nk_mean": 9271.813953488372,
+      "actual_nk_min": 9240,
+      "actual_nk_max": 9276,
+      "main_qk_flops": 2508328009728,
+      "main_pv_flops": 2508328009728
+    }
+  },
+  "reference_agreement": null,
+  "wall_time_s_quality_only_not_profiling": 12.080324000009568,
+  "provenance": {
+    "base_commit": "8e238e8c71d9b0264f537aaf2cf9383b8b6857a1",
+    "checkpoint_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+    "input_manifest_sha256": "2a12395fe00289f6ca536106eb054e421ad48e330ac80eb538b58206d1536d22",
+    "adapter_sha256": "0f49123b769c83e729218918852b0e22c902d2b120aa56435a4d0db99611d6a6",
+    "historical_selector_sha256": "015c5c45b8a1cb3b2eb88125b8f8bb226071a094c34c5822d3ff64a7da24a4c7",
+    "historical_runtime_sha256": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+    "davis_root": "C:\\Users\\hp\\EfficientSAM2\\pc\\outputs\\davis2017\\DAVIS",
+    "python": "3.12.16 (main, Nov 24 2026, 16:59:49) [MSC v.1944 64 bit (AMD64)]",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "tf32_matmul": false,
+    "tf32_cudnn": false,
+    "future_ground_truth_used": false,
+    "source_sha256": {
+      "protocol": "833e6d9c579302bb6ee127cfb2cfded9a7c47d57d8184e4d8f325215b071b0c1",
+      "runner": "842f8abcac98f61976916f14cce98381fa1bc715f7b286f38644e27f48847323",
+      "adapter": "0f49123b769c83e729218918852b0e22c902d2b120aa56435a4d0db99611d6a6",
+      "development_gates": "1e79061f9509cb69ab3026d774e9f5f17c7822822c3209ebcb7aa9a5082060ec",
+      "historical_selector": "015c5c45b8a1cb3b2eb88125b8f8bb226071a094c34c5822d3ff64a7da24a4c7",
+      "historical_runtime": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+      "historical_block_selection": "99fb6e2515d404e18b82c078e73225f546d324ed6cee7f8e92e0e289f4684ad1",
+      "historical_replay": "ec5f872ab1462a2ec9342aadfb7143259883e3119af43dfa0df425b0ff5761e7"
+    }
+  },
+  "completed_at_utc": "2026-12-04T14:26:31.759482+00:00"
+}

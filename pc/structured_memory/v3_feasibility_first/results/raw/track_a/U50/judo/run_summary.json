@@ -1,0 +1,195 @@
+{
+  "stage": "TrackA-DAVIS-Val",
+  "status": "PASS",
+  "status_meaning": "Runtime and evidence correctness only; official DAVIS quality is evaluated separately.",
+  "task": {
+    "phase": "TrackA",
+    "config_id": "U50",
+    "subset": "val",
+    "sequence": "judo",
+    "object_ids": [
+      1,
+      2
+    ],
+    "frame_count": 34,
+    "config": {
+      "path": "topk",
+      "budgets": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "selector": "candidate-current-state O1"
+    },
+    "config_sha256": "cc2f5db3c31ab3858a815c265e25accc71fbb72324041d0bd9f8b5df83b9fb2e",
+    "source_sha256": {
+      "protocol": "833e6d9c579302bb6ee127cfb2cfded9a7c47d57d8184e4d8f325215b071b0c1",
+      "runner": "842f8abcac98f61976916f14cce98381fa1bc715f7b286f38644e27f48847323",
+      "adapter": "0f49123b769c83e729218918852b0e22c902d2b120aa56435a4d0db99611d6a6",
+      "development_gates": "1e79061f9509cb69ab3026d774e9f5f17c7822822c3209ebcb7aa9a5082060ec",
+      "historical_selector": "015c5c45b8a1cb3b2eb88125b8f8bb226071a094c34c5822d3ff64a7da24a4c7",
+      "historical_runtime": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+      "historical_block_selection": "99fb6e2515d404e18b82c078e73225f546d324ed6cee7f8e92e0e289f4684ad1",
+      "historical_replay": "ec5f872ab1462a2ec9342aadfb7143259883e3119af43dfa0df425b0ff5761e7"
+    },
+    "input_manifest_sha256": "2a12395fe00289f6ca536106eb054e421ad48e330ac80eb538b58206d1536d22",
+    "task_id": "TrackA__U50__judo__87180e8354751b66"
+  },
+  "config_id": "U50",
+  "sequence": "judo",
+  "frames": 34,
+  "object_ids": [
+    1,
+    2
+  ],
+  "budgets": [
+    128,
+    128,
+    128,
+    128
+  ],
+  "checks": {
+    "complete_video": true,
+    "object_identity": true,
+    "native_multiobject_shape": true,
+    "all_logits_finite": true,
+    "all_memory_finite": true,
+    "condition_memory_unmodified": true,
+    "prediction_png_hash_valid": true,
+    "expected_attention_call_count": true,
+    "expected_active_event_count": true,
+    "expected_online_o1_probe_count": true,
+    "non_overlap_packed_output": true,
+    "f0_f6_masks_bitwise_e0": true,
+    "f0_f6_logits_bitwise_e0": true
+  },
+  "prediction": {
+    "valid": true,
+    "file_count": 34,
+    "bytes": 110118,
+    "sha256": "b78771578c00453200a05f9fa4d714c88bf518ba48d1c27cf89427f679186fbe",
+    "path": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_feasibility_first\\results\\predictions\\track_a\\U50\\judo"
+  },
+  "condition_memory_sha256_before": {
+    "0": "0c9ce84bc75bb76242a37c6cd27dff9e9a943bea650ee33f987ab1a75ae82e02",
+    "1": "134b87e117de7fb564148dfd90dcdf9372e1291cd6f53243e5d27fe2d88aba09"
+  },
+  "condition_memory_sha256_after": {
+    "0": "0c9ce84bc75bb76242a37c6cd27dff9e9a943bea650ee33f987ab1a75ae82e02",
+    "1": "134b87e117de7fb564148dfd90dcdf9372e1291cd6f53243e5d27fe2d88aba09"
+  },
+  "selector_events": 216,
+  "online_o1_full_attention_probes": 216,
+  "attention_scope": "F7 to final frame; real main-path Nk; G0 uses full-memory input Nk.",
+  "main_qk_flops_f7_to_end": 3271154466816,
+  "main_pv_flops_f7_to_end": 3271154466816,
+  "online_o1_probe_qk_flops_f7_to_end": 4198867402752,
+  "online_o1_probe_pv_flops_f7_to_end": 4198867402752,
+  "per_layer_attention": {
+    "0": {
+      "calls": 54,
+      "actual_nk_mean": 7221.333333333333,
+      "actual_nk_min": 7192,
+      "actual_nk_max": 7228,
+      "main_qk_flops": 817788616704,
+      "main_pv_flops": 817788616704
+    },
+    "1": {
+      "calls": 54,
+      "actual_nk_mean": 7221.333333333333,
+      "actual_nk_min": 7192,
+      "actual_nk_max": 7228,
+      "main_qk_flops": 817788616704,
+      "main_pv_flops": 817788616704
+    },
+    "2": {
+      "calls": 54,
+      "actual_nk_mean": 7221.333333333333,
+      "actual_nk_min": 7192,
+      "actual_nk_max": 7228,
+      "main_qk_flops": 817788616704,
+      "main_pv_flops": 817788616704
+    },
+    "3": {
+      "calls": 54,
+      "actual_nk_mean": 7221.333333333333,
+      "actual_nk_min": 7192,
+      "actual_nk_max": 7228,
+      "main_qk_flops": 817788616704,
+      "main_pv_flops": 817788616704
+    }
+  },
+  "reference_agreement": {
+    "complete_video": {
+      "object_frame_pairs": 68,
+      "mask_iou_macro_mean": 0.9750016579655962,
+      "mask_iou_min": 0.8257383966244726,
+      "mask_iou_p10": 0.8887374674964017,
+      "logits_relative_l2_mean": 0.06741834092227851,
+      "logits_relative_l2_max": 0.30683082342147827,
+      "memory_encoder_relative_l2_mean": 0.03207074111902758,
+      "memory_encoder_relative_l2_max": 0.16490033268928528,
+      "new_target_loss_count": 0,
+      "max_consecutive_frames_video_macro_iou_below_0p90": 0,
+      "persistence_definition": "Consecutive frames with unweighted video mean of per-object reference-mask IoU below 0.90; diagnostic only."
+    },
+    "f7_to_end": {
+      "object_frame_pairs": 54,
+      "mask_iou_macro_mean": 0.968520606327047,
+      "mask_iou_min": 0.8257383966244726,
+      "mask_iou_p10": 0.8757211390276188,
+      "logits_relative_l2_mean": 0.08489717005027665,
+      "logits_relative_l2_max": 0.30683082342147827,
+      "memory_encoder_relative_l2_mean": 0.040385377705442135,
+      "memory_encoder_relative_l2_max": 0.16490033268928528,
+      "new_target_loss_count": 0,
+      "max_consecutive_frames_video_macro_iou_below_0p90": 0,
+      "persistence_definition": "Consecutive frames with unweighted video mean of per-object reference-mask IoU below 0.90; diagnostic only."
+    },
+    "fifo": {
+      "generated_fifo": {
+        "count": 256,
+        "jaccard_mean": 0.8856322326278199,
+        "jaccard_min": 0.632
+      },
+      "consumed_fifo": {
+        "count": 216,
+        "jaccard_mean": 0.8829265951166921,
+        "jaccard_min": 0.6721311475409836
+      }
+    },
+    "early_f0_f6": {
+      "masks_bitwise_e0": true,
+      "logits_bitwise_e0": true
+    }
+  },
+  "wall_time_s_quality_only_not_profiling": 15.295912400004454,
+  "provenance": {
+    "base_commit": "8e238e8c71d9b0264f537aaf2cf9383b8b6857a1",
+    "checkpoint_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+    "input_manifest_sha256": "2a12395fe00289f6ca536106eb054e421ad48e330ac80eb538b58206d1536d22",
+    "adapter_sha256": "0f49123b769c83e729218918852b0e22c902d2b120aa56435a4d0db99611d6a6",
+    "historical_selector_sha256": "015c5c45b8a1cb3b2eb88125b8f8bb226071a094c34c5822d3ff64a7da24a4c7",
+    "historical_runtime_sha256": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+    "davis_root": "C:\\Users\\hp\\EfficientSAM2\\pc\\outputs\\davis2017\\DAVIS",
+    "python": "3.12.16 (main, Nov 24 2026, 16:59:49) [MSC v.1944 64 bit (AMD64)]",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "tf32_matmul": false,
+    "tf32_cudnn": false,
+    "future_ground_truth_used": false,
+    "source_sha256": {
+      "protocol": "833e6d9c579302bb6ee127cfb2cfded9a7c47d57d8184e4d8f325215b071b0c1",
+      "runner": "842f8abcac98f61976916f14cce98381fa1bc715f7b286f38644e27f48847323",
+      "adapter": "0f49123b769c83e729218918852b0e22c902d2b120aa56435a4d0db99611d6a6",
+      "development_gates": "1e79061f9509cb69ab3026d774e9f5f17c7822822c3209ebcb7aa9a5082060ec",
+      "historical_selector": "015c5c45b8a1cb3b2eb88125b8f8bb226071a094c34c5822d3ff64a7da24a4c7",
+      "historical_runtime": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+      "historical_block_selection": "99fb6e2515d404e18b82c078e73225f546d324ed6cee7f8e92e0e289f4684ad1",
+      "historical_replay": "ec5f872ab1462a2ec9342aadfb7143259883e3119af43dfa0df425b0ff5761e7"
+    }
+  },
+  "completed_at_utc": "2026-12-04T14:16:03.644698+00:00"
+}

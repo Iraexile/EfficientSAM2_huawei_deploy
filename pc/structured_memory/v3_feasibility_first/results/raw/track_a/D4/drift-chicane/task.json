@@ -1,0 +1,33 @@
+{
+  "phase": "TrackA",
+  "config_id": "D4",
+  "subset": "val",
+  "sequence": "drift-chicane",
+  "object_ids": [
+    1
+  ],
+  "frame_count": 52,
+  "config": {
+    "path": "topk",
+    "budgets": [
+      256,
+      256,
+      128,
+      128
+    ],
+    "selector": "candidate-current-state O1"
+  },
+  "config_sha256": "13efb8ada9b65ca557728faf06aaaf63b55c9825ee60601e42ef3ce50c7ec2cc",
+  "source_sha256": {
+    "protocol": "833e6d9c579302bb6ee127cfb2cfded9a7c47d57d8184e4d8f325215b071b0c1",
+    "runner": "842f8abcac98f61976916f14cce98381fa1bc715f7b286f38644e27f48847323",
+    "adapter": "0f49123b769c83e729218918852b0e22c902d2b120aa56435a4d0db99611d6a6",
+    "development_gates": "1e79061f9509cb69ab3026d774e9f5f17c7822822c3209ebcb7aa9a5082060ec",
+    "historical_selector": "015c5c45b8a1cb3b2eb88125b8f8bb226071a094c34c5822d3ff64a7da24a4c7",
+    "historical_runtime": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+    "historical_block_selection": "99fb6e2515d404e18b82c078e73225f546d324ed6cee7f8e92e0e289f4684ad1",
+    "historical_replay": "ec5f872ab1462a2ec9342aadfb7143259883e3119af43dfa0df425b0ff5761e7"
+  },
+  "input_manifest_sha256": "2a12395fe00289f6ca536106eb054e421ad48e330ac80eb538b58206d1536d22",
+  "task_id": "TrackA__D4__drift-chicane__d73af8abf305cc2c"
+}

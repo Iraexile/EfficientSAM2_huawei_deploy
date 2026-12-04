@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "checks": {
+    "required_reports": true,
+    "development_runtime_gates": true,
+    "official_gt_and_smoke_controls": true,
+    "all_210_runtime_tasks_and_prediction_hashes": true,
+    "all_7_official_evaluations": true,
+    "analysis_and_figures": true,
+    "no_unresolved_matrix_failures": true,
+    "selection_event_archives_complete_and_verified": true,
+    "hardware_state_explicit": true,
+    "blocked_hardware_not_claimed_as_measured": true
+  },
+  "runtime_task_count": 210,
+  "task_failures": [],
+  "official_quality_configs": [
+    "G0",
+    "E0",
+    "U50",
+    "D2",
+    "D3",
+    "D1",
+    "D4"
+  ],
+  "hardware_status": "BLOCKED",
+  "selection_event_archive_count": 214,
+  "prediction_pngs_not_staged": true,
+  "large_tensors_not_staged": true
+}

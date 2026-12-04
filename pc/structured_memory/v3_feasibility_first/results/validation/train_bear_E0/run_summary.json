@@ -1,0 +1,27 @@
+{
+  "config_id": "E0",
+  "subset": "train",
+  "sequence": "bear",
+  "frames": 82,
+  "object_ids": [
+    1
+  ],
+  "objects": 1,
+  "budgets": [
+    256,
+    256,
+    256,
+    256
+  ],
+  "condition_memory_unmodified": true,
+  "condition_memory_sha256_before": {
+    "0": "ae1c9d0adb665940049aa2997cb48729674b978c18d1951fa6a650121639c8f8"
+  },
+  "condition_memory_sha256_after": {
+    "0": "ae1c9d0adb665940049aa2997cb48729674b978c18d1951fa6a650121639c8f8"
+  },
+  "non_overlap_masks": true,
+  "selector_events": 300,
+  "oracle_full_attention_probes": 0,
+  "wall_time_s_quality_only_not_profiling": 13.542055300000357
+}

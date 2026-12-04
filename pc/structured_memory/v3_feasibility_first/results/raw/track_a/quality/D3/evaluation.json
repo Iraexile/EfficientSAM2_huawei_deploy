@@ -1,0 +1,87 @@
+{
+  "stage": "TrackA-official-and-range-evaluation",
+  "config_id": "D3",
+  "status": "PASS",
+  "status_meaning": "Evaluation integrity only; low quality never fails or stops the matrix.",
+  "checks": {
+    "official_exit_zero": true,
+    "one_global_row": true,
+    "all_61_val_objects": true,
+    "fresh_workspace": true,
+    "direct_official_per_object_matches_cli_rounding": true,
+    "direct_official_global_matches_cli_rounding": true,
+    "all_frame_metrics_finite": true,
+    "all_30_videos_all_scopes": true,
+    "all_61_objects_all_scopes": true
+  },
+  "official_global_cli_three_decimals": {
+    "J&F-Mean": 0.876,
+    "J-Mean": 0.849,
+    "J-Recall": 0.923,
+    "J-Decay": 0.033,
+    "F-Mean": 0.903,
+    "F-Recall": 0.949,
+    "F-Decay": 0.049
+  },
+  "scopes": {
+    "official_semisupervised": "Frames 1:-1; official leaderboard scope",
+    "complete_video": "Frames 0:end; includes the GT-prompt frame; diagnostic scope",
+    "f7_to_end": "Frames 7:end; structured-selection active interval; diagnostic scope"
+  },
+  "void_mask_semantics": "void_pixels=None for all scopes, matching official semi-supervised _evaluate_semisupervised",
+  "evaluation_source_manifest_sha256": "f860845025ab71b74369e5c7f67e0ce0de373599f040aed5395b4a1e536cd8c6",
+  "evaluation_compat_sha256": "1675568e83336ee35db3100eadaba19989f00afa6d087cc3e268e1ac93ec44e2",
+  "input_manifest_sha256": "2a12395fe00289f6ca536106eb054e421ad48e330ac80eb538b58206d1536d22",
+  "command": [
+    "C:\\Users\\hp\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\runtime\\python\\.venv\\Scripts\\python.exe",
+    "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_feasibility_first\\src\\official_cli_windows.py",
+    "--task",
+    "semi-supervised",
+    "--set",
+    "val",
+    "--results_path",
+    "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_feasibility_first\\results\\evaluation_workspace\\track_a\\D3",
+    "--davis_path",
+    "C:\\Users\\hp\\EfficientSAM2\\pc\\outputs\\davis2017\\DAVIS"
+  ],
+  "completed_at_utc": "2026-12-04T15:47:26.254893+00:00",
+  "max_official_per_object_difference_due_to_csv_rounding": 0.0004997220129775437,
+  "direct_official_global_unrounded": {
+    "J-Mean": 0.8492309946045702,
+    "F-Mean": 0.9034063749824516,
+    "J&F-Mean": 0.8763186847935108
+  },
+  "official_global_difference_due_to_csv_rounding": {
+    "J-Mean": 0.0002309946045702116,
+    "F-Mean": 0.0004063749824515517,
+    "J&F-Mean": 0.0003186847935108261
+  },
+  "scope_object_macro": {
+    "official_semisupervised": {
+      "J-Mean": 0.8492309946045702,
+      "F-Mean": 0.9034063749824516,
+      "J&F-Mean": 0.8763186847935108
+    },
+    "complete_video": {
+      "J-Mean": 0.8504246208840244,
+      "F-Mean": 0.9044801429913301,
+      "J&F-Mean": 0.8774523819376773
+    },
+    "f7_to_end": {
+      "J-Mean": 0.8467679067086435,
+      "F-Mean": 0.8981489017070614,
+      "J&F-Mean": 0.8724584042078523
+    }
+  },
+  "scope_video_macro": {
+    "official_semisupervised": {
+      "J&F-Mean": 0.9063269569711192
+    },
+    "complete_video": {
+      "J&F-Mean": 0.9073411009857064
+    },
+    "f7_to_end": {
+      "J&F-Mean": 0.9031541818443434
+    }
+  }
+}

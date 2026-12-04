@@ -1,0 +1,31 @@
+{
+  "davis_root": "C:\\Users\\hp\\EfficientSAM2\\pc\\outputs\\davis2017\\DAVIS",
+  "video_count": 90,
+  "frame_count": 6208,
+  "status": "PASS",
+  "subsets": {
+    "train": {
+      "videos": 60,
+      "frames": 4209,
+      "objects": 144,
+      "image_bytes": 552735382,
+      "annotation_bytes": 15163733,
+      "total_bytes": 567899115,
+      "failed_videos": []
+    },
+    "val": {
+      "videos": 30,
+      "frames": 1999,
+      "objects": 61,
+      "image_bytes": 258627075,
+      "annotation_bytes": 7548757,
+      "total_bytes": 266175832,
+      "failed_videos": []
+    }
+  },
+  "development_smoke": {
+    "selection_rule": "Lexicographically first valid Train video by object-count class; no model outputs used.",
+    "single_object": "bear",
+    "multi_object": "bmx-bumps"
+  }
+}

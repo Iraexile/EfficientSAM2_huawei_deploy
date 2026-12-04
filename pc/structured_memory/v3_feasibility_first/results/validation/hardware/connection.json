@@ -1,0 +1,34 @@
+{
+  "stage": "TrackB0-live-connection-and-assets",
+  "checked_at_utc": "2026-12-04T13:18:47.042090+00:00",
+  "status": "BLOCKED",
+  "blocking_reason": "No HDC target is currently visible; CPU/NPU timing and numerical validation cannot be executed.",
+  "connection": {
+    "hdc_path": "D:\\DevEco Studio\\sdk\\default\\openharmony\\toolchains\\hdc.exe",
+    "hdc_sha256": "f7478bb7ef40b60e3bbf917c5145fc711fcd1622a14a6f6c9c8f4a046c0f0ae4",
+    "command": [
+      "D:\\DevEco Studio\\sdk\\default\\openharmony\\toolchains\\hdc.exe",
+      "list targets"
+    ],
+    "exit_code": 0,
+    "target_count": 0,
+    "output_sha256": "9a2e19e275ec22dc5b92f00e139fdfb3fed14526ac0e55c990c9f147c1112677",
+    "empty_output_normalized": "[Empty]",
+    "device_identity_rechecked": false
+  },
+  "cpu_status": "BLOCKED",
+  "npu_status": "BLOCKED",
+  "cpu_new_measurements_run": false,
+  "npu_new_measurements_run": false,
+  "gpu_substitution_used": false,
+  "historical_results_promoted_to_current": false,
+  "required_when_ready": [
+    "Recheck Mate 80 identity and permissions without publishing serial identifiers",
+    "Numerical correctness before every timing shape",
+    "Real compact contiguous K/V and fixed block IDs; zero online selector",
+    "Separate single-layer and serial four-layer paths",
+    "ABBA, 3 rounds, normally 10 samples per run; retain raw timing and temperature/frequency evidence"
+  ],
+  "asset_count": 16,
+  "assets_present": 16
+}

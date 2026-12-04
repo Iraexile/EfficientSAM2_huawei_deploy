@@ -1,0 +1,60 @@
+{
+  "base_commit": "8e238e8c71d9b0264f537aaf2cf9383b8b6857a1",
+  "branch": "research/v3-feasibility-first",
+  "dataset": {
+    "name": "DAVIS 2017 Semi-supervised TrainVal 480p",
+    "source_url": "https://data.vision.ee.ethz.ch/csergi/share/davis/DAVIS-2017-trainval-480p.zip",
+    "local_zip": "C:/Users/hp/EfficientSAM2/DAVIS-2017-trainval-480p.zip",
+    "expected_bytes": 832766765,
+    "sha256": "e3d0b5b77c3d031b000a19e0e25e3e2cac65d183755601bc2cf066df1a2aa492",
+    "extracted_root": "C:/Users/hp/EfficientSAM2/pc/outputs/davis2017/DAVIS",
+    "val_count": 30,
+    "train_count": 60
+  },
+  "evaluation": {
+    "repository": "https://github.com/davisvideochallenge/davis2017-evaluation",
+    "commit": "ac7c43fca936f9722837b7fbd337d284ba37004b",
+    "task": "semi-supervised",
+    "subset": "val"
+  },
+  "model": {
+    "config": "configs/sam2.1/sam2.1_hiera_t.yaml",
+    "checkpoint_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+    "precision": "FP32",
+    "tf32": false,
+    "smr": "original Top-K",
+    "drop_ratio": 0.95,
+    "mtp_threshold": 0.5,
+    "memory_temporal_stride": 1,
+    "num_frame_to_prune": 0,
+    "block_shape": [4, 4],
+    "activation_frame": 7,
+    "complete_video": true
+  },
+  "configs": {
+    "G0": {"path": "full", "budgets": [256, 256, 256, 256], "selector": null},
+    "E0": {"path": "topk", "budgets": [256, 256, 256, 256], "selector": null},
+    "U50": {"path": "topk", "budgets": [128, 128, 128, 128], "selector": "candidate-current-state O1"},
+    "D2": {"path": "topk", "budgets": [160, 160, 160, 160], "selector": "candidate-current-state O1"},
+    "D3": {"path": "topk", "budgets": [256, 128, 128, 128], "selector": "candidate-current-state O1"},
+    "D1": {"path": "topk", "budgets": [192, 192, 192, 192], "selector": "candidate-current-state O1"},
+    "D4": {"path": "topk", "budgets": [256, 256, 128, 128], "selector": "candidate-current-state O1"}
+  },
+  "development_smoke": {
+    "source_subset": "train",
+    "selection_rule": "Lexicographically first single-object and first multi-object Train videos after manifest validation; no model-output selection.",
+    "bedroom18_regression": true
+  },
+  "statistics": {
+    "unit": "video",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 20261204,
+    "paired_reference": "E0",
+    "report_complete_and_f7_to_end": true
+  },
+  "screening_reference": {
+    "delta_jf_percentage_points_not_below_e0": -1.0,
+    "fixed_id_full_ma_latency_reduction_min_fraction": 0.10,
+    "deployment_acceptance_claimed": false
+  }
+}

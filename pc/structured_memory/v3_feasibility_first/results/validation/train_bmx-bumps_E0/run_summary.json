@@ -1,0 +1,30 @@
+{
+  "config_id": "E0",
+  "subset": "train",
+  "sequence": "bmx-bumps",
+  "frames": 90,
+  "object_ids": [
+    1,
+    2
+  ],
+  "objects": 2,
+  "budgets": [
+    256,
+    256,
+    256,
+    256
+  ],
+  "condition_memory_unmodified": true,
+  "condition_memory_sha256_before": {
+    "0": "8cdedf0109298f5e559583a8c614113989ddd1c1123ea575643c77a9a0a86d4a",
+    "1": "cb1cfe5ad5a215e6e7442b3a50bff38ab1eff95447d940ddf5df8ccaa8cff573"
+  },
+  "condition_memory_sha256_after": {
+    "0": "8cdedf0109298f5e559583a8c614113989ddd1c1123ea575643c77a9a0a86d4a",
+    "1": "cb1cfe5ad5a215e6e7442b3a50bff38ab1eff95447d940ddf5df8ccaa8cff573"
+  },
+  "non_overlap_masks": true,
+  "selector_events": 664,
+  "oracle_full_attention_probes": 0,
+  "wall_time_s_quality_only_not_profiling": 17.38951249999809
+}

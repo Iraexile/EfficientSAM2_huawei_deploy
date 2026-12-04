@@ -1,0 +1,34 @@
+{
+  "stage": "A0-Train-Smoke",
+  "sequence": "bear",
+  "status": "PASS",
+  "checks": {
+    "complete_video": true,
+    "all_objects_present": true,
+    "all_full_budget_original_path": true,
+    "expected_e0_event_count": true,
+    "zero_oracle_probes": true,
+    "condition_memory_unmodified": true,
+    "all_logits_finite": true,
+    "native_multiobject_output_shape": true,
+    "png_count_and_names": true,
+    "png_dimensions": true,
+    "png_object_ids": true
+  },
+  "provenance": {
+    "base_commit": "8e238e8c71d9b0264f537aaf2cf9383b8b6857a1",
+    "checkpoint_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+    "input_manifest_sha256": "2a12395fe00289f6ca536106eb054e421ad48e330ac80eb538b58206d1536d22",
+    "adapter_sha256": "0f49123b769c83e729218918852b0e22c902d2b120aa56435a4d0db99611d6a6",
+    "historical_selector_sha256": "015c5c45b8a1cb3b2eb88125b8f8bb226071a094c34c5822d3ff64a7da24a4c7",
+    "historical_runtime_sha256": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+    "davis_root": "C:\\Users\\hp\\EfficientSAM2\\pc\\outputs\\davis2017\\DAVIS",
+    "python": "3.12.16 (main, Nov 24 2026, 16:59:49) [MSC v.1944 64 bit (AMD64)]",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "tf32_matmul": false,
+    "tf32_cudnn": false,
+    "future_ground_truth_used": false
+  }
+}

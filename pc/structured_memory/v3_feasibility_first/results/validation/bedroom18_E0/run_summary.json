@@ -1,0 +1,27 @@
+{
+  "config_id": "E0",
+  "subset": "bedroom18",
+  "sequence": "bedroom18",
+  "frames": 18,
+  "object_ids": [
+    1
+  ],
+  "objects": 1,
+  "budgets": [
+    256,
+    256,
+    256,
+    256
+  ],
+  "condition_memory_unmodified": true,
+  "condition_memory_sha256_before": {
+    "0": "966a7860fdce213fade63fb06ccefb5dfd82439d9db472b7e700fb6371ef8e94"
+  },
+  "condition_memory_sha256_after": {
+    "0": "966a7860fdce213fade63fb06ccefb5dfd82439d9db472b7e700fb6371ef8e94"
+  },
+  "non_overlap_masks": true,
+  "selector_events": 44,
+  "oracle_full_attention_probes": 0,
+  "wall_time_s_quality_only_not_profiling": 4.872467199995299
+}

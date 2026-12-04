@@ -1,0 +1,106 @@
+Evaluating sequences for the semi-supervised task...
+
+  0%|          | 0/30 [00:00<?, ?it/s]
+  3%|▎         | 1/30 [00:02<00:59,  2.06s/it]
+  7%|▋         | 2/30 [00:02<00:36,  1.31s/it]
+ 10%|█         | 3/30 [00:04<00:43,  1.62s/it]
+ 13%|█▎        | 4/30 [00:06<00:38,  1.49s/it]
+ 17%|█▋        | 5/30 [00:07<00:37,  1.48s/it]
+ 20%|██        | 6/30 [00:08<00:33,  1.40s/it]
+ 23%|██▎       | 7/30 [00:09<00:26,  1.16s/it]
+ 27%|██▋       | 8/30 [00:11<00:28,  1.29s/it]
+ 30%|███       | 9/30 [00:12<00:27,  1.31s/it]
+ 33%|███▎      | 10/30 [00:13<00:23,  1.18s/it]
+ 37%|███▋      | 11/30 [00:15<00:28,  1.49s/it]
+ 40%|████      | 12/30 [00:16<00:23,  1.28s/it]
+ 43%|████▎     | 13/30 [00:17<00:19,  1.13s/it]
+ 47%|████▋     | 14/30 [00:18<00:19,  1.24s/it]
+ 50%|█████     | 15/30 [00:22<00:31,  2.08s/it]
+ 53%|█████▎    | 16/30 [00:23<00:25,  1.82s/it]
+ 57%|█████▋    | 17/30 [00:26<00:26,  2.06s/it]
+ 60%|██████    | 18/30 [00:27<00:20,  1.69s/it]
+ 63%|██████▎   | 19/30 [00:28<00:18,  1.67s/it]
+ 67%|██████▋   | 20/30 [00:31<00:18,  1.88s/it]
+ 70%|███████   | 21/30 [00:31<00:13,  1.53s/it]
+ 73%|███████▎  | 22/30 [00:33<00:12,  1.62s/it]
+ 77%|███████▋  | 23/30 [00:35<00:12,  1.73s/it]
+ 80%|████████  | 24/30 [00:36<00:09,  1.51s/it]
+ 83%|████████▎ | 25/30 [00:39<00:09,  1.88s/it]
+ 87%|████████▋ | 26/30 [00:41<00:07,  1.79s/it]
+ 90%|█████████ | 27/30 [00:43<00:06,  2.05s/it]
+ 93%|█████████▎| 28/30 [00:44<00:03,  1.75s/it]
+ 97%|█████████▋| 29/30 [00:46<00:01,  1.78s/it]
+100%|██████████| 30/30 [00:50<00:00,  2.27s/it]
+100%|██████████| 30/30 [00:50<00:00,  1.67s/it]
+Global results saved in C:\Users\hp\EfficientSAM2\pc\structured_memory\v3_feasibility_first\results\evaluation_workspace\track_a\G0\global_results-val.csv
+Per-sequence results saved in C:\Users\hp\EfficientSAM2\pc\structured_memory\v3_feasibility_first\results\evaluation_workspace\track_a\G0\per-sequence_results-val.csv
+--------------------------- Global results for val ---------------------------
+ J&F-Mean   J-Mean  J-Recall  J-Decay   F-Mean  F-Recall  F-Decay
+ 0.876546 0.848877  0.920167 0.034858 0.904216  0.952797 0.048253
+
+---------- Per sequence results for val ----------
+            Sequence   J-Mean   F-Mean
+      bike-packing_1 0.806284 0.852746
+      bike-packing_2 0.935413 0.943542
+         blackswan_1 0.965103 0.992666
+         bmx-trees_1 0.572496 0.933214
+         bmx-trees_2 0.790635 0.948437
+        breakdance_1 0.954767 0.979016
+             camel_1 0.975477 0.995738
+    car-roundabout_1 0.987900 0.973586
+        car-shadow_1 0.976240 0.997870
+              cows_1 0.973301 0.991966
+       dance-twirl_1 0.933729 0.962059
+               dog_1 0.963845 0.987310
+         dogs-jump_1 0.918817 0.984341
+         dogs-jump_2 0.946162 0.989331
+         dogs-jump_3 0.947450 0.990265
+     drift-chicane_1 0.914492 0.978980
+    drift-straight_1 0.966452 0.980117
+              goat_1 0.927309 0.970428
+         gold-fish_1 0.904339 0.925688
+         gold-fish_2 0.799782 0.837353
+         gold-fish_3 0.888578 0.917920
+         gold-fish_4 0.946552 0.977171
+         gold-fish_5 0.940006 0.950519
+    horsejump-high_1 0.892878 0.973615
+    horsejump-high_2 0.833251 0.986257
+             india_1 0.936154 0.923434
+             india_2 0.767378 0.768285
+             india_3 0.880286 0.872154
+              judo_1 0.860713 0.887588
+              judo_2 0.844962 0.878942
+         kite-surf_1 0.397520 0.481544
+         kite-surf_2 0.405627 0.511803
+         kite-surf_3 0.684987 0.887747
+          lab-coat_1 0.535580 0.873060
+          lab-coat_2 0.000000 0.000000
+          lab-coat_3 0.965926 0.942035
+          lab-coat_4 0.942136 0.930691
+          lab-coat_5 0.933315 0.935801
+             libby_1 0.916878 0.993238
+           loading_1 0.981563 0.998152
+           loading_2 0.891633 0.948207
+           loading_3 0.952988 0.993134
+       mbike-trick_1 0.864761 0.927804
+       mbike-trick_2 0.866594 0.833968
+    motocross-jump_1 0.917033 0.963356
+    motocross-jump_2 0.897506 0.843242
+paragliding-launch_1 0.862062 0.899740
+paragliding-launch_2 0.669235 0.884915
+paragliding-launch_3 0.175213 0.530489
+           parkour_1 0.955298 0.988391
+              pigs_1 0.954638 0.972957
+              pigs_2 0.859617 0.939256
+              pigs_3 0.968466 0.954251
+     scooter-black_1 0.871931 0.972164
+     scooter-black_2 0.924210 0.909978
+          shooting_1 0.900736 0.899235
+          shooting_2 0.938842 0.940812
+          shooting_3 0.899014 0.973233
+           soapbox_1 0.919023 0.951457
+           soapbox_2 0.883130 0.962083
+           soapbox_3 0.895266 0.963882
+
+Total time:50.123801946640015Normalized Windows CSV line endings: C:\Users\hp\EfficientSAM2\pc\structured_memory\v3_feasibility_first\results\evaluation_workspace\track_a\G0\global_results-val.csv
+Normalized Windows CSV line endings: C:\Users\hp\EfficientSAM2\pc\structured_memory\v3_feasibility_first\results\evaluation_workspace\track_a\G0\per-sequence_results-val.csv
