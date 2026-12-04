@@ -1,0 +1,121 @@
+{
+  "phase": "A",
+  "primary_question": "Does fixed D3 compaction create repeatable time headroom after real Gather and compact Attention?",
+  "unit_of_analysis": "CUDA Event sample within one frozen state; paired A0/A1 differences; technical repetitions, not independent videos",
+  "metric_direction": "Lower time is better; positive T_available=A0-A1 is beneficial",
+  "formal_paired_t_available_cuda_ms": {
+    "formal_abba_L1": {
+      "n": 60,
+      "mean": 0.2840319871902466,
+      "std": 0.9970479860145294,
+      "p50": 0.48924803733825684,
+      "min": -2.913344383239746,
+      "max": 2.746943950653076,
+      "positive_count": 44,
+      "nonpositive_count": 16
+    },
+    "formal_abba_L2": {
+      "n": 60,
+      "mean": 0.3883567969004313,
+      "std": 0.6324486631275963,
+      "p50": 0.44555211067199707,
+      "min": -3.4433279037475586,
+      "max": 1.7713279724121094,
+      "positive_count": 52,
+      "nonpositive_count": 8
+    },
+    "formal_abba_L3": {
+      "n": 60,
+      "mean": 0.1984458605448405,
+      "std": 0.7636881440654225,
+      "p50": 0.3418397903442383,
+      "min": -3.0920000076293945,
+      "max": 1.7850561141967771,
+      "positive_count": 51,
+      "nonpositive_count": 9
+    },
+    "quick_L0": {
+      "n": 30,
+      "mean": -0.6081205050150553,
+      "std": 0.7979176345988205,
+      "p50": -0.5221121311187744,
+      "min": -2.118624210357666,
+      "max": 1.106304168701172,
+      "positive_count": 4,
+      "nonpositive_count": 26
+    },
+    "quick_L1": {
+      "n": 30,
+      "mean": 0.08863674799601237,
+      "std": 0.6503759234019575,
+      "p50": 0.18249595165252686,
+      "min": -1.9559359550476076,
+      "max": 0.9524478912353516,
+      "positive_count": 20,
+      "nonpositive_count": 10
+    },
+    "quick_L2": {
+      "n": 30,
+      "mean": -0.3086613655090332,
+      "std": 1.2133199208909935,
+      "p50": -0.20737624168395996,
+      "min": -4.243904113769531,
+      "max": 3.317279815673828,
+      "positive_count": 10,
+      "nonpositive_count": 20
+    },
+    "quick_L3": {
+      "n": 30,
+      "mean": -0.18570346832275392,
+      "std": 1.0161699852956432,
+      "p50": -0.0914077758789062,
+      "min": -3.905088424682617,
+      "max": 2.140063762664795,
+      "positive_count": 13,
+      "nonpositive_count": 17
+    }
+  },
+  "quick_compressed_cases": 9,
+  "quick_positive_mean_budget_cases": 2,
+  "quick_nonpositive_mean_budget_cases": 7,
+  "a2_over_a1_quick_mean_ratio": {
+    "n": 9,
+    "mean": 9.69158602028119,
+    "std": 1.339553573333323,
+    "p50": 9.135818962446487,
+    "min": 7.935811027305562,
+    "max": 12.4524011760685,
+    "positive_count": 9,
+    "nonpositive_count": 0
+  },
+  "a2_minus_a1_quick_cuda_ms": {
+    "n": 9,
+    "mean": 44.48669259283278,
+    "std": 1.7924959297989422,
+    "p50": 43.91806740760803,
+    "min": 41.99967622756957,
+    "max": 48.25565428733826,
+    "positive_count": 9,
+    "nonpositive_count": 0
+  },
+  "video_wall_t_available_ms": 14.65236666666624,
+  "complete_ma_t_available_ms_per_active_call": -0.10142771402993844,
+  "video_run_count_per_variant": 3,
+  "video_active_ma_calls_per_variant": 33,
+  "no_inferential_hypothesis_test": true,
+  "no_multiple_comparison_correction": "Not applicable: no p-values or inferential significance claims",
+  "different_boundaries_not_additive": true,
+  "d3_quality_gate_pass": false,
+  "d3_quality_source": "V3-MVP02 frozen quality result; Phase A is profiling only",
+  "observed_cuda_kernel_counts": {
+    "A0": [
+      59
+    ],
+    "A1": [
+      91
+    ],
+    "A2": [
+      4941
+    ]
+  }
+}

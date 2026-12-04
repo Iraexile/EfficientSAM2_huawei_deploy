@@ -1,0 +1,31 @@
+{
+  "phase": "A-video",
+  "status": "PASS",
+  "run_count": 9,
+  "expected_run_count": 9,
+  "frames_per_run": 18,
+  "memory_attention_calls_per_run": 17,
+  "memory_attention_call_contract": "F0 has no MemoryAttention call; F1-F17 contribute exactly 17 calls",
+  "balanced_latin_square_order": [
+    [
+      "E0",
+      "D3-Fixed-ID",
+      "D3-Online-O1"
+    ],
+    [
+      "D3-Fixed-ID",
+      "D3-Online-O1",
+      "E0"
+    ],
+    [
+      "D3-Online-O1",
+      "E0",
+      "D3-Fixed-ID"
+    ]
+  ],
+  "all_final_masks_bitwise_historical": true,
+  "all_d3_event_checks_pass": true,
+  "synchronization_contract": "Every MemoryAttention call ends with CUDA Event synchronize; all variants share this instrumentation",
+  "profiling_only_no_quality_rerun_claim": true,
+  "temperature_frequency_unavailable_explicit": true
+}

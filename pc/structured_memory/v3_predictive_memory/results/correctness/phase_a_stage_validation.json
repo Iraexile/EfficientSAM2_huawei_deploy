@@ -1,0 +1,16 @@
+{
+  "phase": "A-stage-diagnostics",
+  "sample_count_per_layer_stage": 10,
+  "layer_count": 3,
+  "all_explicit_outputs_bitwise_condition_forward": true,
+  "all_recent_scores_and_values_bitwise": true,
+  "profiled_variants_per_layer": [
+    "A0",
+    "A1",
+    "A2"
+  ],
+  "stage_path_is_not_formal_timing": true,
+  "allocation_is_na_when_not_reliably_separable": true,
+  "logical_bytes_not_dram_traffic": true,
+  "status": "PASS"
+}

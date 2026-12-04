@@ -1,0 +1,17 @@
+{
+  "phase": "A-single-layer",
+  "quick_sample_count": 360,
+  "quick_expected_sample_count": 360,
+  "formal_sample_count": 360,
+  "formal_expected_sample_count": 360,
+  "formal_60_samples_per_variant": true,
+  "a2_probe_inclusive_separate": true,
+  "a1_real_gather_compact_attention": true,
+  "fixed_id_replay_gate_passed": true,
+  "primary_formal_scope": "F7 L1-L3; 3 ABBA rounds; 3 warmups + 10 samples per block; 60 samples per variant",
+  "timing_scope": "CUDA Event and CPU wall include fixed-ID mapping/selector work; L0 A1/A2 are original full-path controls",
+  "a2_scope": "Inherited oracle_scores computes O2 alongside O1; 128 scalar denominator reads per compressed-layer probe included; offline quality metrics excluded",
+  "logical_bytes_not_dram_traffic": true,
+  "different_boundaries_not_additive": true,
+  "status": "PASS"
+}

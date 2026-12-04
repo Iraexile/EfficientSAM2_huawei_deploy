@@ -14,12 +14,20 @@
 | 阶段 | 状态 | 主要证据 |
 |---|---|---|
 | Phase 0 | 完成 | 1047 个资产的路径、大小和 SHA-256；8 项数学契约测试 |
-| Phase A | 未执行 | D3 固定 ID 等价性验证后才能计时 |
+| Phase A | 完成 | 固定 ID 逐位等价；360 个快速 + 360 个正式单层样本；9 次真实视频运行；独立阶段诊断与 Profiler |
 | Phase B | 未执行 | 仅 r=32/64；校准与评价隔离 |
 | Phase C | 未执行 | QUEST、低维残差和真实紧凑 Replay |
 | Phase D | 未执行 | 仅因果 Trace 诊断与缓存仿真 |
 
-## 关键结论边界
+## Phase A 结论边界
+
+- 固定 ID 重放的 44 个 Events、99 项中间输出、64 项生成 FIFO 和 18 帧最终 Mask 均通过一致性检查。
+- F7 的 L1/L2/L3 正式 A0/A1 均值差分别为 +0.284032/+0.388357/+0.198446 ms，但配对差波动明显。
+- 9 个快速压缩 Case 仅 2 个均值预算为正，不能宣称普遍加速。
+- 在线 O1 的 A2 probe-inclusive 成本为 A1 的约 8–12 倍，不是低成本 Selector。
+- 单层、完整 Memory Attention 和整段视频是不同边界，不可相加；最新结果详见 `reports/V3_MVP03_A_PC_PROFILING.md` 和对应 CSV/JSON。
+
+## 关键机制边界
 
 InfiniGen 的原始跨层预取、QUEST 的 Page 最大点积上界、本项目 O1 平均 Attention Mass 和跨帧预测是不同机制。所有实现与报告必须保持这些目标函数、信息可用时间和测量边界的区别，详见 `reports/V3_MVP03_PHASE0.md`。
 

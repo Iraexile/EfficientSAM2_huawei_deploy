@@ -1,0 +1,23 @@
+{
+  "run_id": "d3_online_recapture",
+  "mode": "online",
+  "event_count": 44,
+  "events_pass": true,
+  "output_row_count": 99,
+  "all_ca_layer_and_final_outputs_bitwise_historical": true,
+  "generated_fifo_row_count": 64,
+  "all_generated_fifo_bitwise_historical": true,
+  "final_masks": {
+    "bitwise": true,
+    "max_absolute_error": 0.0,
+    "relative_l2": 0.0,
+    "allclose_atol_1e-6_rtol_1e-6": true,
+    "finite": true
+  },
+  "condition_memory_unmodified": true,
+  "condition_memory_sha256_before": "966a7860fdce213fade63fb06ccefb5dfd82439d9db472b7e700fb6371ef8e94",
+  "condition_memory_sha256_after": "966a7860fdce213fade63fb06ccefb5dfd82439d9db472b7e700fb6371ef8e94",
+  "raw_state_file_count": 47,
+  "wall_time_s_quality_only_not_profiling": 11.589580059051514,
+  "status": "PASS"
+}
