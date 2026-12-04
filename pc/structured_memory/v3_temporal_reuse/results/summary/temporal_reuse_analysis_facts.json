@@ -1,0 +1,85 @@
+{
+  "primary_question": "Can less frequent Selector refresh reuse important Blocks without unacceptable current-set, Mass, or compact-output degradation?",
+  "unit_of_analysis": "One frozen Frame x Layer Case within one Trace and fixed refresh schedule; technical cases, not independent videos",
+  "row_count": 264,
+  "overall_group_n": 33,
+  "by_layer_group_n": 11,
+  "policies": {
+    "R1": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "R2": [
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+    ],
+    "R4": [
+      7,
+      11,
+      15
+    ],
+    "RF": [
+      7
+    ]
+  },
+  "mean_recall_at_128": {
+    "O1": {
+      "R1": 1.0,
+      "R2": 0.9910037878787878,
+      "R4": 0.9815340909090909,
+      "RF": 0.9573863636363636
+    },
+    "Q2": {
+      "R1": 1.0,
+      "R2": 0.9962121212121212,
+      "R4": 0.9926609848484849,
+      "RF": 0.984375
+    }
+  },
+  "mean_output_relative_l2_to_full": {
+    "O1": {
+      "R1": 0.04818941325400811,
+      "R2": 0.04846169997119537,
+      "R4": 0.04892236812773975,
+      "RF": 0.05138040943579236
+    },
+    "Q2": {
+      "R1": 0.06646056947383008,
+      "R2": 0.06699989290174205,
+      "R4": 0.06641204440684026,
+      "RF": 0.06540559000815402
+    }
+  },
+  "mean_theoretical_amortized_selector_cuda_ms_per_frame": {
+    "O1": {
+      "R1": 44.48669259283279,
+      "R2": 24.265468686999697,
+      "R4": 12.132734343499848,
+      "RF": 4.044244781166616
+    },
+    "Q2": {
+      "R1": 0.6507657738910478,
+      "R2": 0.4060060146744504,
+      "R4": 0.2591501591444919,
+      "RF": 0.1612462554578528
+    }
+  },
+  "f14_row_count": 24,
+  "no_inferential_statistics": true,
+  "no_cross_video_generalization": true,
+  "no_new_profiling_or_video": true,
+  "figures_generated": false
+}

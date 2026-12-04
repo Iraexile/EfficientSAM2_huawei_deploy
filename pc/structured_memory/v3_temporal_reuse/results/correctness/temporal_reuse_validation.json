@@ -1,0 +1,80 @@
+{
+  "phase": "MVP04-A-temporal-reuse",
+  "base_commit": "92f444f3d2268b24d6b57ef19a65d71003445d00",
+  "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "layers": [
+    1,
+    2,
+    3
+  ],
+  "traces": [
+    "O1",
+    "Q2"
+  ],
+  "policies": {
+    "R1": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "R2": [
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+    ],
+    "R4": [
+      7,
+      11,
+      15
+    ],
+    "RF": [
+      7
+    ]
+  },
+  "row_count": 264,
+  "expected_row_count": 264,
+  "trace_audit_row_count": 66,
+  "expected_trace_audit_row_count": 66,
+  "all_o1_traces_match_full_probe": true,
+  "all_selections_128_unique_blocks": true,
+  "all_selection_sources_causal": true,
+  "all_selection_sources_on_fixed_schedule": true,
+  "all_refresh_rows_exact": true,
+  "all_r1_rows_exact": true,
+  "all_outputs_finite": true,
+  "all_real_compact_replays_available": true,
+  "selector_calls_per_layer": {
+    "R1": 11,
+    "R2": 6,
+    "R4": 3,
+    "RF": 1
+  },
+  "actual_profiling_executed": false,
+  "new_video_closed_loop_executed": false,
+  "real_cache_or_async_prefetch_executed": false,
+  "d3_mvp02_quality_gate_pass": false,
+  "status": "PASS"
+}

@@ -1,0 +1,19 @@
+{
+  "base_commit": "92f444f3d2268b24d6b57ef19a65d71003445d00",
+  "d3_block_budgets": [256, 128, 128, 128],
+  "block_size": [4, 4],
+  "frames": [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+  "layers": [1, 2, 3],
+  "demand_traces": ["O1", "Q2"],
+  "refresh_schedules": {
+    "R1": [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+    "R2": [7, 9, 11, 13, 15, 17],
+    "R4": [7, 11, 15],
+    "RF": [7]
+  },
+  "sequence_length_for_amortization": 11,
+  "q2_cost_source": "MVP03 Phase C formal F7 selector CUDA mean plus one metadata initialization",
+  "o1_cost_source": "MVP03 Phase A quick A2 minus A1 mean over F7/F12/F17 per layer",
+  "actual_profiling_executed": false,
+  "new_video_closed_loop_executed": false
+}

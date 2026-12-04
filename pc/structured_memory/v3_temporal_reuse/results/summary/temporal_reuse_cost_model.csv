@@ -1,0 +1,25 @@
+demand_trace,layer,reuse_policy,selector_calls_per_layer,frames_per_layer,selector_call_reduction_vs_r1,historical_per_call_cuda_ms,one_time_metadata_initialization_ms,metadata_initialization_included,sequence_theoretical_selector_cuda_ms,theoretical_amortized_selector_cuda_ms_per_frame,cost_source,new_profiling_executed,not_an_end_to_end_latency_prediction
+O1,1,R1,11,11,0.0,45.37910823822022,0.0,False,499.17019062042243,45.37910823822022,MVP03 Phase A quick A2-A1 mean over F7/F12/F17; probe-inclusive incremental path proxy,False,True
+O1,1,R2,6,11,0.4545454545454546,45.37910823822022,0.0,False,272.2746494293213,24.752240857211028,MVP03 Phase A quick A2-A1 mean over F7/F12/F17; probe-inclusive incremental path proxy,False,True
+O1,1,R4,3,11,0.7272727272727273,45.37910823822022,0.0,False,136.13732471466065,12.376120428605514,MVP03 Phase A quick A2-A1 mean over F7/F12/F17; probe-inclusive incremental path proxy,False,True
+O1,1,RF,1,11,0.9090909090909091,45.37910823822022,0.0,False,45.37910823822022,4.125373476201838,MVP03 Phase A quick A2-A1 mean over F7/F12/F17; probe-inclusive incremental path proxy,False,True
+O1,2,R1,11,11,0.0,44.3664331595103,0.0,False,488.0307647546133,44.3664331595103,MVP03 Phase A quick A2-A1 mean over F7/F12/F17; probe-inclusive incremental path proxy,False,True
+O1,2,R2,6,11,0.4545454545454546,44.3664331595103,0.0,False,266.1985989570618,24.199872632460163,MVP03 Phase A quick A2-A1 mean over F7/F12/F17; probe-inclusive incremental path proxy,False,True
+O1,2,R4,3,11,0.7272727272727273,44.3664331595103,0.0,False,133.0992994785309,12.099936316230082,MVP03 Phase A quick A2-A1 mean over F7/F12/F17; probe-inclusive incremental path proxy,False,True
+O1,2,RF,1,11,0.9090909090909091,44.3664331595103,0.0,False,44.3664331595103,4.033312105410027,MVP03 Phase A quick A2-A1 mean over F7/F12/F17; probe-inclusive incremental path proxy,False,True
+O1,3,R1,11,11,0.0,43.71453638076782,0.0,False,480.859900188446,43.71453638076782,MVP03 Phase A quick A2-A1 mean over F7/F12/F17; probe-inclusive incremental path proxy,False,True
+O1,3,R2,6,11,0.4545454545454546,43.71453638076782,0.0,False,262.2872182846069,23.8442925713279,MVP03 Phase A quick A2-A1 mean over F7/F12/F17; probe-inclusive incremental path proxy,False,True
+O1,3,R4,3,11,0.7272727272727273,43.71453638076782,0.0,False,131.14360914230346,11.92214628566395,MVP03 Phase A quick A2-A1 mean over F7/F12/F17; probe-inclusive incremental path proxy,False,True
+O1,3,RF,1,11,0.9090909090909091,43.71453638076782,0.0,False,43.71453638076782,3.9740487618879836,MVP03 Phase A quick A2-A1 mean over F7/F12/F17; probe-inclusive incremental path proxy,False,True
+Q2,1,R1,11,11,0.0,0.5474240064620972,1.287692815065384,True,7.3093568861484535,0.6644869896498594,MVP03 Phase C formal F7 Q2 CUDA mean; metadata initialization counted once per layer,False,True
+Q2,1,R2,6,11,0.4545454545454546,0.5474240064620972,1.287692815065384,True,4.572236853837968,0.4156578958034516,MVP03 Phase C formal F7 Q2 CUDA mean; metadata initialization counted once per layer,False,True
+Q2,1,R4,3,11,0.7272727272727273,0.5474240064620972,1.287692815065384,True,2.9299648344516758,0.2663604394956069,MVP03 Phase C formal F7 Q2 CUDA mean; metadata initialization counted once per layer,False,True
+Q2,1,RF,1,11,0.9090909090909091,0.5474240064620972,1.287692815065384,True,1.8351168215274811,0.16682880195704375,MVP03 Phase C formal F7 Q2 CUDA mean; metadata initialization counted once per layer,False,True
+Q2,2,R1,11,11,0.0,0.5153952091932297,1.1587712060660125,True,6.8281185071915385,0.6207380461083217,MVP03 Phase C formal F7 Q2 CUDA mean; metadata initialization counted once per layer,False,True
+Q2,2,R2,6,11,0.4545454545454546,0.5153952091932297,1.1587712060660125,True,4.25114246122539,0.3864674964750355,MVP03 Phase C formal F7 Q2 CUDA mean; metadata initialization counted once per layer,False,True
+Q2,2,R4,3,11,0.7272727272727273,0.5153952091932297,1.1587712060660125,True,2.7049568336457015,0.24590516669506376,MVP03 Phase C formal F7 Q2 CUDA mean; metadata initialization counted once per layer,False,True
+Q2,2,RF,1,11,0.9090909090909091,0.5153952091932297,1.1587712060660125,True,1.6741664152592421,0.15219694684174928,MVP03 Phase C formal F7 Q2 CUDA mean; metadata initialization counted once per layer,False,True
+Q2,3,R1,11,11,0.0,0.5525951951742172,1.259247998148203,True,7.337795145064591,0.6670722859149628,MVP03 Phase C formal F7 Q2 CUDA mean; metadata initialization counted once per layer,False,True
+Q2,3,R2,6,11,0.4545454545454546,0.5525951951742172,1.259247998148203,True,4.574819169193506,0.4158926517448642,MVP03 Phase C formal F7 Q2 CUDA mean; metadata initialization counted once per layer,False,True
+Q2,3,R4,3,11,0.7272727272727273,0.5525951951742172,1.259247998148203,True,2.9170335836708547,0.265184871242805,MVP03 Phase C formal F7 Q2 CUDA mean; metadata initialization counted once per layer,False,True
+Q2,3,RF,1,11,0.9090909090909091,0.5525951951742172,1.259247998148203,True,1.8118431933224202,0.16471301757476547,MVP03 Phase C formal F7 Q2 CUDA mean; metadata initialization counted once per layer,False,True
