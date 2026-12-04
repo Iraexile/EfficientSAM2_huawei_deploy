@@ -36,3 +36,18 @@ Q2-RF 是本轮唯一在 L1/L2/L3 的理论摊销值均低于 MVP03 Phase A 可�
 - 复现顺序与预期输出见 `REPRODUCTION.md`。
 - 按任务要求不生成图件；核心结论由表格和逐 Case CSV 支持。
 - 本轮未执行新视频闭环、实际 Profiling、真实缓存、异步 Prefetch、V2 Storage、新 Kernel、移动端实验或训练。
+
+---
+
+# V3-MVP04 Phase B：Causal Q2-RF Closed-loop
+
+Phase B 以 `7748c0b771b7af06cfcbcc38a1b43c08b283dded` 为基准，只验证因果 Q2-RF，不修改上述 Phase A 历史结论。
+
+- 旧 F7/F8/F9 校准对 F7 含未来信息；本轮改用真实 F1–F6 Post-RoPE Q/K。
+- B0 因果校准与 RoPE 逐位检查 PASS；B1 真实 18 帧闭环正确性 PASS。
+- 质量 FAIL：RF→E0 Mean/Min IoU=`0.891175/0.697226`，F14 最差，F14–F17 连续四帧 IoU<0.90。
+- RF 相对 D3 的 Mean IoU 差为 `-0.056627`，未通过预登记探索性筛选。F7 尚未复用就已下降，不能把全部差异归因于复用。
+- Performance=NOT RUN，Generalization=NOT RUN；没有执行 B3/B4。
+- 停止固定全集合复用，仅保留“L1 完整、L2/L3 Q2-RF”的一个未执行后续假设。
+
+Phase B 正式报告位于 `reports/V3_MVP04_B_CAUSAL_CALIBRATION.md`、`V3_MVP04_B_CLOSED_LOOP.md` 和 `V3_MVP04_B_RESEARCH_DECISION.md`；严格分析包位于 `reports/phase_b/`。按任务边界不生成 Performance/Generalization 报告或图件。

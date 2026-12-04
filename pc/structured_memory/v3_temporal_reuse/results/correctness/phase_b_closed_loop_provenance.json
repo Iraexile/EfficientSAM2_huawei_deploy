@@ -1,0 +1,257 @@
+{
+  "run_id": "Q2_RF_Causal",
+  "calibration_frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "maximum_calibration_frame": 6,
+  "calibration_cases": 18,
+  "calibration_case_rows": [
+    {
+      "frame": 1,
+      "layer": 1,
+      "standalone_qk_projection_rope_and_d2h_ms": 5.4595,
+      "q_sha256": "ab0cf0f00dd9748f801374ee8b5b0c343aeaaf5c81b11bad99cf806447d1894c",
+      "k_sha256": "7b949390e43777443489df7d5d5058f6d319a4f0a0b93bea884601f50b333dba",
+      "attention_oracle_calls": 0
+    },
+    {
+      "frame": 1,
+      "layer": 2,
+      "standalone_qk_projection_rope_and_d2h_ms": 5.3144,
+      "q_sha256": "f0dcbd91bc2de3b6df89b9836866b4f9e5c95dcf6c1e936b46a6b7e9431ea0f0",
+      "k_sha256": "89c7ee36525cf36a4e6f8eedda4c04de38fb90e1796038edb8603a0e3bebdd7e",
+      "attention_oracle_calls": 0
+    },
+    {
+      "frame": 1,
+      "layer": 3,
+      "standalone_qk_projection_rope_and_d2h_ms": 5.2791,
+      "q_sha256": "9632310db437032cc3098454ea042ed5d0d5f30c3627151267a1187aeef8461c",
+      "k_sha256": "1497b1e712397a400fcca33094481b099a41afc27a5aa1cf1706316ce4092582",
+      "attention_oracle_calls": 0
+    },
+    {
+      "frame": 2,
+      "layer": 1,
+      "standalone_qk_projection_rope_and_d2h_ms": 5.5761,
+      "q_sha256": "c61c2c3c99d81607424030e751374c62d21871a4d0744a19afe66afd0bc57860",
+      "k_sha256": "7b949390e43777443489df7d5d5058f6d319a4f0a0b93bea884601f50b333dba",
+      "attention_oracle_calls": 0
+    },
+    {
+      "frame": 2,
+      "layer": 2,
+      "standalone_qk_projection_rope_and_d2h_ms": 5.3597,
+      "q_sha256": "a9d9097666d4993a781a37e3dac48de58ad485cd1a26f1b7ce5a6a0ad2757cc1",
+      "k_sha256": "89c7ee36525cf36a4e6f8eedda4c04de38fb90e1796038edb8603a0e3bebdd7e",
+      "attention_oracle_calls": 0
+    },
+    {
+      "frame": 2,
+      "layer": 3,
+      "standalone_qk_projection_rope_and_d2h_ms": 5.3259,
+      "q_sha256": "b4ca42c6157f3c8a415360953c14f7259c9eb4f4dfb67fa6435739e37ec7dfee",
+      "k_sha256": "1497b1e712397a400fcca33094481b099a41afc27a5aa1cf1706316ce4092582",
+      "attention_oracle_calls": 0
+    },
+    {
+      "frame": 3,
+      "layer": 1,
+      "standalone_qk_projection_rope_and_d2h_ms": 3.8028,
+      "q_sha256": "32ac415b4f19790dd7c829c399e457319bc5f3abd5dd8486f3dc35cc0615cc05",
+      "k_sha256": "7b949390e43777443489df7d5d5058f6d319a4f0a0b93bea884601f50b333dba",
+      "attention_oracle_calls": 0
+    },
+    {
+      "frame": 3,
+      "layer": 2,
+      "standalone_qk_projection_rope_and_d2h_ms": 4.0547,
+      "q_sha256": "66e2b8cdab33151fcac7f46cfaf24870b0e06dc62a7cfd1db325703a6fcdd62e",
+      "k_sha256": "89c7ee36525cf36a4e6f8eedda4c04de38fb90e1796038edb8603a0e3bebdd7e",
+      "attention_oracle_calls": 0
+    },
+    {
+      "frame": 3,
+      "layer": 3,
+      "standalone_qk_projection_rope_and_d2h_ms": 7.0179,
+      "q_sha256": "1aa3abeb189182530872b2e186b8a6b852427022ede078fd6c4e7ae4e94205b0",
+      "k_sha256": "1497b1e712397a400fcca33094481b099a41afc27a5aa1cf1706316ce4092582",
+      "attention_oracle_calls": 0
+    },
+    {
+      "frame": 4,
+      "layer": 1,
+      "standalone_qk_projection_rope_and_d2h_ms": 6.5118,
+      "q_sha256": "3e4163c2f39a012123df2d5e6c96865936a2c120528f6950c69989fa13605b7b",
+      "k_sha256": "7b949390e43777443489df7d5d5058f6d319a4f0a0b93bea884601f50b333dba",
+      "attention_oracle_calls": 0
+    },
+    {
+      "frame": 4,
+      "layer": 2,
+      "standalone_qk_projection_rope_and_d2h_ms": 7.0377,
+      "q_sha256": "6fa0855b21bcf94f8b80c1477b88aa57054f58f2d05ff9b35ad514d3eabdeffe",
+      "k_sha256": "89c7ee36525cf36a4e6f8eedda4c04de38fb90e1796038edb8603a0e3bebdd7e",
+      "attention_oracle_calls": 0
+    },
+    {
+      "frame": 4,
+      "layer": 3,
+      "standalone_qk_projection_rope_and_d2h_ms": 6.6871,
+      "q_sha256": "1388f2bf6c54959d1fd8557c54cfc99efffc3235004ef01d8a447786cc71c7c4",
+      "k_sha256": "1497b1e712397a400fcca33094481b099a41afc27a5aa1cf1706316ce4092582",
+      "attention_oracle_calls": 0
+    },
+    {
+      "frame": 5,
+      "layer": 1,
+      "standalone_qk_projection_rope_and_d2h_ms": 6.3438,
+      "q_sha256": "4b7e8cf7ca56048c570818ac3148018eaf5d8da69e0d09f3e08aa49b0d2b9bfb",
+      "k_sha256": "7b949390e43777443489df7d5d5058f6d319a4f0a0b93bea884601f50b333dba",
+      "attention_oracle_calls": 0
+    },
+    {
+      "frame": 5,
+      "layer": 2,
+      "standalone_qk_projection_rope_and_d2h_ms": 6.2405,
+      "q_sha256": "57a618096626f71dfe7b8e445fa4afcec23c90797795cf55d1ac1a3c76906c6c",
+      "k_sha256": "89c7ee36525cf36a4e6f8eedda4c04de38fb90e1796038edb8603a0e3bebdd7e",
+      "attention_oracle_calls": 0
+    },
+    {
+      "frame": 5,
+      "layer": 3,
+      "standalone_qk_projection_rope_and_d2h_ms": 6.5803,
+      "q_sha256": "92171e7ee5d36a34fbd3704300ac13bcd223e3dfcfd36f29b832c84fca5072d3",
+      "k_sha256": "1497b1e712397a400fcca33094481b099a41afc27a5aa1cf1706316ce4092582",
+      "attention_oracle_calls": 0
+    },
+    {
+      "frame": 6,
+      "layer": 1,
+      "standalone_qk_projection_rope_and_d2h_ms": 7.0321,
+      "q_sha256": "0b2ff14f79fa9d7ca2368da76f35e53b0eb5295b3bbd140365d29a66599921d5",
+      "k_sha256": "7b949390e43777443489df7d5d5058f6d319a4f0a0b93bea884601f50b333dba",
+      "attention_oracle_calls": 0
+    },
+    {
+      "frame": 6,
+      "layer": 2,
+      "standalone_qk_projection_rope_and_d2h_ms": 6.9373,
+      "q_sha256": "a10f2641e2750e4a495d63c668c91e08e51acb5c0f7c4eb363f85596addd9148",
+      "k_sha256": "89c7ee36525cf36a4e6f8eedda4c04de38fb90e1796038edb8603a0e3bebdd7e",
+      "attention_oracle_calls": 0
+    },
+    {
+      "frame": 6,
+      "layer": 3,
+      "standalone_qk_projection_rope_and_d2h_ms": 6.9373,
+      "q_sha256": "c4512bced1e0f7dfaddfc1fe642f7a206e32d392414ee6a7d8bed64d57778410",
+      "k_sha256": "1497b1e712397a400fcca33094481b099a41afc27a5aa1cf1706316ce4092582",
+      "attention_oracle_calls": 0
+    }
+  ],
+  "basis_rows": [
+    {
+      "layer": 1,
+      "calibration_frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_maximum_frame": 6,
+      "basis_wall_ms": 700.9634,
+      "orthogonality_max_absolute_error": 2.384185791015625e-07,
+      "coordinates_sha256": "317bdb93f5394d9a6430c25e22ef1725ed17beee478dbd661af898e49194d694",
+      "basis_sha256": "c4fd08ea214abfff9daff1ef49f3c625c506498f0655bac6594164f23fbb9cb9"
+    },
+    {
+      "layer": 2,
+      "calibration_frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_maximum_frame": 6,
+      "basis_wall_ms": 166.7672,
+      "orthogonality_max_absolute_error": 3.5762786865234375e-07,
+      "coordinates_sha256": "5a2b9ef8690ec9fe54fd0378b8d3875bd91e473f9e512b66e3b8563fc575fc4a",
+      "basis_sha256": "911499374d5c2853914dba7e63c99a3d1ef181c162ca5a8a755127ba0e2f9ab3"
+    },
+    {
+      "layer": 3,
+      "calibration_frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source_maximum_frame": 6,
+      "basis_wall_ms": 173.3934,
+      "orthogonality_max_absolute_error": 2.384185791015625e-07,
+      "coordinates_sha256": "49e90daf904435b0450aa2f2eec8fedc6b2de070b1aaea041dd35ff867a312dd",
+      "basis_sha256": "b52d05c9149c96860681eb3939f34e485847390be7e1e262bf18671e05fb630a"
+    }
+  ],
+  "selector_rows": [
+    {
+      "layer": 1,
+      "stage": "f7_metadata",
+      "wall_ms": 49.8522
+    },
+    {
+      "layer": 1,
+      "stage": "f7_selector",
+      "wall_ms": 81.6645
+    },
+    {
+      "layer": 2,
+      "stage": "f7_metadata",
+      "wall_ms": 0.21
+    },
+    {
+      "layer": 2,
+      "stage": "f7_selector",
+      "wall_ms": 0.4998
+    },
+    {
+      "layer": 3,
+      "stage": "f7_metadata",
+      "wall_ms": 0.2209
+    },
+    {
+      "layer": 3,
+      "stage": "f7_selector",
+      "wall_ms": 0.5367
+    }
+  ],
+  "basis_constructed_after_f6_before_f7": true,
+  "checkpoint_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+  "video_path": "C:\\Users\\hp\\EfficientSAM2\\pc\\golden\\video18",
+  "prompt_box": [
+    210.0,
+    350.0,
+    400.0,
+    550.0
+  ],
+  "object_id": 1,
+  "tf32": false,
+  "future_information_used": false,
+  "frozen_mvp03_states_used_to_drive_run": false,
+  "current_q2_or_o1_read_on_f8_f17": false,
+  "full_attention_oracle_probes": 0,
+  "payload_reuse_implemented": false
+}

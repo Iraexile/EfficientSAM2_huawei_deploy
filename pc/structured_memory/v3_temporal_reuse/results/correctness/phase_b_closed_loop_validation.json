@@ -1,0 +1,39 @@
+{
+  "phase": "MVP04-B1",
+  "run_id": "Q2_RF_Causal",
+  "status": "PASS",
+  "checks": {
+    "all_18_frames": true,
+    "f0_f6_masks_bitwise_e0": true,
+    "f0_f6_logits_bitwise_e0": true,
+    "all_44_layer_events": true,
+    "all_active_condition_tokens_10240": true,
+    "selector_calls_exactly_three": true,
+    "selector_only_f7_l1_l3": true,
+    "f8_f17_reuse_f7_hashes": true,
+    "l0_original_full_path": true,
+    "condition_memory_unmodified": true,
+    "all_logits_finite": true,
+    "all_memory_finite": true,
+    "no_full_attention_probes": true,
+    "basis_after_f6_before_f7": true,
+    "all_18_calibration_cases": true,
+    "no_frozen_states_driving_run": true,
+    "no_current_scores_on_reuse_frames": true
+  },
+  "per_frame_condition_tokens": {
+    "7": 10240,
+    "8": 10240,
+    "9": 10240,
+    "10": 10240,
+    "11": 10240,
+    "12": 10240,
+    "13": 10240,
+    "14": 10240,
+    "15": 10240,
+    "16": 10240,
+    "17": 10240
+  },
+  "quality_evaluation_authorized": true,
+  "performance_or_generalization_authorized_here": false
+}

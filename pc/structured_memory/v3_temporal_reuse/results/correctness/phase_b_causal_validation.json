@@ -1,0 +1,167 @@
+{
+  "phase": "MVP04-B0",
+  "status": "PASS",
+  "checks": {
+    "calibration_maximum_frame_is_6": true,
+    "f0_f6_original_path_bitwise": true,
+    "condition_memory_unmodified": true,
+    "all_18_calibration_cases": true,
+    "rope_bitwise_all_layers": true,
+    "basis_orthogonal_all_layers": true,
+    "no_future_information_for_basis": true,
+    "frozen_rows_33": true,
+    "all_rf_source_f7": true,
+    "selector_called_only_f7": true,
+    "all_128_unique_blocks": true,
+    "all_outputs_finite": true,
+    "no_hidden_oracle_in_calibration": true
+  },
+  "calibration": {
+    "frames_run": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "calibration_frames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "maximum_calibration_frame": 6,
+    "f0_has_memory_attention_qk": false,
+    "f0_f6_masks_bitwise_e0": true,
+    "f0_f6_logits_bitwise_e0": true,
+    "f0_memory_bitwise_e0": true,
+    "condition_memory_unmodified": true,
+    "condition_memory_sha256_before": "966a7860fdce213fade63fb06ccefb5dfd82439d9db472b7e700fb6371ef8e94",
+    "condition_memory_sha256_after": "966a7860fdce213fade63fb06ccefb5dfd82439d9db472b7e700fb6371ef8e94",
+    "calibration_case_count": 18,
+    "all_calibration_cases_present": true,
+    "oracle_full_attention_probes": 0,
+    "future_frames_read_for_basis": false,
+    "wall_time_s_including_original_video": 3.140957299998263,
+    "checkpoint_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+    "video_path": "C:\\Users\\hp\\EfficientSAM2\\pc\\golden\\video18",
+    "prompt_box": [
+      210.0,
+      350.0,
+      400.0,
+      550.0
+    ],
+    "object_id": 1,
+    "tf32": false
+  },
+  "basis_diagnostics": [
+    {
+      "layer": 1,
+      "calibration_frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "calibration_query_count": 24576,
+      "basis_shape": [
+        256,
+        256
+      ],
+      "rank": 64,
+      "coordinates_sha256": "317bdb93f5394d9a6430c25e22ef1725ed17beee478dbd661af898e49194d694",
+      "basis_sha256": "c4fd08ea214abfff9daff1ef49f3c625c506498f0655bac6594164f23fbb9cb9",
+      "orthogonality_max_absolute_error": 2.384185791015625e-07,
+      "orthogonality_allclose_1e-5": true,
+      "source_maximum_frame": 6,
+      "future_information_used": false
+    },
+    {
+      "layer": 2,
+      "calibration_frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "calibration_query_count": 24576,
+      "basis_shape": [
+        256,
+        256
+      ],
+      "rank": 64,
+      "coordinates_sha256": "5a2b9ef8690ec9fe54fd0378b8d3875bd91e473f9e512b66e3b8563fc575fc4a",
+      "basis_sha256": "911499374d5c2853914dba7e63c99a3d1ef181c162ca5a8a755127ba0e2f9ab3",
+      "orthogonality_max_absolute_error": 3.5762786865234375e-07,
+      "orthogonality_allclose_1e-5": true,
+      "source_maximum_frame": 6,
+      "future_information_used": false
+    },
+    {
+      "layer": 3,
+      "calibration_frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "calibration_query_count": 24576,
+      "basis_shape": [
+        256,
+        256
+      ],
+      "rank": 64,
+      "coordinates_sha256": "49e90daf904435b0450aa2f2eec8fedc6b2de070b1aaea041dd35ff867a312dd",
+      "basis_sha256": "b52d05c9149c96860681eb3939f34e485847390be7e1e262bf18671e05fb630a",
+      "orthogonality_max_absolute_error": 2.384185791015625e-07,
+      "orthogonality_allclose_1e-5": true,
+      "source_maximum_frame": 6,
+      "future_information_used": false
+    }
+  ],
+  "rope_checks": [
+    {
+      "frame": 7,
+      "layer": 1,
+      "q_bitwise": true,
+      "k_bitwise": true,
+      "q_max_absolute_error": 0.0,
+      "k_max_absolute_error": 0.0,
+      "q_sha256": "0b978b74c436cd531869c32227591a13e8661d9e639235576d26c1c3a1143375",
+      "k_sha256": "7b949390e43777443489df7d5d5058f6d319a4f0a0b93bea884601f50b333dba"
+    },
+    {
+      "frame": 7,
+      "layer": 2,
+      "q_bitwise": true,
+      "k_bitwise": true,
+      "q_max_absolute_error": 0.0,
+      "k_max_absolute_error": 0.0,
+      "q_sha256": "14519ed2e92fa49c9ba8b345bb079a03eec741ee8976efb8bd2e1051231c6779",
+      "k_sha256": "89c7ee36525cf36a4e6f8eedda4c04de38fb90e1796038edb8603a0e3bebdd7e"
+    },
+    {
+      "frame": 7,
+      "layer": 3,
+      "q_bitwise": true,
+      "k_bitwise": true,
+      "q_max_absolute_error": 0.0,
+      "k_max_absolute_error": 0.0,
+      "q_sha256": "d6dc4903ec904f658c0b327a0b9ab5e9d633eb4898afbd54d923dd49dc0a3692",
+      "k_sha256": "1497b1e712397a400fcca33094481b099a41afc27a5aa1cf1706316ce4092582"
+    }
+  ],
+  "frozen_replay_scope": "offline diagnostics only; not RF closed-loop evidence",
+  "historical_phase_a_q2_rf_scope": "same-video offline diagnostic using noncausal F7/F8/F9 basis",
+  "b1_authorized": true
+}
