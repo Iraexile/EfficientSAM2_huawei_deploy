@@ -1,0 +1,1007 @@
+{
+  "contract": "V3-MVP05-A0-A3-real-replay-v1",
+  "case_id": "development_dogagility_f07_o0",
+  "status": "PASS",
+  "started_utc": "2026-12-05T07:35:28.128803+00:00",
+  "finished_utc": "2026-12-05T07:36:03.369350+00:00",
+  "source_trace": "development_dogagility_f07_o0",
+  "source_trace_manifest_sha256": "b0c9edfe8b9af0ca2902a93a0c2c2eeca38f6e3f43b8a420a4d7e3e36df6f76a",
+  "source_sha256": {
+    "replay_graph": "c6ec0387259d0de559ba59557a9a463cb086c46a890539400299136a6e36e032",
+    "export_replay": "1ddf798e36d84bfca8709735d05954fa39b9d1b4e714764fdd74bd571769b241",
+    "historical_runtime": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+    "authoritative_block_selection": "99fb6e2515d404e18b82c078e73225f546d324ed6cee7f8e92e0e289f4684ad1",
+    "checkpoint": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69"
+  },
+  "original_u50_vs_closed_loop": [
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "eb535c4d54ded8871bedfe9e6eca0f73b25c1b75e49f4bf935255da11582a257",
+      "reference_sha256": "eb535c4d54ded8871bedfe9e6eca0f73b25c1b75e49f4bf935255da11582a257",
+      "case_id": "development_dogagility_f07_o0",
+      "output": "ca0",
+      "reference": "layer0/u50_ca_output"
+    },
+    {
+      "shape": [
+        4096,
+        4096
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 16777216,
+      "nonfinite": 0,
+      "candidate_sha256": "41d309d8efbaace435b261cbaf4ab46d6aa5635680cecb6c81f3917a23ac85d5",
+      "reference_sha256": "41d309d8efbaace435b261cbaf4ab46d6aa5635680cecb6c81f3917a23ac85d5",
+      "case_id": "development_dogagility_f07_o0",
+      "output": "recent_scores0",
+      "reference": "layer0/u50_recent_scores"
+    },
+    {
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "dc1d65dde60bd846c45a1bef5bbfcbf315dd30e5211bc557b13d91255e14df5d",
+      "reference_sha256": "dc1d65dde60bd846c45a1bef5bbfcbf315dd30e5211bc557b13d91255e14df5d",
+      "case_id": "development_dogagility_f07_o0",
+      "output": "recent_v0",
+      "reference": "layer0/u50_recent_v"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "9c747df7108b41624ba2b38fab414bed17eb1636600528c69dfa107eb00d04bc",
+      "reference_sha256": "9c747df7108b41624ba2b38fab414bed17eb1636600528c69dfa107eb00d04bc",
+      "case_id": "development_dogagility_f07_o0",
+      "output": "layer0",
+      "reference": "references/u50_layer0_output"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "4b1823ce65fbc6ed29be3489300b5816f0786984ee5504ebbf07e17127320db6",
+      "reference_sha256": "4b1823ce65fbc6ed29be3489300b5816f0786984ee5504ebbf07e17127320db6",
+      "case_id": "development_dogagility_f07_o0",
+      "output": "ca1",
+      "reference": "layer1/u50_ca_output"
+    },
+    {
+      "shape": [
+        4096,
+        4096
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 16777216,
+      "nonfinite": 0,
+      "candidate_sha256": "6403805778b5b9ca69e02b481b78bb68984bba84483cbf4e0d680afb75382201",
+      "reference_sha256": "6403805778b5b9ca69e02b481b78bb68984bba84483cbf4e0d680afb75382201",
+      "case_id": "development_dogagility_f07_o0",
+      "output": "recent_scores1",
+      "reference": "layer1/u50_recent_scores"
+    },
+    {
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "ce3389abfa5649d3b9a872b61fbdde13e81e3d4bed4196afd04e3a2355611688",
+      "reference_sha256": "ce3389abfa5649d3b9a872b61fbdde13e81e3d4bed4196afd04e3a2355611688",
+      "case_id": "development_dogagility_f07_o0",
+      "output": "recent_v1",
+      "reference": "layer1/u50_recent_v"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "2e9b2c2fab53cc90556cddb302170d9617ed64d25aad3c2ec29aee0f88cf847d",
+      "reference_sha256": "2e9b2c2fab53cc90556cddb302170d9617ed64d25aad3c2ec29aee0f88cf847d",
+      "case_id": "development_dogagility_f07_o0",
+      "output": "layer1",
+      "reference": "references/u50_layer1_output"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "711ad96b72b6160dce8f3873e965b2cddd7e0e3c9c390ede93fee08c2791bf00",
+      "reference_sha256": "711ad96b72b6160dce8f3873e965b2cddd7e0e3c9c390ede93fee08c2791bf00",
+      "case_id": "development_dogagility_f07_o0",
+      "output": "ca2",
+      "reference": "layer2/u50_ca_output"
+    },
+    {
+      "shape": [
+        4096,
+        4096
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 16777216,
+      "nonfinite": 0,
+      "candidate_sha256": "eb1736eb941109d9e76c5d9ec825d16f9ca77d9e7c4995973469d33e7551aa43",
+      "reference_sha256": "eb1736eb941109d9e76c5d9ec825d16f9ca77d9e7c4995973469d33e7551aa43",
+      "case_id": "development_dogagility_f07_o0",
+      "output": "recent_scores2",
+      "reference": "layer2/u50_recent_scores"
+    },
+    {
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "38a656c3f97823d98aa508c56c0b7d744cd99959852c34fbc87dd0eca1b3547b",
+      "reference_sha256": "38a656c3f97823d98aa508c56c0b7d744cd99959852c34fbc87dd0eca1b3547b",
+      "case_id": "development_dogagility_f07_o0",
+      "output": "recent_v2",
+      "reference": "layer2/u50_recent_v"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "c1f9394f4625d40d54af9753e38f2a7c8c2a8e22b4c0e5c7ca9908ae14ab994b",
+      "reference_sha256": "c1f9394f4625d40d54af9753e38f2a7c8c2a8e22b4c0e5c7ca9908ae14ab994b",
+      "case_id": "development_dogagility_f07_o0",
+      "output": "layer2",
+      "reference": "references/u50_layer2_output"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "7b3047af272c6c6d09edbcc2ab90cc7837d46df7cdc4294b8d77be1e4f541eac",
+      "reference_sha256": "7b3047af272c6c6d09edbcc2ab90cc7837d46df7cdc4294b8d77be1e4f541eac",
+      "case_id": "development_dogagility_f07_o0",
+      "output": "ca3",
+      "reference": "layer3/u50_ca_output"
+    },
+    {
+      "shape": [
+        4096,
+        4096
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 16777216,
+      "nonfinite": 0,
+      "candidate_sha256": "3b046c002eb0970462dd45c7b2aae846b220b8e444e3dc7658357eaf8a9f182f",
+      "reference_sha256": "3b046c002eb0970462dd45c7b2aae846b220b8e444e3dc7658357eaf8a9f182f",
+      "case_id": "development_dogagility_f07_o0",
+      "output": "recent_scores3",
+      "reference": "layer3/u50_recent_scores"
+    },
+    {
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "ff99072bf7856707d6dcf58e0a4870c3008912cfc27b67959bae9e55b1b962ee",
+      "reference_sha256": "ff99072bf7856707d6dcf58e0a4870c3008912cfc27b67959bae9e55b1b962ee",
+      "case_id": "development_dogagility_f07_o0",
+      "output": "recent_v3",
+      "reference": "layer3/u50_recent_v"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "8f52bb14609d7273abca7dcdee3dc436606ad802c149fb8fb6f910f30668c579",
+      "reference_sha256": "8f52bb14609d7273abca7dcdee3dc436606ad802c149fb8fb6f910f30668c579",
+      "case_id": "development_dogagility_f07_o0",
+      "output": "layer3",
+      "reference": "references/u50_layer3_output"
+    },
+    {
+      "shape": [
+        4096,
+        1,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "8b8399b300aaa52a2052f40ba0187506284dc0a1bd4ff014848b2ede785872d8",
+      "reference_sha256": "8b8399b300aaa52a2052f40ba0187506284dc0a1bd4ff014848b2ede785872d8",
+      "case_id": "development_dogagility_f07_o0",
+      "output": "output",
+      "reference": "references/u50_memory_attention_output"
+    }
+  ],
+  "records": [
+    {
+      "case_id": "development_dogagility_f07_o0",
+      "mode": "A0",
+      "path_scope": "post-SMR real serial four-layer Memory Attention",
+      "source_trace_manifest_sha256": "b0c9edfe8b9af0ca2902a93a0c2c2eeca38f6e3f43b8a420a4d7e3e36df6f76a",
+      "block_ids_sha256": [
+        "694fc7786acc582ab14defb7213f525eb24cacced3f2b7f6749d4f4bf91346d5",
+        "73c85effc0e597d1ed8daba29d8119dbe4e33e2f61234b6dc6d7e839337ea203",
+        "e3c47c29ffc904199bdbee06459e87f02c69eb3ace2faff0bb54bdc54a5a1fe1",
+        "5006db4a1a21971918d131bf4dded7fbd1a6f1f9aae77784207aaf83c2dcb696"
+      ],
+      "condition_token_ids_sha256": [
+        "914f3f4b67b0eef54d348f68f76c97a51f5fd9d78b1d885be244eb5b52019daa",
+        "6c24a4a373044e34412d600dac87489caef25154fdfbf6f7b5ba19ecd66ce75b",
+        "fff930a781b1249455f1020cc665fac240df44bf23d79dc1dd0ee1e1833d9f0e",
+        "0f531d5848d249256b1a3fc8c6342d961bcd7c5739711abd9eaa72ef74fbb273"
+      ],
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          9240,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          9240,
+          1,
+          64
+        ],
+        "memory1": [
+          9240,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          9240,
+          1,
+          64
+        ],
+        "memory2": [
+          9240,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          9240,
+          1,
+          64
+        ],
+        "memory3": [
+          9240,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          9240,
+          1,
+          64
+        ]
+      },
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32"
+      },
+      "history_token_counts": [
+        1020,
+        1020,
+        1020,
+        1020
+      ],
+      "post_smr_full_nk": [
+        9240,
+        9240,
+        9240,
+        9240
+      ],
+      "compact_nk": [
+        7192,
+        7192,
+        7192,
+        7192
+      ],
+      "num_obj_ptr_tokens": 28,
+      "precision": "FP32",
+      "tf32": false,
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "pytorch_graph_vs_original": {
+        "shape": [
+          4096,
+          1,
+          256
+        ],
+        "max_absolute_error": 1.239776611328125e-05,
+        "relative_l2": 1.0386761459812988e-06,
+        "violations": 0,
+        "elements": 1048576,
+        "nonfinite": 0,
+        "candidate_sha256": "e93a504b718c7dadf4076fdd206d33bf521f264f4e0b76e1ccbe9e657b9ad1c2",
+        "reference_sha256": "26857497d7a5e6f7efe472a7a79ae589b20664ced00390e0634e37864d18bd35"
+      },
+      "input_names": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3"
+      ],
+      "output_names": [
+        "output"
+      ],
+      "onnx_file": "model.onnx",
+      "onnx_bytes": 199950530,
+      "onnx_sha256": "df20e103cac575b2103ac6531c37280d55b8178645e7c30e5cbb1385dfbe4ae7",
+      "case_file": "case.txt",
+      "reference_sha256": "26857497d7a5e6f7efe472a7a79ae589b20664ced00390e0634e37864d18bd35",
+      "diagnostic": {
+        "onnx_sha256": "ca93bb527da6caa5ec754b44335a55ebf4dcd5e01da3514534027ee815dbc28d",
+        "outputs": [
+          "output",
+          "ca0",
+          "layer0",
+          "recent_scores0",
+          "recent_v0",
+          "ca1",
+          "layer1",
+          "recent_scores1",
+          "recent_v1",
+          "ca2",
+          "layer2",
+          "recent_scores2",
+          "recent_v2",
+          "ca3",
+          "layer3",
+          "recent_scores3",
+          "recent_v3"
+        ],
+        "all_pytorch_outputs_pass": true
+      }
+    },
+    {
+      "case_id": "development_dogagility_f07_o0",
+      "mode": "A1",
+      "path_scope": "post-SMR real serial four-layer Memory Attention",
+      "source_trace_manifest_sha256": "b0c9edfe8b9af0ca2902a93a0c2c2eeca38f6e3f43b8a420a4d7e3e36df6f76a",
+      "block_ids_sha256": [
+        "694fc7786acc582ab14defb7213f525eb24cacced3f2b7f6749d4f4bf91346d5",
+        "73c85effc0e597d1ed8daba29d8119dbe4e33e2f61234b6dc6d7e839337ea203",
+        "e3c47c29ffc904199bdbee06459e87f02c69eb3ace2faff0bb54bdc54a5a1fe1",
+        "5006db4a1a21971918d131bf4dded7fbd1a6f1f9aae77784207aaf83c2dcb696"
+      ],
+      "condition_token_ids_sha256": [
+        "914f3f4b67b0eef54d348f68f76c97a51f5fd9d78b1d885be244eb5b52019daa",
+        "6c24a4a373044e34412d600dac87489caef25154fdfbf6f7b5ba19ecd66ce75b",
+        "fff930a781b1249455f1020cc665fac240df44bf23d79dc1dd0ee1e1833d9f0e",
+        "0f531d5848d249256b1a3fc8c6342d961bcd7c5739711abd9eaa72ef74fbb273"
+      ],
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          7192,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          7192,
+          1,
+          64
+        ],
+        "memory1": [
+          7192,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          7192,
+          1,
+          64
+        ],
+        "memory2": [
+          7192,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          7192,
+          1,
+          64
+        ],
+        "memory3": [
+          7192,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          7192,
+          1,
+          64
+        ]
+      },
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32"
+      },
+      "history_token_counts": [
+        1020,
+        1020,
+        1020,
+        1020
+      ],
+      "post_smr_full_nk": [
+        9240,
+        9240,
+        9240,
+        9240
+      ],
+      "compact_nk": [
+        7192,
+        7192,
+        7192,
+        7192
+      ],
+      "num_obj_ptr_tokens": 28,
+      "precision": "FP32",
+      "tf32": false,
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "pytorch_graph_vs_original": {
+        "shape": [
+          4096,
+          1,
+          256
+        ],
+        "max_absolute_error": 1.0251998901367188e-05,
+        "relative_l2": 9.351978746963141e-07,
+        "violations": 0,
+        "elements": 1048576,
+        "nonfinite": 0,
+        "candidate_sha256": "58b6d7f74d0422df1411f6d1a19930a0159012cea485ddf59178ee70567b1b9c",
+        "reference_sha256": "8b8399b300aaa52a2052f40ba0187506284dc0a1bd4ff014848b2ede785872d8"
+      },
+      "input_names": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3"
+      ],
+      "output_names": [
+        "output"
+      ],
+      "onnx_file": "model.onnx",
+      "onnx_bytes": 183173314,
+      "onnx_sha256": "414a5577f0eab05798257b0954e96c57d247a757abc297d18be9f09bcfb76ff9",
+      "case_file": "case.txt",
+      "reference_sha256": "8b8399b300aaa52a2052f40ba0187506284dc0a1bd4ff014848b2ede785872d8",
+      "diagnostic": {
+        "onnx_sha256": "ff75fb55098234a3b0d77bc78530832e228623cc3066507d1481a937460f6476",
+        "outputs": [
+          "output",
+          "ca0",
+          "layer0",
+          "recent_scores0",
+          "recent_v0",
+          "ca1",
+          "layer1",
+          "recent_scores1",
+          "recent_v1",
+          "ca2",
+          "layer2",
+          "recent_scores2",
+          "recent_v2",
+          "ca3",
+          "layer3",
+          "recent_scores3",
+          "recent_v3"
+        ],
+        "all_pytorch_outputs_pass": true
+      }
+    },
+    {
+      "case_id": "development_dogagility_f07_o0",
+      "mode": "A2",
+      "path_scope": "post-SMR real serial four-layer Memory Attention",
+      "source_trace_manifest_sha256": "b0c9edfe8b9af0ca2902a93a0c2c2eeca38f6e3f43b8a420a4d7e3e36df6f76a",
+      "block_ids_sha256": [
+        "694fc7786acc582ab14defb7213f525eb24cacced3f2b7f6749d4f4bf91346d5",
+        "73c85effc0e597d1ed8daba29d8119dbe4e33e2f61234b6dc6d7e839337ea203",
+        "e3c47c29ffc904199bdbee06459e87f02c69eb3ace2faff0bb54bdc54a5a1fe1",
+        "5006db4a1a21971918d131bf4dded7fbd1a6f1f9aae77784207aaf83c2dcb696"
+      ],
+      "condition_token_ids_sha256": [
+        "914f3f4b67b0eef54d348f68f76c97a51f5fd9d78b1d885be244eb5b52019daa",
+        "6c24a4a373044e34412d600dac87489caef25154fdfbf6f7b5ba19ecd66ce75b",
+        "fff930a781b1249455f1020cc665fac240df44bf23d79dc1dd0ee1e1833d9f0e",
+        "0f531d5848d249256b1a3fc8c6342d961bcd7c5739711abd9eaa72ef74fbb273"
+      ],
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          9240,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          9240,
+          1,
+          64
+        ],
+        "memory1": [
+          9240,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          9240,
+          1,
+          64
+        ],
+        "memory2": [
+          9240,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          9240,
+          1,
+          64
+        ],
+        "memory3": [
+          9240,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          9240,
+          1,
+          64
+        ]
+      },
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32"
+      },
+      "history_token_counts": [
+        1020,
+        1020,
+        1020,
+        1020
+      ],
+      "post_smr_full_nk": [
+        9240,
+        9240,
+        9240,
+        9240
+      ],
+      "compact_nk": [
+        7192,
+        7192,
+        7192,
+        7192
+      ],
+      "num_obj_ptr_tokens": 28,
+      "precision": "FP32",
+      "tf32": false,
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "pytorch_graph_vs_original": {
+        "shape": [
+          4096,
+          1,
+          256
+        ],
+        "max_absolute_error": 1.0251998901367188e-05,
+        "relative_l2": 9.351978746963141e-07,
+        "violations": 0,
+        "elements": 1048576,
+        "nonfinite": 0,
+        "candidate_sha256": "58b6d7f74d0422df1411f6d1a19930a0159012cea485ddf59178ee70567b1b9c",
+        "reference_sha256": "8b8399b300aaa52a2052f40ba0187506284dc0a1bd4ff014848b2ede785872d8"
+      },
+      "input_names": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3"
+      ],
+      "output_names": [
+        "output"
+      ],
+      "onnx_file": "model.onnx",
+      "onnx_bytes": 183254884,
+      "onnx_sha256": "ed04c9e91d38f94683ca49774daf9f4ae0cd9a3d63d9ad49b8f0076b37b4b49d",
+      "case_file": "case.txt",
+      "reference_sha256": "8b8399b300aaa52a2052f40ba0187506284dc0a1bd4ff014848b2ede785872d8",
+      "diagnostic": {
+        "onnx_sha256": "c096b105798623d9274a89b7a968560e210869e5288a6974fe3abd479a625018",
+        "outputs": [
+          "output",
+          "ca0",
+          "layer0",
+          "recent_scores0",
+          "recent_v0",
+          "ca1",
+          "layer1",
+          "recent_scores1",
+          "recent_v1",
+          "ca2",
+          "layer2",
+          "recent_scores2",
+          "recent_v2",
+          "ca3",
+          "layer3",
+          "recent_scores3",
+          "recent_v3"
+        ],
+        "all_pytorch_outputs_pass": true
+      }
+    },
+    {
+      "case_id": "development_dogagility_f07_o0",
+      "mode": "A3",
+      "path_scope": "post-SMR real serial four-layer Memory Attention",
+      "source_trace_manifest_sha256": "b0c9edfe8b9af0ca2902a93a0c2c2eeca38f6e3f43b8a420a4d7e3e36df6f76a",
+      "block_ids_sha256": [
+        "694fc7786acc582ab14defb7213f525eb24cacced3f2b7f6749d4f4bf91346d5",
+        "73c85effc0e597d1ed8daba29d8119dbe4e33e2f61234b6dc6d7e839337ea203",
+        "e3c47c29ffc904199bdbee06459e87f02c69eb3ace2faff0bb54bdc54a5a1fe1",
+        "5006db4a1a21971918d131bf4dded7fbd1a6f1f9aae77784207aaf83c2dcb696"
+      ],
+      "condition_token_ids_sha256": [
+        "914f3f4b67b0eef54d348f68f76c97a51f5fd9d78b1d885be244eb5b52019daa",
+        "6c24a4a373044e34412d600dac87489caef25154fdfbf6f7b5ba19ecd66ce75b",
+        "fff930a781b1249455f1020cc665fac240df44bf23d79dc1dd0ee1e1833d9f0e",
+        "0f531d5848d249256b1a3fc8c6342d961bcd7c5739711abd9eaa72ef74fbb273"
+      ],
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          9240,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          9240,
+          1,
+          64
+        ],
+        "memory1": [
+          9240,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          9240,
+          1,
+          64
+        ],
+        "memory2": [
+          9240,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          9240,
+          1,
+          64
+        ],
+        "memory3": [
+          9240,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          9240,
+          1,
+          64
+        ],
+        "block_ids0": [
+          128
+        ],
+        "block_ids1": [
+          128
+        ],
+        "block_ids2": [
+          128
+        ],
+        "block_ids3": [
+          128
+        ]
+      },
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32",
+        "block_ids0": "int64",
+        "block_ids1": "int64",
+        "block_ids2": "int64",
+        "block_ids3": "int64"
+      },
+      "history_token_counts": [
+        1020,
+        1020,
+        1020,
+        1020
+      ],
+      "post_smr_full_nk": [
+        9240,
+        9240,
+        9240,
+        9240
+      ],
+      "compact_nk": [
+        7192,
+        7192,
+        7192,
+        7192
+      ],
+      "num_obj_ptr_tokens": 28,
+      "precision": "FP32",
+      "tf32": false,
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "pytorch_graph_vs_original": {
+        "shape": [
+          4096,
+          1,
+          256
+        ],
+        "max_absolute_error": 9.775161743164062e-06,
+        "relative_l2": 9.254877113562543e-07,
+        "violations": 0,
+        "elements": 1048576,
+        "nonfinite": 0,
+        "candidate_sha256": "8fb7742f010ee552500e3bcc2503ae0dc24f8cc1844d3f76278de054f7538253",
+        "reference_sha256": "8b8399b300aaa52a2052f40ba0187506284dc0a1bd4ff014848b2ede785872d8"
+      },
+      "input_names": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3",
+        "block_ids0",
+        "block_ids1",
+        "block_ids2",
+        "block_ids3"
+      ],
+      "output_names": [
+        "output"
+      ],
+      "onnx_file": "model.onnx",
+      "onnx_bytes": 154059776,
+      "onnx_sha256": "81254a1d4d752b830c150030af8230a7d2fa59ba87c3c9ab7a0c099aab60015b",
+      "case_file": "case.txt",
+      "reference_sha256": "8b8399b300aaa52a2052f40ba0187506284dc0a1bd4ff014848b2ede785872d8",
+      "alternate_ids": {
+        "block_ids_sha256": [
+          "73c85effc0e597d1ed8daba29d8119dbe4e33e2f61234b6dc6d7e839337ea203",
+          "e3c47c29ffc904199bdbee06459e87f02c69eb3ace2faff0bb54bdc54a5a1fe1",
+          "5006db4a1a21971918d131bf4dded7fbd1a6f1f9aae77784207aaf83c2dcb696",
+          "694fc7786acc582ab14defb7213f525eb24cacced3f2b7f6749d4f4bf91346d5"
+        ],
+        "all_layers_differ": true,
+        "same_graph_object": true,
+        "pytorch_graph_vs_original": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "max_absolute_error": 7.987022399902344e-06,
+          "relative_l2": 9.228252224602329e-07,
+          "violations": 0,
+          "elements": 1048576,
+          "nonfinite": 0,
+          "candidate_sha256": "10a01b2e6af2eb76cc5fc0052ae5bc9d64fd5dedba4ffee79e30f2c9e4b7325b",
+          "reference_sha256": "1d8fd7980e19e152cede3cb22299d7feb867fbb0928826fbcb7452c5e8341f1b"
+        },
+        "reference_sha256": "1d8fd7980e19e152cede3cb22299d7feb867fbb0928826fbcb7452c5e8341f1b"
+      },
+      "diagnostic": {
+        "onnx_sha256": "f6995cc8f6eef22744b6e74b2bb6b074b5c2c31a3675b0914625b00981770dd5",
+        "outputs": [
+          "output",
+          "ca0",
+          "layer0",
+          "recent_scores0",
+          "recent_v0",
+          "ca1",
+          "layer1",
+          "recent_scores1",
+          "recent_v1",
+          "ca2",
+          "layer2",
+          "recent_scores2",
+          "recent_v2",
+          "ca3",
+          "layer3",
+          "recent_scores3",
+          "recent_v3"
+        ],
+        "all_pytorch_outputs_pass": true
+      }
+    }
+  ],
+  "common_history_smr_cost_excluded_from_all_paths": true,
+  "a0_a2_a3_same_post_smr_input": true,
+  "a1_same_compact_condition_and_identical_tail": true,
+  "serial_candidate_outputs_feed_next_layer": true,
+  "formal_query_count": 4096
+}

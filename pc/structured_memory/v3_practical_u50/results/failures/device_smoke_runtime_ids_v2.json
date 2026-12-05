@@ -1,0 +1,13 @@
+{
+  "status": "FAIL_ARCHIVED_FOR_EXPLICIT_SOURCE_TO_RUNTIME_ID_CONVERSION",
+  "stage": "final Mate 80 smoke, dynamic runtime IDs, second native loader revision",
+  "observation": "All four A3 probes exposed runtime int32 block_ids0 with 512 bytes but failed the uniqueness/range contract before ModelPredict. The loader had read only the first 512 bytes of the 1024-byte little-endian source int64 file directly into the int32 buffer, interleaving each low ID word with a zero high word. This is invalid input conversion, not a model numerical result.",
+  "a3_exit_code": 8,
+  "a3_predict_executed": false,
+  "a3_timing_accepted": false,
+  "transport_failure": {
+    "job": "final_smoke_blackswan_f25_o0__A2",
+    "observation": "The device probe itself passed all numerical checks and exited zero; output_0.bin upload failed with HTTP peer receive error 2300056. No performance conclusion is drawn from this transfer failure."
+  },
+  "resolution_under_test": "Read all 1024 source bytes into int64[128], validate unique IDs in [0,255], then explicitly convert each validated ID to the runtime int32[128] buffer (or copy to int64 only when the runtime actually exposes int64). Rebuild, reinstall and rerun the complete 16-job smoke matrix."
+}

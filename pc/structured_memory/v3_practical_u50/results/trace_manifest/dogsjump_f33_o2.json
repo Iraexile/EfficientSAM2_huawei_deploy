@@ -1,0 +1,2111 @@
+{
+  "trace_contract": "V3-MVP05-real-causal-U50-O1-v1",
+  "status": "PASS",
+  "case": {
+    "case_id": "dogsjump_f33_o2",
+    "subset": "val",
+    "sequence": "dogs-jump",
+    "frame": 33,
+    "obj_idx": 2,
+    "object_id": 3,
+    "role": "three-object midpoint; non-first object"
+  },
+  "dataset": {
+    "frame_count": 66,
+    "height": 480,
+    "width": 854,
+    "first_frame_object_ids": [
+      1,
+      2,
+      3
+    ],
+    "dataset_manifest_sha256": "3d6c888a9bcad523e656f51f158889302d5d3249bd97599d98a485b7d31860b6"
+  },
+  "capture_started_utc": "2026-12-05T06:56:13.208223+00:00",
+  "capture_finished_utc": "2026-12-05T06:57:05.587536+00:00",
+  "trace_source": "Complete causal U50-O1 run from first-frame GT; no later GT or injected reference state",
+  "controlled_reference": "E0 full-condition and U50 compact probes share the exact target-layer q/k/v and history mask",
+  "serial_reference": "U50 layer outputs and final Memory Attention output come from the actual four-layer candidate execution",
+  "complete_video_frames": 66,
+  "complete_video_object_ids": [
+    1,
+    2,
+    3
+  ],
+  "all_logits_finite": true,
+  "complete_video_masks_sha256": "79c55cb3683792b654529754e55a751497ec3ab53cc0f1a5804eb2c67587cb96",
+  "complete_video_logits_sha256": "5f4ba7f6cff6ee51e751b6d2afb88765bf202de1c3354ef118459b51e3208aa9",
+  "condition_memory_unmodified": true,
+  "condition_memory_sha256_before": {
+    "0": "825257710961ff9145ae96c7da6e102575877ecce2e23bb33d664708d02cd054",
+    "1": "cb1416a4a313e7f2a73bdc441fbf20f8affb6da86330407baedfad51cf8ffbdb",
+    "2": "1b447a79eab8e48acd66734d8e880e3d84415835694520e2f69a64fa34e54ddb"
+  },
+  "condition_memory_sha256_after": {
+    "0": "825257710961ff9145ae96c7da6e102575877ecce2e23bb33d664708d02cd054",
+    "1": "cb1416a4a313e7f2a73bdc441fbf20f8affb6da86330407baedfad51cf8ffbdb",
+    "2": "1b447a79eab8e48acd66734d8e880e3d84415835694520e2f69a64fa34e54ddb"
+  },
+  "selector_events_total": 708,
+  "target_events": [
+    {
+      "event": "condition_select",
+      "frame": 33,
+      "layer": 0,
+      "method": "O1",
+      "block_budget": 128,
+      "block_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        24,
+        25,
+        27,
+        28,
+        29,
+        31,
+        32,
+        33,
+        39,
+        41,
+        43,
+        44,
+        46,
+        48,
+        49,
+        50,
+        54,
+        55,
+        56,
+        57,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        70,
+        71,
+        72,
+        73,
+        75,
+        78,
+        79,
+        80,
+        85,
+        86,
+        87,
+        88,
+        89,
+        94,
+        95,
+        96,
+        101,
+        102,
+        103,
+        104,
+        105,
+        108,
+        109,
+        110,
+        111,
+        112,
+        117,
+        118,
+        119,
+        120,
+        121,
+        127,
+        128,
+        133,
+        134,
+        135,
+        136,
+        137,
+        140,
+        141,
+        142,
+        143,
+        144,
+        149,
+        150,
+        151,
+        152,
+        153,
+        159,
+        160,
+        165,
+        166,
+        167,
+        168,
+        172,
+        173,
+        174,
+        175,
+        181,
+        182,
+        183,
+        184,
+        186,
+        189,
+        190,
+        191,
+        192,
+        197,
+        198,
+        199,
+        200,
+        204,
+        207,
+        208,
+        223,
+        224,
+        236,
+        237,
+        239,
+        240
+      ],
+      "block_ids_sha256": "cceb4aae1f8800e3d7500d16cf630e4189b615bdaf995e3a17c31842fd2e1742",
+      "selected_condition_tokens": 2048,
+      "condition_compression_rate": 0.5,
+      "actual_nk": 7228,
+      "probe_nk": 9276,
+      "pre_smr_input_nk": 28736,
+      "history_token_count": 1020,
+      "non_conditioning_tokens": 5180,
+      "num_obj_ptr_tokens": 64,
+      "original_path": false,
+      "oracle_full_attention_probes": 1,
+      "oracle_uses_candidate_current_state": true,
+      "full_condition_attention_mass": 0.6113698482513428,
+      "retained_condition_mass": 0.48243841528892517,
+      "condition_mass_retention": 0.789110579574737,
+      "excluded_global_mass": 0.12893140316009521,
+      "query_mass_loss_p50": 0.10004304349422455,
+      "query_mass_loss_p90": 0.2820962816476822,
+      "query_mass_loss_p99": 0.449791903793813,
+      "query_mass_loss_max": 0.7446662783622742,
+      "local_ca_relative_l2": 0.20202088356018066,
+      "mass_basis": "candidate-current-state full O1 attention probe",
+      "main_qk_flops": 15158214656,
+      "main_pv_flops": 15158214656,
+      "probe_qk_flops": 19453181952,
+      "probe_pv_flops": 19453181952,
+      "total_qk_flops_including_probe": 34611396608,
+      "total_pv_flops_including_probe": 34611396608,
+      "smr_mask_sha256": "faf8c82acc04fae51a53994d74d508962168143234e528c2a48b7552974d3846",
+      "obj_idx": 2,
+      "object_id": 3
+    },
+    {
+      "event": "condition_select",
+      "frame": 33,
+      "layer": 1,
+      "method": "O1",
+      "block_budget": 128,
+      "block_ids": [
+        0,
+        3,
+        7,
+        11,
+        15,
+        23,
+        24,
+        25,
+        26,
+        32,
+        36,
+        37,
+        39,
+        40,
+        41,
+        42,
+        48,
+        51,
+        54,
+        55,
+        56,
+        57,
+        61,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        79,
+        80,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        95,
+        99,
+        101,
+        102,
+        103,
+        104,
+        105,
+        111,
+        117,
+        118,
+        119,
+        120,
+        121,
+        128,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        143,
+        144,
+        149,
+        150,
+        151,
+        152,
+        153,
+        159,
+        160,
+        165,
+        166,
+        167,
+        168,
+        176,
+        177,
+        178,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        197,
+        198,
+        199,
+        200,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        213,
+        214,
+        215,
+        216,
+        221,
+        222,
+        223,
+        224,
+        230,
+        231,
+        232,
+        233,
+        234,
+        239,
+        240,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255
+      ],
+      "block_ids_sha256": "2f1c3f6c1f0a29eb1127dfd30806df61745fbc13de2196c4422fc432e28f7acd",
+      "selected_condition_tokens": 2048,
+      "condition_compression_rate": 0.5,
+      "actual_nk": 7228,
+      "probe_nk": 9276,
+      "pre_smr_input_nk": 28736,
+      "history_token_count": 1020,
+      "non_conditioning_tokens": 5180,
+      "num_obj_ptr_tokens": 64,
+      "original_path": false,
+      "oracle_full_attention_probes": 1,
+      "oracle_uses_candidate_current_state": true,
+      "full_condition_attention_mass": 0.20701372623443604,
+      "retained_condition_mass": 0.15798817574977875,
+      "condition_mass_retention": 0.7631772956451173,
+      "excluded_global_mass": 0.04902555048465729,
+      "query_mass_loss_p50": 0.0379808247089386,
+      "query_mass_loss_p90": 0.10849199444055557,
+      "query_mass_loss_p99": 0.19659018218517324,
+      "query_mass_loss_max": 0.4275681972503662,
+      "local_ca_relative_l2": 0.03143424913287163,
+      "mass_basis": "candidate-current-state full O1 attention probe",
+      "main_qk_flops": 15158214656,
+      "main_pv_flops": 15158214656,
+      "probe_qk_flops": 19453181952,
+      "probe_pv_flops": 19453181952,
+      "total_qk_flops_including_probe": 34611396608,
+      "total_pv_flops_including_probe": 34611396608,
+      "smr_mask_sha256": "6e76d08e91594a89dd35e0ab067f530c272b77eae6e190b278dd8815606e6679",
+      "obj_idx": 2,
+      "object_id": 3
+    },
+    {
+      "event": "condition_select",
+      "frame": 33,
+      "layer": 2,
+      "method": "O1",
+      "block_budget": 128,
+      "block_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        39,
+        40,
+        54,
+        55,
+        56,
+        57,
+        62,
+        63,
+        64,
+        66,
+        69,
+        70,
+        71,
+        72,
+        73,
+        78,
+        79,
+        80,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        111,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        127,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        143,
+        144,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        214,
+        215,
+        221,
+        222,
+        223,
+        240,
+        244,
+        245,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255
+      ],
+      "block_ids_sha256": "9228f609cd5c1f2caebe24b8251bbf9a13f8b404f3e549776f34ba3e1d0f39da",
+      "selected_condition_tokens": 2048,
+      "condition_compression_rate": 0.5,
+      "actual_nk": 7228,
+      "probe_nk": 9276,
+      "pre_smr_input_nk": 28736,
+      "history_token_count": 1020,
+      "non_conditioning_tokens": 5180,
+      "num_obj_ptr_tokens": 64,
+      "original_path": false,
+      "oracle_full_attention_probes": 1,
+      "oracle_uses_candidate_current_state": true,
+      "full_condition_attention_mass": 0.1938498616218567,
+      "retained_condition_mass": 0.18937958776950836,
+      "condition_mass_retention": 0.9769395045427195,
+      "excluded_global_mass": 0.0044702752493321896,
+      "query_mass_loss_p50": 0.0040661245584487915,
+      "query_mass_loss_p90": 0.007651902735233307,
+      "query_mass_loss_p99": 0.012610231339931504,
+      "query_mass_loss_max": 0.024528473615646362,
+      "local_ca_relative_l2": 0.020347438752651215,
+      "mass_basis": "candidate-current-state full O1 attention probe",
+      "main_qk_flops": 15158214656,
+      "main_pv_flops": 15158214656,
+      "probe_qk_flops": 19453181952,
+      "probe_pv_flops": 19453181952,
+      "total_qk_flops_including_probe": 34611396608,
+      "total_pv_flops_including_probe": 34611396608,
+      "smr_mask_sha256": "97711aa8293a9793db120fdb1c4d03181ee388d765b47a5d651bf6b2f11d1911",
+      "obj_idx": 2,
+      "object_id": 3
+    },
+    {
+      "event": "condition_select",
+      "frame": 33,
+      "layer": 3,
+      "method": "O1",
+      "block_budget": 128,
+      "block_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        31,
+        32,
+        39,
+        40,
+        47,
+        48,
+        54,
+        55,
+        56,
+        57,
+        63,
+        64,
+        70,
+        71,
+        72,
+        73,
+        79,
+        80,
+        85,
+        86,
+        87,
+        88,
+        89,
+        95,
+        96,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        111,
+        112,
+        117,
+        118,
+        119,
+        120,
+        121,
+        127,
+        128,
+        133,
+        134,
+        135,
+        136,
+        137,
+        143,
+        144,
+        149,
+        150,
+        151,
+        152,
+        153,
+        159,
+        160,
+        161,
+        163,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        175,
+        176,
+        177,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        191,
+        192,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        214,
+        215,
+        221,
+        222,
+        223,
+        224,
+        225,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255
+      ],
+      "block_ids_sha256": "c089d000d31b9efc8e92088169fc66c2179acb77cefd85473a43e19dfe7ab795",
+      "selected_condition_tokens": 2048,
+      "condition_compression_rate": 0.5,
+      "actual_nk": 7228,
+      "probe_nk": 9276,
+      "pre_smr_input_nk": 28736,
+      "history_token_count": 1020,
+      "non_conditioning_tokens": 5180,
+      "num_obj_ptr_tokens": 64,
+      "original_path": false,
+      "oracle_full_attention_probes": 1,
+      "oracle_uses_candidate_current_state": true,
+      "full_condition_attention_mass": 0.16316701471805573,
+      "retained_condition_mass": 0.15097643435001373,
+      "condition_mass_retention": 0.925287715841146,
+      "excluded_global_mass": 0.012190574780106544,
+      "query_mass_loss_p50": 0.010178148746490479,
+      "query_mass_loss_p90": 0.023659348487854004,
+      "query_mass_loss_p99": 0.04844852387905129,
+      "query_mass_loss_max": 0.06943312287330627,
+      "local_ca_relative_l2": 0.03297911211848259,
+      "mass_basis": "candidate-current-state full O1 attention probe",
+      "main_qk_flops": 15158214656,
+      "main_pv_flops": 15158214656,
+      "probe_qk_flops": 19453181952,
+      "probe_pv_flops": 19453181952,
+      "total_qk_flops_including_probe": 34611396608,
+      "total_pv_flops_including_probe": 34611396608,
+      "smr_mask_sha256": "7038076b4f1dd55e276bf1ab4094011f513decb01459c2921fafab108772eace",
+      "obj_idx": 2,
+      "object_id": 3
+    }
+  ],
+  "historical_bike_ids_match": null,
+  "wall_time_s_quality_only_not_profiling": 52.326549800000066,
+  "source_sha256": {
+    "protocol": "fa8ecdb3042bad9e4961430ca3b79e0a842fb3351d1df28bffaaab7a179739ff",
+    "capture_trace": "d0135d6f3ccc9dd7ca5c9a4d3f5e139d1eb13a91ff4f85000f36c023f74aff18",
+    "davis_adapter": "0f49123b769c83e729218918852b0e22c902d2b120aa56435a4d0db99611d6a6",
+    "historical_closed_loop": "015c5c45b8a1cb3b2eb88125b8f8bb226071a094c34c5822d3ff64a7da24a4c7",
+    "historical_runtime": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+    "historical_replay": "ec5f872ab1462a2ec9342aadfb7143259883e3119af43dfa0df425b0ff5761e7",
+    "authoritative_block_selection": "99fb6e2515d404e18b82c078e73225f546d324ed6cee7f8e92e0e289f4684ad1",
+    "checkpoint": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69"
+  },
+  "environment": {
+    "python": "3.12.16 (main, Nov 24 2026, 16:59:49) [MSC v.1944 64 bit (AMD64)]",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "tf32_matmul": false,
+    "tf32_cudnn": false,
+    "future_ground_truth_used": false
+  },
+  "captured_layer_groups": [
+    "layer0",
+    "layer1",
+    "layer2",
+    "layer3"
+  ],
+  "tensors": [
+    {
+      "name": "ma_input/curr",
+      "path": "tensors/ma_input/curr.npy",
+      "shape": [
+        4096,
+        1,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "031d393e8e9236a675cf989a0f3850a8545ae32d49c826b428eea63f4f739ac9"
+    },
+    {
+      "name": "ma_input/curr_pos",
+      "path": "tensors/ma_input/curr_pos.npy",
+      "shape": [
+        4096,
+        1,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "f473984b969cf21ed30ad1b1865731f9880e7ebf5441db15cf81f59f5059a7f6"
+    },
+    {
+      "name": "ma_input/memory",
+      "path": "tensors/ma_input/memory.npy",
+      "shape": [
+        28736,
+        1,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 7356544,
+      "sha256": "a3e44205bcb68a682d0bb8885d89956c89aedb748b664a05853d16bd18e6309e"
+    },
+    {
+      "name": "ma_input/memory_pos",
+      "path": "tensors/ma_input/memory_pos.npy",
+      "shape": [
+        28736,
+        1,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 7356544,
+      "sha256": "d730cdc9a8b9e02b22da1df6441fb2a7e8ce7e91e03c7fca6cbdaca6aa991f09"
+    },
+    {
+      "name": "layer0/layer_input_tgt",
+      "path": "tensors/layer0/layer_input_tgt.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "4fb11497f8bc5a5bb54f6b616e80e2a7702cc229220b38f337747b32f4f713aa"
+    },
+    {
+      "name": "layer0/q_pre_projection",
+      "path": "tensors/layer0/q_pre_projection.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "2e831fa1743fc7614059bdf6014b5795b0b9b27916ef9c8a6b656c3762fd2879"
+    },
+    {
+      "name": "layer0/k_pre_projection",
+      "path": "tensors/layer0/k_pre_projection.npy",
+      "shape": [
+        1,
+        28736,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 7356544,
+      "sha256": "2086c0d28f69dd315f67cba63713704f53eabd28aeec0ce0334b7de750512f99"
+    },
+    {
+      "name": "layer0/v_pre_projection",
+      "path": "tensors/layer0/v_pre_projection.npy",
+      "shape": [
+        1,
+        28736,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 7356544,
+      "sha256": "ce91a9a4cdaabab6334f977199ecd4e2cf3ecf5b0aac4dd47eec0660e68731e0"
+    },
+    {
+      "name": "layer0/history_mask",
+      "path": "tensors/layer0/history_mask.npy",
+      "shape": [
+        20480
+      ],
+      "saved_dtype": "bool",
+      "source_dtype": "torch.bool",
+      "bytes": 20608,
+      "sha256": "c870bae97545b0ccc8e5a0346bf247db589318e7549558201c33724d16c7bef6"
+    },
+    {
+      "name": "layer0/history_token_ids",
+      "path": "tensors/layer0/history_token_ids.npy",
+      "shape": [
+        1020
+      ],
+      "saved_dtype": "int64",
+      "source_dtype": "int64",
+      "bytes": 8288,
+      "sha256": "c9b7f8644591b6d16c2ae885b15b1b34bec2a3fdf5aa4d05db32d108a78a5d52"
+    },
+    {
+      "name": "layer0/e0_ca_output",
+      "path": "tensors/layer0/e0_ca_output.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "58d67dd32477df7e880009e4061c5a889a1418830c5556d57f58682bd7fe7a69"
+    },
+    {
+      "name": "layer0/e0_recent_scores",
+      "path": "tensors/layer0/e0_recent_scores.npy",
+      "shape": [
+        4096,
+        4096
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 67108992,
+      "sha256": "74e342167b5cf5ef30d63ca6d42ca69796a9633ee87917e66e873cb8b9c435d0"
+    },
+    {
+      "name": "layer0/e0_recent_v",
+      "path": "tensors/layer0/e0_recent_v.npy",
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "3cc32d7499596790fe2210087b2d13cdfd005bfb13f56ee9b11dc6d2bf385b6d"
+    },
+    {
+      "name": "layer0/e0_q_post_rope",
+      "path": "tensors/layer0/e0_q_post_rope.npy",
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "65a1fd290b00cc5f39dd460fffe9cafacb663c09e5f59be20ac1bb7c07f76151"
+    },
+    {
+      "name": "layer0/e0_k_post_rope",
+      "path": "tensors/layer0/e0_k_post_rope.npy",
+      "shape": [
+        1,
+        1,
+        9276,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 9498752,
+      "sha256": "fae2c4ba2087cf1d8639566c24a6fe86a8836a490748dddef6a00f8e6eb89c1b"
+    },
+    {
+      "name": "layer0/e0_v_projected",
+      "path": "tensors/layer0/e0_v_projected.npy",
+      "shape": [
+        1,
+        1,
+        9276,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 9498752,
+      "sha256": "159be60bbeea52aa2ea98e90ece77056d7dbaaf9a360893becf034274f6f13d1"
+    },
+    {
+      "name": "layer0/e0_k_packed_pre_projection",
+      "path": "tensors/layer0/e0_k_packed_pre_projection.npy",
+      "shape": [
+        1,
+        9276,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 2374784,
+      "sha256": "19b9c66e5dc8f75591448b9b68332580cce1bbf61a0c30739e36499d5e7be883"
+    },
+    {
+      "name": "layer0/e0_v_packed_pre_projection",
+      "path": "tensors/layer0/e0_v_packed_pre_projection.npy",
+      "shape": [
+        1,
+        9276,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 2374784,
+      "sha256": "8c00a0332d8f262cd54e154449d79e4ec91b3610774881701db683844d893bd1"
+    },
+    {
+      "name": "layer0/block_ids",
+      "path": "tensors/layer0/block_ids.npy",
+      "shape": [
+        128
+      ],
+      "saved_dtype": "int64",
+      "source_dtype": "int64",
+      "bytes": 1152,
+      "sha256": "58abac9ef197abefe355893db1102ad16aad48cd4a48f0e5ca11be2b4930508e"
+    },
+    {
+      "name": "layer0/condition_token_ids",
+      "path": "tensors/layer0/condition_token_ids.npy",
+      "shape": [
+        2048
+      ],
+      "saved_dtype": "int64",
+      "source_dtype": "int64",
+      "bytes": 16512,
+      "sha256": "41a9bcc6c76565a56b75ead77fe5b8c5c0413b35565a9c55694b2114dd5805c8"
+    },
+    {
+      "name": "layer0/u50_ca_output",
+      "path": "tensors/layer0/u50_ca_output.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "8a1fef591c0d8e4e3902dda951cd95f33a8ce76a73f0aab239a2e96dcf546efc"
+    },
+    {
+      "name": "layer0/u50_recent_scores",
+      "path": "tensors/layer0/u50_recent_scores.npy",
+      "shape": [
+        4096,
+        4096
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 67108992,
+      "sha256": "74e342167b5cf5ef30d63ca6d42ca69796a9633ee87917e66e873cb8b9c435d0"
+    },
+    {
+      "name": "layer0/u50_recent_v",
+      "path": "tensors/layer0/u50_recent_v.npy",
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "3cc32d7499596790fe2210087b2d13cdfd005bfb13f56ee9b11dc6d2bf385b6d"
+    },
+    {
+      "name": "layer0/u50_q_post_rope",
+      "path": "tensors/layer0/u50_q_post_rope.npy",
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "65a1fd290b00cc5f39dd460fffe9cafacb663c09e5f59be20ac1bb7c07f76151"
+    },
+    {
+      "name": "layer0/u50_k_post_rope",
+      "path": "tensors/layer0/u50_k_post_rope.npy",
+      "shape": [
+        1,
+        1,
+        7228,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 7401600,
+      "sha256": "2e7d6954c22fa6c2970f98fedbc409bcb423e500f61aebb6a03a38763d8b6b46"
+    },
+    {
+      "name": "layer0/u50_v_projected",
+      "path": "tensors/layer0/u50_v_projected.npy",
+      "shape": [
+        1,
+        1,
+        7228,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 7401600,
+      "sha256": "dbba9e38452838f0464dcae5f3711cf5c55108655872cf99f95620ec26f576c4"
+    },
+    {
+      "name": "layer0/u50_k_packed_pre_projection",
+      "path": "tensors/layer0/u50_k_packed_pre_projection.npy",
+      "shape": [
+        1,
+        7228,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 1850496,
+      "sha256": "59a32e98f79e7795d3c444ec4dca74ded1343fa79ae979b82126eb6b55bc7ffb"
+    },
+    {
+      "name": "layer0/u50_v_packed_pre_projection",
+      "path": "tensors/layer0/u50_v_packed_pre_projection.npy",
+      "shape": [
+        1,
+        7228,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 1850496,
+      "sha256": "dcc9daec96164a8f47abe9fcb73864dc1482d1a863a8b048e7787ab2d7b8ac62"
+    },
+    {
+      "name": "references/u50_layer0_output",
+      "path": "tensors/references/u50_layer0_output.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "6e7b820ec4fa4dc43ba032801420321570d7395d4aa2cb23303f7f78793f28f7"
+    },
+    {
+      "name": "layer1/layer_input_tgt",
+      "path": "tensors/layer1/layer_input_tgt.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "6e7b820ec4fa4dc43ba032801420321570d7395d4aa2cb23303f7f78793f28f7"
+    },
+    {
+      "name": "layer1/q_pre_projection",
+      "path": "tensors/layer1/q_pre_projection.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "5f1f14e836b2165ecc73ab5bde53c72f341e64d4be91b25b98d742b5bf37030c"
+    },
+    {
+      "name": "layer1/k_pre_projection",
+      "path": "tensors/layer1/k_pre_projection.npy",
+      "shape": [
+        1,
+        28736,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 7356544,
+      "sha256": "2086c0d28f69dd315f67cba63713704f53eabd28aeec0ce0334b7de750512f99"
+    },
+    {
+      "name": "layer1/v_pre_projection",
+      "path": "tensors/layer1/v_pre_projection.npy",
+      "shape": [
+        1,
+        28736,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 7356544,
+      "sha256": "ce91a9a4cdaabab6334f977199ecd4e2cf3ecf5b0aac4dd47eec0660e68731e0"
+    },
+    {
+      "name": "layer1/history_mask",
+      "path": "tensors/layer1/history_mask.npy",
+      "shape": [
+        20480
+      ],
+      "saved_dtype": "bool",
+      "source_dtype": "torch.bool",
+      "bytes": 20608,
+      "sha256": "5eb5b63090c68972e9713e793e0dd1a992dbd7646acb673c2679c8d5fa8699d8"
+    },
+    {
+      "name": "layer1/history_token_ids",
+      "path": "tensors/layer1/history_token_ids.npy",
+      "shape": [
+        1020
+      ],
+      "saved_dtype": "int64",
+      "source_dtype": "int64",
+      "bytes": 8288,
+      "sha256": "b6bb61a4f4f507ca7422628f3bbf3e78e0f8ec1e7107eb23619663ac355db166"
+    },
+    {
+      "name": "layer1/e0_ca_output",
+      "path": "tensors/layer1/e0_ca_output.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "cf9b4c09971a93d10287f6ca2cc3fb75f393e7c830fae91309f2d2a7f0b376bf"
+    },
+    {
+      "name": "layer1/e0_recent_scores",
+      "path": "tensors/layer1/e0_recent_scores.npy",
+      "shape": [
+        4096,
+        4096
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 67108992,
+      "sha256": "838a3901d47cd14f7b74081dc1874c41c148366ce904e9ba5121c17a692dca88"
+    },
+    {
+      "name": "layer1/e0_recent_v",
+      "path": "tensors/layer1/e0_recent_v.npy",
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "06d12b3101bb21b7792629639f7eb1690a7833f110fea9527f9e1e182c3ffebf"
+    },
+    {
+      "name": "layer1/e0_q_post_rope",
+      "path": "tensors/layer1/e0_q_post_rope.npy",
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "1f2435bb6fe5dc46ca4d2502dc8bef80c913e5775947ae6b0193846d435eff08"
+    },
+    {
+      "name": "layer1/e0_k_post_rope",
+      "path": "tensors/layer1/e0_k_post_rope.npy",
+      "shape": [
+        1,
+        1,
+        9276,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 9498752,
+      "sha256": "3f7ab892e57f39d495c4da8360683045100356984a5c0382850ae46f9491347c"
+    },
+    {
+      "name": "layer1/e0_v_projected",
+      "path": "tensors/layer1/e0_v_projected.npy",
+      "shape": [
+        1,
+        1,
+        9276,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 9498752,
+      "sha256": "6bb6599331364af7af1e6e4ac2152c6c16a3db51ec40c894b22696eef6c56300"
+    },
+    {
+      "name": "layer1/e0_k_packed_pre_projection",
+      "path": "tensors/layer1/e0_k_packed_pre_projection.npy",
+      "shape": [
+        1,
+        9276,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 2374784,
+      "sha256": "0b894829233f2ee075e6b1e2fcadda85cbdfb9f0e0119d7a30b8b0e999c366e0"
+    },
+    {
+      "name": "layer1/e0_v_packed_pre_projection",
+      "path": "tensors/layer1/e0_v_packed_pre_projection.npy",
+      "shape": [
+        1,
+        9276,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 2374784,
+      "sha256": "ddd79edb8a881e8f5807d39c1f025a333f1753cfccb0dd268bf7b106b34b1ac0"
+    },
+    {
+      "name": "layer1/block_ids",
+      "path": "tensors/layer1/block_ids.npy",
+      "shape": [
+        128
+      ],
+      "saved_dtype": "int64",
+      "source_dtype": "int64",
+      "bytes": 1152,
+      "sha256": "f3b99e5ee141c8701994c654349d6c58dc481ed5dbcb94a081c8e38032ee8d8a"
+    },
+    {
+      "name": "layer1/condition_token_ids",
+      "path": "tensors/layer1/condition_token_ids.npy",
+      "shape": [
+        2048
+      ],
+      "saved_dtype": "int64",
+      "source_dtype": "int64",
+      "bytes": 16512,
+      "sha256": "a7e064b451242fdbb667459fe59e2c259e3501f845a5ce712c0e36b9124a41b6"
+    },
+    {
+      "name": "layer1/u50_ca_output",
+      "path": "tensors/layer1/u50_ca_output.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "fd9bb99d4fc570649c3d657b25f4835ada4ee08d499deb99b5480bcd6832d4ff"
+    },
+    {
+      "name": "layer1/u50_recent_scores",
+      "path": "tensors/layer1/u50_recent_scores.npy",
+      "shape": [
+        4096,
+        4096
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 67108992,
+      "sha256": "838a3901d47cd14f7b74081dc1874c41c148366ce904e9ba5121c17a692dca88"
+    },
+    {
+      "name": "layer1/u50_recent_v",
+      "path": "tensors/layer1/u50_recent_v.npy",
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "06d12b3101bb21b7792629639f7eb1690a7833f110fea9527f9e1e182c3ffebf"
+    },
+    {
+      "name": "layer1/u50_q_post_rope",
+      "path": "tensors/layer1/u50_q_post_rope.npy",
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "1f2435bb6fe5dc46ca4d2502dc8bef80c913e5775947ae6b0193846d435eff08"
+    },
+    {
+      "name": "layer1/u50_k_post_rope",
+      "path": "tensors/layer1/u50_k_post_rope.npy",
+      "shape": [
+        1,
+        1,
+        7228,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 7401600,
+      "sha256": "0bf8fb3bdb31e0ab02f2991bf08756541130f4c2c8137cce13837da87f5814ca"
+    },
+    {
+      "name": "layer1/u50_v_projected",
+      "path": "tensors/layer1/u50_v_projected.npy",
+      "shape": [
+        1,
+        1,
+        7228,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 7401600,
+      "sha256": "b579928fa8fa0baa439691fdda3358098168f411fae2d234d84d105a749eed13"
+    },
+    {
+      "name": "layer1/u50_k_packed_pre_projection",
+      "path": "tensors/layer1/u50_k_packed_pre_projection.npy",
+      "shape": [
+        1,
+        7228,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 1850496,
+      "sha256": "6c5e15a979d0676bc255380be07d057a313af62e079aa9feb94fe36ae72bb2e2"
+    },
+    {
+      "name": "layer1/u50_v_packed_pre_projection",
+      "path": "tensors/layer1/u50_v_packed_pre_projection.npy",
+      "shape": [
+        1,
+        7228,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 1850496,
+      "sha256": "7754df64d017b14c04690f7536ef4fd2d88c92e945c49354f707dd937bbb3669"
+    },
+    {
+      "name": "references/u50_layer1_output",
+      "path": "tensors/references/u50_layer1_output.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "639a927579b5df6d3aa69036080b97ea6f7e98c000bb6db29edf9ae7046bf88a"
+    },
+    {
+      "name": "layer2/layer_input_tgt",
+      "path": "tensors/layer2/layer_input_tgt.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "639a927579b5df6d3aa69036080b97ea6f7e98c000bb6db29edf9ae7046bf88a"
+    },
+    {
+      "name": "layer2/q_pre_projection",
+      "path": "tensors/layer2/q_pre_projection.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "85f35392caeeb90a51904a4084640016dda73333c792322343fefb45c4dc87c0"
+    },
+    {
+      "name": "layer2/k_pre_projection",
+      "path": "tensors/layer2/k_pre_projection.npy",
+      "shape": [
+        1,
+        28736,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 7356544,
+      "sha256": "2086c0d28f69dd315f67cba63713704f53eabd28aeec0ce0334b7de750512f99"
+    },
+    {
+      "name": "layer2/v_pre_projection",
+      "path": "tensors/layer2/v_pre_projection.npy",
+      "shape": [
+        1,
+        28736,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 7356544,
+      "sha256": "ce91a9a4cdaabab6334f977199ecd4e2cf3ecf5b0aac4dd47eec0660e68731e0"
+    },
+    {
+      "name": "layer2/history_mask",
+      "path": "tensors/layer2/history_mask.npy",
+      "shape": [
+        20480
+      ],
+      "saved_dtype": "bool",
+      "source_dtype": "torch.bool",
+      "bytes": 20608,
+      "sha256": "9e7b911935e15245c9a09b07ea9c366f0d646934f8903d717672f6e215924627"
+    },
+    {
+      "name": "layer2/history_token_ids",
+      "path": "tensors/layer2/history_token_ids.npy",
+      "shape": [
+        1020
+      ],
+      "saved_dtype": "int64",
+      "source_dtype": "int64",
+      "bytes": 8288,
+      "sha256": "ab405e54cc06ec791d4bb29de857e637d764b1e4478f33b285c0ea7444f5701c"
+    },
+    {
+      "name": "layer2/e0_ca_output",
+      "path": "tensors/layer2/e0_ca_output.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "6809e9a2279f9c9b19d923ec361de9064710ac27f7c349b01049e28d23d18022"
+    },
+    {
+      "name": "layer2/e0_recent_scores",
+      "path": "tensors/layer2/e0_recent_scores.npy",
+      "shape": [
+        4096,
+        4096
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 67108992,
+      "sha256": "c85301807148e8765169baf4738ce8846b7550d7fc7bdc51c887b18048399eae"
+    },
+    {
+      "name": "layer2/e0_recent_v",
+      "path": "tensors/layer2/e0_recent_v.npy",
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "dce56d36e3081a4b2d8a3a5f242a012f4c5ad45e37066fe354c9be23fe6c7a7f"
+    },
+    {
+      "name": "layer2/e0_q_post_rope",
+      "path": "tensors/layer2/e0_q_post_rope.npy",
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "336399a015c6ff6ae4b1826f89714186baca676b03cb3b1319b889b9d4003508"
+    },
+    {
+      "name": "layer2/e0_k_post_rope",
+      "path": "tensors/layer2/e0_k_post_rope.npy",
+      "shape": [
+        1,
+        1,
+        9276,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 9498752,
+      "sha256": "a127bb9384f458393a5d29ac901311808cd1bbc2c36ba1e2e4771fea686cadb0"
+    },
+    {
+      "name": "layer2/e0_v_projected",
+      "path": "tensors/layer2/e0_v_projected.npy",
+      "shape": [
+        1,
+        1,
+        9276,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 9498752,
+      "sha256": "57de20eccf744ac1aa9e374b72f833b56a53fc9f1aa2ddd1fd4004e1e83d9974"
+    },
+    {
+      "name": "layer2/e0_k_packed_pre_projection",
+      "path": "tensors/layer2/e0_k_packed_pre_projection.npy",
+      "shape": [
+        1,
+        9276,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 2374784,
+      "sha256": "a8ee7f95b1e8d6b76c7c4ad3f374fca82c0c8e483ebede921838dbb85f9a2212"
+    },
+    {
+      "name": "layer2/e0_v_packed_pre_projection",
+      "path": "tensors/layer2/e0_v_packed_pre_projection.npy",
+      "shape": [
+        1,
+        9276,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 2374784,
+      "sha256": "cdaca7bd118a1265fe297304396e2ba5f6426e4d1a1195332c449b46168cdd19"
+    },
+    {
+      "name": "layer2/block_ids",
+      "path": "tensors/layer2/block_ids.npy",
+      "shape": [
+        128
+      ],
+      "saved_dtype": "int64",
+      "source_dtype": "int64",
+      "bytes": 1152,
+      "sha256": "18c9223678766a925309b51d53d7acc11203f543890047e75e0fbc6ca7dd8d5f"
+    },
+    {
+      "name": "layer2/condition_token_ids",
+      "path": "tensors/layer2/condition_token_ids.npy",
+      "shape": [
+        2048
+      ],
+      "saved_dtype": "int64",
+      "source_dtype": "int64",
+      "bytes": 16512,
+      "sha256": "697b17938b4b190f8979c26b9caca79b4395177e20c561586d72e143036f1575"
+    },
+    {
+      "name": "layer2/u50_ca_output",
+      "path": "tensors/layer2/u50_ca_output.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "8ad7c61d4a8017ad8394e6d633ab1789782a24a402ac5c21d462c4c57a806491"
+    },
+    {
+      "name": "layer2/u50_recent_scores",
+      "path": "tensors/layer2/u50_recent_scores.npy",
+      "shape": [
+        4096,
+        4096
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 67108992,
+      "sha256": "c85301807148e8765169baf4738ce8846b7550d7fc7bdc51c887b18048399eae"
+    },
+    {
+      "name": "layer2/u50_recent_v",
+      "path": "tensors/layer2/u50_recent_v.npy",
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "dce56d36e3081a4b2d8a3a5f242a012f4c5ad45e37066fe354c9be23fe6c7a7f"
+    },
+    {
+      "name": "layer2/u50_q_post_rope",
+      "path": "tensors/layer2/u50_q_post_rope.npy",
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "336399a015c6ff6ae4b1826f89714186baca676b03cb3b1319b889b9d4003508"
+    },
+    {
+      "name": "layer2/u50_k_post_rope",
+      "path": "tensors/layer2/u50_k_post_rope.npy",
+      "shape": [
+        1,
+        1,
+        7228,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 7401600,
+      "sha256": "ca0775633ad14dcf0448cc0e4c3cd7fb0c875765838c455250942ade0f257be5"
+    },
+    {
+      "name": "layer2/u50_v_projected",
+      "path": "tensors/layer2/u50_v_projected.npy",
+      "shape": [
+        1,
+        1,
+        7228,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 7401600,
+      "sha256": "0ee7842c2552a34ef1c2605fda2127d9252489ff9d2d4b593552b8eabd74b6c4"
+    },
+    {
+      "name": "layer2/u50_k_packed_pre_projection",
+      "path": "tensors/layer2/u50_k_packed_pre_projection.npy",
+      "shape": [
+        1,
+        7228,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 1850496,
+      "sha256": "96da0639ece1ece8d626ea79a45a6f376feb3ed110f359cd48ea2bfefc8840e9"
+    },
+    {
+      "name": "layer2/u50_v_packed_pre_projection",
+      "path": "tensors/layer2/u50_v_packed_pre_projection.npy",
+      "shape": [
+        1,
+        7228,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 1850496,
+      "sha256": "ed2a2fb78e2fbcdbadcb880069ea1c60634e92b11bbe918694ddf2211dfc3cf6"
+    },
+    {
+      "name": "references/u50_layer2_output",
+      "path": "tensors/references/u50_layer2_output.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "4ab07cb6156596fc8e416472262ceb28329639b09056e48941f1d13c3985dbf4"
+    },
+    {
+      "name": "layer3/layer_input_tgt",
+      "path": "tensors/layer3/layer_input_tgt.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "4ab07cb6156596fc8e416472262ceb28329639b09056e48941f1d13c3985dbf4"
+    },
+    {
+      "name": "layer3/q_pre_projection",
+      "path": "tensors/layer3/q_pre_projection.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "67e742dc79f9ec938874a1fad07a6c42071e4c8a8b9341cc07cd3b22f0b214e9"
+    },
+    {
+      "name": "layer3/k_pre_projection",
+      "path": "tensors/layer3/k_pre_projection.npy",
+      "shape": [
+        1,
+        28736,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 7356544,
+      "sha256": "2086c0d28f69dd315f67cba63713704f53eabd28aeec0ce0334b7de750512f99"
+    },
+    {
+      "name": "layer3/v_pre_projection",
+      "path": "tensors/layer3/v_pre_projection.npy",
+      "shape": [
+        1,
+        28736,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 7356544,
+      "sha256": "ce91a9a4cdaabab6334f977199ecd4e2cf3ecf5b0aac4dd47eec0660e68731e0"
+    },
+    {
+      "name": "layer3/history_mask",
+      "path": "tensors/layer3/history_mask.npy",
+      "shape": [
+        20480
+      ],
+      "saved_dtype": "bool",
+      "source_dtype": "torch.bool",
+      "bytes": 20608,
+      "sha256": "88017bc19b8d4356c6010ed58ad1a6514361adda8f94f7c563c1af0ea97f006a"
+    },
+    {
+      "name": "layer3/history_token_ids",
+      "path": "tensors/layer3/history_token_ids.npy",
+      "shape": [
+        1020
+      ],
+      "saved_dtype": "int64",
+      "source_dtype": "int64",
+      "bytes": 8288,
+      "sha256": "f729b8340a9501b8197058b22183c87bc1cb34b76bbb2655b3f4736086ab74b1"
+    },
+    {
+      "name": "layer3/e0_ca_output",
+      "path": "tensors/layer3/e0_ca_output.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "fc47cb7c944e56b7793658755c567438d2a5ba4041990650165cd778e882efff"
+    },
+    {
+      "name": "layer3/e0_recent_scores",
+      "path": "tensors/layer3/e0_recent_scores.npy",
+      "shape": [
+        4096,
+        4096
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 67108992,
+      "sha256": "700ee6dcc074a629b341186b792da999d43672cd18ac62b06cbc7bd53340ed11"
+    },
+    {
+      "name": "layer3/e0_recent_v",
+      "path": "tensors/layer3/e0_recent_v.npy",
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "93fcd40b95ddb2fde39dc5937afe66c86a2fca715a006aa6d87e3dbd9e096f59"
+    },
+    {
+      "name": "layer3/e0_q_post_rope",
+      "path": "tensors/layer3/e0_q_post_rope.npy",
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "25bbea4d60dcb3b736fce41a2d1bad7c047ee1814f00b9d5aaec13b6ac420a50"
+    },
+    {
+      "name": "layer3/e0_k_post_rope",
+      "path": "tensors/layer3/e0_k_post_rope.npy",
+      "shape": [
+        1,
+        1,
+        9276,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 9498752,
+      "sha256": "b7bb2481eacd3e76b84f9388238dc2e0357c863e8724ad7edadf89eb233e2f97"
+    },
+    {
+      "name": "layer3/e0_v_projected",
+      "path": "tensors/layer3/e0_v_projected.npy",
+      "shape": [
+        1,
+        1,
+        9276,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 9498752,
+      "sha256": "245981f427d10ae91a2953e1b5fb508f1a6bcf0ae4815ce6d19a7cc64ae61b11"
+    },
+    {
+      "name": "layer3/e0_k_packed_pre_projection",
+      "path": "tensors/layer3/e0_k_packed_pre_projection.npy",
+      "shape": [
+        1,
+        9276,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 2374784,
+      "sha256": "54b1207ef350a715ad49a7aab1071feec3d6a432112ad07e29da464efa4b86fa"
+    },
+    {
+      "name": "layer3/e0_v_packed_pre_projection",
+      "path": "tensors/layer3/e0_v_packed_pre_projection.npy",
+      "shape": [
+        1,
+        9276,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 2374784,
+      "sha256": "db3e774633c2b5aa5ea9e220e601f81ba8ec7bc5062f98bac4344525a57c560d"
+    },
+    {
+      "name": "layer3/block_ids",
+      "path": "tensors/layer3/block_ids.npy",
+      "shape": [
+        128
+      ],
+      "saved_dtype": "int64",
+      "source_dtype": "int64",
+      "bytes": 1152,
+      "sha256": "f3066d1804db98666e07f23c487e435f4d361dee94aa7ea4517304c07d69b827"
+    },
+    {
+      "name": "layer3/condition_token_ids",
+      "path": "tensors/layer3/condition_token_ids.npy",
+      "shape": [
+        2048
+      ],
+      "saved_dtype": "int64",
+      "source_dtype": "int64",
+      "bytes": 16512,
+      "sha256": "958f5b2dfaed51be1b09fabe7c012c1538c8a7e487ff569d61edd2cf598a3239"
+    },
+    {
+      "name": "layer3/u50_ca_output",
+      "path": "tensors/layer3/u50_ca_output.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "111829dd32c107b9fa98266e3cd255527aad2ff4942327b961538e2050a33f9f"
+    },
+    {
+      "name": "layer3/u50_recent_scores",
+      "path": "tensors/layer3/u50_recent_scores.npy",
+      "shape": [
+        4096,
+        4096
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 67108992,
+      "sha256": "700ee6dcc074a629b341186b792da999d43672cd18ac62b06cbc7bd53340ed11"
+    },
+    {
+      "name": "layer3/u50_recent_v",
+      "path": "tensors/layer3/u50_recent_v.npy",
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "93fcd40b95ddb2fde39dc5937afe66c86a2fca715a006aa6d87e3dbd9e096f59"
+    },
+    {
+      "name": "layer3/u50_q_post_rope",
+      "path": "tensors/layer3/u50_q_post_rope.npy",
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "25bbea4d60dcb3b736fce41a2d1bad7c047ee1814f00b9d5aaec13b6ac420a50"
+    },
+    {
+      "name": "layer3/u50_k_post_rope",
+      "path": "tensors/layer3/u50_k_post_rope.npy",
+      "shape": [
+        1,
+        1,
+        7228,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 7401600,
+      "sha256": "329b6d1ad29a0076ab53c0841871af1b7d75165c0e8f7a906135058c7e2d6ac9"
+    },
+    {
+      "name": "layer3/u50_v_projected",
+      "path": "tensors/layer3/u50_v_projected.npy",
+      "shape": [
+        1,
+        1,
+        7228,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 7401600,
+      "sha256": "9a40267ef8047d29c82e2ae0365b2afe56a3ba86c71286b8ca4cf1d3a4f683f4"
+    },
+    {
+      "name": "layer3/u50_k_packed_pre_projection",
+      "path": "tensors/layer3/u50_k_packed_pre_projection.npy",
+      "shape": [
+        1,
+        7228,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 1850496,
+      "sha256": "570618305850150356ae98d1759efee4ee08d8ccd4c7253fd58689534fe4bd62"
+    },
+    {
+      "name": "layer3/u50_v_packed_pre_projection",
+      "path": "tensors/layer3/u50_v_packed_pre_projection.npy",
+      "shape": [
+        1,
+        7228,
+        64
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 1850496,
+      "sha256": "68c3722192b50c696624a5d1b94f0d9869e0ace3086ee1923f91740072cf0784"
+    },
+    {
+      "name": "references/u50_layer3_output",
+      "path": "tensors/references/u50_layer3_output.npy",
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "80fca251ac3543a5300a8273f5c8beb3342b6511fd72319fb3a5be1221c551dd"
+    },
+    {
+      "name": "references/u50_memory_attention_output",
+      "path": "tensors/references/u50_memory_attention_output.npy",
+      "shape": [
+        4096,
+        1,
+        256
+      ],
+      "saved_dtype": "float32",
+      "source_dtype": "torch.float32",
+      "bytes": 4194432,
+      "sha256": "36ee5ca2c7386e2f6a19bc4aa400bdb52e4e9de56f9049df150977fbaa64f213"
+    }
+  ],
+  "large_artifact_git_policy": "Local-only; this manifest and all file hashes are the published trace identity"
+}

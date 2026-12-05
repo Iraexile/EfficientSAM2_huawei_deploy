@@ -1,0 +1,7 @@
+# Large local inputs, graphs, predictions and raw timing logs are not Git deliverables.
+artifacts/
+results/predictions/
+results/raw/
+*.log
+__pycache__/
+*.pyc

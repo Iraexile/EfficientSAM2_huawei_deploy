@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "checks": {
+    "protocol_identity": true,
+    "onnx_93_pass": true,
+    "five_export_manifests": true,
+    "export_source_identity": true,
+    "twenty_model_identities": true,
+    "device_16_smoke": true,
+    "device_192_formal_jobs": true,
+    "device_1920_formal_samples": true,
+    "device_384_warmup_samples": true,
+    "forty_eight_paired_rounds": true,
+    "dynamic_ids_same_build": true,
+    "strict_device_numerics": true,
+    "phase_a_report_present": true
+  },
+  "formal_samples": 1920,
+  "warmup_samples": 384,
+  "paired_rounds": 48,
+  "performance_gate_all_cases_rounds": false
+}

@@ -1,0 +1,13 @@
+{
+  "status": "FAIL_RESOLVED_BY_REEXPORT",
+  "stage": "initial Mate 80 smoke",
+  "backend": "MindSpore Lite CPU FP32, four threads",
+  "observation": "A0/A1/A2 passed strict numerical checks. A3 converted and executed but its primary-ID final output violated atol=rtol=1e-4, so no A3 timing was accepted.",
+  "a3_primary_metrics": {
+    "bike_f07_o0": {"max_absolute_error": 3.47002536, "relative_l2": 0.267102621, "violations": 1047632, "nonfinite": 0},
+    "blackswan_f25_o0": {"max_absolute_error": 1.95599359, "relative_l2": 0.298660645, "violations": 1047831, "nonfinite": 0},
+    "cows_f52_o0": {"max_absolute_error": 2.18521476, "relative_l2": 0.196619857, "violations": 1047421, "nonfinite": 0}
+  },
+  "queue_note": "The waiting command timed out while later cases were still transferring; the application was stopped after failure inspection. Partial results are not a completed smoke matrix.",
+  "resolution_under_test": "A2 retains constant token sorting. A3 gathers K/V and original RoPE IDs in the same dynamic block order; attention is synchronous-permutation invariant. Intermediate tensors are canonically reordered only for comparison. Full export, ORT, conversion and device smoke must pass again before ABBA."
+}

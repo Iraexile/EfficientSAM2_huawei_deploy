@@ -1,0 +1,10 @@
+{
+  "status": "FAIL_ARCHIVED_FOR_NATIVE_INPUT_FIX",
+  "stage": "final Mate 80 smoke, dynamic runtime IDs, first native loader revision",
+  "observation": "A0/A1/A2 passed numerical validation. All four A3 probes built successfully but stopped at the first block_ids0 input with MVP05_CPU_EXIT=8 before ModelPredict. The converted MindSpore Lite tensor exposed dtype=34, shape=[128], bytes=512 (runtime int32), while the source case.txt correctly declares int64 and the first native loader required 1024-byte runtime int64 input.",
+  "a3_exit_code": 8,
+  "a3_predict_executed": false,
+  "a3_timing_accepted": false,
+  "host_queue_validation_errata": "run_cpu_queue.py incorrectly required formal iteration=9 even for one-sample smoke jobs. This made every smoke job appear in the aggregate failure list despite the A0/A1/A2 probes themselves exiting zero. The host check was corrected to expect iteration=0 for smoke; numerical evidence was not changed.",
+  "resolution_under_test": "Accept the converter's runtime int32 IDs only when dtype, rank/byte size, uniqueness and range [0,255] are all valid, while retaining int64 as the source/export contract. Log source_dtype and runtime_dtype explicitly. Rebuild and reinstall the signed app, then rerun the complete 16-job smoke matrix."
+}

@@ -1,0 +1,132 @@
+{
+  "contract_id": "V3-MVP05-block-token-rope-v1",
+  "created_utc": "2026-12-05T06:48:11.595806+00:00",
+  "test_tensor_provenance": "deterministic synthetic unit-test tensors only; not formal Phase A video inputs",
+  "source_sha256": {
+    "pc\\structured_memory\\v3_practical_u50\\configs\\protocol.json": "fa8ecdb3042bad9e4961430ca3b79e0a842fb3351d1df28bffaaab7a179739ff",
+    "pc\\structured_memory\\v3_layer_sensitivity\\src\\block_selection.py": "99fb6e2515d404e18b82c078e73225f546d324ed6cee7f8e92e0e289f4684ad1",
+    "pc\\structured_memory\\v3_feasibility_first\\src\\export_track_b.py": "311178dded7d378c048d12e20d3eddd7f05433682d9ad9252f43d46006b23d0f"
+  },
+  "status": "PASS",
+  "blocks_validated": 256,
+  "tokens_covered_exactly_once": 4096,
+  "tokens_per_block": 16,
+  "legacy_mapping_equivalent": false,
+  "legacy_comparison": [
+    {
+      "sequence": "bike-packing",
+      "frame": 7,
+      "obj_idx": 0,
+      "object_id": 1,
+      "layer": 0,
+      "block_count": 128,
+      "token_count": 2048,
+      "legacy_equals_authoritative": false,
+      "intersection_tokens": 1120,
+      "legacy_only_tokens": 928,
+      "authoritative_only_tokens": 928,
+      "legacy_token_sha256": "5361e05139e8b70a6cc976f148885a6cb620d56360274516056249c40f476700",
+      "authoritative_token_sha256": "781ad1e39c938b177b3560c4c86761a6deb9046dcfa68b609d49248d3d3ef31b",
+      "block_ids_sha256": "17d712ab8732a667794fcb0cafc3da233092896ede9bc0a485c5a7943998ffda"
+    },
+    {
+      "sequence": "bike-packing",
+      "frame": 7,
+      "obj_idx": 0,
+      "object_id": 1,
+      "layer": 1,
+      "block_count": 128,
+      "token_count": 2048,
+      "legacy_equals_authoritative": false,
+      "intersection_tokens": 1236,
+      "legacy_only_tokens": 812,
+      "authoritative_only_tokens": 812,
+      "legacy_token_sha256": "b929dea17c78f65e01ec4089c4e6b6da8c8feb17dcd70275c4d910a1c4c51d7e",
+      "authoritative_token_sha256": "ba630364ee425ed46551b50b722d370f993090739ab168cfaa8929015cb588d9",
+      "block_ids_sha256": "1f6f140e4ef62b7a1ffb977b9fb0363f354c8f229650de946c50c6c045928a06"
+    },
+    {
+      "sequence": "bike-packing",
+      "frame": 7,
+      "obj_idx": 0,
+      "object_id": 1,
+      "layer": 2,
+      "block_count": 128,
+      "token_count": 2048,
+      "legacy_equals_authoritative": false,
+      "intersection_tokens": 1252,
+      "legacy_only_tokens": 796,
+      "authoritative_only_tokens": 796,
+      "legacy_token_sha256": "f8278d8144877540efb56eec1aab618f039071e3156c23f603c4b18e0b71a83e",
+      "authoritative_token_sha256": "4dc3e28b6ab86b04ef92ec46436fb78e57e33156d7a9d09a29f8355d8eea5b5a",
+      "block_ids_sha256": "15cf304829532805dd75eb3e0d29ad0310d6d74bfe8280ab2a7e766e5aa113e1"
+    },
+    {
+      "sequence": "bike-packing",
+      "frame": 7,
+      "obj_idx": 0,
+      "object_id": 1,
+      "layer": 3,
+      "block_count": 128,
+      "token_count": 2048,
+      "legacy_equals_authoritative": false,
+      "intersection_tokens": 1124,
+      "legacy_only_tokens": 924,
+      "authoritative_only_tokens": 924,
+      "legacy_token_sha256": "9e3608af8a6be65d9b7c1cceb25bf3f82bdd14415e23196f6c76ad369de62220",
+      "authoritative_token_sha256": "9289815428221fd28a67fffb49db165f15ce73762a467f8f46eed5eef08057f1",
+      "block_ids_sha256": "7e1b2d0fb076b51140c9d582ce55308151e8a8c782ceeab29f12051aecc97fd5"
+    }
+  ],
+  "rope_and_tail": {
+    "all_256_blocks_use_original_row_major_coordinates": true,
+    "query_rope_bitwise_equal": true,
+    "e0_controlled_smr_bitwise_equal": true,
+    "layers": [
+      {
+        "layer": 0,
+        "condition_tokens": 2048,
+        "history_tokens": 1205,
+        "recent_tokens": 4096,
+        "object_pointer_tokens": 28,
+        "post_smr_nk": 7377,
+        "rope_max_absolute_error": 0.0,
+        "nonconditioning_tail_bitwise_equal_to_e0": true,
+        "object_pointers_bitwise_equal_to_original": true
+      },
+      {
+        "layer": 1,
+        "condition_tokens": 2048,
+        "history_tokens": 1205,
+        "recent_tokens": 4096,
+        "object_pointer_tokens": 28,
+        "post_smr_nk": 7377,
+        "rope_max_absolute_error": 0.0,
+        "nonconditioning_tail_bitwise_equal_to_e0": true,
+        "object_pointers_bitwise_equal_to_original": true
+      },
+      {
+        "layer": 2,
+        "condition_tokens": 2048,
+        "history_tokens": 1205,
+        "recent_tokens": 4096,
+        "object_pointer_tokens": 28,
+        "post_smr_nk": 7377,
+        "rope_max_absolute_error": 0.0,
+        "nonconditioning_tail_bitwise_equal_to_e0": true,
+        "object_pointers_bitwise_equal_to_original": true
+      },
+      {
+        "layer": 3,
+        "condition_tokens": 2048,
+        "history_tokens": 1205,
+        "recent_tokens": 4096,
+        "object_pointer_tokens": 28,
+        "post_smr_nk": 7377,
+        "rope_max_absolute_error": 0.0,
+        "nonconditioning_tail_bitwise_equal_to_e0": true,
+        "object_pointers_bitwise_equal_to_original": true
+      }
+    ]
+  }
+}

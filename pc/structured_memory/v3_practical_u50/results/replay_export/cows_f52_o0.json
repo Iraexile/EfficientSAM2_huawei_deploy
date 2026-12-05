@@ -1,0 +1,915 @@
+{
+  "contract": "V3-MVP05-A0-A3-real-replay-v1",
+  "case_id": "cows_f52_o0",
+  "status": "PASS",
+  "started_utc": "2026-12-05T07:37:24.782782+00:00",
+  "finished_utc": "2026-12-05T07:37:41.447507+00:00",
+  "source_trace": "cows_f52_o0",
+  "source_trace_manifest_sha256": "a363959c5c56b65615f51a409fbeebd413057630138b6bb9e933f9ff19176ee0",
+  "source_sha256": {
+    "replay_graph": "c6ec0387259d0de559ba59557a9a463cb086c46a890539400299136a6e36e032",
+    "export_replay": "1ddf798e36d84bfca8709735d05954fa39b9d1b4e714764fdd74bd571769b241",
+    "historical_runtime": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+    "authoritative_block_selection": "99fb6e2515d404e18b82c078e73225f546d324ed6cee7f8e92e0e289f4684ad1",
+    "checkpoint": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69"
+  },
+  "original_u50_vs_closed_loop": [
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "1ede075e462d037ca098d628532372eda427e7e6d5c425d24d781bb62f560a94",
+      "reference_sha256": "1ede075e462d037ca098d628532372eda427e7e6d5c425d24d781bb62f560a94",
+      "case_id": "cows_f52_o0",
+      "output": "ca0",
+      "reference": "layer0/u50_ca_output"
+    },
+    {
+      "shape": [
+        4096,
+        4096
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 16777216,
+      "nonfinite": 0,
+      "candidate_sha256": "3be9fe5e9a2135ee1ec76835b1982a937dab7657a9322789357d5b46064b3681",
+      "reference_sha256": "3be9fe5e9a2135ee1ec76835b1982a937dab7657a9322789357d5b46064b3681",
+      "case_id": "cows_f52_o0",
+      "output": "recent_scores0",
+      "reference": "layer0/u50_recent_scores"
+    },
+    {
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "9a788b207ee979504f7a5accdee98e88cafd214811e9071178e3a8a7832673dd",
+      "reference_sha256": "9a788b207ee979504f7a5accdee98e88cafd214811e9071178e3a8a7832673dd",
+      "case_id": "cows_f52_o0",
+      "output": "recent_v0",
+      "reference": "layer0/u50_recent_v"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "ac1f861fa010a4e0a1a503d29a926cd46cbc38083f38c73f78d4238ba0e211b0",
+      "reference_sha256": "ac1f861fa010a4e0a1a503d29a926cd46cbc38083f38c73f78d4238ba0e211b0",
+      "case_id": "cows_f52_o0",
+      "output": "layer0",
+      "reference": "references/u50_layer0_output"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "f9281cf7bb3a2aef73bb5631d4916875fe7aad66a2a13ef33feb2ac6cf4e342a",
+      "reference_sha256": "f9281cf7bb3a2aef73bb5631d4916875fe7aad66a2a13ef33feb2ac6cf4e342a",
+      "case_id": "cows_f52_o0",
+      "output": "ca1",
+      "reference": "layer1/u50_ca_output"
+    },
+    {
+      "shape": [
+        4096,
+        4096
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 16777216,
+      "nonfinite": 0,
+      "candidate_sha256": "2eb52b79d0e4fc75823a882cc5fe0b00cf2b9088a542f4c866081ca481b53814",
+      "reference_sha256": "2eb52b79d0e4fc75823a882cc5fe0b00cf2b9088a542f4c866081ca481b53814",
+      "case_id": "cows_f52_o0",
+      "output": "recent_scores1",
+      "reference": "layer1/u50_recent_scores"
+    },
+    {
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "e302e31edab37dbe8d07baa30d34fd24fd5d00e113ea54d241e739b8d4fac373",
+      "reference_sha256": "e302e31edab37dbe8d07baa30d34fd24fd5d00e113ea54d241e739b8d4fac373",
+      "case_id": "cows_f52_o0",
+      "output": "recent_v1",
+      "reference": "layer1/u50_recent_v"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "e87049477f8e2d9d0faed955ecfb98184de507574813b627c02136f3454fb4b1",
+      "reference_sha256": "e87049477f8e2d9d0faed955ecfb98184de507574813b627c02136f3454fb4b1",
+      "case_id": "cows_f52_o0",
+      "output": "layer1",
+      "reference": "references/u50_layer1_output"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "a365e5fef7e8226730ce83f2951fb857fa0b045a7b531ef6c36e1696989eb035",
+      "reference_sha256": "a365e5fef7e8226730ce83f2951fb857fa0b045a7b531ef6c36e1696989eb035",
+      "case_id": "cows_f52_o0",
+      "output": "ca2",
+      "reference": "layer2/u50_ca_output"
+    },
+    {
+      "shape": [
+        4096,
+        4096
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 16777216,
+      "nonfinite": 0,
+      "candidate_sha256": "2d598fa6721c2a9780867e87fdde37a493b8deec17cc870ea1e3693a79fda53a",
+      "reference_sha256": "2d598fa6721c2a9780867e87fdde37a493b8deec17cc870ea1e3693a79fda53a",
+      "case_id": "cows_f52_o0",
+      "output": "recent_scores2",
+      "reference": "layer2/u50_recent_scores"
+    },
+    {
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "740436e1c711979a695a3aa2d48705f39344ecdeda6e0b5a263d0e45d4cbf064",
+      "reference_sha256": "740436e1c711979a695a3aa2d48705f39344ecdeda6e0b5a263d0e45d4cbf064",
+      "case_id": "cows_f52_o0",
+      "output": "recent_v2",
+      "reference": "layer2/u50_recent_v"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "07ea80dd421a6f6bd2d2058f1b7ed1f9ea4736c3ad52854ca9ddef15790404de",
+      "reference_sha256": "07ea80dd421a6f6bd2d2058f1b7ed1f9ea4736c3ad52854ca9ddef15790404de",
+      "case_id": "cows_f52_o0",
+      "output": "layer2",
+      "reference": "references/u50_layer2_output"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "d7cdedaf39bcf853a4fe9ffe527ebcde0bfaeb95a91fcf042ac61be47b88d1e5",
+      "reference_sha256": "d7cdedaf39bcf853a4fe9ffe527ebcde0bfaeb95a91fcf042ac61be47b88d1e5",
+      "case_id": "cows_f52_o0",
+      "output": "ca3",
+      "reference": "layer3/u50_ca_output"
+    },
+    {
+      "shape": [
+        4096,
+        4096
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 16777216,
+      "nonfinite": 0,
+      "candidate_sha256": "6b45b7507b590673856827edaf838c714e32e699112edc3c4ccc2ddcc3c15ea8",
+      "reference_sha256": "6b45b7507b590673856827edaf838c714e32e699112edc3c4ccc2ddcc3c15ea8",
+      "case_id": "cows_f52_o0",
+      "output": "recent_scores3",
+      "reference": "layer3/u50_recent_scores"
+    },
+    {
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "7dbcfeade73ce42620bf3b53fc0e184fbbf983230bdca4fe10e953b2d96b820c",
+      "reference_sha256": "7dbcfeade73ce42620bf3b53fc0e184fbbf983230bdca4fe10e953b2d96b820c",
+      "case_id": "cows_f52_o0",
+      "output": "recent_v3",
+      "reference": "layer3/u50_recent_v"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "6104f10ea15a2f38ddb28f6d65897d3c737349f3a5eb97e05e6b6972916fa4f4",
+      "reference_sha256": "6104f10ea15a2f38ddb28f6d65897d3c737349f3a5eb97e05e6b6972916fa4f4",
+      "case_id": "cows_f52_o0",
+      "output": "layer3",
+      "reference": "references/u50_layer3_output"
+    },
+    {
+      "shape": [
+        4096,
+        1,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "3b2f1741260abcb0991d5a97ec83bf4a336dbdeefe76d27dd2a3b06ce862b747",
+      "reference_sha256": "3b2f1741260abcb0991d5a97ec83bf4a336dbdeefe76d27dd2a3b06ce862b747",
+      "case_id": "cows_f52_o0",
+      "output": "output",
+      "reference": "references/u50_memory_attention_output"
+    }
+  ],
+  "records": [
+    {
+      "case_id": "cows_f52_o0",
+      "mode": "A0",
+      "path_scope": "post-SMR real serial four-layer Memory Attention",
+      "source_trace_manifest_sha256": "a363959c5c56b65615f51a409fbeebd413057630138b6bb9e933f9ff19176ee0",
+      "block_ids_sha256": [
+        "9cc3096c06734e2a08babb040d9bcfee6db27f8378708e2ae2aff67c7e0fe310",
+        "71ce58bf5b75b0158bc03bf6f8e01e7f08dc7b542998354ddc6b0fbb01e1d253",
+        "0f0ef9c622b9f6034b0a9b1841923ac03d8709ce89b5052b0b74dc63b4e81f4e",
+        "0c4e9eab44b31598bf1492810db165ffbaad9f4a283a4fe1ce127ff84491fdb4"
+      ],
+      "condition_token_ids_sha256": [
+        "244d168712478ded105b1aae08451285b820be72873b4eca8b151574c8cc2f74",
+        "3f163e93bad3f254eb94d3abd1da8bbb404d1ea6cc1f6cf7b7a3bb6cd86c1085",
+        "2a92e4d09ee60eebda26b74cb6cac31a7d7061deb05ada8ab9cfeebad0af0437",
+        "a2aa56609592ffba6484bc61b0ae8682715aae8c653adeb2e4f99bc63faf24b7"
+      ],
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          9276,
+          1,
+          64
+        ],
+        "memory1": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          9276,
+          1,
+          64
+        ],
+        "memory2": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          9276,
+          1,
+          64
+        ],
+        "memory3": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          9276,
+          1,
+          64
+        ]
+      },
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32"
+      },
+      "history_token_counts": [
+        1020,
+        1020,
+        1020,
+        1020
+      ],
+      "post_smr_full_nk": [
+        9276,
+        9276,
+        9276,
+        9276
+      ],
+      "compact_nk": [
+        7228,
+        7228,
+        7228,
+        7228
+      ],
+      "num_obj_ptr_tokens": 64,
+      "precision": "FP32",
+      "tf32": false,
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "pytorch_graph_vs_original": {
+        "shape": [
+          4096,
+          1,
+          256
+        ],
+        "max_absolute_error": 7.450580596923828e-06,
+        "relative_l2": 1.012876168715593e-06,
+        "violations": 0,
+        "elements": 1048576,
+        "nonfinite": 0,
+        "candidate_sha256": "6565fc1c6c05cc692b8890f824249c64f35e8ae25c397aa4f975f18ac0c5ba1e",
+        "reference_sha256": "d6d90ac278a749cc31fe5c8e54de7f27b739b8c4a6c80d8f853378751bd0d900"
+      },
+      "input_names": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3"
+      ],
+      "output_names": [
+        "output"
+      ],
+      "onnx_file": "model.onnx",
+      "onnx_bytes": 199950530,
+      "onnx_sha256": "31f7505d872ac70edf223b9dcc282fbf329c625e757bc314aca8e6b222ad420e",
+      "case_file": "case.txt",
+      "reference_sha256": "d6d90ac278a749cc31fe5c8e54de7f27b739b8c4a6c80d8f853378751bd0d900"
+    },
+    {
+      "case_id": "cows_f52_o0",
+      "mode": "A1",
+      "path_scope": "post-SMR real serial four-layer Memory Attention",
+      "source_trace_manifest_sha256": "a363959c5c56b65615f51a409fbeebd413057630138b6bb9e933f9ff19176ee0",
+      "block_ids_sha256": [
+        "9cc3096c06734e2a08babb040d9bcfee6db27f8378708e2ae2aff67c7e0fe310",
+        "71ce58bf5b75b0158bc03bf6f8e01e7f08dc7b542998354ddc6b0fbb01e1d253",
+        "0f0ef9c622b9f6034b0a9b1841923ac03d8709ce89b5052b0b74dc63b4e81f4e",
+        "0c4e9eab44b31598bf1492810db165ffbaad9f4a283a4fe1ce127ff84491fdb4"
+      ],
+      "condition_token_ids_sha256": [
+        "244d168712478ded105b1aae08451285b820be72873b4eca8b151574c8cc2f74",
+        "3f163e93bad3f254eb94d3abd1da8bbb404d1ea6cc1f6cf7b7a3bb6cd86c1085",
+        "2a92e4d09ee60eebda26b74cb6cac31a7d7061deb05ada8ab9cfeebad0af0437",
+        "a2aa56609592ffba6484bc61b0ae8682715aae8c653adeb2e4f99bc63faf24b7"
+      ],
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          7228,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          7228,
+          1,
+          64
+        ],
+        "memory1": [
+          7228,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          7228,
+          1,
+          64
+        ],
+        "memory2": [
+          7228,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          7228,
+          1,
+          64
+        ],
+        "memory3": [
+          7228,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          7228,
+          1,
+          64
+        ]
+      },
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32"
+      },
+      "history_token_counts": [
+        1020,
+        1020,
+        1020,
+        1020
+      ],
+      "post_smr_full_nk": [
+        9276,
+        9276,
+        9276,
+        9276
+      ],
+      "compact_nk": [
+        7228,
+        7228,
+        7228,
+        7228
+      ],
+      "num_obj_ptr_tokens": 64,
+      "precision": "FP32",
+      "tf32": false,
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "pytorch_graph_vs_original": {
+        "shape": [
+          4096,
+          1,
+          256
+        ],
+        "max_absolute_error": 6.4373016357421875e-06,
+        "relative_l2": 9.946118098014267e-07,
+        "violations": 0,
+        "elements": 1048576,
+        "nonfinite": 0,
+        "candidate_sha256": "7d1fc558149263914cd85a817bdcbd671d3a132ec3c2e7d7b6beabf9f5b126f1",
+        "reference_sha256": "3b2f1741260abcb0991d5a97ec83bf4a336dbdeefe76d27dd2a3b06ce862b747"
+      },
+      "input_names": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3"
+      ],
+      "output_names": [
+        "output"
+      ],
+      "onnx_file": "model.onnx",
+      "onnx_bytes": 183173314,
+      "onnx_sha256": "ab1f58689dfe49f9ca20f1e2471f661c6d325d0b7e05f39cb3f701a251be3bab",
+      "case_file": "case.txt",
+      "reference_sha256": "3b2f1741260abcb0991d5a97ec83bf4a336dbdeefe76d27dd2a3b06ce862b747"
+    },
+    {
+      "case_id": "cows_f52_o0",
+      "mode": "A2",
+      "path_scope": "post-SMR real serial four-layer Memory Attention",
+      "source_trace_manifest_sha256": "a363959c5c56b65615f51a409fbeebd413057630138b6bb9e933f9ff19176ee0",
+      "block_ids_sha256": [
+        "9cc3096c06734e2a08babb040d9bcfee6db27f8378708e2ae2aff67c7e0fe310",
+        "71ce58bf5b75b0158bc03bf6f8e01e7f08dc7b542998354ddc6b0fbb01e1d253",
+        "0f0ef9c622b9f6034b0a9b1841923ac03d8709ce89b5052b0b74dc63b4e81f4e",
+        "0c4e9eab44b31598bf1492810db165ffbaad9f4a283a4fe1ce127ff84491fdb4"
+      ],
+      "condition_token_ids_sha256": [
+        "244d168712478ded105b1aae08451285b820be72873b4eca8b151574c8cc2f74",
+        "3f163e93bad3f254eb94d3abd1da8bbb404d1ea6cc1f6cf7b7a3bb6cd86c1085",
+        "2a92e4d09ee60eebda26b74cb6cac31a7d7061deb05ada8ab9cfeebad0af0437",
+        "a2aa56609592ffba6484bc61b0ae8682715aae8c653adeb2e4f99bc63faf24b7"
+      ],
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          9276,
+          1,
+          64
+        ],
+        "memory1": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          9276,
+          1,
+          64
+        ],
+        "memory2": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          9276,
+          1,
+          64
+        ],
+        "memory3": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          9276,
+          1,
+          64
+        ]
+      },
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32"
+      },
+      "history_token_counts": [
+        1020,
+        1020,
+        1020,
+        1020
+      ],
+      "post_smr_full_nk": [
+        9276,
+        9276,
+        9276,
+        9276
+      ],
+      "compact_nk": [
+        7228,
+        7228,
+        7228,
+        7228
+      ],
+      "num_obj_ptr_tokens": 64,
+      "precision": "FP32",
+      "tf32": false,
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "pytorch_graph_vs_original": {
+        "shape": [
+          4096,
+          1,
+          256
+        ],
+        "max_absolute_error": 6.4373016357421875e-06,
+        "relative_l2": 9.946118098014267e-07,
+        "violations": 0,
+        "elements": 1048576,
+        "nonfinite": 0,
+        "candidate_sha256": "7d1fc558149263914cd85a817bdcbd671d3a132ec3c2e7d7b6beabf9f5b126f1",
+        "reference_sha256": "3b2f1741260abcb0991d5a97ec83bf4a336dbdeefe76d27dd2a3b06ce862b747"
+      },
+      "input_names": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3"
+      ],
+      "output_names": [
+        "output"
+      ],
+      "onnx_file": "model.onnx",
+      "onnx_bytes": 183254884,
+      "onnx_sha256": "9f5e5e5d219c1de9e329a3d4eadf78595d7bc90810f2f9b3634d829dbad960e4",
+      "case_file": "case.txt",
+      "reference_sha256": "3b2f1741260abcb0991d5a97ec83bf4a336dbdeefe76d27dd2a3b06ce862b747"
+    },
+    {
+      "case_id": "cows_f52_o0",
+      "mode": "A3",
+      "path_scope": "post-SMR real serial four-layer Memory Attention",
+      "source_trace_manifest_sha256": "a363959c5c56b65615f51a409fbeebd413057630138b6bb9e933f9ff19176ee0",
+      "block_ids_sha256": [
+        "9cc3096c06734e2a08babb040d9bcfee6db27f8378708e2ae2aff67c7e0fe310",
+        "71ce58bf5b75b0158bc03bf6f8e01e7f08dc7b542998354ddc6b0fbb01e1d253",
+        "0f0ef9c622b9f6034b0a9b1841923ac03d8709ce89b5052b0b74dc63b4e81f4e",
+        "0c4e9eab44b31598bf1492810db165ffbaad9f4a283a4fe1ce127ff84491fdb4"
+      ],
+      "condition_token_ids_sha256": [
+        "244d168712478ded105b1aae08451285b820be72873b4eca8b151574c8cc2f74",
+        "3f163e93bad3f254eb94d3abd1da8bbb404d1ea6cc1f6cf7b7a3bb6cd86c1085",
+        "2a92e4d09ee60eebda26b74cb6cac31a7d7061deb05ada8ab9cfeebad0af0437",
+        "a2aa56609592ffba6484bc61b0ae8682715aae8c653adeb2e4f99bc63faf24b7"
+      ],
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          9276,
+          1,
+          64
+        ],
+        "memory1": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          9276,
+          1,
+          64
+        ],
+        "memory2": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          9276,
+          1,
+          64
+        ],
+        "memory3": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          9276,
+          1,
+          64
+        ],
+        "block_ids0": [
+          128
+        ],
+        "block_ids1": [
+          128
+        ],
+        "block_ids2": [
+          128
+        ],
+        "block_ids3": [
+          128
+        ]
+      },
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32",
+        "block_ids0": "int64",
+        "block_ids1": "int64",
+        "block_ids2": "int64",
+        "block_ids3": "int64"
+      },
+      "history_token_counts": [
+        1020,
+        1020,
+        1020,
+        1020
+      ],
+      "post_smr_full_nk": [
+        9276,
+        9276,
+        9276,
+        9276
+      ],
+      "compact_nk": [
+        7228,
+        7228,
+        7228,
+        7228
+      ],
+      "num_obj_ptr_tokens": 64,
+      "precision": "FP32",
+      "tf32": false,
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "pytorch_graph_vs_original": {
+        "shape": [
+          4096,
+          1,
+          256
+        ],
+        "max_absolute_error": 6.4373016357421875e-06,
+        "relative_l2": 9.864983212537481e-07,
+        "violations": 0,
+        "elements": 1048576,
+        "nonfinite": 0,
+        "candidate_sha256": "46924c8939edbfda6239e27bef2b84316f593fcb19b8f0b61fd936ddd3c8b290",
+        "reference_sha256": "3b2f1741260abcb0991d5a97ec83bf4a336dbdeefe76d27dd2a3b06ce862b747"
+      },
+      "input_names": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3",
+        "block_ids0",
+        "block_ids1",
+        "block_ids2",
+        "block_ids3"
+      ],
+      "output_names": [
+        "output"
+      ],
+      "onnx_file": "model.onnx",
+      "onnx_bytes": 154059776,
+      "onnx_sha256": "52ad8cffb31a73c2d995bb7363f7ac86b0b7854f70e896277553bd69557cb18f",
+      "case_file": "case.txt",
+      "reference_sha256": "3b2f1741260abcb0991d5a97ec83bf4a336dbdeefe76d27dd2a3b06ce862b747",
+      "alternate_ids": {
+        "block_ids_sha256": [
+          "71ce58bf5b75b0158bc03bf6f8e01e7f08dc7b542998354ddc6b0fbb01e1d253",
+          "0f0ef9c622b9f6034b0a9b1841923ac03d8709ce89b5052b0b74dc63b4e81f4e",
+          "0c4e9eab44b31598bf1492810db165ffbaad9f4a283a4fe1ce127ff84491fdb4",
+          "9cc3096c06734e2a08babb040d9bcfee6db27f8378708e2ae2aff67c7e0fe310"
+        ],
+        "all_layers_differ": true,
+        "same_graph_object": true,
+        "pytorch_graph_vs_original": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "max_absolute_error": 7.3909759521484375e-06,
+          "relative_l2": 9.940249583451077e-07,
+          "violations": 0,
+          "elements": 1048576,
+          "nonfinite": 0,
+          "candidate_sha256": "c1fd8e20919fb4324d118a3be22580ff9016c8d146eab2dcc83b05511f0291b3",
+          "reference_sha256": "dc52453b84f7b1e0fd422bc5b04918b1347338997be3668567270136f8632aa6"
+        },
+        "reference_sha256": "dc52453b84f7b1e0fd422bc5b04918b1347338997be3668567270136f8632aa6"
+      }
+    }
+  ],
+  "common_history_smr_cost_excluded_from_all_paths": true,
+  "a0_a2_a3_same_post_smr_input": true,
+  "a1_same_compact_condition_and_identical_tail": true,
+  "serial_candidate_outputs_feed_next_layer": true,
+  "formal_query_count": 4096
+}

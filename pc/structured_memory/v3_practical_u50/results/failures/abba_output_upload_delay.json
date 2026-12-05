@@ -1,0 +1,20 @@
+{
+  "status": "RECOVERED_WITHOUT_RERUN",
+  "stage": "formal ABBA, cows_f52_o0 final-output completion checks",
+  "events": [
+    {
+      "job": "cows_f52_o0_a0_a2_r3_3_cows_f52_o0__A0",
+      "initially_missing": "output_0.bin",
+      "subsequently_received_bytes": 4194304
+    },
+    {
+      "job": "cows_f52_o0_a2_a3_r3_3_cows_f52_o0__A2",
+      "initially_missing": "output_0.bin",
+      "subsequently_received_bytes": 4194304
+    }
+  ],
+  "observation": "Both probes already contained two warmup and ten formal successful predictions, zero tolerance violations, zero nonfinite values, and MVP05_CPU_EXIT=0. The outputs subsequently arrived through the existing app upload path.",
+  "completed_pairs_preserved": 16,
+  "completed_formal_jobs_preserved": 192,
+  "resolution": "Added fail-closed completed-pair validation to run_all_pairs.py. Complete valid pairs are skipped; partial or invalid evidence raises instead of being overwritten. No completed measurement was repeated and no sample count was reduced. The final analyzer accepted all 192 jobs, 1,920 formal samples, 384 warmup samples and 48 paired rounds."
+}

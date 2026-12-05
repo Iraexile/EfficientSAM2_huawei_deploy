@@ -1,0 +1,52 @@
+{
+  "protocol_id": "V3-MVP05-practical-u50",
+  "base_commit": "c4ba1812ed05a2696928d85aa23aea9ad567f49e",
+  "preregistered_before_candidate_results": true,
+  "precision": "FP32",
+  "tf32": false,
+  "strict_atol": 0.0001,
+  "strict_rtol": 0.0001,
+  "budgets": [128, 128, 128, 128],
+  "block": {"grid": 64, "width": 4, "height": 4, "blocks": 256, "tokens_per_block": 16},
+  "phase_a": {
+    "trace_source": "causal U50-O1 closed loop from first-frame GT initialization; no later GT or reference-state injection",
+    "hardware_cases": [
+      {"case_id": "bike_f07_o0", "subset": "val", "sequence": "bike-packing", "frame": 7, "obj_idx": 0, "object_id": 1, "role": "legacy direct comparison; early; two-object video"},
+      {"case_id": "blackswan_f25_o0", "subset": "val", "sequence": "blackswan", "frame": 25, "obj_idx": 0, "object_id": 1, "role": "single-object midpoint"},
+      {"case_id": "dogsjump_f33_o2", "subset": "val", "sequence": "dogs-jump", "frame": 33, "obj_idx": 2, "object_id": 3, "role": "three-object midpoint; non-first object"},
+      {"case_id": "cows_f52_o0", "subset": "val", "sequence": "cows", "frame": 52, "obj_idx": 0, "object_id": 1, "role": "single-object late midpoint"}
+    ],
+    "selection_rule": "Fixed before results using the existing dataset manifest: retain the legacy bike case; add one single-object temporal midpoint, the third object in the first three-object Val sequence, and a later midpoint in the longest single-object Val sequence.",
+    "paths": ["A0_original_E0_post_SMR", "A1_prepared_compact", "A2_fixed_constant_block_ids", "A3_runtime_dynamic_block_ids"],
+    "paired_comparisons": ["A0_vs_A1", "A0_vs_A2", "A0_vs_A3", "A2_vs_A3_index_management"],
+    "abba_rounds": 3,
+    "warmup_per_job": 2,
+    "formal_samples_per_job": 10,
+    "cpu_threads": 4,
+    "dynamic_id_contract": "Four int64 inputs, each exactly 128 unique block IDs in [0,255]; values are runtime inputs and shapes remain static. Alternate legal IDs come from the next layer's real O1 selection, cyclically.",
+    "history_contract": "The real per-layer history SMR mask is applied identically before constructing the post-SMR A0/A2/A3 input. A1 uses the corresponding compact condition tokens plus identical history/recent/pointer tail. No synthetic history positions.",
+    "available_budget": "T_E0 - T_A3 per paired round",
+    "budget_10": "0.9*T_E0 - T_A3 per paired round",
+    "performance_gate": "Each of three A0/A3 rounds has positive T_budget_10, equivalently at least 10% latency reduction; report continuous values and the most conservative round."
+  },
+  "phase_b": {
+    "development_selection_rule": "Using only Train metadata before candidate results: shortest single-object video (dog-agility), longest single-object video (koala), first two-object video in official Train order (bmx-bumps), first three-object video in official Train order (boxing-fisheye), shortest video with at least three objects (motorbike), and maximum-object-count video (lindy-hop).",
+    "development_sequences": ["dog-agility", "koala", "bmx-bumps", "boxing-fisheye", "motorbike", "lindy-hop"],
+    "diagnostic_frames": "F7, floor((last_frame+7)/2), and last frame; every first-frame object; every layer",
+    "selectors": {
+      "O1": {"query_count": 4096, "coordinates": "all row-major 64x64 positions"},
+      "S256": {"query_count": 256, "region": "4x4", "offset_yx": [1, 1], "coordinates": "for region_y,region_x in range(16): token=(4*region_y+1)*64+(4*region_x+1)"},
+      "S64": {"query_count": 64, "region": "8x8", "offset_yx": [3, 3], "coordinates": "for region_y,region_x in range(8): token=(8*region_y+3)*64+(8*region_x+3)"}
+    },
+    "score": "mean over selected queries of full-E0-SMR-denominator attention probability summed over the 16 original tokens in each conditioning block",
+    "topk_tie_break": "descending score, then ascending block ID; selected block IDs sorted ascending",
+    "development_closed_loop_configs": ["E0", "U50-O1", "U50-S256", "U50-S64"],
+    "development_quality": "GT IoU/J and official J&F on all six videos; continuous per-video/object metrics and persistence diagnostics",
+    "train_quality_screen": "Across the six preregistered Train videos, official J Mean and J&F must each be no more than 0.01 absolute below the E0 result recomputed by the same MVP05 adapter; exploratory candidate screen, not deployment acceptance",
+    "candidate_freeze": "After Train only, freeze at most one of S64/S256 that meets the preregistered Train quality screen; choose the lower-query candidate if both qualify. Never change coordinates or budgets on Val.",
+    "val_quality_screen": "Official J Mean and J&F each no more than 0.01 absolute below E0; exploratory screen, not deployment acceptance",
+    "bootstrap": {"unit": "video", "resamples": 10000, "seed": 20261205},
+    "stop_rule": "If neither sampled selector meets the Train quality target, retain the negative result and do not run a sampled candidate on Val. If the frozen Val candidate fails, stop and review without further sampling search."
+  },
+  "prohibited": ["Group-wise Attention", "physical block-major memory bank", "new SVD or QUEST", "Temporal Reuse", "Cache or Prefetch", "new GPU kernel", "NPU optimization", "new budget search"]
+}

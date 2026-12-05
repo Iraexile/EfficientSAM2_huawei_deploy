@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "formal_jobs": 192,
+  "formal_samples": 1920,
+  "warmup_samples": 384,
+  "smoke_jobs": 16,
+  "all_smoke_pass": true,
+  "all_dynamic_ids_same_build_pass": true,
+  "strict_atol": 0.0001,
+  "strict_rtol": 0.0001,
+  "max_absolute_error": 4.88758087e-05,
+  "max_relative_l2": 5.19062827e-06,
+  "case_decisions": [
+    {
+      "case_id": "bike_f07_o0",
+      "all_three_rounds_budget_10_positive": false,
+      "conservative_round": 2,
+      "conservative_T_available_ms": 164.10149999999976,
+      "conservative_T_budget_10_ms": -207.37705000000005,
+      "median_sensitivity_T_available_ms": [
+        -139.51000000000022,
+        117.96500000000015,
+        533.835
+      ],
+      "median_sensitivity_T_budget_10_ms": [
+        -510.11900000000014,
+        -276.18399999999974,
+        97.32250000000022
+      ]
+    },
+    {
+      "case_id": "blackswan_f25_o0",
+      "all_three_rounds_budget_10_positive": true,
+      "conservative_round": 2,
+      "conservative_T_available_ms": 538.5095000000001,
+      "conservative_T_budget_10_ms": 97.5318000000002,
+      "median_sensitivity_T_available_ms": [
+        539.7850000000008,
+        541.9399999999996,
+        816.0149999999999
+      ],
+      "median_sensitivity_T_budget_10_ms": [
+        99.19800000000077,
+        101.02599999999984,
+        467.6210000000001
+      ]
+    },
+    {
+      "case_id": "dogsjump_f33_o2",
+      "all_three_rounds_budget_10_positive": true,
+      "conservative_round": 2,
+      "conservative_T_available_ms": 531.5504999999998,
+      "conservative_T_budget_10_ms": 93.69965000000002,
+      "median_sensitivity_T_available_ms": [
+        1245.88,
+        531.1950000000002,
+        539.1149999999998
+      ],
+      "median_sensitivity_T_budget_10_ms": [
+        854.3360000000002,
+        93.77750000000015,
+        100.4114999999997
+      ]
+    },
+    {
+      "case_id": "cows_f52_o0",
+      "all_three_rounds_budget_10_positive": true,
+      "conservative_round": 3,
+      "conservative_T_available_ms": 546.0215000000003,
+      "conservative_T_budget_10_ms": 106.53245000000015,
+      "median_sensitivity_T_available_ms": [
+        1047.2849999999999,
+        541.3199999999997,
+        542.5
+      ],
+      "median_sensitivity_T_budget_10_ms": [
+        675.6025,
+        102.9994999999999,
+        104.2539999999999
+      ]
+    }
+  ],
+  "overall_all_cases_rounds_budget_10_positive": false,
+  "temperature": "NOT_AVAILABLE_PERMISSION_DENIED",
+  "cpu_frequency": "NOT_AVAILABLE_PERMISSION_DENIED"
+}

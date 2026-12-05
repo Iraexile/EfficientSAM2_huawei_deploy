@@ -1,0 +1,19 @@
+BUILD backend=CPU fp16=false threads=4 status=0 ms=110.095
+RSS stage=after_build vmrss_kb=1216648 vmhwm_kb=2034160
+INPUT index=0 name=curr dtype=43 bytes=4194304 shape=4096,1,256,
+INPUT index=1 name=curr_pos dtype=43 bytes=4194304 shape=4096,1,256,
+INPUT index=2 name=memory0 dtype=43 bytes=2374656 shape=9276,1,64,
+INPUT index=3 name=memory_pos0 dtype=43 bytes=2374656 shape=9276,1,64,
+INPUT index=4 name=memory1 dtype=43 bytes=2374656 shape=9276,1,64,
+INPUT index=5 name=memory_pos1 dtype=43 bytes=2374656 shape=9276,1,64,
+INPUT index=6 name=memory2 dtype=43 bytes=2374656 shape=9276,1,64,
+INPUT index=7 name=memory_pos2 dtype=43 bytes=2374656 shape=9276,1,64,
+INPUT index=8 name=memory3 dtype=43 bytes=2374656 shape=9276,1,64,
+INPUT index=9 name=memory_pos3 dtype=43 bytes=2374656 shape=9276,1,64,
+INPUT index=10 name=block_ids0 dtype=34 bytes=512 shape=128,
+INPUT index=11 name=block_ids1 dtype=34 bytes=512 shape=128,
+INPUT index=12 name=block_ids2 dtype=34 bytes=512 shape=128,
+INPUT index=13 name=block_ids3 dtype=34 bytes=512 shape=128,
+PREFLIGHT phase=primary status=0 ms=2949.100
+COMPARE phase=primary output=output max_abs=1.95599359 relative_l2=0.298660645 violations=1047831 total=1048576 nonfinite=0 atol=1e-4 rtol=1e-4
+MVP05_CPU_EXIT=15

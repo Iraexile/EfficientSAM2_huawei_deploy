@@ -1,0 +1,26 @@
+{
+  "status": "FAIL",
+  "case": {
+    "case_id": "development_dogagility_f07_o0",
+    "subset": "train",
+    "sequence": "dog-agility",
+    "frame": 7,
+    "obj_idx": 0,
+    "object_id": 1,
+    "role": "Train development smoke only; not a formal hardware case"
+  },
+  "started_utc": "2026-12-05T06:53:41.285052+00:00",
+  "failed_utc": "2026-12-05T06:53:53.503343+00:00",
+  "error": "ValueError: Filename must be a string or a path-like object.  Memmap cannot use existing file handles.",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_practical_u50\\src\\capture_trace.py\", line 426, in capture\n    verify_saved_trace(final_dir, manifest)\n  File \"C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_practical_u50\\src\\capture_trace.py\", line 311, in verify_saved_trace\n    array = np.load(handle, allow_pickle=False, mmap_mode=\"r\")\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\hp\\EfficientSAM2\\pc\\.venv\\Lib\\site-packages\\numpy\\lib\\_npyio_impl.py\", line 480, in load\n    return format.open_memmap(file, mode=mmap_mode,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\hp\\EfficientSAM2\\pc\\.venv\\Lib\\site-packages\\numpy\\lib\\_format_impl.py\", line 949, in open_memmap\n    raise ValueError(\"Filename must be a string or a path-like object.\"\nValueError: Filename must be a string or a path-like object.  Memmap cannot use existing file handles.\n",
+  "source_sha256": {
+    "protocol": "fa8ecdb3042bad9e4961430ca3b79e0a842fb3351d1df28bffaaab7a179739ff",
+    "capture_trace": "a1db336a488be2fc53ac05d6bc9f36aecb0305906cb0690919bf7a0dc8ce76c7",
+    "davis_adapter": "0f49123b769c83e729218918852b0e22c902d2b120aa56435a4d0db99611d6a6",
+    "historical_closed_loop": "015c5c45b8a1cb3b2eb88125b8f8bb226071a094c34c5822d3ff64a7da24a4c7",
+    "historical_runtime": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+    "historical_replay": "ec5f872ab1462a2ec9342aadfb7143259883e3119af43dfa0df425b0ff5761e7",
+    "authoritative_block_selection": "99fb6e2515d404e18b82c078e73225f546d324ed6cee7f8e92e0e289f4684ad1",
+    "checkpoint": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69"
+  }
+}

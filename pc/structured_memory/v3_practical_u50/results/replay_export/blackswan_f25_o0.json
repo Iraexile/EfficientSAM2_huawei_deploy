@@ -1,0 +1,915 @@
+{
+  "contract": "V3-MVP05-A0-A3-real-replay-v1",
+  "case_id": "blackswan_f25_o0",
+  "status": "PASS",
+  "started_utc": "2026-12-05T07:36:44.782373+00:00",
+  "finished_utc": "2026-12-05T07:37:01.051913+00:00",
+  "source_trace": "blackswan_f25_o0",
+  "source_trace_manifest_sha256": "07e3872ee6652f058777d774b115f95fe2fe677c45c1b581ef91e8c804fc8d0c",
+  "source_sha256": {
+    "replay_graph": "c6ec0387259d0de559ba59557a9a463cb086c46a890539400299136a6e36e032",
+    "export_replay": "1ddf798e36d84bfca8709735d05954fa39b9d1b4e714764fdd74bd571769b241",
+    "historical_runtime": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+    "authoritative_block_selection": "99fb6e2515d404e18b82c078e73225f546d324ed6cee7f8e92e0e289f4684ad1",
+    "checkpoint": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69"
+  },
+  "original_u50_vs_closed_loop": [
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "852418097299f681f4590c97aae1e59a596b34c44718ccba249883ba2ee83093",
+      "reference_sha256": "852418097299f681f4590c97aae1e59a596b34c44718ccba249883ba2ee83093",
+      "case_id": "blackswan_f25_o0",
+      "output": "ca0",
+      "reference": "layer0/u50_ca_output"
+    },
+    {
+      "shape": [
+        4096,
+        4096
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 16777216,
+      "nonfinite": 0,
+      "candidate_sha256": "1bde02d3b9ca313a88c03b119a4922e58f89b9dd3469ae50b170eef5bbb405fa",
+      "reference_sha256": "1bde02d3b9ca313a88c03b119a4922e58f89b9dd3469ae50b170eef5bbb405fa",
+      "case_id": "blackswan_f25_o0",
+      "output": "recent_scores0",
+      "reference": "layer0/u50_recent_scores"
+    },
+    {
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "bbd52b9d045130d5eab4b919e94319dec990659beaa85120340542b0252c4b51",
+      "reference_sha256": "bbd52b9d045130d5eab4b919e94319dec990659beaa85120340542b0252c4b51",
+      "case_id": "blackswan_f25_o0",
+      "output": "recent_v0",
+      "reference": "layer0/u50_recent_v"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "b89a7c3106909ff59c3997ae7fc390b9501d1cf4104bc5b8546ec0f48eb4f887",
+      "reference_sha256": "b89a7c3106909ff59c3997ae7fc390b9501d1cf4104bc5b8546ec0f48eb4f887",
+      "case_id": "blackswan_f25_o0",
+      "output": "layer0",
+      "reference": "references/u50_layer0_output"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "27c05cb5a14159264ccb58844d1b20476e0c6f53a290112b2c0683a5e97875d0",
+      "reference_sha256": "27c05cb5a14159264ccb58844d1b20476e0c6f53a290112b2c0683a5e97875d0",
+      "case_id": "blackswan_f25_o0",
+      "output": "ca1",
+      "reference": "layer1/u50_ca_output"
+    },
+    {
+      "shape": [
+        4096,
+        4096
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 16777216,
+      "nonfinite": 0,
+      "candidate_sha256": "21a2279204b16d7dff9b4969225efc657563b2f6c220d05244607f74d1dc4c03",
+      "reference_sha256": "21a2279204b16d7dff9b4969225efc657563b2f6c220d05244607f74d1dc4c03",
+      "case_id": "blackswan_f25_o0",
+      "output": "recent_scores1",
+      "reference": "layer1/u50_recent_scores"
+    },
+    {
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "fb35655033e9be16cddf4966f39ef98e699849ad5085966e34fd2491541e38b7",
+      "reference_sha256": "fb35655033e9be16cddf4966f39ef98e699849ad5085966e34fd2491541e38b7",
+      "case_id": "blackswan_f25_o0",
+      "output": "recent_v1",
+      "reference": "layer1/u50_recent_v"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "da838dee93f9f688ed52415a88a9c1250ba855a4d8465ab35d96047ea1caf472",
+      "reference_sha256": "da838dee93f9f688ed52415a88a9c1250ba855a4d8465ab35d96047ea1caf472",
+      "case_id": "blackswan_f25_o0",
+      "output": "layer1",
+      "reference": "references/u50_layer1_output"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "a4a0dde4e0f236e4538fda59271220c6c404914b0e5c39e7aeef5e4872c49972",
+      "reference_sha256": "a4a0dde4e0f236e4538fda59271220c6c404914b0e5c39e7aeef5e4872c49972",
+      "case_id": "blackswan_f25_o0",
+      "output": "ca2",
+      "reference": "layer2/u50_ca_output"
+    },
+    {
+      "shape": [
+        4096,
+        4096
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 16777216,
+      "nonfinite": 0,
+      "candidate_sha256": "60ba65f044b8ca0e724cdbd7fdacf51f71e2fb19fc454495f579fb4bddeb239c",
+      "reference_sha256": "60ba65f044b8ca0e724cdbd7fdacf51f71e2fb19fc454495f579fb4bddeb239c",
+      "case_id": "blackswan_f25_o0",
+      "output": "recent_scores2",
+      "reference": "layer2/u50_recent_scores"
+    },
+    {
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "98d937302dd80efe32e8401fc4ad7bc998f0ab5d549e242c360cddbc40eb4e6e",
+      "reference_sha256": "98d937302dd80efe32e8401fc4ad7bc998f0ab5d549e242c360cddbc40eb4e6e",
+      "case_id": "blackswan_f25_o0",
+      "output": "recent_v2",
+      "reference": "layer2/u50_recent_v"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "77e7c6c1cc53d573577b4a5c1a960b32aa81a5312d943cc9b9bb9120731ef8b6",
+      "reference_sha256": "77e7c6c1cc53d573577b4a5c1a960b32aa81a5312d943cc9b9bb9120731ef8b6",
+      "case_id": "blackswan_f25_o0",
+      "output": "layer2",
+      "reference": "references/u50_layer2_output"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "6946fd912a0bdccca95dd411f448b29632f083cf802b9f29d0e4d2ec6f6bcacf",
+      "reference_sha256": "6946fd912a0bdccca95dd411f448b29632f083cf802b9f29d0e4d2ec6f6bcacf",
+      "case_id": "blackswan_f25_o0",
+      "output": "ca3",
+      "reference": "layer3/u50_ca_output"
+    },
+    {
+      "shape": [
+        4096,
+        4096
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 16777216,
+      "nonfinite": 0,
+      "candidate_sha256": "490ffc427ace60fa09e9e3e7cd35c1afd9b1853d327740b2dc67e760f2d5ca8f",
+      "reference_sha256": "490ffc427ace60fa09e9e3e7cd35c1afd9b1853d327740b2dc67e760f2d5ca8f",
+      "case_id": "blackswan_f25_o0",
+      "output": "recent_scores3",
+      "reference": "layer3/u50_recent_scores"
+    },
+    {
+      "shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "226d6d62cc37d6154ed076dd73f11e0db26f95073d10542bb42417103bb69ea1",
+      "reference_sha256": "226d6d62cc37d6154ed076dd73f11e0db26f95073d10542bb42417103bb69ea1",
+      "case_id": "blackswan_f25_o0",
+      "output": "recent_v3",
+      "reference": "layer3/u50_recent_v"
+    },
+    {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "089ae14545d2f17ac578c350ac9f66507a921e2de08304bb8b859bc979e67305",
+      "reference_sha256": "089ae14545d2f17ac578c350ac9f66507a921e2de08304bb8b859bc979e67305",
+      "case_id": "blackswan_f25_o0",
+      "output": "layer3",
+      "reference": "references/u50_layer3_output"
+    },
+    {
+      "shape": [
+        4096,
+        1,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "elements": 1048576,
+      "nonfinite": 0,
+      "candidate_sha256": "ebe89c3184cfd4868678fd45ec67be26a14ab9e316612823451b7c7e2aa56290",
+      "reference_sha256": "ebe89c3184cfd4868678fd45ec67be26a14ab9e316612823451b7c7e2aa56290",
+      "case_id": "blackswan_f25_o0",
+      "output": "output",
+      "reference": "references/u50_memory_attention_output"
+    }
+  ],
+  "records": [
+    {
+      "case_id": "blackswan_f25_o0",
+      "mode": "A0",
+      "path_scope": "post-SMR real serial four-layer Memory Attention",
+      "source_trace_manifest_sha256": "07e3872ee6652f058777d774b115f95fe2fe677c45c1b581ef91e8c804fc8d0c",
+      "block_ids_sha256": [
+        "f8a54347e7d7500d7c4d10bab62ab4c1edcf7a3cbc5eb785f39d52c11ec5866c",
+        "f629b380b1732051ce3fbbd59fc218251115bce689dc643cbcde6153d9410abc",
+        "b27f66abd65c421160b133fb09f2de0303e11792473342458defbb30ff559c0e",
+        "a192539f84e1bc5e914d6782dbf4a445dcd89c480bb49a600c801a0a9f189703"
+      ],
+      "condition_token_ids_sha256": [
+        "6ddcb40abe23acfe28512bfc438c1253a3ec386b16fd47c6a7a46b756bf5a413",
+        "66f55b6f638c31613d53366d055359e3a67d078a68dd74a31b5489df348d2101",
+        "66cf012aa38bcd79ed4fda6fd36f54a4d330f0870933de3283447e21157945aa",
+        "a070d198c37247e6ed8a03d791c973497a254a2949752e60f331d0cef0449cd8"
+      ],
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          9276,
+          1,
+          64
+        ],
+        "memory1": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          9276,
+          1,
+          64
+        ],
+        "memory2": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          9276,
+          1,
+          64
+        ],
+        "memory3": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          9276,
+          1,
+          64
+        ]
+      },
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32"
+      },
+      "history_token_counts": [
+        1020,
+        1020,
+        1020,
+        1020
+      ],
+      "post_smr_full_nk": [
+        9276,
+        9276,
+        9276,
+        9276
+      ],
+      "compact_nk": [
+        7228,
+        7228,
+        7228,
+        7228
+      ],
+      "num_obj_ptr_tokens": 64,
+      "precision": "FP32",
+      "tf32": false,
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "pytorch_graph_vs_original": {
+        "shape": [
+          4096,
+          1,
+          256
+        ],
+        "max_absolute_error": 8.702278137207031e-06,
+        "relative_l2": 1.0740701554823318e-06,
+        "violations": 0,
+        "elements": 1048576,
+        "nonfinite": 0,
+        "candidate_sha256": "478790979b86a180c6cc14cba92c6abb6cde08fc8349ba64d316f0d4fbb70c80",
+        "reference_sha256": "3a472e426c0f9af9c5feda5faae369c1fdff0426c6fab2e962a83ad168ee8aa0"
+      },
+      "input_names": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3"
+      ],
+      "output_names": [
+        "output"
+      ],
+      "onnx_file": "model.onnx",
+      "onnx_bytes": 199950530,
+      "onnx_sha256": "9f08ce9277f1422ad456cd5d9ff0590fc54d42f4b67d846a5092230be7442b8d",
+      "case_file": "case.txt",
+      "reference_sha256": "3a472e426c0f9af9c5feda5faae369c1fdff0426c6fab2e962a83ad168ee8aa0"
+    },
+    {
+      "case_id": "blackswan_f25_o0",
+      "mode": "A1",
+      "path_scope": "post-SMR real serial four-layer Memory Attention",
+      "source_trace_manifest_sha256": "07e3872ee6652f058777d774b115f95fe2fe677c45c1b581ef91e8c804fc8d0c",
+      "block_ids_sha256": [
+        "f8a54347e7d7500d7c4d10bab62ab4c1edcf7a3cbc5eb785f39d52c11ec5866c",
+        "f629b380b1732051ce3fbbd59fc218251115bce689dc643cbcde6153d9410abc",
+        "b27f66abd65c421160b133fb09f2de0303e11792473342458defbb30ff559c0e",
+        "a192539f84e1bc5e914d6782dbf4a445dcd89c480bb49a600c801a0a9f189703"
+      ],
+      "condition_token_ids_sha256": [
+        "6ddcb40abe23acfe28512bfc438c1253a3ec386b16fd47c6a7a46b756bf5a413",
+        "66f55b6f638c31613d53366d055359e3a67d078a68dd74a31b5489df348d2101",
+        "66cf012aa38bcd79ed4fda6fd36f54a4d330f0870933de3283447e21157945aa",
+        "a070d198c37247e6ed8a03d791c973497a254a2949752e60f331d0cef0449cd8"
+      ],
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          7228,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          7228,
+          1,
+          64
+        ],
+        "memory1": [
+          7228,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          7228,
+          1,
+          64
+        ],
+        "memory2": [
+          7228,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          7228,
+          1,
+          64
+        ],
+        "memory3": [
+          7228,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          7228,
+          1,
+          64
+        ]
+      },
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32"
+      },
+      "history_token_counts": [
+        1020,
+        1020,
+        1020,
+        1020
+      ],
+      "post_smr_full_nk": [
+        9276,
+        9276,
+        9276,
+        9276
+      ],
+      "compact_nk": [
+        7228,
+        7228,
+        7228,
+        7228
+      ],
+      "num_obj_ptr_tokens": 64,
+      "precision": "FP32",
+      "tf32": false,
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "pytorch_graph_vs_original": {
+        "shape": [
+          4096,
+          1,
+          256
+        ],
+        "max_absolute_error": 8.106231689453125e-06,
+        "relative_l2": 1.0317847909391276e-06,
+        "violations": 0,
+        "elements": 1048576,
+        "nonfinite": 0,
+        "candidate_sha256": "425b6440c1eac7b98bd7cbd9aa3a7149273f3534a316a99fd8290671abb0b3e2",
+        "reference_sha256": "ebe89c3184cfd4868678fd45ec67be26a14ab9e316612823451b7c7e2aa56290"
+      },
+      "input_names": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3"
+      ],
+      "output_names": [
+        "output"
+      ],
+      "onnx_file": "model.onnx",
+      "onnx_bytes": 183173314,
+      "onnx_sha256": "1284c2d6d1c3a3f3a638231346563e93414585d2e3622ef25f4b6d4523f041bc",
+      "case_file": "case.txt",
+      "reference_sha256": "ebe89c3184cfd4868678fd45ec67be26a14ab9e316612823451b7c7e2aa56290"
+    },
+    {
+      "case_id": "blackswan_f25_o0",
+      "mode": "A2",
+      "path_scope": "post-SMR real serial four-layer Memory Attention",
+      "source_trace_manifest_sha256": "07e3872ee6652f058777d774b115f95fe2fe677c45c1b581ef91e8c804fc8d0c",
+      "block_ids_sha256": [
+        "f8a54347e7d7500d7c4d10bab62ab4c1edcf7a3cbc5eb785f39d52c11ec5866c",
+        "f629b380b1732051ce3fbbd59fc218251115bce689dc643cbcde6153d9410abc",
+        "b27f66abd65c421160b133fb09f2de0303e11792473342458defbb30ff559c0e",
+        "a192539f84e1bc5e914d6782dbf4a445dcd89c480bb49a600c801a0a9f189703"
+      ],
+      "condition_token_ids_sha256": [
+        "6ddcb40abe23acfe28512bfc438c1253a3ec386b16fd47c6a7a46b756bf5a413",
+        "66f55b6f638c31613d53366d055359e3a67d078a68dd74a31b5489df348d2101",
+        "66cf012aa38bcd79ed4fda6fd36f54a4d330f0870933de3283447e21157945aa",
+        "a070d198c37247e6ed8a03d791c973497a254a2949752e60f331d0cef0449cd8"
+      ],
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          9276,
+          1,
+          64
+        ],
+        "memory1": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          9276,
+          1,
+          64
+        ],
+        "memory2": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          9276,
+          1,
+          64
+        ],
+        "memory3": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          9276,
+          1,
+          64
+        ]
+      },
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32"
+      },
+      "history_token_counts": [
+        1020,
+        1020,
+        1020,
+        1020
+      ],
+      "post_smr_full_nk": [
+        9276,
+        9276,
+        9276,
+        9276
+      ],
+      "compact_nk": [
+        7228,
+        7228,
+        7228,
+        7228
+      ],
+      "num_obj_ptr_tokens": 64,
+      "precision": "FP32",
+      "tf32": false,
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "pytorch_graph_vs_original": {
+        "shape": [
+          4096,
+          1,
+          256
+        ],
+        "max_absolute_error": 8.106231689453125e-06,
+        "relative_l2": 1.0317847909391276e-06,
+        "violations": 0,
+        "elements": 1048576,
+        "nonfinite": 0,
+        "candidate_sha256": "425b6440c1eac7b98bd7cbd9aa3a7149273f3534a316a99fd8290671abb0b3e2",
+        "reference_sha256": "ebe89c3184cfd4868678fd45ec67be26a14ab9e316612823451b7c7e2aa56290"
+      },
+      "input_names": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3"
+      ],
+      "output_names": [
+        "output"
+      ],
+      "onnx_file": "model.onnx",
+      "onnx_bytes": 183254884,
+      "onnx_sha256": "d6c2f203f3cb98554085ac80edd7f9e1aa94cfb8323580d67fa469a3ad088e83",
+      "case_file": "case.txt",
+      "reference_sha256": "ebe89c3184cfd4868678fd45ec67be26a14ab9e316612823451b7c7e2aa56290"
+    },
+    {
+      "case_id": "blackswan_f25_o0",
+      "mode": "A3",
+      "path_scope": "post-SMR real serial four-layer Memory Attention",
+      "source_trace_manifest_sha256": "07e3872ee6652f058777d774b115f95fe2fe677c45c1b581ef91e8c804fc8d0c",
+      "block_ids_sha256": [
+        "f8a54347e7d7500d7c4d10bab62ab4c1edcf7a3cbc5eb785f39d52c11ec5866c",
+        "f629b380b1732051ce3fbbd59fc218251115bce689dc643cbcde6153d9410abc",
+        "b27f66abd65c421160b133fb09f2de0303e11792473342458defbb30ff559c0e",
+        "a192539f84e1bc5e914d6782dbf4a445dcd89c480bb49a600c801a0a9f189703"
+      ],
+      "condition_token_ids_sha256": [
+        "6ddcb40abe23acfe28512bfc438c1253a3ec386b16fd47c6a7a46b756bf5a413",
+        "66f55b6f638c31613d53366d055359e3a67d078a68dd74a31b5489df348d2101",
+        "66cf012aa38bcd79ed4fda6fd36f54a4d330f0870933de3283447e21157945aa",
+        "a070d198c37247e6ed8a03d791c973497a254a2949752e60f331d0cef0449cd8"
+      ],
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          9276,
+          1,
+          64
+        ],
+        "memory1": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          9276,
+          1,
+          64
+        ],
+        "memory2": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          9276,
+          1,
+          64
+        ],
+        "memory3": [
+          9276,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          9276,
+          1,
+          64
+        ],
+        "block_ids0": [
+          128
+        ],
+        "block_ids1": [
+          128
+        ],
+        "block_ids2": [
+          128
+        ],
+        "block_ids3": [
+          128
+        ]
+      },
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32",
+        "block_ids0": "int64",
+        "block_ids1": "int64",
+        "block_ids2": "int64",
+        "block_ids3": "int64"
+      },
+      "history_token_counts": [
+        1020,
+        1020,
+        1020,
+        1020
+      ],
+      "post_smr_full_nk": [
+        9276,
+        9276,
+        9276,
+        9276
+      ],
+      "compact_nk": [
+        7228,
+        7228,
+        7228,
+        7228
+      ],
+      "num_obj_ptr_tokens": 64,
+      "precision": "FP32",
+      "tf32": false,
+      "atol": 0.0001,
+      "rtol": 0.0001,
+      "pytorch_graph_vs_original": {
+        "shape": [
+          4096,
+          1,
+          256
+        ],
+        "max_absolute_error": 6.9141387939453125e-06,
+        "relative_l2": 1.0195230970566627e-06,
+        "violations": 0,
+        "elements": 1048576,
+        "nonfinite": 0,
+        "candidate_sha256": "8bb5e240110ae184e0f5fd37b5b3f2f52418696315272436467d59ed759721bb",
+        "reference_sha256": "ebe89c3184cfd4868678fd45ec67be26a14ab9e316612823451b7c7e2aa56290"
+      },
+      "input_names": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3",
+        "block_ids0",
+        "block_ids1",
+        "block_ids2",
+        "block_ids3"
+      ],
+      "output_names": [
+        "output"
+      ],
+      "onnx_file": "model.onnx",
+      "onnx_bytes": 154059776,
+      "onnx_sha256": "d78776f43711fd6a2f385a486a6737244d8c8b98594c77d7b41f3d4d3ce49bed",
+      "case_file": "case.txt",
+      "reference_sha256": "ebe89c3184cfd4868678fd45ec67be26a14ab9e316612823451b7c7e2aa56290",
+      "alternate_ids": {
+        "block_ids_sha256": [
+          "f629b380b1732051ce3fbbd59fc218251115bce689dc643cbcde6153d9410abc",
+          "b27f66abd65c421160b133fb09f2de0303e11792473342458defbb30ff559c0e",
+          "a192539f84e1bc5e914d6782dbf4a445dcd89c480bb49a600c801a0a9f189703",
+          "f8a54347e7d7500d7c4d10bab62ab4c1edcf7a3cbc5eb785f39d52c11ec5866c"
+        ],
+        "all_layers_differ": true,
+        "same_graph_object": true,
+        "pytorch_graph_vs_original": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "max_absolute_error": 5.602836608886719e-06,
+          "relative_l2": 1.013445057651552e-06,
+          "violations": 0,
+          "elements": 1048576,
+          "nonfinite": 0,
+          "candidate_sha256": "4ab66c7d82a45f89a0dcec0e6acea7a174ff3d2ef405a151c80d27a8dc59c7d5",
+          "reference_sha256": "c2be3bfbf6818eed21fe90fba3c9a066039d61bf270445beeb6350bbe3499b54"
+        },
+        "reference_sha256": "c2be3bfbf6818eed21fe90fba3c9a066039d61bf270445beeb6350bbe3499b54"
+      }
+    }
+  ],
+  "common_history_smr_cost_excluded_from_all_paths": true,
+  "a0_a2_a3_same_post_smr_input": true,
+  "a1_same_compact_condition_and_identical_tail": true,
+  "serial_candidate_outputs_feed_next_layer": true,
+  "formal_query_count": 4096
+}
