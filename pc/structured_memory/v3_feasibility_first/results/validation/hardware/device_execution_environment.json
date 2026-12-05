@@ -1,0 +1,48 @@
+{
+  "checked_at_utc": "2026-12-05T05:38:58.184354+00:00",
+  "target_count": 1,
+  "target_identifiers_published": false,
+  "identity": {
+    "model": {
+      "command": "param get const.product.model",
+      "exit_code": 0,
+      "stdout": "VYG-AL00",
+      "stderr": ""
+    },
+    "device": {
+      "command": "param get const.product.name",
+      "exit_code": 0,
+      "stdout": "HUAWEI Mate 80",
+      "stderr": ""
+    },
+    "sdk": {
+      "command": "param get const.ohos.apiversion",
+      "exit_code": 0,
+      "stdout": "26",
+      "stderr": ""
+    }
+  },
+  "permission_probes": {
+    "temperature": {
+      "command": "cat /sys/class/thermal/thermal_zone0/temp",
+      "exit_code": 0,
+      "stdout": "/bin/sh: cat: /sys/class/thermal/thermal_zone0/temp: Permission denied",
+      "stderr": ""
+    },
+    "cpu_frequency": {
+      "command": "cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq",
+      "exit_code": 0,
+      "stdout": "/bin/sh: cat: /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq: Permission denied",
+      "stderr": ""
+    },
+    "direct_native_execution": {
+      "command": "/data/local/tmp/nnrt_probe",
+      "exit_code": 0,
+      "stdout": "/bin/sh: /data/local/tmp/nnrt_probe: inaccessible or not found",
+      "stderr": ""
+    }
+  },
+  "execution_route": "signed com.example.efficientsam2 abilities; CPU MindSpore Lite NDK and NPU HIAI_F CANN probe",
+  "temperature": "NOT_AVAILABLE_PERMISSION_DENIED",
+  "cpu_frequency": "NOT_AVAILABLE_PERMISSION_DENIED"
+}

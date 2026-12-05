@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.16)
+project(v3_track_b_cpu CXX)
+set(CMAKE_CXX_STANDARD 17)
+add_executable(track_b_cpu track_b_cpu.cpp)
+target_link_libraries(track_b_cpu PRIVATE mindspore_lite_ndk)

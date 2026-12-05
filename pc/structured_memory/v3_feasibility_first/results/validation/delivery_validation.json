@@ -10,7 +10,8 @@
     "no_unresolved_matrix_failures": true,
     "selection_event_archives_complete_and_verified": true,
     "hardware_state_explicit": true,
-    "blocked_hardware_not_claimed_as_measured": true
+    "track_b_cpu_matrix_and_outputs_validated": true,
+    "track_b_scope_limits_explicit": true
   },
   "runtime_task_count": 210,
   "task_failures": [],
@@ -23,7 +24,7 @@
     "D1",
     "D4"
   ],
-  "hardware_status": "BLOCKED",
+  "hardware_status": "MEASURED_WITH_LIMITATIONS",
   "selection_event_archive_count": 214,
   "prediction_pngs_not_staged": true,
   "large_tensors_not_staged": true

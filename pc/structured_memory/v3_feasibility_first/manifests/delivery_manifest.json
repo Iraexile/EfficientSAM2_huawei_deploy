@@ -20,15 +20,59 @@
     },
     {
       "path": "V3_FEASIBILITY_B_HARDWARE.md",
-      "sha256": "13597522dd9cd262c0a2c71a7e1ed31c93febde40fc093e30cfb71923c1b538f"
+      "sha256": "fe1e65860c622b7886847de4d381259c587e4a57ff8b5d005f00a584b962ab73"
     },
     {
       "path": "V3_FEASIBILITY_C_JOINT_DECISION.md",
-      "sha256": "554cc33c53b7023dfa49998afab97d908331cad7901c7b583cf6f05a5438f178"
+      "sha256": "d1fb028fbd227129a79db8b499591f5869879aeea7f68673ef3e2fa99382c798"
     },
     {
       "path": "REPRODUCTION.md",
-      "sha256": "9d0d1a4ace8528a0249b962688dc88486bdeb78b25a6f4b03e043f20bc7aad7a"
+      "sha256": "34d8ac9f1dd4853fd41724cac40b299c697d0edf08ada546b81dc3a6c334f288"
+    },
+    {
+      "path": "manifests/track_b_evidence.json",
+      "sha256": "db3f0d20feeef21622da42ffd6a490764f724eb5a284690f24ed84b2e8f933bc"
+    },
+    {
+      "path": "results/validation/hardware/track_b_acceptance.json",
+      "sha256": "f88676a28d4d856453f2e254f456f0172d98cf3664e1399d015805ea5946ff42"
+    },
+    {
+      "path": "results/validation/hardware/track_b_export_manifest.json",
+      "sha256": "0e27b64b917f9c36d3706e2ed9abee3d02269698cee9634cf46882d71f48fbc4"
+    },
+    {
+      "path": "results/validation/hardware/track_b_model_manifest.csv",
+      "sha256": "a6dafb8a7b8613946e34cf50bb5e5ee00826c408e9835751386dcb0ef1ee520b"
+    },
+    {
+      "path": "results/validation/hardware/device_execution_environment.json",
+      "sha256": "452293867140f66128f081591149627c92681a1663a7618a906e3d70f82bd940"
+    },
+    {
+      "path": "results/validation/hardware/onnx_validation.csv",
+      "sha256": "ab024eb8ba283c373b64d69545da69bf3fd2ec8863e6c119fd2f037569b60cb7"
+    },
+    {
+      "path": "results/analysis/track_b/smoke_summary.csv",
+      "sha256": "810df70d4b0e97e1b64b92cd51ac8b929cc06cd4dd609009e1f3d5668e7e7761"
+    },
+    {
+      "path": "results/analysis/track_b/performance_summary.csv",
+      "sha256": "09a2b9c744f4b103cc700b109c129f4361d343a3921657a967db30f98ce510ad"
+    },
+    {
+      "path": "results/analysis/track_b/paired_rounds.csv",
+      "sha256": "6d2454e37dc8c8a48c37e25ec4545b8d16e4c956cd832004a4944734afa7e36b"
+    },
+    {
+      "path": "results/analysis/track_b/pair_decisions.csv",
+      "sha256": "9dfb51618e40117e8a8d5af0173bc98c7c91ef5703c6e94ea2bffdaae14ee628"
+    },
+    {
+      "path": "results/analysis/track_b/device_output_validation.csv",
+      "sha256": "eab9b54579e3b3003b0c0857d9776489b22bb46f4c3ebc843ee58520e9c6143f"
     },
     {
       "path": "EXPERIMENT_PROTOCOL.md",
@@ -67,5 +111,5 @@
       "sha256": "a6e82e971f3b2eaf46078a422653686cdb24b2438a43a6c5093ff9f8a92e7a6c"
     }
   ],
-  "hardware_status": "BLOCKED"
+  "hardware_status": "MEASURED_WITH_LIMITATIONS"
 }

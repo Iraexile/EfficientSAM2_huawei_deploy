@@ -1,0 +1,791 @@
+[
+  {
+    "case_id": "full_D1_pre",
+    "config": "D1",
+    "level": "serial_four_layer",
+    "path": "prepared",
+    "source_sequence": "bike-packing",
+    "source_frame": 7,
+    "source_obj_idx": 0,
+    "source_object_id": 1,
+    "budgets": [
+      192,
+      192,
+      192,
+      192
+    ],
+    "nk": [
+      8216,
+      8216,
+      8216,
+      8216
+    ],
+    "input_nk": [
+      8216,
+      8216,
+      8216,
+      8216
+    ],
+    "block_ids_sha256": [
+      "82fc981675d6e265e63c539c2f867d4c0833b98da76234e442adc413fa7e9585",
+      "8fffeb83e63591ae70e250f587e7a88ece53a7635e7b9bbbd16bfa0c33974875",
+      "1c36e55077e7e471d7bee7768274beafda5ec625d8468bbaff3c5765fa3462dd",
+      "e8a841bed75b6e9237d8a3c51ba7d1bbf7a5328a09cd31077be0685d63af53b6"
+    ],
+    "token_indices_sha256": [
+      "286f95f38836149145d2bda2b0a7d6a725615b814f1f3bf8756cba0873cacfb7",
+      "ed8705a41a5b00c562b2ca0ba7fa6c42c436d13fa819f1cf7da042f927d9848f",
+      "fdbb9b0cf50f08f7fc82ed3d489fc8dd08e7f22e74d0e86e5bef2a5cc1c6656f",
+      "581fa7b754ab760b235068555f3bb2de00a28c8d91297190f3941716b48bbb24"
+    ],
+    "history_position_replay": "controlled: original positions 4096..5115; Track A persisted only history-mask hashes",
+    "recent_position_replay": "original positions 24576..28671",
+    "num_obj_ptr_tokens": 28,
+    "precision": "FP32",
+    "tf32": false,
+    "selector_cost_ms": 0,
+    "output_shape": [
+      4096,
+      1,
+      256
+    ],
+    "output_sha256": "1c7abb0b8752a58c7a5e245fb85a60b37ede02ea2a7f01c42c0ceb7938504a59",
+    "onnx_bytes": 191575163,
+    "onnx_sha256": "4bc1f54670975b8c23efeacf6924e2499662f14ce1a9529057d76ce2aa7d3a2f"
+  },
+  {
+    "case_id": "full_D1_prep",
+    "config": "D1",
+    "level": "serial_four_layer",
+    "path": "gather_pack_projection",
+    "source_sequence": "bike-packing",
+    "source_frame": 7,
+    "source_obj_idx": 0,
+    "source_object_id": 1,
+    "budgets": [
+      192,
+      192,
+      192,
+      192
+    ],
+    "nk": [
+      8216,
+      8216,
+      8216,
+      8216
+    ],
+    "input_nk": [
+      9240,
+      9240,
+      9240,
+      9240
+    ],
+    "block_ids_sha256": [
+      "82fc981675d6e265e63c539c2f867d4c0833b98da76234e442adc413fa7e9585",
+      "8fffeb83e63591ae70e250f587e7a88ece53a7635e7b9bbbd16bfa0c33974875",
+      "1c36e55077e7e471d7bee7768274beafda5ec625d8468bbaff3c5765fa3462dd",
+      "e8a841bed75b6e9237d8a3c51ba7d1bbf7a5328a09cd31077be0685d63af53b6"
+    ],
+    "token_indices_sha256": [
+      "286f95f38836149145d2bda2b0a7d6a725615b814f1f3bf8756cba0873cacfb7",
+      "ed8705a41a5b00c562b2ca0ba7fa6c42c436d13fa819f1cf7da042f927d9848f",
+      "fdbb9b0cf50f08f7fc82ed3d489fc8dd08e7f22e74d0e86e5bef2a5cc1c6656f",
+      "581fa7b754ab760b235068555f3bb2de00a28c8d91297190f3941716b48bbb24"
+    ],
+    "history_position_replay": "controlled: original positions 4096..5115; Track A persisted only history-mask hashes",
+    "recent_position_replay": "original positions 24576..28671",
+    "num_obj_ptr_tokens": 28,
+    "precision": "FP32",
+    "tf32": false,
+    "selector_cost_ms": 0,
+    "output_shape": [
+      4096,
+      1,
+      256
+    ],
+    "output_sha256": "633ca5be37f84d056ad9fde43f649eb28b41a6f542cb6dd144afdebaa59aec83",
+    "onnx_bytes": 191839205,
+    "onnx_sha256": "324a00f2a72076959fbf8747a072cbbf9e250b337e2c5aa7789b06a770d971bb"
+  },
+  {
+    "case_id": "full_D2_pre",
+    "config": "D2",
+    "level": "serial_four_layer",
+    "path": "prepared",
+    "source_sequence": "bike-packing",
+    "source_frame": 7,
+    "source_obj_idx": 0,
+    "source_object_id": 1,
+    "budgets": [
+      160,
+      160,
+      160,
+      160
+    ],
+    "nk": [
+      7704,
+      7704,
+      7704,
+      7704
+    ],
+    "input_nk": [
+      7704,
+      7704,
+      7704,
+      7704
+    ],
+    "block_ids_sha256": [
+      "a8104ad4f52c88edc0b6f2c707233965e00e88c7cdc37b3bfa68c7c99640de44",
+      "d6737d4056d2a2740ac451d21db0695bd43e759e1e90d7d3bddc1189ff4cb5fc",
+      "7d9f97c78d53eac9a3b91feb1aeb608457aeea5f28ca7533e973f5149fc38cb7",
+      "919df3a8ba9bc05e5405ed535145f95b8c6d710eac3b1923d15dbfe682264e18"
+    ],
+    "token_indices_sha256": [
+      "a42877c2d557d00fd07c387e1c801d02856d46d142c5a64eee0889b2aca51759",
+      "ee80f7b3525c36b3d969a7f031378a7ef0b535e5f1269b09fcafe07b30205186",
+      "604e54c4ebd77528a568aa9b222677dfb0f730eb34d48f00b078014bbf88a85c",
+      "ca7fd1b15adf411b621350c757ba817bc4e83fbd6f21530b53c1b2b26e0cfd73"
+    ],
+    "history_position_replay": "controlled: original positions 4096..5115; Track A persisted only history-mask hashes",
+    "recent_position_replay": "original positions 24576..28671",
+    "num_obj_ptr_tokens": 28,
+    "precision": "FP32",
+    "tf32": false,
+    "selector_cost_ms": 0,
+    "output_shape": [
+      4096,
+      1,
+      256
+    ],
+    "output_sha256": "2165d39341729efef5948398fd98343653d1bd3d8566bf5be232f81022ae0efa",
+    "onnx_bytes": 187380859,
+    "onnx_sha256": "9c877a9e2dda1d0abaa45a897c74c1478d3f451a5f11350571e430e16747e6d2"
+  },
+  {
+    "case_id": "full_D2_prep",
+    "config": "D2",
+    "level": "serial_four_layer",
+    "path": "gather_pack_projection",
+    "source_sequence": "bike-packing",
+    "source_frame": 7,
+    "source_obj_idx": 0,
+    "source_object_id": 1,
+    "budgets": [
+      160,
+      160,
+      160,
+      160
+    ],
+    "nk": [
+      7704,
+      7704,
+      7704,
+      7704
+    ],
+    "input_nk": [
+      9240,
+      9240,
+      9240,
+      9240
+    ],
+    "block_ids_sha256": [
+      "a8104ad4f52c88edc0b6f2c707233965e00e88c7cdc37b3bfa68c7c99640de44",
+      "d6737d4056d2a2740ac451d21db0695bd43e759e1e90d7d3bddc1189ff4cb5fc",
+      "7d9f97c78d53eac9a3b91feb1aeb608457aeea5f28ca7533e973f5149fc38cb7",
+      "919df3a8ba9bc05e5405ed535145f95b8c6d710eac3b1923d15dbfe682264e18"
+    ],
+    "token_indices_sha256": [
+      "a42877c2d557d00fd07c387e1c801d02856d46d142c5a64eee0889b2aca51759",
+      "ee80f7b3525c36b3d969a7f031378a7ef0b535e5f1269b09fcafe07b30205186",
+      "604e54c4ebd77528a568aa9b222677dfb0f730eb34d48f00b078014bbf88a85c",
+      "ca7fd1b15adf411b621350c757ba817bc4e83fbd6f21530b53c1b2b26e0cfd73"
+    ],
+    "history_position_replay": "controlled: original positions 4096..5115; Track A persisted only history-mask hashes",
+    "recent_position_replay": "original positions 24576..28671",
+    "num_obj_ptr_tokens": 28,
+    "precision": "FP32",
+    "tf32": false,
+    "selector_cost_ms": 0,
+    "output_shape": [
+      4096,
+      1,
+      256
+    ],
+    "output_sha256": "994f0fba4f0cc30d74f2e00fb8d574e68c2b2f4a8a5f9cd857841bb2490b88d8",
+    "onnx_bytes": 187628517,
+    "onnx_sha256": "938e9fea1629fb46839d9357068307ab9b8a17258a56dd640847b527c9db380b"
+  },
+  {
+    "case_id": "full_D3_pre",
+    "config": "D3",
+    "level": "serial_four_layer",
+    "path": "prepared",
+    "source_sequence": "bike-packing",
+    "source_frame": 7,
+    "source_obj_idx": 0,
+    "source_object_id": 1,
+    "budgets": [
+      256,
+      128,
+      128,
+      128
+    ],
+    "nk": [
+      9240,
+      7192,
+      7192,
+      7192
+    ],
+    "input_nk": [
+      9240,
+      7192,
+      7192,
+      7192
+    ],
+    "block_ids_sha256": [
+      "bbd330b12e8159e117376ef24fa106413bc9fc18032a0d43e95c5dae5e47953f",
+      "8210a6c8ba4f7ab83d8deaa6d2e53f8a8c89d4475ac8490c4f8b5b9c5dab7f4c",
+      "f2db249923a374a408d0aea000da14826f0f2f8b9fc8091305240dd25266c9db",
+      "49d14ca81e90bcb579638e4f4fb89850b57ceb1d5a627fadda0c8272eddf0181"
+    ],
+    "token_indices_sha256": [
+      "f84873d20f9ef94a93c0f1f16a52c44ceeff391173489bd644a8ed9f19899c3f",
+      "c8655d4b800bc26628f00970d1686250bef6487337bffb864281cb4b5ab264e5",
+      "881e5c96c7accf3b592ee45796665084989259e824762748e3ddf9bb5fb313f1",
+      "edc3453136d3ea95bd7dc55525df68f49ca739c077bfef764d06b9cbc7b04e27"
+    ],
+    "history_position_replay": "controlled: original positions 4096..5115; Track A persisted only history-mask hashes",
+    "recent_position_replay": "original positions 24576..28671",
+    "num_obj_ptr_tokens": 28,
+    "precision": "FP32",
+    "tf32": false,
+    "selector_cost_ms": 0,
+    "output_shape": [
+      4096,
+      1,
+      256
+    ],
+    "output_sha256": "68d8b192e17b6860357505f74cd55ca36faac7497fd5e5e48ca15bf63adfcc01",
+    "onnx_bytes": 187380859,
+    "onnx_sha256": "af6eec446661032a021daaace196ee82bad14e6e853d3f11f58fa2ae54a5d6be"
+  },
+  {
+    "case_id": "full_D3_prep",
+    "config": "D3",
+    "level": "serial_four_layer",
+    "path": "gather_pack_projection",
+    "source_sequence": "bike-packing",
+    "source_frame": 7,
+    "source_obj_idx": 0,
+    "source_object_id": 1,
+    "budgets": [
+      256,
+      128,
+      128,
+      128
+    ],
+    "nk": [
+      9240,
+      7192,
+      7192,
+      7192
+    ],
+    "input_nk": [
+      9240,
+      9240,
+      9240,
+      9240
+    ],
+    "block_ids_sha256": [
+      "bbd330b12e8159e117376ef24fa106413bc9fc18032a0d43e95c5dae5e47953f",
+      "8210a6c8ba4f7ab83d8deaa6d2e53f8a8c89d4475ac8490c4f8b5b9c5dab7f4c",
+      "f2db249923a374a408d0aea000da14826f0f2f8b9fc8091305240dd25266c9db",
+      "49d14ca81e90bcb579638e4f4fb89850b57ceb1d5a627fadda0c8272eddf0181"
+    ],
+    "token_indices_sha256": [
+      "f84873d20f9ef94a93c0f1f16a52c44ceeff391173489bd644a8ed9f19899c3f",
+      "c8655d4b800bc26628f00970d1686250bef6487337bffb864281cb4b5ab264e5",
+      "881e5c96c7accf3b592ee45796665084989259e824762748e3ddf9bb5fb313f1",
+      "edc3453136d3ea95bd7dc55525df68f49ca739c077bfef764d06b9cbc7b04e27"
+    ],
+    "history_position_replay": "controlled: original positions 4096..5115; Track A persisted only history-mask hashes",
+    "recent_position_replay": "original positions 24576..28671",
+    "num_obj_ptr_tokens": 28,
+    "precision": "FP32",
+    "tf32": false,
+    "selector_cost_ms": 0,
+    "output_shape": [
+      4096,
+      1,
+      256
+    ],
+    "output_sha256": "a5041e018e962dd8deeaf9e8c50babdc0e6577e0e5beffbc1a34642ada095983",
+    "onnx_bytes": 187628517,
+    "onnx_sha256": "fad7dd3107c7193675918df514e266c1bb6dd897350414178cbb7c0579229073"
+  },
+  {
+    "case_id": "full_D4_pre",
+    "config": "D4",
+    "level": "serial_four_layer",
+    "path": "prepared",
+    "source_sequence": "bike-packing",
+    "source_frame": 7,
+    "source_obj_idx": 0,
+    "source_object_id": 1,
+    "budgets": [
+      256,
+      256,
+      128,
+      128
+    ],
+    "nk": [
+      9240,
+      9240,
+      7192,
+      7192
+    ],
+    "input_nk": [
+      9240,
+      9240,
+      7192,
+      7192
+    ],
+    "block_ids_sha256": [
+      "bbd330b12e8159e117376ef24fa106413bc9fc18032a0d43e95c5dae5e47953f",
+      "bbd330b12e8159e117376ef24fa106413bc9fc18032a0d43e95c5dae5e47953f",
+      "f2db249923a374a408d0aea000da14826f0f2f8b9fc8091305240dd25266c9db",
+      "49d14ca81e90bcb579638e4f4fb89850b57ceb1d5a627fadda0c8272eddf0181"
+    ],
+    "token_indices_sha256": [
+      "f84873d20f9ef94a93c0f1f16a52c44ceeff391173489bd644a8ed9f19899c3f",
+      "f84873d20f9ef94a93c0f1f16a52c44ceeff391173489bd644a8ed9f19899c3f",
+      "881e5c96c7accf3b592ee45796665084989259e824762748e3ddf9bb5fb313f1",
+      "edc3453136d3ea95bd7dc55525df68f49ca739c077bfef764d06b9cbc7b04e27"
+    ],
+    "history_position_replay": "controlled: original positions 4096..5115; Track A persisted only history-mask hashes",
+    "recent_position_replay": "original positions 24576..28671",
+    "num_obj_ptr_tokens": 28,
+    "precision": "FP32",
+    "tf32": false,
+    "selector_cost_ms": 0,
+    "output_shape": [
+      4096,
+      1,
+      256
+    ],
+    "output_sha256": "2711ffb4570ebe20d97eb9ec4d1e43f800d4925938ce043ce25295de4aa62c24",
+    "onnx_bytes": 191575163,
+    "onnx_sha256": "45751b0a444e735e847bac8078182d5bd18479123c52f961f1d4133c8ceac747"
+  },
+  {
+    "case_id": "full_D4_prep",
+    "config": "D4",
+    "level": "serial_four_layer",
+    "path": "gather_pack_projection",
+    "source_sequence": "bike-packing",
+    "source_frame": 7,
+    "source_obj_idx": 0,
+    "source_object_id": 1,
+    "budgets": [
+      256,
+      256,
+      128,
+      128
+    ],
+    "nk": [
+      9240,
+      9240,
+      7192,
+      7192
+    ],
+    "input_nk": [
+      9240,
+      9240,
+      9240,
+      9240
+    ],
+    "block_ids_sha256": [
+      "bbd330b12e8159e117376ef24fa106413bc9fc18032a0d43e95c5dae5e47953f",
+      "bbd330b12e8159e117376ef24fa106413bc9fc18032a0d43e95c5dae5e47953f",
+      "f2db249923a374a408d0aea000da14826f0f2f8b9fc8091305240dd25266c9db",
+      "49d14ca81e90bcb579638e4f4fb89850b57ceb1d5a627fadda0c8272eddf0181"
+    ],
+    "token_indices_sha256": [
+      "f84873d20f9ef94a93c0f1f16a52c44ceeff391173489bd644a8ed9f19899c3f",
+      "f84873d20f9ef94a93c0f1f16a52c44ceeff391173489bd644a8ed9f19899c3f",
+      "881e5c96c7accf3b592ee45796665084989259e824762748e3ddf9bb5fb313f1",
+      "edc3453136d3ea95bd7dc55525df68f49ca739c077bfef764d06b9cbc7b04e27"
+    ],
+    "history_position_replay": "controlled: original positions 4096..5115; Track A persisted only history-mask hashes",
+    "recent_position_replay": "original positions 24576..28671",
+    "num_obj_ptr_tokens": 28,
+    "precision": "FP32",
+    "tf32": false,
+    "selector_cost_ms": 0,
+    "output_shape": [
+      4096,
+      1,
+      256
+    ],
+    "output_sha256": "ef9455c90c5a9b344922ee7f0f119530cda22a2ee9881f650732cbd8edd04194",
+    "onnx_bytes": 191765202,
+    "onnx_sha256": "866eb4db6c86e7b9ed98cb00c2980f7aa5fc611fc16cdb5d6ec7283e0aafb7c7"
+  },
+  {
+    "case_id": "full_E0_pre",
+    "config": "E0",
+    "level": "serial_four_layer",
+    "path": "prepared",
+    "source_sequence": "bike-packing",
+    "source_frame": 7,
+    "source_obj_idx": 0,
+    "source_object_id": 1,
+    "budgets": [
+      256,
+      256,
+      256,
+      256
+    ],
+    "nk": [
+      9240,
+      9240,
+      9240,
+      9240
+    ],
+    "input_nk": [
+      9240,
+      9240,
+      9240,
+      9240
+    ],
+    "block_ids_sha256": [
+      "bbd330b12e8159e117376ef24fa106413bc9fc18032a0d43e95c5dae5e47953f",
+      "bbd330b12e8159e117376ef24fa106413bc9fc18032a0d43e95c5dae5e47953f",
+      "bbd330b12e8159e117376ef24fa106413bc9fc18032a0d43e95c5dae5e47953f",
+      "bbd330b12e8159e117376ef24fa106413bc9fc18032a0d43e95c5dae5e47953f"
+    ],
+    "token_indices_sha256": [
+      "f84873d20f9ef94a93c0f1f16a52c44ceeff391173489bd644a8ed9f19899c3f",
+      "f84873d20f9ef94a93c0f1f16a52c44ceeff391173489bd644a8ed9f19899c3f",
+      "f84873d20f9ef94a93c0f1f16a52c44ceeff391173489bd644a8ed9f19899c3f",
+      "f84873d20f9ef94a93c0f1f16a52c44ceeff391173489bd644a8ed9f19899c3f"
+    ],
+    "history_position_replay": "controlled: original positions 4096..5115; Track A persisted only history-mask hashes",
+    "recent_position_replay": "original positions 24576..28671",
+    "num_obj_ptr_tokens": 28,
+    "precision": "FP32",
+    "tf32": false,
+    "selector_cost_ms": 0,
+    "output_shape": [
+      4096,
+      1,
+      256
+    ],
+    "output_sha256": "8735c46634d4ed5553fa686b08d95962b821fddad4090a0df35963d0f7b9e0b2",
+    "onnx_bytes": 199963771,
+    "onnx_sha256": "e90bb955e890ca0376812d542dfa9a8d65c389e46852c004ad96292e939dfc98"
+  },
+  {
+    "case_id": "full_U50_pre",
+    "config": "U50",
+    "level": "serial_four_layer",
+    "path": "prepared",
+    "source_sequence": "bike-packing",
+    "source_frame": 7,
+    "source_obj_idx": 0,
+    "source_object_id": 1,
+    "budgets": [
+      128,
+      128,
+      128,
+      128
+    ],
+    "nk": [
+      7192,
+      7192,
+      7192,
+      7192
+    ],
+    "input_nk": [
+      7192,
+      7192,
+      7192,
+      7192
+    ],
+    "block_ids_sha256": [
+      "17d712ab8732a667794fcb0cafc3da233092896ede9bc0a485c5a7943998ffda",
+      "1f6f140e4ef62b7a1ffb977b9fb0363f354c8f229650de946c50c6c045928a06",
+      "15cf304829532805dd75eb3e0d29ad0310d6d74bfe8280ab2a7e766e5aa113e1",
+      "7e1b2d0fb076b51140c9d582ce55308151e8a8c782ceeab29f12051aecc97fd5"
+    ],
+    "token_indices_sha256": [
+      "55be26e2aafa67c8a8bc26f453a6a35985c01216d279a002e2d701f06c9a5558",
+      "08de5f8123b29a5c5c509adf3af3a5e33d851345ea7c1147ea465b319a5e2352",
+      "3b2a4087136b87108d57a0d3e6824c248bc5857a38f2040320da97329c7fb774",
+      "55ca34a0c620dbbb2796568f7edf3d1f9dc88d90cb8c341afbe868987a25cb48"
+    ],
+    "history_position_replay": "controlled: original positions 4096..5115; Track A persisted only history-mask hashes",
+    "recent_position_replay": "original positions 24576..28671",
+    "num_obj_ptr_tokens": 28,
+    "precision": "FP32",
+    "tf32": false,
+    "selector_cost_ms": 0,
+    "output_shape": [
+      4096,
+      1,
+      256
+    ],
+    "output_sha256": "45ea86d77e4a7e818619ebe6c72740b173fe83639811b6957a073b2f73d4d093",
+    "onnx_bytes": 183186555,
+    "onnx_sha256": "a3f73bed11c81cac3378ac3fc54ac40363b0c49ce4d008f038cff1aeeb90bbdd"
+  },
+  {
+    "case_id": "full_U50_prep",
+    "config": "U50",
+    "level": "serial_four_layer",
+    "path": "gather_pack_projection",
+    "source_sequence": "bike-packing",
+    "source_frame": 7,
+    "source_obj_idx": 0,
+    "source_object_id": 1,
+    "budgets": [
+      128,
+      128,
+      128,
+      128
+    ],
+    "nk": [
+      7192,
+      7192,
+      7192,
+      7192
+    ],
+    "input_nk": [
+      9240,
+      9240,
+      9240,
+      9240
+    ],
+    "block_ids_sha256": [
+      "17d712ab8732a667794fcb0cafc3da233092896ede9bc0a485c5a7943998ffda",
+      "1f6f140e4ef62b7a1ffb977b9fb0363f354c8f229650de946c50c6c045928a06",
+      "15cf304829532805dd75eb3e0d29ad0310d6d74bfe8280ab2a7e766e5aa113e1",
+      "7e1b2d0fb076b51140c9d582ce55308151e8a8c782ceeab29f12051aecc97fd5"
+    ],
+    "token_indices_sha256": [
+      "55be26e2aafa67c8a8bc26f453a6a35985c01216d279a002e2d701f06c9a5558",
+      "08de5f8123b29a5c5c509adf3af3a5e33d851345ea7c1147ea465b319a5e2352",
+      "3b2a4087136b87108d57a0d3e6824c248bc5857a38f2040320da97329c7fb774",
+      "55ca34a0c620dbbb2796568f7edf3d1f9dc88d90cb8c341afbe868987a25cb48"
+    ],
+    "history_position_replay": "controlled: original positions 4096..5115; Track A persisted only history-mask hashes",
+    "recent_position_replay": "original positions 24576..28671",
+    "num_obj_ptr_tokens": 28,
+    "precision": "FP32",
+    "tf32": false,
+    "selector_cost_ms": 0,
+    "output_shape": [
+      4096,
+      1,
+      256
+    ],
+    "output_sha256": "34ad2aa91f6040bd67deb00ac398aef53f68a0c784927f2aba4ec9cd82cae48b",
+    "onnx_bytes": 183417829,
+    "onnx_sha256": "6178de2b6f80832291281d62fcbe7f22bbd23a25152e65a33c72c26753961eb4"
+  },
+  {
+    "case_id": "single_D1_pre",
+    "config": "D1",
+    "level": "single_cross_attention",
+    "path": "prepared",
+    "source_sequence": "bike-packing",
+    "source_frame": 7,
+    "source_obj_idx": 0,
+    "source_object_id": 1,
+    "budgets": [
+      192
+    ],
+    "nk": [
+      8216
+    ],
+    "input_nk": [
+      8216
+    ],
+    "block_ids_sha256": [
+      "82fc981675d6e265e63c539c2f867d4c0833b98da76234e442adc413fa7e9585"
+    ],
+    "token_indices_sha256": [
+      "286f95f38836149145d2bda2b0a7d6a725615b814f1f3bf8756cba0873cacfb7"
+    ],
+    "history_position_replay": "controlled: original positions 4096..5115; Track A persisted only history-mask hashes",
+    "recent_position_replay": "original positions 24576..28671",
+    "num_obj_ptr_tokens": 28,
+    "precision": "FP32",
+    "tf32": false,
+    "selector_cost_ms": 0,
+    "output_shape": [
+      4096,
+      1,
+      256
+    ],
+    "output_sha256": "1f9ce1a55310c0a8bb89116c6ed06961089beaf5d2dc4f606442114a2f763541",
+    "onnx_bytes": 25840891,
+    "onnx_sha256": "38b43b82999ce10ccf2ea8330bc3e8a6930204d3041b830bacd324a9d95dd2e9"
+  },
+  {
+    "case_id": "single_D2_pre",
+    "config": "D2",
+    "level": "single_cross_attention",
+    "path": "prepared",
+    "source_sequence": "bike-packing",
+    "source_frame": 7,
+    "source_obj_idx": 0,
+    "source_object_id": 1,
+    "budgets": [
+      160
+    ],
+    "nk": [
+      7704
+    ],
+    "input_nk": [
+      7704
+    ],
+    "block_ids_sha256": [
+      "a8104ad4f52c88edc0b6f2c707233965e00e88c7cdc37b3bfa68c7c99640de44"
+    ],
+    "token_indices_sha256": [
+      "a42877c2d557d00fd07c387e1c801d02856d46d142c5a64eee0889b2aca51759"
+    ],
+    "history_position_replay": "controlled: original positions 4096..5115; Track A persisted only history-mask hashes",
+    "recent_position_replay": "original positions 24576..28671",
+    "num_obj_ptr_tokens": 28,
+    "precision": "FP32",
+    "tf32": false,
+    "selector_cost_ms": 0,
+    "output_shape": [
+      4096,
+      1,
+      256
+    ],
+    "output_sha256": "c6f0638afc6c01d841d6a62084f0cba6a968a6d69d2a3f8bd155f8c686ffc209",
+    "onnx_bytes": 24792315,
+    "onnx_sha256": "41fa88c1426fa6bd6dd7ae5c954cd4aea0e57a1bcc0d91db28f653c42d6e7cbe"
+  },
+  {
+    "case_id": "single_E0_pre",
+    "config": "E0",
+    "level": "single_cross_attention",
+    "path": "prepared",
+    "source_sequence": "bike-packing",
+    "source_frame": 7,
+    "source_obj_idx": 0,
+    "source_object_id": 1,
+    "budgets": [
+      256
+    ],
+    "nk": [
+      9240
+    ],
+    "input_nk": [
+      9240
+    ],
+    "block_ids_sha256": [
+      "bbd330b12e8159e117376ef24fa106413bc9fc18032a0d43e95c5dae5e47953f"
+    ],
+    "token_indices_sha256": [
+      "f84873d20f9ef94a93c0f1f16a52c44ceeff391173489bd644a8ed9f19899c3f"
+    ],
+    "history_position_replay": "controlled: original positions 4096..5115; Track A persisted only history-mask hashes",
+    "recent_position_replay": "original positions 24576..28671",
+    "num_obj_ptr_tokens": 28,
+    "precision": "FP32",
+    "tf32": false,
+    "selector_cost_ms": 0,
+    "output_shape": [
+      4096,
+      1,
+      256
+    ],
+    "output_sha256": "e66c79502e13ab764fdfa4a052abee6a86b5b6c94a3d2a1478c8a3aed11370ce",
+    "onnx_bytes": 27938043,
+    "onnx_sha256": "e082824959d92fea4c2ec6c6b6900de2e5c131bcdafa9464f5efb2e1473607ef"
+  },
+  {
+    "case_id": "single_U50_pre",
+    "config": "U50",
+    "level": "single_cross_attention",
+    "path": "prepared",
+    "source_sequence": "bike-packing",
+    "source_frame": 7,
+    "source_obj_idx": 0,
+    "source_object_id": 1,
+    "budgets": [
+      128
+    ],
+    "nk": [
+      7192
+    ],
+    "input_nk": [
+      7192
+    ],
+    "block_ids_sha256": [
+      "17d712ab8732a667794fcb0cafc3da233092896ede9bc0a485c5a7943998ffda"
+    ],
+    "token_indices_sha256": [
+      "55be26e2aafa67c8a8bc26f453a6a35985c01216d279a002e2d701f06c9a5558"
+    ],
+    "history_position_replay": "controlled: original positions 4096..5115; Track A persisted only history-mask hashes",
+    "recent_position_replay": "original positions 24576..28671",
+    "num_obj_ptr_tokens": 28,
+    "precision": "FP32",
+    "tf32": false,
+    "selector_cost_ms": 0,
+    "output_shape": [
+      4096,
+      1,
+      256
+    ],
+    "output_sha256": "70690599b3cde2cb87b1620e7077f2531262a9e15d53c2153b1a8d7ac7244b3a",
+    "onnx_bytes": 23743739,
+    "onnx_sha256": "8e8445a04e2eb422feefafa46154713874293f3b73de7495a60a3b7d0c83e2a3"
+  },
+  {
+    "case_id": "single_U50_prep",
+    "config": "U50",
+    "level": "single_cross_attention",
+    "path": "gather_pack_projection",
+    "source_sequence": "bike-packing",
+    "source_frame": 7,
+    "source_obj_idx": 0,
+    "source_object_id": 1,
+    "budgets": [
+      128
+    ],
+    "nk": [
+      7192
+    ],
+    "input_nk": [
+      9240
+    ],
+    "block_ids_sha256": [
+      "17d712ab8732a667794fcb0cafc3da233092896ede9bc0a485c5a7943998ffda"
+    ],
+    "token_indices_sha256": [
+      "55be26e2aafa67c8a8bc26f453a6a35985c01216d279a002e2d701f06c9a5558"
+    ],
+    "history_position_replay": "controlled: original positions 4096..5115; Track A persisted only history-mask hashes",
+    "recent_position_replay": "original positions 24576..28671",
+    "num_obj_ptr_tokens": 28,
+    "precision": "FP32",
+    "tf32": false,
+    "selector_cost_ms": 0,
+    "output_shape": [
+      4096,
+      1,
+      256
+    ],
+    "output_sha256": "1e3cfaee6ddd07dc16354a1177215364470b2abd4c349f1f1b25055e8f2b332b",
+    "onnx_bytes": 23801541,
+    "onnx_sha256": "6ac1df1bac36bb1b78dbc08233fa7b5e69df30985751e9215cb1dc1867c9596a"
+  }
+]

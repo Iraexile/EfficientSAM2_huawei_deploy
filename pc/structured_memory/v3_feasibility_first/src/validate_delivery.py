@@ -88,13 +88,29 @@ def main() -> None:
     checks["selection_event_archives_complete_and_verified"] = compression_valid and compression["archive_count"] == expected_selection_events
 
     hardware = json.loads((ROOT / "results/validation/hardware/connection.json").read_text(encoding="utf-8"))
+    measured = hardware["status"] == "MEASURED_WITH_LIMITATIONS"
     checks["hardware_state_explicit"] = (
-        hardware["status"] in ("BLOCKED", "READY_FOR_EXPLICIT_DEVICE_RUN")
+        hardware["status"] in ("BLOCKED", "READY_FOR_EXPLICIT_DEVICE_RUN", "MEASURED_WITH_LIMITATIONS")
         and not hardware["historical_results_promoted_to_current"]
         and not hardware["gpu_substitution_used"]
     )
     if hardware["status"] == "BLOCKED":
         checks["blocked_hardware_not_claimed_as_measured"] = not hardware["cpu_new_measurements_run"] and not hardware["npu_new_measurements_run"]
+    if measured:
+        track_b_path = ROOT / "results/validation/hardware/track_b_acceptance.json"
+        track_b = json.loads(track_b_path.read_text(encoding="utf-8")) if track_b_path.is_file() else {"status": "MISSING"}
+        checks["track_b_cpu_matrix_and_outputs_validated"] = (
+            track_b.get("status") == "PASS"
+            and track_b.get("cpu_smoke_cases_valid") == 16
+            and track_b.get("all_cpu_outputs_pc_validated") is True
+            and set(track_b.get("cpu_complete_pair_ids", [])) == set(track_b.get("cpu_expected_pair_ids", []))
+        )
+        checks["track_b_scope_limits_explicit"] = (
+            track_b.get("online_selector_speedup_claimed") is False
+            and track_b.get("end_to_end_davis_speedup_claimed") is False
+            and track_b.get("internal_padding_claimed_absent") is False
+            and track_b.get("theoretical_flops_used_as_latency") is False
+        )
 
     report = {
         "status": "PASS" if all(checks.values()) else "FAIL",
@@ -109,7 +125,20 @@ def main() -> None:
     }
     write_json(ROOT / "results/validation/delivery_validation.json", report)
 
-    core_files = REQUIRED_REPORTS + [
+    track_b_core = [
+        "manifests/track_b_evidence.json",
+        "results/validation/hardware/track_b_acceptance.json",
+        "results/validation/hardware/track_b_export_manifest.json",
+        "results/validation/hardware/track_b_model_manifest.csv",
+        "results/validation/hardware/device_execution_environment.json",
+        "results/validation/hardware/onnx_validation.csv",
+        "results/analysis/track_b/smoke_summary.csv",
+        "results/analysis/track_b/performance_summary.csv",
+        "results/analysis/track_b/paired_rounds.csv",
+        "results/analysis/track_b/pair_decisions.csv",
+        "results/analysis/track_b/device_output_validation.csv",
+    ] if measured else []
+    core_files = REQUIRED_REPORTS + track_b_core + [
         "EXPERIMENT_PROTOCOL.md", "configs/protocol.json", "manifests/dataset_manifest.json",
         "manifests/evaluation_source.json", "manifests/evidence_compression.json",
         "results/analysis/config_summary.csv", "results/analysis/paired_video_metrics.csv",

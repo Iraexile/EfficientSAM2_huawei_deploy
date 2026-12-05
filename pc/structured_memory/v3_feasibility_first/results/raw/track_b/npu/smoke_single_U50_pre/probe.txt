@@ -1,0 +1,22 @@
+DEVICE_ENUM rc=0 count=1
+DEVICE id=8987859593747354028 name=HIAI_F name_rc=0 type=3 type_rc=0
+MODEL bytes=12118187 INPUT count=4 selected=8987859593747354028
+LOAD compilation=0x5abc4976c0 ms=0.004
+SET_DEVICE rc=0
+FALLBACK_DISABLED rc=0
+PROFILING deferred: first-run runtime Maintain(HIAI_MAINT_PROFLING) failed
+BUILD rc=0 ms=22.214
+RSS stage=after_build vmrss_kb=144180 vmhwm_kb=147292
+EXECUTOR ptr=0x5abc497c00
+IO input_count=4 rc=0 output_count=1 rc=0
+INPUT 0 bytes=4194304 expected=4194304 dtype=11 size_rc=0
+INPUT 1 bytes=4194304 expected=4194304 dtype=11 size_rc=0
+INPUT 2 bytes=1841152 expected=1841152 dtype=11 size_rc=0
+INPUT 3 bytes=1841152 expected=1841152 dtype=11 size_rc=0
+OUTPUT_DESC 0 bytes=4194304 dtype=11 size_rc=0
+PREDICT rc=0 ms=2459.536
+OUTPUT 0 bytes=4194304 saved=1
+WARM iter=0 rc=0 ms=2576.350
+WARM_SUMMARY n=1 mean=2576.350 p50=2576.350 p90=2576.350 min=2576.350 max=2576.350
+RSS stage=after_warm vmrss_kb=141112 vmhwm_kb=147292
+CANN_PROBE_EXIT=0

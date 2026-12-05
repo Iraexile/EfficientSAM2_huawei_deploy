@@ -1,0 +1,23 @@
+BUILD backend=CPU fp16=false threads=4 status=0 ms=48.839
+RSS stage=after_build vmrss_kb=196348 vmhwm_kb=672504
+INPUT index=0 name=curr dtype=43 bytes=4194304 shape=4096,1,256,
+INPUT index=1 name=curr_pos dtype=43 bytes=4194304 shape=4096,1,256,
+INPUT index=2 name=memory0 dtype=43 bytes=2365440 shape=9240,1,64,
+INPUT index=3 name=memory_pos0 dtype=43 bytes=2365440 shape=9240,1,64,
+SAMPLE phase=warmup iteration=0 status=0 ms=584.841
+RSS stage=after_first_predict vmrss_kb=697472 vmhwm_kb=697472
+SAMPLE phase=warmup iteration=1 status=0 ms=431.131
+SAMPLE phase=formal iteration=0 status=0 ms=461.399
+SAMPLE phase=formal iteration=1 status=0 ms=476.304
+SAMPLE phase=formal iteration=2 status=0 ms=460.596
+SAMPLE phase=formal iteration=3 status=0 ms=445.348
+SAMPLE phase=formal iteration=4 status=0 ms=449.735
+SAMPLE phase=formal iteration=5 status=0 ms=429.419
+SAMPLE phase=formal iteration=6 status=0 ms=430.898
+SAMPLE phase=formal iteration=7 status=0 ms=430.108
+SAMPLE phase=formal iteration=8 status=0 ms=509.740
+SAMPLE phase=formal iteration=9 status=0 ms=433.928
+COMPARE output=output max_abs=2.4586916e-07 relative_l2=1.88702896e-07 violations=0 total=1048576 nonfinite=0 atol=1e-4 rtol=1e-4
+RSS stage=after_samples vmrss_kb=687148 vmhwm_kb=697472
+HARDWARE_EXECUTION backend=CPU scope=ModelPredict excludes_input_load_and_build includes_exported_graph_ops exit_code=0
+TRACK_B_CPU_EXIT=0

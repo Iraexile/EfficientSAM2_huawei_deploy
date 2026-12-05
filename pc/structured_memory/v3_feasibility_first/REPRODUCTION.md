@@ -2,11 +2,11 @@
 
 ## 1. 固定身份与范围
 
-- 基准 Commit：`8e238e8c71d9b0264f537aaf2cf9383b8b6857a1`。
+- Track B 继续执行基准 Commit：`c257b680359d5ed9834bb631a550926ab11e8558`。
 - 分支：`research/v3-feasibility-first`。
 - 协议：`EXPERIMENT_PROTOCOL.md`；机器可读配置：`configs/protocol.json`。
 - 质量：DAVIS 2017 Semi-supervised 480p Val 30 视频，G0/E0/U50/D2/D3/D1/D4。
-- 硬件：Mate 80 / Kirin 9020 CPU/NPU；无真实连接时标记 BLOCKED，不使用 GPU 代替。
+- 硬件：Mate 80 / Kirin 9020 CPU/NPU；只使用真实设备测量，不以 GPU 或理论 FLOPs 替代。
 - 保留 MVP01–MVP04 历史结论，不在本轮全面复测 SVD、QUEST、Prefetch、缓存或 Temporal Reuse。
 
 所有命令从仓库根目录 `C:/Users/hp/EfficientSAM2` 执行。模型运行使用 `pc/.venv/Scripts/python.exe`；数据与官方评价使用受管 `python`。大型数据、预测、依赖和 Tensor 不提交 Git。
@@ -133,15 +133,69 @@ python pc/structured_memory/v3_feasibility_first/src/analyze_track_a.py
 
 三个范围均使用官方 semi-supervised 的 `void_pixels=None` 语义。统计以视频为单位，10,000 次配对 Bootstrap，seed=20261204。官方全局对象宏平均与视频宏平均严格分开。理论 FLOPs 不替代设备时间。
 
-## 7. Track B 连接与资产审计
+## 7. Track B 固定 ID 真机重放
+
+### 7.1 导出、转换与静态对拍
 
 ```bash
-python pc/structured_memory/v3_feasibility_first/src/audit_hardware.py
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_feasibility_first/src/export_track_b.py \
+  --cases single_E0_pre,single_D1_pre,single_D2_pre,single_U50_pre,single_U50_prep,full_E0_pre,full_U50_pre,full_U50_prep,full_D3_pre,full_D3_prep,full_D4_pre,full_D4_prep,full_D2_pre,full_D2_prep,full_D1_pre,full_D1_prep
+
+wsl.exe -d Ubuntu -- bash -lc "bash /mnt/c/Users/hp/EfficientSAM2/pc/structured_memory/v3_feasibility_first/src/convert_track_b_wsl.sh"
+wsl.exe -d Ubuntu -- bash -lc "bash /mnt/c/Users/hp/EfficientSAM2/pc/structured_memory/v3_feasibility_first/src/convert_track_b_npu_wsl.sh"
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_feasibility_first/src/validate_onnx_track_b.py
+python pc/structured_memory/v3_feasibility_first/src/manifest_track_b_models.py
 ```
 
-该命令实际调用 HDC `list targets`，保存退出码、目标数量、输出哈希和既有资产哈希，不公开设备序列号。空目标列表时 CPU/NPU 均为 BLOCKED，历史 CANN/MindSpore Lite/P1/P4 资产只作背景，不晋升为本轮紧凑 Shape 性能结果。
+大型 ONNX/MS/OMC、输入和输出 Tensor 不提交 Git；形状、Block ID/Token Index 哈希、输出哈希和模型完整 SHA-256 分别保存在 `results/validation/hardware/track_b_export_manifest.json` 与 `track_b_model_manifest.csv`。Block IDs 来自 Track A `bike-packing` F7 object 1。Track A 没有保存 history SMR mask 位置，因此统一使用受控 history positions 4096..5115；这不是完整在线 DAVIS Trace 等价重放。
 
-设备可用后，仍须先通过数值正确性，再按协议执行真实紧凑连续 K/V、零在线 Selector、固定 ID、单层与串行四层、预准备与完整数据准备分离、ABBA/3 轮/原则上每轮 10 样本，并保存原始计时、频率和温度。
+### 7.2 签名应用与传输通道
+
+```bash
+python pc/structured_memory/v3_feasibility_first/src/app_adapter.py
+powershell.exe -NoProfile -Command "& 'C:\Users\hp\EfficientSAM2\experiments\build_diag_hap.bat'"
+"D:/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe" install -r entry/build/default/outputs/default/entry-default-signed.hap
+"D:/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe" rport tcp:8718 tcp:8718
+python pc/structured_memory/v3_feasibility_first/src/cpu_device_server.py
+```
+
+服务启动后保持运行，在另一终端准备并执行 smoke/ABBA。`run_cpu_pair.py` 自动选择唯一 USB 目标、启动 `TrackBCpuAbility`、等待回收并检查退出码和输出；不要为了清队列对同端口执行 `fport`。
+
+```bash
+python pc/structured_memory/v3_feasibility_first/src/prepare_cpu_queue.py \
+  --cases single_E0_pre,single_D1_pre,single_D2_pre,single_U50_pre,single_U50_prep,full_E0_pre,full_U50_pre,full_U50_prep,full_D3_pre,full_D3_prep,full_D4_pre,full_D4_prep,full_D2_pre,full_D2_prep,full_D1_pre,full_D1_prep --smoke
+# 准备上述 smoke 后，启动一次 TrackBCpuAbility，16 组全部回收并验证后再执行正式配对。
+"D:/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe" shell "aa force-stop com.example.efficientsam2; aa start -a TrackBCpuAbility -b com.example.efficientsam2"
+
+python pc/structured_memory/v3_feasibility_first/src/run_cpu_pair.py --cases single_E0_pre,single_U50_pre --tag single_u50
+python pc/structured_memory/v3_feasibility_first/src/run_cpu_pair.py --cases full_E0_pre,full_U50_pre --tag full_u50_pre
+python pc/structured_memory/v3_feasibility_first/src/run_cpu_pair.py --cases full_E0_pre,full_U50_prep --tag full_u50_prep
+```
+
+其余 tag 为 `single_u50_prep`、`single_d1`、`single_d2`、`full_d3_pre/prep`、`full_d4_pre/prep`、`full_d2_pre/prep`、`full_d1_pre/prep`；均以 `full_E0_pre`（单层则以 `single_E0_pre`）为 A，候选为 B。每轮 A/B/B/A，3 轮，每作业 2 warmup + 10 formal；结果目录由 tag 隔离，不覆盖。
+
+NPU 使用同一签名应用已有 `NpuCannSuiteAbility`，端口 8717；与 CPU 测量不能同时争用设备：
+
+```bash
+"D:/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe" rport tcp:8717 tcp:8717
+python pc/structured_memory/v3_feasibility_first/src/npu_device_server.py
+# 另一终端：先 smoke，数值通过后再 ABBA。
+python pc/structured_memory/v3_feasibility_first/src/run_npu_queue.py --cases single_U50_pre --tag initial --smoke
+python pc/structured_memory/v3_feasibility_first/src/run_npu_queue.py --cases full_E0_pre,full_U50_pre --tag full_u50_pre --pair --warm 10
+```
+
+NPU 的冷 Predict 与 warm-run 样本分离。`HIAI_FALLBACK_DISABLED`、Build/RunSync 和回收输出对拍必须同时通过；OMG 转换成功本身不构成有效设备性能。
+
+### 7.3 统计、权限边界与恢复应用
+
+```bash
+python pc/structured_memory/v3_feasibility_first/src/audit_track_b_device.py
+python pc/structured_memory/v3_feasibility_first/src/analyze_track_b.py
+python pc/structured_memory/v3_feasibility_first/src/generate_track_b_reports.py
+python pc/structured_memory/v3_feasibility_first/src/app_adapter.py --restore
+```
+
+普通 shell 对温度和 CPU 频率节点返回 Permission denied，报告为 NOT AVAILABLE；不声称锁频。探针只能观察输入/输出与执行接口，不能证明内部无 Padding、全部内部算子精度或纯算子放置。最终恢复适配前的应用文件字节，canonical Track B 源码仍保留在本目录。
 
 ## 8. 交付与提交
 
@@ -151,10 +205,13 @@ python pc/structured_memory/v3_feasibility_first/src/audit_hardware.py
 - `V3_FEASIBILITY_B_HARDWARE.md`
 - `V3_FEASIBILITY_C_JOINT_DECISION.md`
 
-完成统计后生成 Track A/C 报告，并执行跨文件验收：
+完成统计后生成 Track A/C 报告、硬件 B/C 报告、最终证据清单，并执行跨文件验收：
 
 ```bash
 python pc/structured_memory/v3_feasibility_first/src/generate_core_reports.py
+python pc/structured_memory/v3_feasibility_first/src/analyze_track_b.py
+python pc/structured_memory/v3_feasibility_first/src/generate_track_b_reports.py
+python pc/structured_memory/v3_feasibility_first/src/finalize_track_b.py
 python pc/structured_memory/v3_feasibility_first/src/validate_delivery.py
 ```
 
