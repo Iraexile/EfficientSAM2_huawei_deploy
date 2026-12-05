@@ -1,0 +1,22 @@
+{
+  "event": "B1 formal queue interruption and resume",
+  "observed_formal_suites_complete": 20,
+  "observed_total_formal_suites": 38,
+  "host_application_errors": 0,
+  "device_connection": "6XE0225B05030865 remained visible",
+  "reverse_port_before_recovery": "hdc fport ls returned [Empty]",
+  "foreground_application_text": "SUITE_ERROR Failed to connect to the server",
+  "recovery": [
+    "kept every completed probe and sample CSV",
+    "restored hdc reverse tcp:8720 mapping",
+    "prepared exactly 18 unfinished formal suites with --resume --no-memory",
+    "restarted the Ability only after confirming SUITE_ERROR and no active measurement"
+  ],
+  "raw_ui_dumps_retained_locally_not_published": [
+    "b1_stall_layout.json",
+    "b1_resume_layout.json"
+  ],
+  "reason_for_excluding_raw_ui_dumps": "They contain unrelated personal launcher text; no model evidence is removed.",
+  "completed_suite_results_repeated": false,
+  "phase_a_modified": false
+}

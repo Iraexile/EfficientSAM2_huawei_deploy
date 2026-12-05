@@ -1,0 +1,26 @@
+#include <algorithm>
+#include <chrono>
+#include <cmath>
+#include <cstdint>
+#include <cstdio>
+#include <cstring>
+#include <fstream>
+#include <string>
+#include <utility>
+#include <vector>
+namespace {
+double MNow(){return std::chrono::duration<double,std::milli>(std::chrono::steady_clock::now().time_since_epoch()).count();}
+bool MRead(const std::string&p,void*d,size_t n){std::ifstream f(p,std::ios::binary);return f&&f.read((char*)d,n).gcount()==std::streamsize(n);}
+struct Entry{int frame;bool cond;std::vector<float> feat,ptr;};
+float BRound(float f){uint32_t u;memcpy(&u,&f,4);u+=0x7fffu+((u>>16)&1u);u&=0xffff0000u;float r;memcpy(&r,&u,4);return r;}
+void Sine(const std::vector<double>&pos,std::vector<float>*out){out->resize(pos.size()*256);for(size_t n=0;n<pos.size();n++)for(int i=0;i<128;i++){double dt=pow(10000.0,2.0*(i/2)/128.0),pe=pos[n]/dt;(*out)[n*256+i]=float(sin(pe));(*out)[n*256+128+i]=float(cos(pe));}}
+struct Glue{std::vector<float> posTok,tpos,W,B;std::vector<Entry> bank;
+    void Assemble(int k,std::vector<float>*memory,std::vector<float>*memoryPos){int npm=std::min(k-1,6),npp=std::min(k-1,15);size_t nt=4096ULL*(1+npm),np=1+npp,N=nt+4*np;memory->resize(N*64);memoryPos->resize(N*64);size_t row=0;auto put=[&](const Entry&e,int ti){memcpy(memory->data()+row*64,e.feat.data(),4096*64*4);for(size_t t=0;t<4096;t++)for(size_t c=0;c<64;c++)(*memoryPos)[(row+t)*64+c]=posTok[t*64+c]+tpos[ti*64+c];row+=4096;};put(bank[0],6);std::vector<const Entry*>prev;for(auto&e:bank)if(!e.cond&&e.frame<k)prev.push_back(&e);for(size_t i=prev.size()>6?prev.size()-6:0;i<prev.size();i++)put(*prev[i],(k-prev[i]->frame)-1);std::vector<std::pair<int,const std::vector<float>*>>ptrs;ptrs.push_back({k,&bank[0].ptr});size_t start=prev.size()>15?prev.size()-15:0;for(size_t i=prev.size();i-->start;)ptrs.push_back({k-prev[i]->frame,&prev[i]->ptr});std::vector<double>positions;for(auto&p:ptrs)positions.push_back(p.first/15.0);std::vector<float>pe;Sine(positions,&pe);for(size_t n=0;n<ptrs.size();n++){for(int j=0;j<4;j++)memcpy(memory->data()+(row+n*4+j)*64,ptrs[n].second->data()+j*64,64*4);for(int j=0;j<4;j++)for(int o=0;o<64;o++){double acc=B[o];for(int x=0;x<256;x++)acc+=double(W[o*256+x])*pe[n*256+x];(*memoryPos)[(row+n*4+j)*64+o]=float(acc);}}row+=4*ptrs.size();}
+    int Compare(int k,const std::string&dir,const std::vector<float>&mem,const std::vector<float>&pos){for(int which=0;which<2;which++){char p[256];snprintf(p,256,"%s/f%02d_in_memory%s.bin",dir.c_str(),k,which?"_pos":"");std::vector<float>ref(mem.size());if(!MRead(p,ref.data(),ref.size()*4))return 1;auto&v=which?pos:mem;size_t bad=0,nf=0;double mx=0,d2=0,r2=0;for(size_t i=0;i<ref.size();i++){if(!std::isfinite(v[i])||!std::isfinite(ref[i])){nf++;continue;}double d=std::fabs(double(v[i])-ref[i]);mx=std::max(mx,d);d2+=d*d;r2+=double(ref[i])*ref[i];if(d>1e-4+1e-4*std::fabs(double(ref[i])))bad++;}std::printf("MM_COMPARE frame=%d output=%s max_abs=%.9g relative_l2=%.9g violations=%zu total=%zu nonfinite=%zu\n",k,which?"memory_pos":"memory",mx,r2?sqrt(d2/r2):0.0,bad,ref.size(),nf);if(bad||nf)return 2;}return 0;}
+};
+}
+int RunMemoryManagement(const std::string&dir,const std::string&csvPath,int warmup,int formal){Glue g;g.posTok.resize(4096*64);g.tpos.resize(7*64);g.W.resize(64*256);g.B.resize(64);std::vector<float>raw(4096*64),bank(18*4096*64),ptr(18*256),mp(64*4096);if(!MRead(dir+"/bank_features.bin",bank.data(),bank.size()*4)||!MRead(dir+"/bank_pointers.bin",ptr.data(),ptr.size()*4)||!MRead(dir+"/maskmem_pos_enc.bin",mp.data(),mp.size()*4)||!MRead(dir+"/const_maskmem_tpos_enc.bin",g.tpos.data(),g.tpos.size()*4)||!MRead(dir+"/const_obj_ptr_tpos_proj_w.bin",g.W.data(),g.W.size()*4)||!MRead(dir+"/const_obj_ptr_tpos_proj_b.bin",g.B.data(),g.B.size()*4))return 3;for(size_t t=0;t<4096;t++)for(size_t c=0;c<64;c++)g.posTok[t*64+c]=mp[c*4096+t];for(int f=0;f<18;f++){Entry e;e.frame=f;e.cond=f==0;e.feat.assign(bank.begin()+f*4096*64,bank.begin()+(f+1)*4096*64);e.ptr.assign(ptr.begin()+f*256,ptr.begin()+(f+1)*256);g.bank.push_back(std::move(e));}
+    std::ofstream csv(csvPath,std::ios::trunc);csv<<"component,frame,phase,iteration,ms\n";int rc=0;for(int frame:{1,4,7,17}){std::vector<float>mem,pos;g.Assemble(frame,&mem,&pos);rc=g.Compare(frame,dir,mem,pos);if(rc)return rc;for(int i=0;i<warmup+formal;i++){bool form=i>=warmup;double st=MNow();std::vector<float>m,p;g.Assemble(frame,&m,&p);double ms=MNow()-st;int it=form?i-warmup:i;csv<<"memory_management,"<<frame<<','<<(form?"formal":"warmup")<<','<<it<<','<<ms<<'\n';csv.flush();std::printf("MM_SAMPLE frame=%d phase=%s iteration=%d ms=%.3f\n",frame,form?"formal":"warmup",it,ms);}}
+    // Independent BF16 rounding + tokenization + bank append diagnostic, not an E2E sum.
+    raw.assign(4096*64,0.1234567f);for(int i=0;i<warmup+formal;i++){bool form=i>=warmup;double st=MNow();std::vector<Entry>b;Entry e;e.frame=0;e.cond=true;e.feat.resize(raw.size());for(size_t j=0;j<raw.size();j++)e.feat[j]=BRound(raw[j]);e.ptr.assign(256,0.0f);b.push_back(std::move(e));double ms=MNow()-st;int it=form?i-warmup:i;csv<<"bank_append_bf16,0,"<<(form?"formal":"warmup")<<','<<it<<','<<ms<<'\n';csv.flush();if(b[0].feat[0]!=BRound(raw[0]))rc=4;}
+    std::printf("MM_EXIT=%d scope=legacy_real_bank_glue no_module_sum=1\n",rc);return rc;}

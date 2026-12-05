@@ -128,3 +128,83 @@ python pc/structured_memory/v3_practical_u50/src/validate_phase_b.py
 ```
 
 Train 官方评价通过独立的六视频 `train.txt` 限制范围，官方 evaluator 源码不变；Windows 仅沿用帧 ID 路径兼容适配。预测 PNG、闭环大 Tensor 和评价工作区只保留在本地；提交包含脚本、协议、报告及可提交的 CSV/JSON 证据。所有质量数值来自同一 MVP05 适配器，不与旧适配器结果无条件混报。
+
+
+## 8. Phase B.1：在线 Selector 成本与性能波动诊断
+
+冻结协议为 `configs/b1_protocol.json`，基准 Commit `0da23b3c886de4014e0b6e1ada7734b9c429d5b4`。四个正式 Case、四层、S64、Top-128、FP32、CPU 4 线程及 `atol=rtol=1e-4` 均不得中途修改。Phase A FAIL 保持不变，本阶段不进入完整 Phase C。
+
+### 8.1 导出、ORT 对拍与 MS 转换
+
+```bash
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/export_b1.py
+wsl.exe -d Ubuntu -- bash -lc "bash /mnt/c/Users/hp/EfficientSAM2/pc/structured_memory/v3_practical_u50/src/convert_b1_wsl.sh"
+```
+
+每个 Case／层包含 14 个图，共 224 个。`results/b1/export_manifest.json` 记录输入 Shape、ONNX SHA-256、ORT 检查、S64 IDs 哈希及动态输入 alternate 检查。大型模型和 Tensor 不提交，只保留 Manifest 与可提交原始计时证据。
+
+### 8.2 签名应用、队列与正式测量
+
+```bash
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/app_adapter.py
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/b1_app_adapter.py
+powershell.exe -NoProfile -Command "& 'C:\Users\hp\EfficientSAM2\experiments\build_diag_hap.bat'"
+"D:/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe" install -r entry/build/default/outputs/default/entry-default-signed.hap
+"D:/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe" rport tcp:8720 tcp:8720
+python pc/structured_memory/v3_practical_u50/src/prepare_b1_memory.py
+python pc/structured_memory/v3_practical_u50/src/prepare_b1_queue.py --resume --no-memory
+python pc/structured_memory/v3_practical_u50/src/b1_device_server.py
+```
+
+服务保持运行，手机解锁且 B.1 Ability 位于前台，在另一终端执行：
+
+```bash
+python pc/structured_memory/v3_practical_u50/src/run_b1_device.py 7200
+```
+
+断点恢复先确认 `hdc fport ls` 中 8720 反向映射存在，再执行 `prepare_b1_queue.py --resume --no-memory`。只有设备端已不再执行时才重启 Ability；若仅是主机等待进程退出而手机仍运行，使用 `run_b1_device.py 7200 --attach`，不得重复启动测量。已完成探针不覆盖，未完成套件重跑，失败界面与原始错误保存在 `results/failures/`。
+
+轻量算子每作业 2 warmup＋20 formal；P0/P1 与 A0/A3 为 3 轮 ABBA、每作业 2 warmup＋10 formal。所有 warmup/formal 均保留。组合 Selector 与 P0/P1 是完整图实测，不以独立算子耗时相加替代。
+
+### 8.3 独立新进程 P0/P1 内存对照
+
+含 PID 证据的 HAP 构建并安装后，执行：
+
+```bash
+python pc/structured_memory/v3_practical_u50/src/run_b1_memory_pairs.py
+```
+
+32 个单变体套件分别 force-stop／start；每份探针必须恰好一个 PID，同层 P0/P1 PID 必须不同。延迟使用同进程 ABBA 的 `p01_*`，VmHWM 只使用这些独立新进程，避免高水位相互污染。
+
+### 8.4 分析、报告与严格验收
+
+```bash
+python pc/structured_memory/v3_practical_u50/src/analyze_b1_variability.py
+python pc/structured_memory/v3_practical_u50/src/analyze_b1.py
+python pc/structured_memory/v3_practical_u50/src/analyze_b1_environment.py
+python pc/structured_memory/v3_practical_u50/src/validate_b1.py
+python pc/structured_memory/v3_practical_u50/src/write_b1_reports.py
+```
+
+严格验收要求 74 个套件：4 smoke、16 kernels、16 P0/P1 ABBA、32 独立进程内存、4 同进程 A0/A3、旧模块与 Memory Management。输出三份核心报告：
+
+- `MVP05_B1_CPU_INFERENCE_COST_BREAKDOWN.md`
+- `MVP05_B1_S64_INDIVIDUAL_KERNEL_LATENCY_BREAKDOWN.md`
+- `MVP05_B1_PERFORMANCE_VARIABILITY_SELECTOR_BUDGET.md`
+
+P0/P1 逻辑字节仅是增量图张量读写边界，不是 DRAM 流量。四层在线开销算术合计只作预算诊断，不是串行在线闭环或 E2E 实测。温度、loadavg 与 `/proc/stat` 不可读时如实标记；应用可见的瞬时 CPU 频率不构成锁频证据。
+
+### 8.5 恢复应用入口
+
+```bash
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/b1_app_adapter.py --restore
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/app_adapter.py --restore
+```
+
+
+### 8.6 本轮执行异常与最终验收
+
+- 正式队列曾在 20/38 时因应用退到后台且 8720 USB 反向映射丢失而停止。保留全部完成结果后，仅续跑剩余 18 个套件；不含个人信息的诊断见 `results/failures/b1_stall_diagnostic.json`。
+- `modules_legacy` 首次因旧资产 `in_*.bin` 未被打包而在 Predict 前退出，未接受任何计时。失败探针保存在 `results/failures/modules_legacy_attempt1/`；打包规则修正后单套重测通过。
+- Memory Management 首版探针缺少非有限值计数。补充 `nonfinite` 检查后单套重测，帧 1/4/7/17 的 Memory／Position 均零违规、零非有限值；旧证据保存在 `results/failures/memory_management_incomplete_nonfinite_attempt1/`。
+- 最终严格验收为 PASS：74 个套件、148 份原始证据 SHA 记录、7,604 条 warmup/formal 样本。汇总样本见 `results/b1/device_raw_samples.csv`，验收状态见 `results/b1/strict_validation.json`。没有过滤不利样本，Phase A FAIL 不变，未进入完整 Phase C。

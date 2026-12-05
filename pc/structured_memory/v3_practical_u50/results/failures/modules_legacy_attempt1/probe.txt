@@ -1,0 +1,18 @@
+B1_SUITE models=7 jobs=7 warmup=2 formal=10 threads=4 backend=CPU fp16=false marker=signed_app
+PROCESS stage=process_start vmrss_kb=171208 vmhwm_kb=1211764 threads=31
+SCHED stage=process_start e.efficientsam2 (44350, #threads: 31) | ------------------------------------------------------------------- | se.exec_start                                :             0.000000 | se.vruntime                                  :             0.000000 | se.sum_exec_runtime                          :         47843.204037 | se.nr_migrations                             :                    0 | se.statistics.sum_sleep_runtime              :        610734.750907 | se.statistics.wait_start                     :             0.000000 | 
+LOADAVG unavailable errno=13
+PROC_STAT unavailable errno=13
+TEMP path=/sys/class/thermal/thermal_zone0/temp unavailable errno=13
+TEMP path=/sys/devices/virtual/thermal/thermal_zone0/temp unavailable errno=13
+CPU_FREQ stage=process_start cpu=0 value=980000
+CPU_FREQ stage=process_start cpu=1 value=980000
+CPU_FREQ stage=process_start cpu=2 value=980000
+CPU_FREQ stage=process_start cpu=3 value=980000
+CPU_FREQ stage=process_start cpu=4 value=418000
+CPU_FREQ stage=process_start cpu=5 value=418000
+CPU_FREQ stage=process_start cpu=6 value=418000
+CPU_FREQ stage=process_start cpu=7 value=418000
+BUILD model=image_encoder backend=CPU fp16=false threads=4 status=0 ms=289.080
+INPUT model=image_encoder name=image runtime_dtype=43 source_dtype=float32 bytes=12582912 elements=3145728
+MVP05_B1_EXIT=5

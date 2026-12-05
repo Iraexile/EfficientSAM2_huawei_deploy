@@ -1,0 +1,194 @@
+B1_SUITE models=56 jobs=56 warmup=0 formal=1 threads=4 backend=CPU fp16=false marker=signed_app
+PROCESS stage=process_start vmrss_kb=153320 vmhwm_kb=255336 threads=32
+SCHED stage=process_start e.efficientsam2 (33008, #threads: 32) | ------------------------------------------------------------------- | se.exec_start                                :             0.000000 | se.vruntime                                  :             0.000000 | se.sum_exec_runtime                          :         14021.190644 | se.nr_migrations                             :                    0 | se.statistics.sum_sleep_runtime              :        162274.769364 | se.statistics.wait_start                     :             0.000000 | 
+TEMP path=/sys/class/thermal/thermal_zone0/temp unavailable errno=13
+TEMP path=/sys/devices/virtual/thermal/thermal_zone0/temp unavailable errno=13
+CPU_FREQ path=cpu0 value=749000
+BUILD model=L0_query_sampling backend=CPU fp16=false threads=4 status=0 ms=23.779
+INPUT model=L0_query_sampling name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+BUILD model=L0_score_k_projection_rope backend=CPU fp16=false threads=4 status=0 ms=23.978
+INPUT model=L0_score_k_projection_rope name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L0_s64_qk backend=CPU fp16=false threads=4 status=0 ms=11.580
+INPUT model=L0_s64_qk name=sampled_q runtime_dtype=43 source_dtype=float32 bytes=65536 elements=16384
+INPUT model=L0_s64_qk name=k_post runtime_dtype=43 source_dtype=float32 bytes=9461760 elements=2365440
+BUILD model=L0_softmax backend=CPU fp16=false threads=4 status=0 ms=11.304
+INPUT model=L0_softmax name=scores runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L0_block_mass_reduction backend=CPU fp16=false threads=4 status=0 ms=9.582
+INPUT model=L0_block_mass_reduction name=probabilities runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L0_top128 backend=CPU fp16=false threads=4 status=0 ms=9.479
+INPUT model=L0_top128 name=block_scores runtime_dtype=43 source_dtype=float32 bytes=1024 elements=256
+BUILD model=L0_dynamic_id_conversion backend=CPU fp16=false threads=4 status=0 ms=9.065
+INPUT model=L0_dynamic_id_conversion name=block_ids runtime_dtype=34 source_dtype=int64 bytes=512 elements=128
+BUILD model=L0_gather_pack backend=CPU fp16=false threads=4 status=0 ms=8.504
+INPUT model=L0_gather_pack name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L0_gather_pack name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L0_gather_pack name=block_ids runtime_dtype=34 source_dtype=int64 bytes=512 elements=128
+BUILD model=L0_compact_cross_attention backend=CPU fp16=false threads=4 status=0 ms=19.127
+INPUT model=L0_compact_cross_attention name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+INPUT model=L0_compact_cross_attention name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L0_compact_cross_attention name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L0_compact_cross_attention name=block_ids runtime_dtype=34 source_dtype=int64 bytes=512 elements=128
+BUILD model=L0_selector_combined backend=CPU fp16=false threads=4 status=0 ms=16.958
+INPUT model=L0_selector_combined name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+INPUT model=L0_selector_combined name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L0_selector_combined name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L0_self_attention backend=CPU fp16=false threads=4 status=0 ms=15.506
+INPUT model=L0_self_attention name=tgt runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+BUILD model=L0_ffn backend=CPU fp16=false threads=4 status=0 ms=11.727
+INPUT model=L0_ffn name=tgt runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+BUILD model=L0_p0 backend=CPU fp16=false threads=4 status=0 ms=20.491
+INPUT model=L0_p0 name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+INPUT model=L0_p0 name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L0_p0 name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L0_p1 backend=CPU fp16=false threads=4 status=0 ms=11.597
+INPUT model=L0_p1 name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+INPUT model=L0_p1 name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L0_p1 name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L1_query_sampling backend=CPU fp16=false threads=4 status=0 ms=6.357
+INPUT model=L1_query_sampling name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+BUILD model=L1_score_k_projection_rope backend=CPU fp16=false threads=4 status=0 ms=11.203
+INPUT model=L1_score_k_projection_rope name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L1_s64_qk backend=CPU fp16=false threads=4 status=0 ms=6.319
+INPUT model=L1_s64_qk name=sampled_q runtime_dtype=43 source_dtype=float32 bytes=65536 elements=16384
+INPUT model=L1_s64_qk name=k_post runtime_dtype=43 source_dtype=float32 bytes=9461760 elements=2365440
+BUILD model=L1_softmax backend=CPU fp16=false threads=4 status=0 ms=6.257
+INPUT model=L1_softmax name=scores runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L1_block_mass_reduction backend=CPU fp16=false threads=4 status=0 ms=5.845
+INPUT model=L1_block_mass_reduction name=probabilities runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L1_top128 backend=CPU fp16=false threads=4 status=0 ms=6.121
+INPUT model=L1_top128 name=block_scores runtime_dtype=43 source_dtype=float32 bytes=1024 elements=256
+BUILD model=L1_dynamic_id_conversion backend=CPU fp16=false threads=4 status=0 ms=5.596
+INPUT model=L1_dynamic_id_conversion name=block_ids runtime_dtype=34 source_dtype=int64 bytes=512 elements=128
+BUILD model=L1_gather_pack backend=CPU fp16=false threads=4 status=0 ms=5.730
+INPUT model=L1_gather_pack name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L1_gather_pack name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L1_gather_pack name=block_ids runtime_dtype=34 source_dtype=int64 bytes=512 elements=128
+BUILD model=L1_compact_cross_attention backend=CPU fp16=false threads=4 status=0 ms=14.058
+INPUT model=L1_compact_cross_attention name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+INPUT model=L1_compact_cross_attention name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L1_compact_cross_attention name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L1_compact_cross_attention name=block_ids runtime_dtype=34 source_dtype=int64 bytes=512 elements=128
+BUILD model=L1_selector_combined backend=CPU fp16=false threads=4 status=0 ms=10.692
+INPUT model=L1_selector_combined name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+INPUT model=L1_selector_combined name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L1_selector_combined name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L1_self_attention backend=CPU fp16=false threads=4 status=0 ms=12.028
+INPUT model=L1_self_attention name=tgt runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+BUILD model=L1_ffn backend=CPU fp16=false threads=4 status=0 ms=12.094
+INPUT model=L1_ffn name=tgt runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+BUILD model=L1_p0 backend=CPU fp16=false threads=4 status=0 ms=17.449
+INPUT model=L1_p0 name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+INPUT model=L1_p0 name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L1_p0 name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L1_p1 backend=CPU fp16=false threads=4 status=0 ms=12.308
+INPUT model=L1_p1 name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+INPUT model=L1_p1 name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L1_p1 name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L2_query_sampling backend=CPU fp16=false threads=4 status=0 ms=6.676
+INPUT model=L2_query_sampling name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+BUILD model=L2_score_k_projection_rope backend=CPU fp16=false threads=4 status=0 ms=14.461
+INPUT model=L2_score_k_projection_rope name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L2_s64_qk backend=CPU fp16=false threads=4 status=0 ms=6.437
+INPUT model=L2_s64_qk name=sampled_q runtime_dtype=43 source_dtype=float32 bytes=65536 elements=16384
+INPUT model=L2_s64_qk name=k_post runtime_dtype=43 source_dtype=float32 bytes=9461760 elements=2365440
+BUILD model=L2_softmax backend=CPU fp16=false threads=4 status=0 ms=8.163
+INPUT model=L2_softmax name=scores runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L2_block_mass_reduction backend=CPU fp16=false threads=4 status=0 ms=8.034
+INPUT model=L2_block_mass_reduction name=probabilities runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L2_top128 backend=CPU fp16=false threads=4 status=0 ms=8.384
+INPUT model=L2_top128 name=block_scores runtime_dtype=43 source_dtype=float32 bytes=1024 elements=256
+BUILD model=L2_dynamic_id_conversion backend=CPU fp16=false threads=4 status=0 ms=8.121
+INPUT model=L2_dynamic_id_conversion name=block_ids runtime_dtype=34 source_dtype=int64 bytes=512 elements=128
+BUILD model=L2_gather_pack backend=CPU fp16=false threads=4 status=0 ms=7.444
+INPUT model=L2_gather_pack name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L2_gather_pack name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L2_gather_pack name=block_ids runtime_dtype=34 source_dtype=int64 bytes=512 elements=128
+BUILD model=L2_compact_cross_attention backend=CPU fp16=false threads=4 status=0 ms=17.444
+INPUT model=L2_compact_cross_attention name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+INPUT model=L2_compact_cross_attention name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L2_compact_cross_attention name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L2_compact_cross_attention name=block_ids runtime_dtype=34 source_dtype=int64 bytes=512 elements=128
+BUILD model=L2_selector_combined backend=CPU fp16=false threads=4 status=0 ms=11.948
+INPUT model=L2_selector_combined name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+INPUT model=L2_selector_combined name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L2_selector_combined name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L2_self_attention backend=CPU fp16=false threads=4 status=0 ms=17.538
+INPUT model=L2_self_attention name=tgt runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+BUILD model=L2_ffn backend=CPU fp16=false threads=4 status=0 ms=13.782
+INPUT model=L2_ffn name=tgt runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+BUILD model=L2_p0 backend=CPU fp16=false threads=4 status=0 ms=19.668
+INPUT model=L2_p0 name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+INPUT model=L2_p0 name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L2_p0 name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L2_p1 backend=CPU fp16=false threads=4 status=0 ms=14.736
+INPUT model=L2_p1 name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+INPUT model=L2_p1 name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L2_p1 name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L3_query_sampling backend=CPU fp16=false threads=4 status=0 ms=8.773
+INPUT model=L3_query_sampling name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+BUILD model=L3_score_k_projection_rope backend=CPU fp16=false threads=4 status=0 ms=14.299
+INPUT model=L3_score_k_projection_rope name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L3_s64_qk backend=CPU fp16=false threads=4 status=0 ms=6.997
+INPUT model=L3_s64_qk name=sampled_q runtime_dtype=43 source_dtype=float32 bytes=65536 elements=16384
+INPUT model=L3_s64_qk name=k_post runtime_dtype=43 source_dtype=float32 bytes=9461760 elements=2365440
+BUILD model=L3_softmax backend=CPU fp16=false threads=4 status=0 ms=9.306
+INPUT model=L3_softmax name=scores runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L3_block_mass_reduction backend=CPU fp16=false threads=4 status=0 ms=8.788
+INPUT model=L3_block_mass_reduction name=probabilities runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L3_top128 backend=CPU fp16=false threads=4 status=0 ms=8.066
+INPUT model=L3_top128 name=block_scores runtime_dtype=43 source_dtype=float32 bytes=1024 elements=256
+BUILD model=L3_dynamic_id_conversion backend=CPU fp16=false threads=4 status=0 ms=6.440
+INPUT model=L3_dynamic_id_conversion name=block_ids runtime_dtype=34 source_dtype=int64 bytes=512 elements=128
+BUILD model=L3_gather_pack backend=CPU fp16=false threads=4 status=0 ms=6.545
+INPUT model=L3_gather_pack name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L3_gather_pack name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L3_gather_pack name=block_ids runtime_dtype=34 source_dtype=int64 bytes=512 elements=128
+BUILD model=L3_compact_cross_attention backend=CPU fp16=false threads=4 status=0 ms=14.326
+INPUT model=L3_compact_cross_attention name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+INPUT model=L3_compact_cross_attention name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L3_compact_cross_attention name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L3_compact_cross_attention name=block_ids runtime_dtype=34 source_dtype=int64 bytes=512 elements=128
+BUILD model=L3_selector_combined backend=CPU fp16=false threads=4 status=0 ms=13.530
+INPUT model=L3_selector_combined name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+INPUT model=L3_selector_combined name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L3_selector_combined name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L3_self_attention backend=CPU fp16=false threads=4 status=0 ms=17.409
+INPUT model=L3_self_attention name=tgt runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+BUILD model=L3_ffn backend=CPU fp16=false threads=4 status=0 ms=13.098
+INPUT model=L3_ffn name=tgt runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+BUILD model=L3_p0 backend=CPU fp16=false threads=4 status=0 ms=23.250
+INPUT model=L3_p0 name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+INPUT model=L3_p0 name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L3_p0 name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+BUILD model=L3_p1 backend=CPU fp16=false threads=4 status=0 ms=12.813
+INPUT model=L3_p1 name=q_post runtime_dtype=43 source_dtype=float32 bytes=4194304 elements=1048576
+INPUT model=L3_p1 name=k_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+INPUT model=L3_p1 name=v_pre runtime_dtype=43 source_dtype=float32 bytes=2365440 elements=591360
+PROCESS stage=all_models_built_inputs_loaded vmrss_kb=1159408 vmhwm_kb=1159408 threads=258
+SCHED stage=all_models_built_inputs_loaded e.efficientsam2 (33008, #threads: 258) | ------------------------------------------------------------------- | se.exec_start                                :             0.000000 | se.vruntime                                  :             0.000000 | se.sum_exec_runtime                          :         14028.683300 | se.nr_migrations                             :                    0 | se.statistics.sum_sleep_runtime              :        163375.144677 | se.statistics.wait_start                     :             0.000000 | 
+TEMP path=/sys/class/thermal/thermal_zone0/temp unavailable errno=13
+TEMP path=/sys/devices/virtual/thermal/thermal_zone0/temp unavailable errno=13
+CPU_FREQ path=cpu0 value=1421000
+PREDICT model=L0_query_sampling phase=primary status=0 ms=5.782
+COMPARE model=L0_query_sampling phase=primary output=output max_abs=0 relative_l2=0 violations=0 total=16384 nonfinite=0 atol=1e-4 rtol=1e-4
+COLD model=L0_query_sampling ms=5.782
+DYNAMIC_CHECK model=L0_query_sampling required=0
+PREDICT model=L0_score_k_projection_rope phase=primary status=0 ms=53.066
+COMPARE model=L0_score_k_projection_rope phase=primary output=output max_abs=0 relative_l2=0 violations=0 total=2365440 nonfinite=0 atol=1e-4 rtol=1e-4
+COLD model=L0_score_k_projection_rope ms=53.066
+DYNAMIC_CHECK model=L0_score_k_projection_rope required=0
+PREDICT model=L0_s64_qk phase=primary status=0 ms=51.838
+COMPARE model=L0_s64_qk phase=primary output=output max_abs=6.67572021e-06 relative_l2=5.61403555e-08 violations=0 total=591360 nonfinite=0 atol=1e-4 rtol=1e-4
+COLD model=L0_s64_qk ms=51.838
+DYNAMIC_CHECK model=L0_s64_qk required=0
+PREDICT model=L0_softmax phase=primary status=0 ms=11.942
+COMPARE model=L0_softmax phase=primary output=output max_abs=3.4570694e-06 relative_l2=2.53524143e-06 violations=0 total=591360 nonfinite=0 atol=1e-4 rtol=1e-4
+COLD model=L0_softmax ms=11.942
+DYNAMIC_CHECK model=L0_softmax required=0
+PREDICT model=L0_block_mass_reduction phase=primary status=0 ms=15.949
+COMPARE model=L0_block_mass_reduction phase=primary output=output max_abs=1.86264515e-09 relative_l2=9.87823892e-08 violations=0 total=256 nonfinite=0 atol=1e-4 rtol=1e-4
+COLD model=L0_block_mass_reduction ms=15.949
+DYNAMIC_CHECK model=L0_block_mass_reduction required=0
+PREDICT model=L0_top128 phase=primary status=0 ms=1.199
+COMPARE_INT model=L0_top128 phase=primary output=output different=128 total=128 exact=0
+MVP05_B1_EXIT=26

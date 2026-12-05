@@ -1,0 +1,48 @@
+{
+  "protocol_id": "V3-MVP05-B1-online-selector-cost-and-variability",
+  "base_commit": "0da23b3c886de4014e0b6e1ada7734b9c429d5b4",
+  "phase_a_fail_unchanged": true,
+  "full_phase_c_authorized": false,
+  "cases": ["bike_f07_o0", "blackswan_f25_o0", "dogsjump_f33_o2", "cows_f52_o0"],
+  "layers": [0, 1, 2, 3],
+  "selector": {
+    "method": "S64",
+    "coordinates": "for region_y,region_x in range(8): token=(8*region_y+3)*64+(8*region_x+3)",
+    "query_count": 64,
+    "block_budget": 128,
+    "block_tokens": 16,
+    "softmax_denominator": "complete post-SMR K axis",
+    "topk_tie_break": "descending score then ascending block ID; selected IDs sorted ascending"
+  },
+  "execution": {
+    "backend": "MindSpore Lite CPU",
+    "precision": "FP32",
+    "fp16": false,
+    "threads": 4,
+    "strict_atol": 0.0001,
+    "strict_rtol": 0.0001,
+    "integer_outputs": "exact equality",
+    "all_outputs_validated_before_timing": true,
+    "all_models_in_one_suite_built_before_abba": true,
+    "inputs_loaded_once_before_timing": true,
+    "timing_boundary": "OH_AI_ModelPredict only; excludes Build, file transfers, input loading and preflight",
+    "heavy_abba_rounds": 3,
+    "heavy_warmup_per_job": 2,
+    "heavy_formal_per_job": 10,
+    "light_warmup_per_job": 2,
+    "light_formal_per_job": 20,
+    "memory_management_warmup": 2,
+    "memory_management_formal": 30,
+    "raw_samples_retained": "all warmup and formal samples, all rounds and all failures"
+  },
+  "suites": {
+    "modules": "image_encoder_000, samheads_005 track, memenc_006 sigmoid, existing real serial four-layer A3, per-layer Self-Attention/Cross-Attention/FFN/data-preparation, native real-bank Memory Management",
+    "kernels": "query_sampling, score_k_projection_rope, s64_qk, softmax, block_mass_reduction, top128, dynamic_id_conversion, gather_pack, compact_cross_attention",
+    "selector_combined": "S64 query sampling through Top-128 and dynamic K/V Gather/Pack in one graph; compact Cross-Attention is measured separately and never inferred by adding independent kernels",
+    "p0_p1": "same real inputs and runtime S64 Block IDs; P0 repeats compact K Projection/RoPE, P1 gathers scoring post-RoPE K; V and output computation unchanged",
+    "variability": "all Phase A raw jobs plus same-process prebuilt A0/A3 ABBA; no sample filtering and no revision of Phase A FAIL",
+    "memory": "P0/P1 latency from same-process ABBA; VmHWM from separate fresh-process single-variant runs"
+  },
+  "module_boundary_rule": "Module measurements are diagnostics only. Their latencies must not be summed or presented as end-to-end latency.",
+  "prohibited": ["S64 coordinate or budget changes", "new DAVIS full quality run", "SVD or QUEST", "Group-wise", "Cache or Prefetch", "new GPU kernel", "full Phase C"]
+}
