@@ -1,0 +1,31 @@
+{
+  "phase": "MVP05-Phase-B",
+  "config_id": "U50-S64",
+  "subset": "train",
+  "sequence": "motorbike",
+  "object_ids": [
+    1,
+    2,
+    3
+  ],
+  "frame_count": 43,
+  "budgets": [
+    128,
+    128,
+    128,
+    128
+  ],
+  "source_sha256": {
+    "protocol": "fa8ecdb3042bad9e4961430ca3b79e0a842fb3351d1df28bffaaab7a179739ff",
+    "runner": "e47ab6163cf6f7264d733f497730f965f195f2486547d1a937fbddb3f6e18d45",
+    "adapter": "4bdfc529f0d723682c39331ea70cd039ed2e0ad80dab6ce290cc18fe66391b27",
+    "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+    "sampled_runtime": "ea33f146ba79ddd17bff6fb1b97545ca7ac599f7aff3c71fd80096b3198e038e",
+    "historical_block_selection": "99fb6e2515d404e18b82c078e73225f546d324ed6cee7f8e92e0e289f4684ad1",
+    "historical_runtime": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+    "historical_closed_loop": "015c5c45b8a1cb3b2eb88125b8f8bb226071a094c34c5822d3ff64a7da24a4c7",
+    "historical_replay": "ec5f872ab1462a2ec9342aadfb7143259883e3119af43dfa0df425b0ff5761e7"
+  },
+  "input_manifest_sha256": "2a12395fe00289f6ca536106eb054e421ad48e330ac80eb538b58206d1536d22",
+  "task_id": "MVP05B__train__U50-S64__motorbike__debac9d512311d3a"
+}

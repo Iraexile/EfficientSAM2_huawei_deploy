@@ -1,0 +1,112 @@
+{
+  "stage": "MVP05-Phase-B-train-analysis",
+  "status": "PASS",
+  "configs": [
+    "E0",
+    "U50-O1",
+    "U50-S256",
+    "U50-S64"
+  ],
+  "videos": 6,
+  "objects": 18,
+  "bootstrap": {
+    "unit": "video",
+    "resamples": 10000,
+    "seed": 20261205
+  },
+  "no_figures_generated": true,
+  "candidate_decision": {
+    "stage": "MVP05-Phase-B-Train-candidate-freeze",
+    "frozen_candidate": "U50-S64",
+    "eligible_candidates": [
+      "U50-S256",
+      "U50-S64"
+    ],
+    "train_screen_pass": true,
+    "selection_rule": "Choose S64 if it passes; otherwise S256 if it passes; otherwise no sampled Val run.",
+    "quality_threshold": "Official unrounded object-macro J and J&F each >= same-adapter E0 - 0.01",
+    "config_summary": [
+      {
+        "config_id": "E0",
+        "videos": 6,
+        "objects": 18,
+        "official_J_three_decimals": 0.87,
+        "official_JF_three_decimals": 0.914,
+        "official_J_unrounded": 0.8698584622285772,
+        "official_JF_unrounded": 0.913649614514211,
+        "delta_J_vs_E0": 0.0,
+        "delta_JF_vs_E0": 0.0,
+        "f7_J_object_macro": 0.8677147997063206,
+        "f7_JF_object_macro": 0.9114754965565388,
+        "main_qkpv_reduction_vs_E0": 0.0,
+        "selector_qk_flops": 0,
+        "selector_qk_reduction_vs_O1": NaN,
+        "quality_screen_pass": true
+      },
+      {
+        "config_id": "U50-O1",
+        "videos": 6,
+        "objects": 18,
+        "official_J_three_decimals": 0.87,
+        "official_JF_three_decimals": 0.914,
+        "official_J_unrounded": 0.8696362742382516,
+        "official_JF_unrounded": 0.9136152270814016,
+        "delta_J_vs_E0": -0.00022218799032558412,
+        "delta_JF_vs_E0": -3.438743280936851e-05,
+        "f7_J_object_macro": 0.8674833846054546,
+        "f7_JF_object_macro": 0.9114643780268322,
+        "main_qkpv_reduction_vs_E0": 0.22085172560986788,
+        "selector_qk_flops": 89690896072704,
+        "selector_qk_reduction_vs_O1": NaN,
+        "quality_screen_pass": true
+      },
+      {
+        "config_id": "U50-S256",
+        "videos": 6,
+        "objects": 18,
+        "official_J_three_decimals": 0.87,
+        "official_JF_three_decimals": 0.914,
+        "official_J_unrounded": 0.8697691183724382,
+        "official_JF_unrounded": 0.9136804421822653,
+        "delta_J_vs_E0": -8.934385613901252e-05,
+        "delta_JF_vs_E0": 3.08276680542896e-05,
+        "f7_J_object_macro": 0.8676279112589449,
+        "f7_JF_object_macro": 0.9115306570478126,
+        "main_qkpv_reduction_vs_E0": 0.22085172560986788,
+        "selector_qk_flops": 5605681004544,
+        "selector_qk_reduction_vs_O1": 0.9375,
+        "quality_screen_pass": true
+      },
+      {
+        "config_id": "U50-S64",
+        "videos": 6,
+        "objects": 18,
+        "official_J_three_decimals": 0.87,
+        "official_JF_three_decimals": 0.914,
+        "official_J_unrounded": 0.8700164102370267,
+        "official_JF_unrounded": 0.9138345400627093,
+        "delta_J_vs_E0": 0.0001579480084494822,
+        "delta_JF_vs_E0": 0.00018492554849824927,
+        "f7_J_object_macro": 0.8678911360504717,
+        "f7_JF_object_macro": 0.9116884620487254,
+        "main_qkpv_reduction_vs_E0": 0.22085172560986788,
+        "selector_qk_flops": 1401420251136,
+        "selector_qk_reduction_vs_O1": 0.984375,
+        "quality_screen_pass": true
+      }
+    ],
+    "evaluation_sha256": {
+      "E0": "ef4da7f6a92d8356c7d4ceff327f4c0741a1b16d2e970d66d361c50bdd5989e0",
+      "U50-O1": "afb9179b27a1b5fc79f8675dbc434001eb7f4e17ed435408ff51f594d0a95aaa",
+      "U50-S256": "95ef65d4294560cb494b19666c1e37d7abe1d2daaf8d7cc0b7960d8652bad871",
+      "U50-S64": "99ba8854c91e434289ad286bba466d1a914ef6b2e541308ca7dbf0a1423732cb"
+    },
+    "source_sha256": {
+      "analyzer": "b5e0d9ea6c94f7e5aad5b8e4ee643a59923b218c57b42769ab199af099aee5b4",
+      "protocol": "fa8ecdb3042bad9e4961430ca3b79e0a842fb3351d1df28bffaaab7a179739ff"
+    },
+    "val_already_run": false,
+    "completed_at_utc": "2026-12-05T11:16:12.775853+00:00"
+  },
+  "completed_at_utc": "2026-12-05T11:16:12.776860+00:00"
+}

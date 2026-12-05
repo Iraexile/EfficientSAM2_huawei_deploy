@@ -1,0 +1,192 @@
+{
+  "stage": "MVP05-Phase-B-DAVIS-val",
+  "status": "PASS",
+  "status_meaning": "Runtime/evidence correctness only; official quality is evaluated separately.",
+  "task": {
+    "phase": "MVP05-Phase-B",
+    "config_id": "U50-S64",
+    "subset": "val",
+    "sequence": "blackswan",
+    "object_ids": [
+      1
+    ],
+    "frame_count": 50,
+    "budgets": [
+      128,
+      128,
+      128,
+      128
+    ],
+    "source_sha256": {
+      "protocol": "fa8ecdb3042bad9e4961430ca3b79e0a842fb3351d1df28bffaaab7a179739ff",
+      "runner": "e47ab6163cf6f7264d733f497730f965f195f2486547d1a937fbddb3f6e18d45",
+      "adapter": "4bdfc529f0d723682c39331ea70cd039ed2e0ad80dab6ce290cc18fe66391b27",
+      "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+      "sampled_runtime": "ea33f146ba79ddd17bff6fb1b97545ca7ac599f7aff3c71fd80096b3198e038e",
+      "historical_block_selection": "99fb6e2515d404e18b82c078e73225f546d324ed6cee7f8e92e0e289f4684ad1",
+      "historical_runtime": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+      "historical_closed_loop": "015c5c45b8a1cb3b2eb88125b8f8bb226071a094c34c5822d3ff64a7da24a4c7",
+      "historical_replay": "ec5f872ab1462a2ec9342aadfb7143259883e3119af43dfa0df425b0ff5761e7"
+    },
+    "input_manifest_sha256": "2a12395fe00289f6ca536106eb054e421ad48e330ac80eb538b58206d1536d22",
+    "task_id": "MVP05B__val__U50-S64__blackswan__598d35478e9e362e"
+  },
+  "config_id": "U50-S64",
+  "subset": "val",
+  "sequence": "blackswan",
+  "frames": 50,
+  "object_ids": [
+    1
+  ],
+  "budgets": [
+    128,
+    128,
+    128,
+    128
+  ],
+  "checks": {
+    "complete_video": true,
+    "object_identity": true,
+    "native_multiobject_shape": true,
+    "all_logits_finite": true,
+    "all_memory_finite": true,
+    "condition_memory_unmodified": true,
+    "prediction_png_hash_valid": true,
+    "expected_attention_call_count": true,
+    "expected_active_event_count": true,
+    "expected_diagnostic_count": true,
+    "non_overlap_packed_output": true,
+    "no_score_v_projection_or_output": true,
+    "candidate_compact_k_projection_accounted": true,
+    "diagnostics_excluded_from_formal_cost": true,
+    "f0_f6_masks_bitwise_e0": true,
+    "f0_f6_logits_bitwise_e0": true
+  },
+  "prediction": {
+    "valid": true,
+    "file_count": 50,
+    "bytes": 141474,
+    "sha256": "f67fb7bff57406ef5fb008d8e75904b427b3a7d75424b328971110b78a38a95e",
+    "path": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_practical_u50\\results\\phase_b\\predictions\\val\\U50-S64\\blackswan"
+  },
+  "condition_memory_sha256_before": {
+    "0": "a1837ca6ee21c62fc857d829b54c92b52e83d1c2ae21845b5909975d4ef93b1a"
+  },
+  "condition_memory_sha256_after": {
+    "0": "a1837ca6ee21c62fc857d829b54c92b52e83d1c2ae21845b5909975d4ef93b1a"
+  },
+  "selector_events": 172,
+  "diagnostic_rows": 0,
+  "main_qk_flops_f7_to_end": 2605702971392,
+  "main_pv_flops_f7_to_end": 2605702971392,
+  "selector_qk_flops_f7_to_end": 52256833536,
+  "selector_softmax_flops_f7_to_end": 510320640,
+  "selector_block_reduction_flops_f7_to_end": 42270720,
+  "q_projection_flops_f7_to_end": 92341796864,
+  "score_k_projection_flops_f7_to_end": 209027334144,
+  "main_k_projection_flops_f7_to_end": 162856435712,
+  "main_v_projection_flops_f7_to_end": 162856435712,
+  "out_projection_flops_f7_to_end": 92341796864,
+  "score_full_v_projection_count": 0,
+  "score_attention_output_count": 0,
+  "per_layer_attention": {
+    "0": {
+      "calls": 43,
+      "actual_nk_mean": 7223.813953488372,
+      "actual_nk_min": 7192,
+      "actual_nk_max": 7228,
+      "main_qk_flops": 651425742848,
+      "main_pv_flops": 651425742848,
+      "selector_qk_flops": 13064208384
+    },
+    "1": {
+      "calls": 43,
+      "actual_nk_mean": 7223.813953488372,
+      "actual_nk_min": 7192,
+      "actual_nk_max": 7228,
+      "main_qk_flops": 651425742848,
+      "main_pv_flops": 651425742848,
+      "selector_qk_flops": 13064208384
+    },
+    "2": {
+      "calls": 43,
+      "actual_nk_mean": 7223.813953488372,
+      "actual_nk_min": 7192,
+      "actual_nk_max": 7228,
+      "main_qk_flops": 651425742848,
+      "main_pv_flops": 651425742848,
+      "selector_qk_flops": 13064208384
+    },
+    "3": {
+      "calls": 43,
+      "actual_nk_mean": 7223.813953488372,
+      "actual_nk_min": 7192,
+      "actual_nk_max": 7228,
+      "main_qk_flops": 651425742848,
+      "main_pv_flops": 651425742848,
+      "selector_qk_flops": 13064208384
+    }
+  },
+  "reference_agreement": {
+    "complete_video": {
+      "object_frame_pairs": 50,
+      "mask_iou_macro_mean": 0.9983602927812005,
+      "mask_iou_min": 0.9503091708261938,
+      "mask_iou_p10": 0.9988114906285918,
+      "logits_relative_l2_mean": 0.03505671925842762,
+      "logits_relative_l2_max": 0.06638720631599426,
+      "memory_encoder_relative_l2_mean": 0.006772061767987907,
+      "memory_encoder_relative_l2_max": 0.05992703139781952,
+      "new_target_loss_count": 0,
+      "max_consecutive_frames_video_macro_iou_below_0p90": 0,
+      "persistence_definition": "Consecutive frames with unweighted video mean per-object reference-mask IoU below 0.90; diagnostic only."
+    },
+    "f7_to_end": {
+      "object_frame_pairs": 43,
+      "mask_iou_macro_mean": 0.9980933636990702,
+      "mask_iou_min": 0.9503091708261938,
+      "mask_iou_p10": 0.9987348085020087,
+      "logits_relative_l2_mean": 0.04076362704468328,
+      "logits_relative_l2_max": 0.06638720631599426,
+      "memory_encoder_relative_l2_mean": 0.007874490427892915,
+      "memory_encoder_relative_l2_max": 0.05992703139781952,
+      "new_target_loss_count": 0,
+      "max_consecutive_frames_video_macro_iou_below_0p90": 0,
+      "persistence_definition": "Consecutive frames with unweighted video mean per-object reference-mask IoU below 0.90; diagnostic only."
+    },
+    "fifo": {
+      "generated_fifo": {
+        "count": 192,
+        "jaccard_mean": 0.9642062664539184,
+        "jaccard_min": 0.8378378378378378
+      },
+      "consumed_fifo": {
+        "count": 172,
+        "jaccard_mean": 0.9643270507826499,
+        "jaccard_min": 0.8715596330275229
+      }
+    },
+    "early_f0_f6": {
+      "masks_bitwise_e0": true,
+      "logits_bitwise_e0": true
+    }
+  },
+  "wall_time_s_quality_only_not_profiling": 6.923051399997348,
+  "provenance": {
+    "davis_root": "C:\\Users\\hp\\EfficientSAM2\\pc\\outputs\\davis2017\\DAVIS",
+    "source_sha256": {
+      "protocol": "fa8ecdb3042bad9e4961430ca3b79e0a842fb3351d1df28bffaaab7a179739ff",
+      "runner": "e47ab6163cf6f7264d733f497730f965f195f2486547d1a937fbddb3f6e18d45",
+      "adapter": "4bdfc529f0d723682c39331ea70cd039ed2e0ad80dab6ce290cc18fe66391b27",
+      "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+      "sampled_runtime": "ea33f146ba79ddd17bff6fb1b97545ca7ac599f7aff3c71fd80096b3198e038e",
+      "historical_block_selection": "99fb6e2515d404e18b82c078e73225f546d324ed6cee7f8e92e0e289f4684ad1",
+      "historical_runtime": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+      "historical_closed_loop": "015c5c45b8a1cb3b2eb88125b8f8bb226071a094c34c5822d3ff64a7da24a4c7",
+      "historical_replay": "ec5f872ab1462a2ec9342aadfb7143259883e3119af43dfa0df425b0ff5761e7"
+    },
+    "torch": "2.11.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU"
+  },
+  "completed_at_utc": "2026-12-05T11:14:19.976230+00:00"
+}

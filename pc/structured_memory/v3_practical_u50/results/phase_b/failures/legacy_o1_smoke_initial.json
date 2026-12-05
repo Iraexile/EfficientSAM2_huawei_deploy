@@ -1,0 +1,13 @@
+{
+  "stage": "MVP05-Phase-B-legacy-O1-F0-F7-gate",
+  "attempt": "initial",
+  "status": "FAIL",
+  "sequence": "dog-agility",
+  "frame": 7,
+  "error_type": "RuntimeError",
+  "error": "The size of tensor a (9240) must match the size of tensor b (9212) at non-singleton dimension 2",
+  "root_cause": "The initial _rotate wrapper passed the 28 Object Pointer tokens into apply_rotary_enc_prune instead of excluding the K tail.",
+  "correction": "Rotate only k_heads[:, :, :num_k_rope] and concatenate the unchanged pointer tail. No tolerance or quality threshold was changed.",
+  "formal_train_started": false,
+  "timestamp_note": "The initial failure timestamp was not retained; this record was written during the immediate correction."
+}

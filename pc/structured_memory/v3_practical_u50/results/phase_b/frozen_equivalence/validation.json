@@ -1,0 +1,102 @@
+{
+  "stage": "MVP05-Phase-B-frozen-equivalence",
+  "status": "PASS",
+  "checks": {
+    "all_24_cases": true,
+    "all_historical_references_bitwise": true,
+    "all_o1_scores_bitwise": true,
+    "all_o1_top128_ids_exact": true,
+    "sampling_contract": true,
+    "no_nan_or_inf": true
+  },
+  "sampling": {
+    "status": "PASS",
+    "methods": [
+      {
+        "method": "O1",
+        "query_count": 4096,
+        "first_token": 0,
+        "last_token": 4095,
+        "first_y": 0,
+        "first_x": 0,
+        "last_y": 63,
+        "last_x": 63,
+        "unique": true
+      },
+      {
+        "method": "S256",
+        "query_count": 256,
+        "first_token": 65,
+        "last_token": 3965,
+        "first_y": 1,
+        "first_x": 1,
+        "last_y": 61,
+        "last_x": 61,
+        "unique": true
+      },
+      {
+        "method": "S64",
+        "query_count": 64,
+        "first_token": 195,
+        "last_token": 3835,
+        "first_y": 3,
+        "first_x": 3,
+        "last_y": 59,
+        "last_x": 59,
+        "unique": true
+      }
+    ]
+  },
+  "cases": 24,
+  "score_rows": 18432,
+  "maximum_o1_score_absolute_error": 0.0,
+  "method_summary": {
+    "O1": {
+      "recall_at_128_mean": 1.0,
+      "recall_at_128_min": 1.0,
+      "jaccard_at_128_mean": 1.0,
+      "score_relative_l2_mean": 0.0,
+      "score_qk_flops": 19377684480
+    },
+    "S256": {
+      "recall_at_128_mean": 0.9137369791666666,
+      "recall_at_128_min": 0.7890625,
+      "jaccard_at_128_mean": 0.850142259379092,
+      "score_relative_l2_mean": 0.12468723121903998,
+      "score_qk_flops": 1211105280
+    },
+    "S64": {
+      "recall_at_128_mean": 0.83984375,
+      "recall_at_128_min": 0.65625,
+      "jaccard_at_128_mean": 0.7483395491062262,
+      "score_relative_l2_mean": 0.34369334804634005,
+      "score_qk_flops": 302776320
+    }
+  },
+  "source_sha256": {
+    "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+    "validation": "637eb3384c3d75a1e7720532bb47c1e6c6a83db515f01dd775d97c7b3920adc6",
+    "historical_replay": "ec5f872ab1462a2ec9342aadfb7143259883e3119af43dfa0df425b0ff5761e7",
+    "historical_block_selection": "99fb6e2515d404e18b82c078e73225f546d324ed6cee7f8e92e0e289f4684ad1",
+    "protocol": "fa8ecdb3042bad9e4961430ca3b79e0a842fb3351d1df28bffaaab7a179739ff"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "gpu_capability": [
+      12,
+      0
+    ],
+    "gpu_memory_bytes": 12792365056,
+    "torch_num_threads": 24,
+    "tf32_matmul": false,
+    "tf32_cudnn": false,
+    "deterministic_algorithms": false
+  },
+  "wall_time_s_test_only_not_profiling": 5.533161100000143,
+  "completed_at_utc": "2026-12-05T10:54:07.949969+00:00"
+}

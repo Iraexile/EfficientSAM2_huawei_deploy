@@ -1,0 +1,196 @@
+{
+  "stage": "MVP05-Phase-B-DAVIS-train",
+  "status": "PASS",
+  "status_meaning": "Runtime/evidence correctness only; official quality is evaluated separately.",
+  "task": {
+    "phase": "MVP05-Phase-B",
+    "config_id": "U50-O1",
+    "subset": "train",
+    "sequence": "bmx-bumps",
+    "object_ids": [
+      1,
+      2
+    ],
+    "frame_count": 90,
+    "budgets": [
+      128,
+      128,
+      128,
+      128
+    ],
+    "source_sha256": {
+      "protocol": "fa8ecdb3042bad9e4961430ca3b79e0a842fb3351d1df28bffaaab7a179739ff",
+      "runner": "e47ab6163cf6f7264d733f497730f965f195f2486547d1a937fbddb3f6e18d45",
+      "adapter": "4bdfc529f0d723682c39331ea70cd039ed2e0ad80dab6ce290cc18fe66391b27",
+      "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+      "sampled_runtime": "ea33f146ba79ddd17bff6fb1b97545ca7ac599f7aff3c71fd80096b3198e038e",
+      "historical_block_selection": "99fb6e2515d404e18b82c078e73225f546d324ed6cee7f8e92e0e289f4684ad1",
+      "historical_runtime": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+      "historical_closed_loop": "015c5c45b8a1cb3b2eb88125b8f8bb226071a094c34c5822d3ff64a7da24a4c7",
+      "historical_replay": "ec5f872ab1462a2ec9342aadfb7143259883e3119af43dfa0df425b0ff5761e7"
+    },
+    "input_manifest_sha256": "2a12395fe00289f6ca536106eb054e421ad48e330ac80eb538b58206d1536d22",
+    "task_id": "MVP05B__train__U50-O1__bmx-bumps__22df61b3cf300937"
+  },
+  "config_id": "U50-O1",
+  "subset": "train",
+  "sequence": "bmx-bumps",
+  "frames": 90,
+  "object_ids": [
+    1,
+    2
+  ],
+  "budgets": [
+    128,
+    128,
+    128,
+    128
+  ],
+  "checks": {
+    "complete_video": true,
+    "object_identity": true,
+    "native_multiobject_shape": true,
+    "all_logits_finite": true,
+    "all_memory_finite": true,
+    "condition_memory_unmodified": true,
+    "prediction_png_hash_valid": true,
+    "expected_attention_call_count": true,
+    "expected_active_event_count": true,
+    "expected_diagnostic_count": true,
+    "non_overlap_packed_output": true,
+    "no_score_v_projection_or_output": true,
+    "candidate_compact_k_projection_accounted": true,
+    "diagnostics_excluded_from_formal_cost": true,
+    "f0_f6_masks_bitwise_e0": true,
+    "f0_f6_logits_bitwise_e0": true
+  },
+  "prediction": {
+    "valid": true,
+    "file_count": 90,
+    "bytes": 212722,
+    "sha256": "8d704b97079e9a597c7085555b568f50e10dec330223e8ee994ffedb424d0e50",
+    "path": "C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_practical_u50\\results\\phase_b\\predictions\\train\\U50-O1\\bmx-bumps"
+  },
+  "condition_memory_sha256_before": {
+    "0": "8cdedf0109298f5e559583a8c614113989ddd1c1123ea575643c77a9a0a86d4a",
+    "1": "cb1cfe5ad5a215e6e7442b3a50bff38ab1eff95447d940ddf5df8ccaa8cff573"
+  },
+  "condition_memory_sha256_after": {
+    "0": "8cdedf0109298f5e559583a8c614113989ddd1c1123ea575643c77a9a0a86d4a",
+    "1": "cb1cfe5ad5a215e6e7442b3a50bff38ab1eff95447d940ddf5df8ccaa8cff573"
+  },
+  "selector_events": 664,
+  "diagnostic_rows": 72,
+  "main_qk_flops_f7_to_end": 10062034632704,
+  "main_pv_flops_f7_to_end": 10062034632704,
+  "selector_qk_flops_f7_to_end": 12913892917248,
+  "selector_softmax_flops_f7_to_end": 126112235520,
+  "selector_block_reduction_flops_f7_to_end": 10443816960,
+  "q_projection_flops_f7_to_end": 356482285568,
+  "score_k_projection_flops_f7_to_end": 807118307328,
+  "main_k_projection_flops_f7_to_end": 628877164544,
+  "main_v_projection_flops_f7_to_end": 628877164544,
+  "out_projection_flops_f7_to_end": 356482285568,
+  "score_full_v_projection_count": 0,
+  "score_attention_output_count": 0,
+  "per_layer_attention": {
+    "0": {
+      "calls": 166,
+      "actual_nk_mean": 7225.831325301205,
+      "actual_nk_min": 7192,
+      "actual_nk_max": 7228,
+      "main_qk_flops": 2515508658176,
+      "main_pv_flops": 2515508658176,
+      "selector_qk_flops": 3228473229312
+    },
+    "1": {
+      "calls": 166,
+      "actual_nk_mean": 7225.831325301205,
+      "actual_nk_min": 7192,
+      "actual_nk_max": 7228,
+      "main_qk_flops": 2515508658176,
+      "main_pv_flops": 2515508658176,
+      "selector_qk_flops": 3228473229312
+    },
+    "2": {
+      "calls": 166,
+      "actual_nk_mean": 7225.831325301205,
+      "actual_nk_min": 7192,
+      "actual_nk_max": 7228,
+      "main_qk_flops": 2515508658176,
+      "main_pv_flops": 2515508658176,
+      "selector_qk_flops": 3228473229312
+    },
+    "3": {
+      "calls": 166,
+      "actual_nk_mean": 7225.831325301205,
+      "actual_nk_min": 7192,
+      "actual_nk_max": 7228,
+      "main_qk_flops": 2515508658176,
+      "main_pv_flops": 2515508658176,
+      "selector_qk_flops": 3228473229312
+    }
+  },
+  "reference_agreement": {
+    "complete_video": {
+      "object_frame_pairs": 180,
+      "mask_iou_macro_mean": 0.9967499979030585,
+      "mask_iou_min": 0.8561264822134388,
+      "mask_iou_p10": 0.9937843706050401,
+      "logits_relative_l2_mean": 0.021204911151693928,
+      "logits_relative_l2_max": 0.4008840024471283,
+      "memory_encoder_relative_l2_mean": 0.006812079534089814,
+      "memory_encoder_relative_l2_max": 0.1474713832139969,
+      "new_target_loss_count": 0,
+      "max_consecutive_frames_video_macro_iou_below_0p90": 0,
+      "persistence_definition": "Consecutive frames with unweighted video mean per-object reference-mask IoU below 0.90; diagnostic only."
+    },
+    "f7_to_end": {
+      "object_frame_pairs": 166,
+      "mask_iou_macro_mean": 0.9964759013406659,
+      "mask_iou_min": 0.8561264822134388,
+      "mask_iou_p10": 0.9932817227872701,
+      "logits_relative_l2_mean": 0.022993277152439196,
+      "logits_relative_l2_max": 0.4008840024471283,
+      "memory_encoder_relative_l2_mean": 0.007386592265880521,
+      "memory_encoder_relative_l2_max": 0.1474713832139969,
+      "new_target_loss_count": 0,
+      "max_consecutive_frames_video_macro_iou_below_0p90": 0,
+      "persistence_definition": "Consecutive frames with unweighted video mean per-object reference-mask IoU below 0.90; diagnostic only."
+    },
+    "fifo": {
+      "generated_fifo": {
+        "count": 704,
+        "jaccard_mean": 0.9601627655629443,
+        "jaccard_min": 0.3289902280130293
+      },
+      "consumed_fifo": {
+        "count": 664,
+        "jaccard_mean": 0.9572123865311589,
+        "jaccard_min": 0.5099925980754997
+      }
+    },
+    "early_f0_f6": {
+      "masks_bitwise_e0": true,
+      "logits_bitwise_e0": true
+    }
+  },
+  "wall_time_s_quality_only_not_profiling": 23.904600099998788,
+  "provenance": {
+    "davis_root": "C:\\Users\\hp\\EfficientSAM2\\pc\\outputs\\davis2017\\DAVIS",
+    "source_sha256": {
+      "protocol": "fa8ecdb3042bad9e4961430ca3b79e0a842fb3351d1df28bffaaab7a179739ff",
+      "runner": "e47ab6163cf6f7264d733f497730f965f195f2486547d1a937fbddb3f6e18d45",
+      "adapter": "4bdfc529f0d723682c39331ea70cd039ed2e0ad80dab6ce290cc18fe66391b27",
+      "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+      "sampled_runtime": "ea33f146ba79ddd17bff6fb1b97545ca7ac599f7aff3c71fd80096b3198e038e",
+      "historical_block_selection": "99fb6e2515d404e18b82c078e73225f546d324ed6cee7f8e92e0e289f4684ad1",
+      "historical_runtime": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+      "historical_closed_loop": "015c5c45b8a1cb3b2eb88125b8f8bb226071a094c34c5822d3ff64a7da24a4c7",
+      "historical_replay": "ec5f872ab1462a2ec9342aadfb7143259883e3119af43dfa0df425b0ff5761e7"
+    },
+    "torch": "2.11.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU"
+  },
+  "completed_at_utc": "2026-12-05T11:02:44.067615+00:00"
+}

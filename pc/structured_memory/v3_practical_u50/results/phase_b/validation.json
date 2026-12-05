@@ -1,0 +1,32 @@
+{
+  "stage": "MVP05-Phase-B-final-validation",
+  "status": "PASS",
+  "checks": {
+    "frozen_24_case_bitwise_gate": true,
+    "legacy_f0_f7_bitwise_gate": true,
+    "frozen_source_identity_current": true,
+    "smoke_runtime_identity_current": true,
+    "pure_score_signature_has_only_qk_data": true,
+    "production_runtime_has_no_o2_or_ablation": true,
+    "train_24_tasks_complete_current_identity": true,
+    "train_four_evaluations_pass": true,
+    "train_dynamic_object_count": true,
+    "train_analysis_present": true,
+    "train_diagnostic_full_coverage": true,
+    "diagnostic_values_finite": true,
+    "candidate_freeze_exact_rule": true,
+    "bootstrap_frozen_protocol": true,
+    "val_90_tasks_complete_current_identity": true,
+    "val_three_evaluations_30_61_pass": true,
+    "val_decision_consistent": true,
+    "only_one_sampled_val_candidate": true,
+    "val_bootstrap_10000_seed": true,
+    "train_event_arithmetic_and_no_hidden_probe": true,
+    "required_reports_present": true
+  },
+  "train_videos": 6,
+  "train_objects": 18,
+  "frozen_candidate": "U50-S64",
+  "val_required": true,
+  "completed_at_utc": "2026-12-05T11:42:47.312028+00:00"
+}

@@ -96,3 +96,35 @@ pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/app_adapte
 ## 6. 证据范围
 
 Phase A 只证明固定 Shape 的真实四层结构化重放及其 CPU 延迟，不等同完整在线系统收益。共同 history SMR 成本不在 A0–A3 差异内；A2/A3 也不含真实在线评分、选择、主机到设备传输或异步机制。内部 Padding、每个内部算子的实际精度和放置无法由当前 NDK 探针完全观察，不作超出接口证据的声明。早期采集/导出失败保留在 `results/failures/`，只有最终重新通过的证据才作为有效结果。
+
+
+## 7. Phase B：纯 O1 与 Sampled O1
+
+Phase B 仅使用 O1/S256/S64、U50 `[128,128,128,128]` 和原始 4×4 Block/RoPE/Top-K SMR 语义。评分没有 O2、Value Ablation、PV 或完整 Attention 输出；诊断额外计算不进入正式成本。DAVIS 根目录为 `pc/outputs/davis2017/DAVIS`。
+
+```bash
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/validate_sampled_o1.py
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/validate_legacy_o1_smoke.py
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/run_closed_loop.py --davis-root pc/outputs/davis2017/DAVIS --subset train
+python pc/structured_memory/v3_practical_u50/src/evaluate_phase_b.py --davis-root pc/outputs/davis2017/DAVIS --subset train
+python pc/structured_memory/v3_practical_u50/src/analyze_phase_b.py --subset train
+```
+
+24 个冻结 Case 的 O1 Score 和 Top-128 IDs 全部与历史实现逐位一致。dog-agility F0–F7 新旧 O1 的 Mask/Logits/Memory/FIFO 与 recent 契约全部通过。Train 冻结候选：`U50-S64`。
+
+仅冻结候选可进入 Val；执行器会拒绝其他采样配置：
+
+```bash
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/run_closed_loop.py --davis-root pc/outputs/davis2017/DAVIS --subset val --configs E0,U50-O1,U50-S64
+python pc/structured_memory/v3_practical_u50/src/evaluate_phase_b.py --davis-root pc/outputs/davis2017/DAVIS --subset val --configs E0,U50-O1,U50-S64
+python pc/structured_memory/v3_practical_u50/src/analyze_phase_b.py --subset val
+```
+
+Val 使用同适配器重跑 E0/O1/U50-S64 全 30 视频、61 对象，筛选结果为 `PASS`。Bootstrap 为视频级 10,000 次、seed=20261205。
+
+```bash
+python pc/structured_memory/v3_practical_u50/src/write_phase_b_report.py
+python pc/structured_memory/v3_practical_u50/src/validate_phase_b.py
+```
+
+Train 官方评价通过独立的六视频 `train.txt` 限制范围，官方 evaluator 源码不变；Windows 仅沿用帧 ID 路径兼容适配。预测 PNG、闭环大 Tensor 和评价工作区只保留在本地；提交包含脚本、协议、报告及可提交的 CSV/JSON 证据。所有质量数值来自同一 MVP05 适配器，不与旧适配器结果无条件混报。

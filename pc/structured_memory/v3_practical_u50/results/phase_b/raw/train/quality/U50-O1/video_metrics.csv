@@ -1,0 +1,19 @@
+config_id,subset,sequence,scope,objects,frames,J-Mean,F-Mean,J&F-Mean,aggregation
+U50-O1,train,dog-agility,official_semisupervised,1,23,0.942254864358967,0.9607315194578255,0.9514931919083962,Unweighted video-level macro mean of per-object temporal means
+U50-O1,train,dog-agility,complete_video,1,25,0.9419986450271789,0.9557877922818321,0.9488932186545055,Unweighted video-level macro mean of per-object temporal means
+U50-O1,train,dog-agility,f7_to_end,1,18,0.9460900141345806,0.9495639398813746,0.9478269770079776,Unweighted video-level macro mean of per-object temporal means
+U50-O1,train,koala,official_semisupervised,1,98,0.9459350158612846,0.9512084394214105,0.9485717276413476,Unweighted video-level macro mean of per-object temporal means
+U50-O1,train,koala,complete_video,1,100,0.9464638580490187,0.9518920379854323,0.9491779480172255,Unweighted video-level macro mean of per-object temporal means
+U50-O1,train,koala,f7_to_end,1,93,0.9435127060755153,0.9508158617441748,0.9471642839098451,Unweighted video-level macro mean of per-object temporal means
+U50-O1,train,bmx-bumps,official_semisupervised,2,88,0.8288194544213221,0.9564316192676212,0.8926255368444715,Unweighted video-level macro mean of per-object temporal means
+U50-O1,train,bmx-bumps,complete_video,2,90,0.8296696151207834,0.9573098873494874,0.8934897512351354,Unweighted video-level macro mean of per-object temporal means
+U50-O1,train,bmx-bumps,f7_to_end,2,83,0.8275722302329724,0.9543744935224268,0.8909733618776997,Unweighted video-level macro mean of per-object temporal means
+U50-O1,train,boxing-fisheye,official_semisupervised,3,85,0.8989123625715983,0.9674183668025274,0.9331653646870629,Unweighted video-level macro mean of per-object temporal means
+U50-O1,train,boxing-fisheye,complete_video,3,87,0.8996012723894818,0.9679712507934431,0.9337862615914624,Unweighted video-level macro mean of per-object temporal means
+U50-O1,train,boxing-fisheye,f7_to_end,3,80,0.8957670161191537,0.9686202912387687,0.9321936536789611,Unweighted video-level macro mean of per-object temporal means
+U50-O1,train,motorbike,official_semisupervised,3,41,0.8490351157467805,0.9706953871866938,0.9098652514667371,Unweighted video-level macro mean of per-object temporal means
+U50-O1,train,motorbike,complete_video,3,43,0.852136593613159,0.9714146276767197,0.9117756106449394,Unweighted video-level macro mean of per-object temporal means
+U50-O1,train,motorbike,f7_to_end,3,36,0.8530957643269894,0.9688909774227857,0.9109933708748875,Unweighted video-level macro mean of per-object temporal means
+U50-O1,train,lindy-hop,official_semisupervised,8,71,0.857972714033812,0.9496938474074731,0.9038332807206426,Unweighted video-level macro mean of per-object temporal means
+U50-O1,train,lindy-hop,complete_video,8,73,0.8605220096063532,0.9507123352687908,0.905617172437572,Unweighted video-level macro mean of per-object temporal means
+U50-O1,train,lindy-hop,f7_to_end,8,66,0.8529206751104639,0.9470442614265899,0.8999824682685269,Unweighted video-level macro mean of per-object temporal means

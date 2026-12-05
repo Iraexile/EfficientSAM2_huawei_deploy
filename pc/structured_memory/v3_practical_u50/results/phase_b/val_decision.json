@@ -1,0 +1,66 @@
+{
+  "stage": "MVP05-Phase-B-Val-frozen-candidate-decision",
+  "frozen_candidate": "U50-S64",
+  "val_screen_pass": true,
+  "quality_threshold": "Official unrounded object-macro J and J&F each >= same-adapter E0 - 0.01",
+  "worst_video_by_official_delta_JF_vs_E0": {
+    "sequence": "drift-chicane",
+    "delta_JF": -0.00809871099547399,
+    "delta_J": -0.009346362560171184
+  },
+  "config_summary": [
+    {
+      "config_id": "E0",
+      "videos": 30,
+      "objects": 61,
+      "official_J_three_decimals": 0.848,
+      "official_JF_three_decimals": 0.875,
+      "official_J_unrounded": 0.848468635408478,
+      "official_JF_unrounded": 0.8754626599546809,
+      "delta_J_vs_E0": 0.0,
+      "delta_JF_vs_E0": 0.0,
+      "f7_J_object_macro": 0.8459426412851755,
+      "f7_JF_object_macro": 0.8715345125715628,
+      "main_qkpv_reduction_vs_E0": 0.0,
+      "selector_qk_flops": 0,
+      "selector_qk_reduction_vs_O1": NaN,
+      "quality_screen_pass": true
+    },
+    {
+      "config_id": "U50-O1",
+      "videos": 30,
+      "objects": 61,
+      "official_J_three_decimals": 0.85,
+      "official_JF_three_decimals": 0.876,
+      "official_J_unrounded": 0.8495515532484629,
+      "official_JF_unrounded": 0.8764737116854743,
+      "delta_J_vs_E0": 0.0010829178399849315,
+      "delta_JF_vs_E0": 0.0010110517307934108,
+      "f7_J_object_macro": 0.8471348362867496,
+      "f7_JF_object_macro": 0.8726525242577204,
+      "main_qkpv_reduction_vs_E0": 0.22085831836232583,
+      "selector_qk_flops": 276687765897216,
+      "selector_qk_reduction_vs_O1": NaN,
+      "quality_screen_pass": true
+    },
+    {
+      "config_id": "U50-S64",
+      "videos": 30,
+      "objects": 61,
+      "official_J_three_decimals": 0.849,
+      "official_JF_three_decimals": 0.876,
+      "official_J_unrounded": 0.8491499049238507,
+      "official_JF_unrounded": 0.8761980514408285,
+      "delta_J_vs_E0": 0.0006812695153727288,
+      "delta_JF_vs_E0": 0.0007353914861476518,
+      "f7_J_object_macro": 0.8466908973832001,
+      "f7_JF_object_macro": 0.8723354637402031,
+      "main_qkpv_reduction_vs_E0": 0.22085831836232583,
+      "selector_qk_flops": 4323246342144,
+      "selector_qk_reduction_vs_O1": 0.984375,
+      "quality_screen_pass": true
+    }
+  ],
+  "stop_rule": "A failed candidate stops without changing samples or rerunning another candidate on Val.",
+  "completed_at_utc": "2026-12-05T11:42:31.451613+00:00"
+}
