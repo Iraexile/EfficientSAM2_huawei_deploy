@@ -1,0 +1,168 @@
+{
+  "status": "PASS",
+  "kind": "original batch JPEG preprocessing only; no model or video inference rerun",
+  "sequence": "dog-agility",
+  "frames": "F0-F7",
+  "video_height": 480,
+  "video_width": 854,
+  "capture_image_label_shift": 1,
+  "original_capture_files_modified": false,
+  "shifted_mapping_checks": [
+    {
+      "frame": 1,
+      "captured_directory": "F00",
+      "source_jpeg": "00001.jpg",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 2,
+      "captured_directory": "F01",
+      "source_jpeg": "00002.jpg",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 3,
+      "captured_directory": "F02",
+      "source_jpeg": "00003.jpg",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 4,
+      "captured_directory": "F03",
+      "source_jpeg": "00004.jpg",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 5,
+      "captured_directory": "F04",
+      "source_jpeg": "00005.jpg",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 6,
+      "captured_directory": "F05",
+      "source_jpeg": "00006.jpg",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 7,
+      "captured_directory": "F06",
+      "source_jpeg": "00007.jpg",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    }
+  ],
+  "all_seven_shifted_checks_exact": true,
+  "recovered_inputs": [
+    {
+      "frame": 0,
+      "source_jpeg": "00000.jpg",
+      "source_jpeg_sha256": "6e4a434035014290210cabb222654459076acb5863933dee54728759e4f0e94f",
+      "path": "artifacts\\phase_c_video\\recovered_inputs\\F00\\image.npy",
+      "sha256": "5ca2c0fb8491414453ce205f15fca441e9cb691b00b6d4e71205164b71428fcd",
+      "shape": [
+        1,
+        3,
+        1024,
+        1024
+      ]
+    },
+    {
+      "frame": 1,
+      "source_jpeg": "00001.jpg",
+      "source_jpeg_sha256": "535ddc80d75787891395e3f36faf4a4f19ec14ffbc1ce2ff6ef7036c94921243",
+      "path": "artifacts\\phase_c_video\\recovered_inputs\\F01\\image.npy",
+      "sha256": "a7a3c22f56f19f5688e0be8573c56a66394af25054d12bb3fcfd02a6f3a1d02f",
+      "shape": [
+        1,
+        3,
+        1024,
+        1024
+      ]
+    },
+    {
+      "frame": 2,
+      "source_jpeg": "00002.jpg",
+      "source_jpeg_sha256": "2d932a68ecd110cf5db7dd399beb1e0f6b39c19b8c2af90677da636e2dfeabc3",
+      "path": "artifacts\\phase_c_video\\recovered_inputs\\F02\\image.npy",
+      "sha256": "0d8211126e3e22ff8798c3f6cecab66fa4fe00e5c83a9a25d207805968c91537",
+      "shape": [
+        1,
+        3,
+        1024,
+        1024
+      ]
+    },
+    {
+      "frame": 3,
+      "source_jpeg": "00003.jpg",
+      "source_jpeg_sha256": "bdd6b5a73c8eeaad967a6254a69c88ced1bc782d7e2a3fb418fe8327d58f0577",
+      "path": "artifacts\\phase_c_video\\recovered_inputs\\F03\\image.npy",
+      "sha256": "b46c3de58cbe890acffcbffe67a6aa345f4e0855f06ae9c1570d5cd3b29a63ed",
+      "shape": [
+        1,
+        3,
+        1024,
+        1024
+      ]
+    },
+    {
+      "frame": 4,
+      "source_jpeg": "00004.jpg",
+      "source_jpeg_sha256": "4fe95c1ed4421c25c5fca4fe30e67a165b9e9f3c0271ebaed2daab4b93b8d02f",
+      "path": "artifacts\\phase_c_video\\recovered_inputs\\F04\\image.npy",
+      "sha256": "46422c44c81eca049b57dfe28c955d57ae304e51c1668aeabc15a5ffd1c3aa3c",
+      "shape": [
+        1,
+        3,
+        1024,
+        1024
+      ]
+    },
+    {
+      "frame": 5,
+      "source_jpeg": "00005.jpg",
+      "source_jpeg_sha256": "ecf0e1a2a00ab8617339fda7f6d1985e13d47aed31e1c39b33061e6026dc7db1",
+      "path": "artifacts\\phase_c_video\\recovered_inputs\\F05\\image.npy",
+      "sha256": "9b334d1e328fbd5c98b2bc2b7c2cc3ee0bb617f7452aa194aae2075c656069d0",
+      "shape": [
+        1,
+        3,
+        1024,
+        1024
+      ]
+    },
+    {
+      "frame": 6,
+      "source_jpeg": "00006.jpg",
+      "source_jpeg_sha256": "365283ab3a906e7b11a7b7bc6b5cbd44cedde8c2ba5bed04674b16e73b910c38",
+      "path": "artifacts\\phase_c_video\\recovered_inputs\\F06\\image.npy",
+      "sha256": "4d74a6d5f1b68359948c441ac80d9e3c2836cae324a41d061b553828feb031da",
+      "shape": [
+        1,
+        3,
+        1024,
+        1024
+      ]
+    },
+    {
+      "frame": 7,
+      "source_jpeg": "00007.jpg",
+      "source_jpeg_sha256": "e0755fdc2885e28b69a8d1e6b8966b19069281aeac898fed18e77246a3ab5d7a",
+      "path": "artifacts\\phase_c_video\\recovered_inputs\\F07\\image.npy",
+      "sha256": "1818f8722b0db91b9d1adf8468edce9ac46d2021aabc29d9ed64ebdc5f05ba67",
+      "shape": [
+        1,
+        3,
+        1024,
+        1024
+      ]
+    }
+  ]
+}

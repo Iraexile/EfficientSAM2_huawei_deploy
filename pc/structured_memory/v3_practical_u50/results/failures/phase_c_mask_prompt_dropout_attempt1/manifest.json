@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "graph": "original _use_mask_as_output with real SAM mask-prompt obj_ptr",
+  "input_names": [
+    "backbone_features",
+    "fpn0",
+    "fpn1",
+    "mask_binary"
+  ],
+  "output_names": [
+    "high_res_masks",
+    "ious",
+    "obj_ptr",
+    "object_score_logits"
+  ],
+  "input_shapes": {
+    "backbone_features": [
+      1,
+      256,
+      64,
+      64
+    ],
+    "fpn0": [
+      1,
+      32,
+      256,
+      256
+    ],
+    "fpn1": [
+      1,
+      64,
+      128,
+      128
+    ],
+    "mask_binary": [
+      1,
+      1,
+      1024,
+      1024
+    ]
+  },
+  "ort_checks": [
+    {
+      "shape": [
+        1,
+        1,
+        1024,
+        1024
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "nonfinite": 0,
+      "pass": true,
+      "output": "high_res_masks"
+    },
+    {
+      "shape": [
+        1,
+        1
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "nonfinite": 0,
+      "pass": true,
+      "output": "ious"
+    },
+    {
+      "shape": [
+        1,
+        256
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "nonfinite": 0,
+      "pass": true,
+      "output": "obj_ptr"
+    },
+    {
+      "shape": [
+        1,
+        1
+      ],
+      "max_absolute_error": 0.0,
+      "relative_l2": 0.0,
+      "violations": 0,
+      "nonfinite": 0,
+      "pass": true,
+      "output": "object_score_logits"
+    }
+  ],
+  "pointer_vs_causal_memory": {
+    "shape": [
+      256
+    ],
+    "max_absolute_error": 0.0,
+    "relative_l2": 0.0,
+    "violations": 0,
+    "nonfinite": 0,
+    "pass": true
+  },
+  "onnx_sha256": "c248201c0b0987b27854bd9bb02097aae5291968a1ac789516637a04bd8d4bf5",
+  "source_reference_manifest_sha256": "d2ea8531f700ff8b21be71a8eaee237587b7d01d4d8abd3e44acc0fb50c899b8",
+  "first_frame_gt_only": true
+}

@@ -1,0 +1,83 @@
+{
+  "protocol_id": "V3-MVP05-C-online-u50-s64-p1",
+  "base_commit": "0dae1f9e59146cc0d69189a4b235762081fbc1d1",
+  "historical_phase_a_fail_unchanged": true,
+  "prototype_admission_minimum_10_percent_required": false,
+  "modes": {
+    "C0": "original E0 dense post-SMR Cross-Attention",
+    "C1": "online U50-S64-P0 with repeated compact K Projection and RoPE",
+    "C2": "online U50-S64-P1 reusing scoring post-RoPE K"
+  },
+  "cases": [
+    "bike_f07_o0",
+    "blackswan_f25_o0",
+    "dogsjump_f33_o2",
+    "cows_f52_o0"
+  ],
+  "development_case": "development_dogagility_f07_o0",
+  "layers": [0, 1, 2, 3],
+  "selector": {
+    "method": "S64",
+    "query_count": 64,
+    "coordinates": "for region_y,region_x in range(8): token=(8*region_y+3)*64+(8*region_x+3)",
+    "block_budget": 128,
+    "block_tokens": 16,
+    "condition_tokens": 4096,
+    "formal_query_count": 4096,
+    "softmax_denominator": "complete post-SMR K axis",
+    "topk_tie_break": "descending score then ascending block ID; selected IDs sorted ascending",
+    "block_ids_are_runtime_outputs_not_inputs": true,
+    "downstream_queries_and_intermediate_features_injected": false
+  },
+  "execution": {
+    "backend": "MindSpore Lite CPU",
+    "precision": "FP32",
+    "fp16": false,
+    "threads": 4,
+    "strict_atol": 0.0001,
+    "strict_rtol": 0.0001,
+    "integer_outputs": "exact equality",
+    "timing_boundary": "one OH_AI_ModelPredict per complete serial four-layer graph; includes internal layer scheduling, tensor propagation and preparation",
+    "independent_operator_latency_sum_allowed_as_serial_measurement": false,
+    "same_process_prebuild": true,
+    "inputs_loaded_once": true,
+    "rounds_per_case": 3,
+    "job_order": ["C0", "C1", "C2", "C2", "C1", "C0"],
+    "warmup_per_job": 2,
+    "formal_per_job": 10,
+    "formal_samples_per_mode_per_case": 60,
+    "raw_samples_retained": "all warmup and formal samples, every round, every failure and every unfavorable interval",
+    "memory_protocol": "VmHWM from a separate fresh process per mode; never mixed with same-process ABBA high-water marks"
+  },
+  "decision": {
+    "primary_pair": "C2 versus C0",
+    "per_round_rule": "mean(C0)-mean(C2)>0 using all ten formal samples in each paired job",
+    "pooled_rule": "mean of all 60 C0 formal samples minus mean of all 60 C2 formal samples >0",
+    "repeatable_positive_case_rule": "all three round differences and the pooled difference are positive",
+    "overall_repeatable_positive_rule": "all four frozen cases satisfy the case rule",
+    "uncertainty": "Mean, SD, Min and Max of the three per-round latency differences; no fabricated large-sample confidence interval",
+    "reported_statistics": ["Mean", "P50", "P90", "P99", "SD", "round differences", "latency reduction", "speedup"],
+    "secondary_10_percent_goal": "reported separately and never used to declare the frozen algorithm invalid",
+    "sample_filtering_after_observation": false
+  },
+  "video_smoke": {
+    "sequence": "dog-agility",
+    "subset": "train",
+    "frames": "F0-F7 inclusive; preregistered eight-frame short clip, not the complete DAVIS sequence",
+    "conditioning": "first-frame ground truth only; no later annotation reads",
+    "required_checks": ["Masks", "Logits", "Memory Encoder", "FIFO", "SMR", "dynamic Block IDs"],
+    "wall_time": "actual complete mobile orchestration only; module diagnostics must not be concatenated as E2E"
+  },
+  "prohibited": [
+    "Group-wise Attention",
+    "U25",
+    "new SVD or QUEST",
+    "Temporal Reuse",
+    "physical Block-major Layout",
+    "new GPU Kernel",
+    "NPU optimization",
+    "frozen O1 Block IDs as online selection",
+    "injected downstream Query or intermediate features",
+    "new DAVIS full quality experiment"
+  ]
+}

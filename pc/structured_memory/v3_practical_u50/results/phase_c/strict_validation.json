@@ -1,0 +1,415 @@
+{
+  "status": "FAIL",
+  "meaning": "Execution and evidence validation only; the separately reported performance decision may be positive or negative.",
+  "checks": [
+    {
+      "name": "frozen_protocol",
+      "pass": true,
+      "detail": {
+        "protocol_id": "V3-MVP05-C-online-u50-s64-p1",
+        "base_commit": "0dae1f9e59146cc0d69189a4b235762081fbc1d1"
+      }
+    },
+    {
+      "name": "runtime_graph_onnx_exports",
+      "pass": true,
+      "detail": [
+        {
+          "case": "bike_f07_o0",
+          "pass": true,
+          "records": 3,
+          "p0_p1_direct_checks": 29
+        },
+        {
+          "case": "blackswan_f25_o0",
+          "pass": true,
+          "records": 3,
+          "p0_p1_direct_checks": 29
+        },
+        {
+          "case": "cows_f52_o0",
+          "pass": true,
+          "records": 3,
+          "p0_p1_direct_checks": 29
+        },
+        {
+          "case": "development_dogagility_f07_o0",
+          "pass": true,
+          "records": 3,
+          "p0_p1_direct_checks": 53
+        },
+        {
+          "case": "dogsjump_f33_o2",
+          "pass": true,
+          "records": 3,
+          "p0_p1_direct_checks": 29
+        }
+      ]
+    },
+    {
+      "name": "formal_ms_models",
+      "pass": true,
+      "detail": [
+        {
+          "case": "bike_f07_o0",
+          "mode": "c0",
+          "pass": true,
+          "onnx_sha256": "1120e7d7a5eb917903c34515fb87c175f6f89cd032813f7f368814d968ceedbb"
+        },
+        {
+          "case": "bike_f07_o0",
+          "mode": "c1",
+          "pass": true,
+          "onnx_sha256": "3f85b2145b6292ebd40edb1edbd2ed5d04ace88d782d3d09dea47bf6a4317df1"
+        },
+        {
+          "case": "bike_f07_o0",
+          "mode": "c2",
+          "pass": true,
+          "onnx_sha256": "e008f59a351a3bbcab25fedaa9e4e0a34f8f9ee24350c0a8d205af4e1db08f93"
+        },
+        {
+          "case": "blackswan_f25_o0",
+          "mode": "c0",
+          "pass": true,
+          "onnx_sha256": "9f08ce9277f1422ad456cd5d9ff0590fc54d42f4b67d846a5092230be7442b8d"
+        },
+        {
+          "case": "blackswan_f25_o0",
+          "mode": "c1",
+          "pass": true,
+          "onnx_sha256": "8c36b296df31438674f7beb72cbae7d703a3f1efb36fe40633a2e158777fea46"
+        },
+        {
+          "case": "blackswan_f25_o0",
+          "mode": "c2",
+          "pass": true,
+          "onnx_sha256": "7f07b5ccf530f8a80c8dc0be98dbcbede70b2879ed79b60e0e9291bd7203da97"
+        },
+        {
+          "case": "dogsjump_f33_o2",
+          "mode": "c0",
+          "pass": true,
+          "onnx_sha256": "59b99db2fdc753567dbc18b9730da9a88af210d3e3f4c9f4dc04fcf681da2a90"
+        },
+        {
+          "case": "dogsjump_f33_o2",
+          "mode": "c1",
+          "pass": true,
+          "onnx_sha256": "a37ae3ca7263c63aea9e6159b9882b834da261092d99a6a79f0a1f306f176de5"
+        },
+        {
+          "case": "dogsjump_f33_o2",
+          "mode": "c2",
+          "pass": true,
+          "onnx_sha256": "da945408c80e315ee9e7e189d5987ee3d758ca9ca0c22da80eb31658e5c90015"
+        },
+        {
+          "case": "cows_f52_o0",
+          "mode": "c0",
+          "pass": true,
+          "onnx_sha256": "31f7505d872ac70edf223b9dcc282fbf329c625e757bc314aca8e6b222ad420e"
+        },
+        {
+          "case": "cows_f52_o0",
+          "mode": "c1",
+          "pass": true,
+          "onnx_sha256": "50144ffbe08b4f423951b79e124e05fa5b7d084b8634f561555677fb496b4174"
+        },
+        {
+          "case": "cows_f52_o0",
+          "mode": "c2",
+          "pass": true,
+          "onnx_sha256": "b2b7f4e2921737dcae99a85422d9170859d241de9b466031ceca5589c3f1c015"
+        }
+      ]
+    },
+    {
+      "name": "device_smoke_and_abba",
+      "pass": true,
+      "detail": [
+        {
+          "pass": true,
+          "suite": "smoke_bike_f07_o0",
+          "float_comparisons": 6,
+          "integer_comparisons": 16
+        },
+        {
+          "pass": true,
+          "suite": "abba_bike_f07_o0",
+          "float_comparisons": 6,
+          "integer_comparisons": 16,
+          "all_samples": 216,
+          "formal_samples": 180,
+          "formal_by_mode": {
+            "c0": 60,
+            "c1": 60,
+            "c2": 60
+          }
+        },
+        {
+          "pass": true,
+          "suite": "smoke_blackswan_f25_o0",
+          "float_comparisons": 6,
+          "integer_comparisons": 16
+        },
+        {
+          "pass": true,
+          "suite": "abba_blackswan_f25_o0",
+          "float_comparisons": 6,
+          "integer_comparisons": 16,
+          "all_samples": 216,
+          "formal_samples": 180,
+          "formal_by_mode": {
+            "c0": 60,
+            "c1": 60,
+            "c2": 60
+          }
+        },
+        {
+          "pass": true,
+          "suite": "smoke_dogsjump_f33_o2",
+          "float_comparisons": 6,
+          "integer_comparisons": 16
+        },
+        {
+          "pass": true,
+          "suite": "abba_dogsjump_f33_o2",
+          "float_comparisons": 6,
+          "integer_comparisons": 16,
+          "all_samples": 216,
+          "formal_samples": 180,
+          "formal_by_mode": {
+            "c0": 60,
+            "c1": 60,
+            "c2": 60
+          }
+        },
+        {
+          "pass": true,
+          "suite": "smoke_cows_f52_o0",
+          "float_comparisons": 6,
+          "integer_comparisons": 16
+        },
+        {
+          "pass": true,
+          "suite": "abba_cows_f52_o0",
+          "float_comparisons": 6,
+          "integer_comparisons": 16,
+          "all_samples": 216,
+          "formal_samples": 180,
+          "formal_by_mode": {
+            "c0": 60,
+            "c1": 60,
+            "c2": 60
+          }
+        }
+      ]
+    },
+    {
+      "name": "fresh_process_memory",
+      "pass": true,
+      "detail": [
+        {
+          "pass": true,
+          "suite": "memory_bike_f07_o0_c0",
+          "float_comparisons": 2,
+          "integer_comparisons": 0,
+          "pid_count": 1,
+          "pids": [
+            "61349"
+          ],
+          "vmhwm_kb": 1145212
+        },
+        {
+          "pass": true,
+          "suite": "memory_bike_f07_o0_c1",
+          "float_comparisons": 2,
+          "integer_comparisons": 8,
+          "pid_count": 1,
+          "pids": [
+            "62065"
+          ],
+          "vmhwm_kb": 1145812
+        },
+        {
+          "pass": true,
+          "suite": "memory_bike_f07_o0_c2",
+          "float_comparisons": 2,
+          "integer_comparisons": 8,
+          "pid_count": 1,
+          "pids": [
+            "62898"
+          ],
+          "vmhwm_kb": 1055212
+        },
+        {
+          "pass": true,
+          "suite": "memory_blackswan_f25_o0_c0",
+          "float_comparisons": 2,
+          "integer_comparisons": 0,
+          "pid_count": 1,
+          "pids": [
+            "63153"
+          ],
+          "vmhwm_kb": 1170220
+        },
+        {
+          "pass": true,
+          "suite": "memory_blackswan_f25_o0_c1",
+          "float_comparisons": 2,
+          "integer_comparisons": 8,
+          "pid_count": 1,
+          "pids": [
+            "63794"
+          ],
+          "vmhwm_kb": 1153356
+        },
+        {
+          "pass": true,
+          "suite": "memory_blackswan_f25_o0_c2",
+          "float_comparisons": 2,
+          "integer_comparisons": 8,
+          "pid_count": 1,
+          "pids": [
+            "63951"
+          ],
+          "vmhwm_kb": 1060696
+        },
+        {
+          "pass": true,
+          "suite": "memory_dogsjump_f33_o2_c0",
+          "float_comparisons": 2,
+          "integer_comparisons": 0,
+          "pid_count": 1,
+          "pids": [
+            "64254"
+          ],
+          "vmhwm_kb": 1175132
+        },
+        {
+          "pass": true,
+          "suite": "memory_dogsjump_f33_o2_c1",
+          "float_comparisons": 2,
+          "integer_comparisons": 8,
+          "pid_count": 1,
+          "pids": [
+            "64904"
+          ],
+          "vmhwm_kb": 1150180
+        },
+        {
+          "pass": true,
+          "suite": "memory_dogsjump_f33_o2_c2",
+          "float_comparisons": 2,
+          "integer_comparisons": 8,
+          "pid_count": 1,
+          "pids": [
+            "65051"
+          ],
+          "vmhwm_kb": 1056960
+        },
+        {
+          "pass": true,
+          "suite": "memory_cows_f52_o0_c0",
+          "float_comparisons": 2,
+          "integer_comparisons": 0,
+          "pid_count": 1,
+          "pids": [
+            "65465"
+          ],
+          "vmhwm_kb": 1167724
+        },
+        {
+          "pass": true,
+          "suite": "memory_cows_f52_o0_c1",
+          "float_comparisons": 2,
+          "integer_comparisons": 8,
+          "pid_count": 1,
+          "pids": [
+            "667"
+          ],
+          "vmhwm_kb": 1144372
+        },
+        {
+          "pass": true,
+          "suite": "memory_cows_f52_o0_c2",
+          "float_comparisons": 2,
+          "integer_comparisons": 8,
+          "pid_count": 1,
+          "pids": [
+            "1251"
+          ],
+          "vmhwm_kb": 1056524
+        }
+      ]
+    },
+    {
+      "name": "statistical_analysis",
+      "pass": true,
+      "detail": {
+        "all_sample_count": 864,
+        "device_sample_count": 864,
+        "formal_sample_count": 720,
+        "primary_c2_vs_c0_repeatable_positive": true,
+        "secondary_10_percent_by_case": {
+          "bike_f07_o0": true,
+          "blackswan_f25_o0": false,
+          "dogsjump_f33_o2": false,
+          "cows_f52_o0": true
+        }
+      }
+    },
+    {
+      "name": "native_causal_video_execution",
+      "pass": true,
+      "detail": {
+        "sequence": "dog-agility",
+        "frames": "F0-F7",
+        "short_clip_not_complete_sequence": true,
+        "frame_rows": 8,
+        "hap_sha256": "5d9254b423a5741dec47db3877481d2044a4e9e60289d809ef8480962a2780d0",
+        "input_recovery_status": "PASS",
+        "shifted_mapping_checks": 7,
+        "all_seven_shifted_checks_exact": true,
+        "memory_fp32_reference_status": "PASS",
+        "memory_fp32_reference_records": 8,
+        "cache_tag": "a98f11c84ab1deffb148abdcaf218bf324f95f467110d2ad4e129bc748c474d1",
+        "cache_tag_matches_bundle": true,
+        "final_line": "PHASE_C_VIDEO_SMOKE_FAIL frames=8 violations=50 clip_wall_ms=104500"
+      }
+    },
+    {
+      "name": "native_causal_video_correctness",
+      "pass": false,
+      "detail": {
+        "sequence": "dog-agility",
+        "frames": "F0-F7",
+        "short_clip_not_complete_sequence": true,
+        "frame_rows": 8,
+        "hap_sha256": "5d9254b423a5741dec47db3877481d2044a4e9e60289d809ef8480962a2780d0",
+        "input_recovery_status": "PASS",
+        "shifted_mapping_checks": 7,
+        "all_seven_shifted_checks_exact": true,
+        "memory_fp32_reference_status": "PASS",
+        "memory_fp32_reference_records": 8,
+        "cache_tag": "a98f11c84ab1deffb148abdcaf218bf324f95f467110d2ad4e129bc748c474d1",
+        "cache_tag_matches_bundle": true,
+        "final_line": "PHASE_C_VIDEO_SMOKE_FAIL frames=8 violations=50 clip_wall_ms=104500"
+      }
+    },
+    {
+      "name": "reports_and_reproduction",
+      "pass": true,
+      "detail": {
+        "MVP05_PHASE_C_ONLINE_ARCHITECTURE.md": true,
+        "MVP05_PHASE_C_CORRECTNESS_REPORT.md": true,
+        "MVP05_PHASE_C_ONLINE_PERFORMANCE_REPORT.md": true,
+        "MVP05_PHASE_C_RESEARCH_DECISION.md": true
+      }
+    }
+  ],
+  "primary_c2_vs_c0_repeatable_positive": true,
+  "historical_phase_a_fail_unchanged": true,
+  "evidence_file_count": 64
+}

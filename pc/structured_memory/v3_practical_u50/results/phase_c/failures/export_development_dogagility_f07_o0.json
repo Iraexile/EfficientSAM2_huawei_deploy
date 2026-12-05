@@ -1,0 +1,6 @@
+{
+  "status": "FAIL",
+  "case_id": "development_dogagility_f07_o0",
+  "error": "KeyError: 'projection_path'",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_practical_u50\\src\\export_phase_c.py\", line 139, in export_case\n    \"reference_source\": \"original E0\" if mode == \"C0\" else \"PyTorch S64 Runtime \" + record[\"projection_path\"],\n                                                                                    ~~~~~~^^^^^^^^^^^^^^^^^^^\nKeyError: 'projection_path'\n"
+}

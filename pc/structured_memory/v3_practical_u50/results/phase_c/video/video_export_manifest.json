@@ -1,0 +1,1387 @@
+{
+  "status": "PASS",
+  "frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "records": [
+    {
+      "model": "model.ms",
+      "onnx_sha256": "277205161784a133dcaf57ee28763af2ced2e3e9f8d154800259f520a198c06d",
+      "inputs": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3"
+      ],
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32"
+      },
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          4100,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          4100,
+          1,
+          64
+        ],
+        "memory1": [
+          4100,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          4100,
+          1,
+          64
+        ],
+        "memory2": [
+          4100,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          4100,
+          1,
+          64
+        ],
+        "memory3": [
+          4100,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          4100,
+          1,
+          64
+        ]
+      },
+      "output_names": [
+        "output"
+      ],
+      "ort_checks": [
+        {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "max_absolute_error": 4.231929779052734e-06,
+          "relative_l2": 4.1031665887203417e-07,
+          "violations": 0,
+          "nonfinite": 0,
+          "pass": true,
+          "output": "output"
+        }
+      ],
+      "dynamic_check": null,
+      "onnx_bytes": 158064270,
+      "status": "PASS",
+      "frame": 1,
+      "mode": "C0",
+      "num_obj_ptr_tokens": 4,
+      "history_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "independent_reference_checks": [
+        {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "max_absolute_error": 8.225440979003906e-06,
+          "relative_l2": 7.112375897122547e-07,
+          "violations": 0,
+          "nonfinite": 0,
+          "pass": true,
+          "output": "output"
+        }
+      ],
+      "smr_policy": "softmax recent scores, query mean, Top-204; five-entry FIFO in native orchestration",
+      "source_reference_manifest_sha256": "d2ea8531f700ff8b21be71a8eaee237587b7d01d4d8abd3e44acc0fb50c899b8",
+      "block_id_inputs": []
+    },
+    {
+      "model": "model.ms",
+      "onnx_sha256": "0d9a3b3d73a7bcd9b3d52ea11b51d8e9d8b08aeb3dad0718cbf725ba24c5de86",
+      "inputs": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3"
+      ],
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32"
+      },
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          8200,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          8200,
+          1,
+          64
+        ],
+        "memory1": [
+          8200,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          8200,
+          1,
+          64
+        ],
+        "memory2": [
+          8200,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          8200,
+          1,
+          64
+        ],
+        "memory3": [
+          8200,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          8200,
+          1,
+          64
+        ]
+      },
+      "output_names": [
+        "output",
+        "smr_token_ids0",
+        "smr_token_ids1",
+        "smr_token_ids2",
+        "smr_token_ids3"
+      ],
+      "ort_checks": [
+        {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "max_absolute_error": 4.291534423828125e-06,
+          "relative_l2": 4.0043701687864086e-07,
+          "violations": 0,
+          "nonfinite": 0,
+          "pass": true,
+          "output": "output"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids0"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids1"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids2"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids3"
+        }
+      ],
+      "dynamic_check": null,
+      "onnx_bytes": 191631169,
+      "status": "PASS",
+      "frame": 2,
+      "mode": "C0",
+      "num_obj_ptr_tokens": 8,
+      "history_counts": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "independent_reference_checks": [
+        {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "max_absolute_error": 1.049041748046875e-05,
+          "relative_l2": 1.0541699566601892e-06,
+          "violations": 0,
+          "nonfinite": 0,
+          "pass": true,
+          "output": "output"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids0"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids1"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids2"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids3"
+        }
+      ],
+      "smr_policy": "softmax recent scores, query mean, Top-204; five-entry FIFO in native orchestration",
+      "source_reference_manifest_sha256": "d2ea8531f700ff8b21be71a8eaee237587b7d01d4d8abd3e44acc0fb50c899b8",
+      "block_id_inputs": []
+    },
+    {
+      "model": "model.ms",
+      "onnx_sha256": "3ae00ea72703d7e16c84405b0678cdfcb987881d6138bc8c2d53e778327f3847",
+      "inputs": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3"
+      ],
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32"
+      },
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          12300,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          12300,
+          1,
+          64
+        ],
+        "memory1": [
+          12300,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          12300,
+          1,
+          64
+        ],
+        "memory2": [
+          12300,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          12300,
+          1,
+          64
+        ],
+        "memory3": [
+          12300,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          12300,
+          1,
+          64
+        ]
+      },
+      "output_names": [
+        "output",
+        "smr_token_ids0",
+        "smr_token_ids1",
+        "smr_token_ids2",
+        "smr_token_ids3"
+      ],
+      "ort_checks": [
+        {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "max_absolute_error": 5.364418029785156e-06,
+          "relative_l2": 3.906661447672377e-07,
+          "violations": 0,
+          "nonfinite": 0,
+          "pass": true,
+          "output": "output"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids0"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids1"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids2"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids3"
+        }
+      ],
+      "dynamic_check": null,
+      "onnx_bytes": 225185601,
+      "status": "PASS",
+      "frame": 3,
+      "mode": "C0",
+      "num_obj_ptr_tokens": 12,
+      "history_counts": [
+        8192,
+        8192,
+        8192,
+        8192
+      ],
+      "independent_reference_checks": [
+        {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "max_absolute_error": 1.2636184692382812e-05,
+          "relative_l2": 1.52768211592047e-06,
+          "violations": 0,
+          "nonfinite": 0,
+          "pass": true,
+          "output": "output"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids0"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids1"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids2"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids3"
+        }
+      ],
+      "smr_policy": "softmax recent scores, query mean, Top-204; five-entry FIFO in native orchestration",
+      "source_reference_manifest_sha256": "d2ea8531f700ff8b21be71a8eaee237587b7d01d4d8abd3e44acc0fb50c899b8",
+      "block_id_inputs": []
+    },
+    {
+      "model": "model.ms",
+      "onnx_sha256": "55bbeca75a439ef05dd5c722dad83c7f9158b8dcf50e7c2f72c950471a27d170",
+      "inputs": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3"
+      ],
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32"
+      },
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          16400,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          16400,
+          1,
+          64
+        ],
+        "memory1": [
+          16400,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          16400,
+          1,
+          64
+        ],
+        "memory2": [
+          16400,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          16400,
+          1,
+          64
+        ],
+        "memory3": [
+          16400,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          16400,
+          1,
+          64
+        ]
+      },
+      "output_names": [
+        "output",
+        "smr_token_ids0",
+        "smr_token_ids1",
+        "smr_token_ids2",
+        "smr_token_ids3"
+      ],
+      "ort_checks": [
+        {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "max_absolute_error": 4.6193599700927734e-06,
+          "relative_l2": 3.896238069955871e-07,
+          "violations": 0,
+          "nonfinite": 0,
+          "pass": true,
+          "output": "output"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids0"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids1"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids2"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids3"
+        }
+      ],
+      "dynamic_check": null,
+      "onnx_bytes": 258740057,
+      "status": "PASS",
+      "frame": 4,
+      "mode": "C0",
+      "num_obj_ptr_tokens": 16,
+      "history_counts": [
+        12288,
+        12288,
+        12288,
+        12288
+      ],
+      "independent_reference_checks": [
+        {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "max_absolute_error": 2.0503997802734375e-05,
+          "relative_l2": 1.8981791072292253e-06,
+          "violations": 0,
+          "nonfinite": 0,
+          "pass": true,
+          "output": "output"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids0"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids1"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids2"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids3"
+        }
+      ],
+      "smr_policy": "softmax recent scores, query mean, Top-204; five-entry FIFO in native orchestration",
+      "source_reference_manifest_sha256": "d2ea8531f700ff8b21be71a8eaee237587b7d01d4d8abd3e44acc0fb50c899b8",
+      "block_id_inputs": []
+    },
+    {
+      "model": "model.ms",
+      "onnx_sha256": "cd7c203710bd3e65a8ba212fb938c9621a4f803410d0ff38328ce30c33985e1a",
+      "inputs": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3"
+      ],
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32"
+      },
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          20500,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          20500,
+          1,
+          64
+        ],
+        "memory1": [
+          20500,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          20500,
+          1,
+          64
+        ],
+        "memory2": [
+          20500,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          20500,
+          1,
+          64
+        ],
+        "memory3": [
+          20500,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          20500,
+          1,
+          64
+        ]
+      },
+      "output_names": [
+        "output",
+        "smr_token_ids0",
+        "smr_token_ids1",
+        "smr_token_ids2",
+        "smr_token_ids3"
+      ],
+      "ort_checks": [
+        {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "max_absolute_error": 4.947185516357422e-06,
+          "relative_l2": 3.839327575860807e-07,
+          "violations": 0,
+          "nonfinite": 0,
+          "pass": true,
+          "output": "output"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids0"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids1"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids2"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids3"
+        }
+      ],
+      "dynamic_check": null,
+      "onnx_bytes": 292294490,
+      "status": "PASS",
+      "frame": 5,
+      "mode": "C0",
+      "num_obj_ptr_tokens": 20,
+      "history_counts": [
+        16384,
+        16384,
+        16384,
+        16384
+      ],
+      "independent_reference_checks": [
+        {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "max_absolute_error": 3.4332275390625e-05,
+          "relative_l2": 2.3886377675808035e-06,
+          "violations": 0,
+          "nonfinite": 0,
+          "pass": true,
+          "output": "output"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids0"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids1"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids2"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids3"
+        }
+      ],
+      "smr_policy": "softmax recent scores, query mean, Top-204; five-entry FIFO in native orchestration",
+      "source_reference_manifest_sha256": "d2ea8531f700ff8b21be71a8eaee237587b7d01d4d8abd3e44acc0fb50c899b8",
+      "block_id_inputs": []
+    },
+    {
+      "model": "model.ms",
+      "onnx_sha256": "e2eb31677c3501d8f5a3a3d609ac0e77d4ed0850bca3377dc68e98fabef4628d",
+      "inputs": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3"
+      ],
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32"
+      },
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          24600,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          24600,
+          1,
+          64
+        ],
+        "memory1": [
+          24600,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          24600,
+          1,
+          64
+        ],
+        "memory2": [
+          24600,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          24600,
+          1,
+          64
+        ],
+        "memory3": [
+          24600,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          24600,
+          1,
+          64
+        ]
+      },
+      "output_names": [
+        "output",
+        "smr_token_ids0",
+        "smr_token_ids1",
+        "smr_token_ids2",
+        "smr_token_ids3"
+      ],
+      "ort_checks": [
+        {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "max_absolute_error": 5.9604644775390625e-06,
+          "relative_l2": 3.742899252756615e-07,
+          "violations": 0,
+          "nonfinite": 0,
+          "pass": true,
+          "output": "output"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids0"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids1"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids2"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids3"
+        }
+      ],
+      "dynamic_check": null,
+      "onnx_bytes": 325848922,
+      "status": "PASS",
+      "frame": 6,
+      "mode": "C0",
+      "num_obj_ptr_tokens": 24,
+      "history_counts": [
+        20480,
+        20480,
+        20480,
+        20480
+      ],
+      "independent_reference_checks": [
+        {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "max_absolute_error": 3.24249267578125e-05,
+          "relative_l2": 2.5934361929103034e-06,
+          "violations": 0,
+          "nonfinite": 0,
+          "pass": true,
+          "output": "output"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids0"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids1"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids2"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids3"
+        }
+      ],
+      "smr_policy": "softmax recent scores, query mean, Top-204; five-entry FIFO in native orchestration",
+      "source_reference_manifest_sha256": "d2ea8531f700ff8b21be71a8eaee237587b7d01d4d8abd3e44acc0fb50c899b8",
+      "block_id_inputs": []
+    },
+    {
+      "model": "model.ms",
+      "onnx_sha256": "31739b1cacfb57ab2f247fac641af8669db11cf20d31fc02aaade6dbf5bd8106",
+      "inputs": [
+        "curr",
+        "curr_pos",
+        "memory0",
+        "memory_pos0",
+        "memory1",
+        "memory_pos1",
+        "memory2",
+        "memory_pos2",
+        "memory3",
+        "memory_pos3"
+      ],
+      "input_dtypes": {
+        "curr": "float32",
+        "curr_pos": "float32",
+        "memory0": "float32",
+        "memory_pos0": "float32",
+        "memory1": "float32",
+        "memory_pos1": "float32",
+        "memory2": "float32",
+        "memory_pos2": "float32",
+        "memory3": "float32",
+        "memory_pos3": "float32"
+      },
+      "input_shapes": {
+        "curr": [
+          4096,
+          1,
+          256
+        ],
+        "curr_pos": [
+          4096,
+          1,
+          256
+        ],
+        "memory0": [
+          9240,
+          1,
+          64
+        ],
+        "memory_pos0": [
+          9240,
+          1,
+          64
+        ],
+        "memory1": [
+          9240,
+          1,
+          64
+        ],
+        "memory_pos1": [
+          9240,
+          1,
+          64
+        ],
+        "memory2": [
+          9240,
+          1,
+          64
+        ],
+        "memory_pos2": [
+          9240,
+          1,
+          64
+        ],
+        "memory3": [
+          9240,
+          1,
+          64
+        ],
+        "memory_pos3": [
+          9240,
+          1,
+          64
+        ]
+      },
+      "output_names": [
+        "output",
+        "block_ids0",
+        "block_ids1",
+        "block_ids2",
+        "block_ids3",
+        "smr_token_ids0",
+        "smr_token_ids1",
+        "smr_token_ids2",
+        "smr_token_ids3"
+      ],
+      "ort_checks": [
+        {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "max_absolute_error": 5.185604095458984e-06,
+          "relative_l2": 4.0534817458137695e-07,
+          "violations": 0,
+          "nonfinite": 0,
+          "pass": true,
+          "output": "output"
+        },
+        {
+          "shape": [
+            128
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "block_ids0"
+        },
+        {
+          "shape": [
+            128
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "block_ids1"
+        },
+        {
+          "shape": [
+            128
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "block_ids2"
+        },
+        {
+          "shape": [
+            128
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "block_ids3"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids0"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids1"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids2"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids3"
+        }
+      ],
+      "dynamic_check": null,
+      "onnx_bytes": 200059320,
+      "status": "PASS",
+      "frame": 7,
+      "mode": "C2",
+      "num_obj_ptr_tokens": 28,
+      "history_counts": [
+        1020,
+        1020,
+        1020,
+        1020
+      ],
+      "independent_reference_checks": [
+        {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "max_absolute_error": 7.62939453125e-06,
+          "relative_l2": 9.156031524071295e-07,
+          "violations": 0,
+          "nonfinite": 0,
+          "pass": true,
+          "output": "output"
+        },
+        {
+          "shape": [
+            128
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "block_ids0"
+        },
+        {
+          "shape": [
+            128
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "block_ids1"
+        },
+        {
+          "shape": [
+            128
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "block_ids2"
+        },
+        {
+          "shape": [
+            128
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "block_ids3"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids0"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids1"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids2"
+        },
+        {
+          "shape": [
+            204
+          ],
+          "exact_equal": true,
+          "different_elements": 0,
+          "output": "smr_token_ids3"
+        }
+      ],
+      "smr_policy": "softmax recent scores, query mean, Top-204; five-entry FIFO in native orchestration",
+      "source_reference_manifest_sha256": "d2ea8531f700ff8b21be71a8eaee237587b7d01d4d8abd3e44acc0fb50c899b8",
+      "block_id_inputs": []
+    }
+  ],
+  "all_independent_references_pass": true
+}

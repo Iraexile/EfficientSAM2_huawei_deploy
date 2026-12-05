@@ -1,8 +1,11 @@
 # Large local inputs, graphs, predictions and raw timing logs are not Git deliverables.
 artifacts/
 results/predictions/
+results/phase_c/video/reference_predictions/
+results/phase_c/device_current_hilog.txt
 results/raw/
 results/b1/export_progress.json
+results/phase_c/video/video_export_progress.json
 *.log
 __pycache__/
 *.pyc

@@ -28,6 +28,7 @@ CONFIG_METHOD = {
     "U50-O1": "O1",
     "U50-S256": "S256",
     "U50-S64": "S64",
+    "U50-S64-P1": "S64",
     "LEGACY-O1": "O1",
 }
 
@@ -72,6 +73,7 @@ def run_video(
     prediction_root: Path,
     max_frame_num_to_track: int | None = None,
     diagnostic_frames: set[int] | None = None,
+    capture_dir: Path | None = None,
 ) -> dict:
     """Run one fresh causal predictor; only the first annotation is opened."""
     started = time.perf_counter()
@@ -112,17 +114,69 @@ def run_video(
             consumed_sink=consumed_probe,
             diagnostic_frames=diagnostic_frames or set(),
             diagnostic_sink=diagnostics,
+            projection_reuse=(config_id == "U50-S64-P1"),
         )
 
     for layer_id, layer in enumerate(predictor.memory_attention.layers):
         def shape_hook(module, args, kwargs, li=layer_id):
             k = args[1] if len(args) > 1 else kwargs["k"]
             num_excl = args[3] if len(args) > 3 else kwargs.get("num_k_exclude_rope", 0)
+            frame = int(frame_state["frame"])
             shape_rows.append({
-                "frame": int(frame_state["frame"]), "obj_idx": frame_state["obj_idx"], "layer": li,
+                "frame": frame, "obj_idx": frame_state["obj_idx"], "layer": li,
                 "pre_smr_input_nk": int(k.shape[1]), "num_obj_ptr_tokens": int(num_excl),
             })
+            if capture_dir is not None:
+                masks = module.mem_info["mem_masks"].get(module.mem_info["obj_idx"])
+                active = bool(module.mem_info["enable_mem_prune"] and masks is not None and len(masks) != 0)
+                mask = masks[li] if active else torch.ones(20480, dtype=torch.bool, device=k.device)
+                target = capture_dir / f"F{frame:02d}"
+                target.mkdir(parents=True, exist_ok=True)
+                np.save(target / f"history_mask{li}.npy", mask.detach().cpu().numpy().copy())
         handles.append(layer.cross_attn_image.register_forward_pre_hook(shape_hook, with_kwargs=True))
+
+    if capture_dir is not None:
+        def ma_pre(module, args, kwargs):
+            frame = int(frame_state["frame"])
+            target = capture_dir / f"F{frame:02d}"
+            target.mkdir(parents=True, exist_ok=True)
+            values = {name: args[index] if len(args) > index else kwargs[name]
+                      for index, name in enumerate(("curr", "memory", "curr_pos", "memory_pos"))}
+            for name, value in values.items():
+                if name in ("curr", "curr_pos"):
+                    if not isinstance(value, list) or len(value) != 1:
+                        raise RuntimeError(f"Expected one {name} entry")
+                    value = value[0]
+                np.save(target / f"{name}.npy", value.detach().float().cpu().numpy().copy())
+
+        def ma_post(module, args, output):
+            target = capture_dir / f"F{int(frame_state['frame']):02d}"
+            np.save(target / "output.npy", output.detach().float().cpu().numpy().copy())
+
+        handles.append(predictor.memory_attention.register_forward_pre_hook(ma_pre, with_kwargs=True))
+        handles.append(predictor.memory_attention.register_forward_hook(ma_post))
+
+    original_encode_new_memory = predictor._encode_new_memory
+    if capture_dir is not None:
+        def image_pre(module, args):
+            frame = int(frame_state["frame"])
+            if frame >= 0:
+                target = capture_dir / f"F{frame:02d}"
+                target.mkdir(parents=True, exist_ok=True)
+                np.save(target / "image.npy", args[0].detach().float().cpu().numpy().copy())
+
+        def capturing_encode_new_memory(*args, **kwargs):
+            frame = int(frame_state["frame"])
+            target = capture_dir / f"F{frame:02d}"
+            target.mkdir(parents=True, exist_ok=True)
+            masks = args[2] if len(args) > 2 else kwargs["pred_masks_high_res"]
+            scores = args[3] if len(args) > 3 else kwargs["object_score_logits"]
+            np.save(target / "mask_logits.npy", masks.detach().float().cpu().numpy().copy())
+            np.save(target / "object_score_logits.npy", scores.detach().float().cpu().numpy().copy())
+            return original_encode_new_memory(*args, **kwargs)
+
+        handles.append(predictor.image_encoder.register_forward_pre_hook(image_pre))
+        predictor._encode_new_memory = capturing_encode_new_memory
 
     import sam2.modeling.sam2_base as sam2_base
     original_track_step = sam2_base.SAM2Base.track_step
@@ -207,6 +261,7 @@ def run_video(
                 condition_hashes_after[obj_idx] = sha256_array(_memory_bytes(output["maskmem_features"]))
     finally:
         sam2_base.SAM2Base.track_step = original_track_step
+        predictor._encode_new_memory = original_encode_new_memory
         for handle in handles:
             handle.remove()
         restore_selector()

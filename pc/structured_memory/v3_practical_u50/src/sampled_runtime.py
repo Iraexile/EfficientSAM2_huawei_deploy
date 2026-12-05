@@ -122,12 +122,14 @@ def sampled_condition_forward(
     method: str,
     frame: int,
     diagnostic: bool = False,
+    projection_reuse: bool = False,
 ):
-    """Run sampled selection and a real compact pre-projection Attention path.
+    """Run sampled selection and real compact Attention with P0 or P1 K handling.
 
-    Q Projection is executed once. Scoring K Projection uses full post-SMR K;
-    formal compact K Projection is deliberately repeated and separately charged.
-    No V Projection or Attention output exists on the scoring path.
+    Q Projection is executed once. Scoring K Projection uses full post-SMR K.
+    The default P0 path deliberately repeats compact K Projection/RoPE. The
+    opt-in P1 path gathers scoring post-RoPE K without changing selection, V,
+    formal Attention, Recent Score or SMR semantics.
     """
     if method not in SELECTOR_QUERY_COUNTS:
         raise ValueError(method)
@@ -158,13 +160,22 @@ def sampled_condition_forward(
     token_indices = torch.from_numpy(token_np).to(k.device)
 
     k_packed, v_packed = _pack(k, v, token_indices, mem_mask)
-    position_mask = _position_mask(token_indices, mem_mask)
-    main_k_projected = module._separate_heads(module.k_proj(k_packed), module.num_heads)
     v_main = module._separate_heads(module.v_proj(v_packed), module.num_heads)
-    q_main, k_main = _rotate(
-        module, q_projected, main_k_projected,
-        original_nk=original_nk, combined_mask=position_mask, num_excl=num_k_exclude_rope,
-    )
+    if projection_reuse:
+        # P1: full scoring K and compact formal K have identical original RoPE IDs.
+        q_main = q_score
+        k_main = torch.cat((
+            k_score[:, :, :HISTORY_START].index_select(2, token_indices),
+            k_score[:, :, HISTORY_START:],
+        ), dim=2).contiguous()
+    else:
+        # P0: preserve the historical repeated compact Projection/RoPE path.
+        position_mask = _position_mask(token_indices, mem_mask)
+        main_k_projected = module._separate_heads(module.k_proj(k_packed), module.num_heads)
+        q_main, k_main = _rotate(
+            module, q_projected, main_k_projected,
+            original_nk=original_nk, combined_mask=position_mask, num_excl=num_k_exclude_rope,
+        )
     out, main_scores, v_main = _attention_output(module, q_main, k_main, v_main)
     num_k_rope = actual_nk - int(num_k_exclude_rope)
     recent_start = num_k_rope - NQ
@@ -179,8 +190,8 @@ def sampled_condition_forward(
         "q_projection_flops": _linear_flops(NQ),
         "score_k_projection_tokens": full_nk,
         "score_k_projection_flops": _linear_flops(full_nk),
-        "main_k_projection_tokens": actual_nk,
-        "main_k_projection_flops": _linear_flops(actual_nk),
+        "main_k_projection_tokens": 0 if projection_reuse else actual_nk,
+        "main_k_projection_flops": 0 if projection_reuse else _linear_flops(actual_nk),
         "main_v_projection_tokens": actual_nk,
         "main_v_projection_flops": _linear_flops(actual_nk),
         "out_projection_tokens": NQ,
@@ -190,7 +201,8 @@ def sampled_condition_forward(
         "score_full_v_projection_count": 0,
         "score_attention_output_count": 0,
         "score_pv_flops": 0,
-        "formal_compact_k_projection_repeated": True,
+        "formal_compact_k_projection_repeated": not projection_reuse,
+        "projection_reuse": bool(projection_reuse),
         "diagnostic_cost_in_formal_accounting": False,
     }
     selection = {
@@ -280,6 +292,8 @@ def install_sampled_selector(
     consumed_sink: dict,
     diagnostic_frames: Optional[set[int]] = None,
     diagnostic_sink: Optional[list] = None,
+    selection_sink: Optional[dict] = None,
+    projection_reuse: bool = False,
 ):
     """Install per-layer E0/O1/S256/S64 wrappers and return a restore callback."""
     if method not in ("E0", *SELECTOR_QUERY_COUNTS):
@@ -343,10 +357,13 @@ def install_sampled_selector(
                     out, recent, selection, costs, rows = sampled_condition_forward(
                         mod, q, k, v, num_excl, layer_idx,
                         method=method, frame=frame, diagnostic=run_diagnostic,
+                        projection_reuse=projection_reuse,
                     )
                     actual_nk = selection["actual_nk"]
                     block_ids = selection["block_ids"]
                     token_np = selection["token_indices"]
+                    if selection_sink is not None:
+                        selection_sink[(frame, li)] = selection
                     if diagnostic_sink is not None:
                         diagnostic_sink.extend(rows)
                 event = {

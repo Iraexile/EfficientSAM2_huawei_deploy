@@ -51,6 +51,7 @@ class RealReplayGraph(nn.Module):
         history_masks: list[np.ndarray],
         num_obj_ptr_tokens: int,
         diagnostic: bool = False,
+        truncate_rope_positions: bool = False,
     ):
         super().__init__()
         if mode not in MODES:
@@ -59,6 +60,7 @@ class RealReplayGraph(nn.Module):
             raise ValueError("Exactly four layers are required")
         self.mode = mode
         self.diagnostic = diagnostic
+        self.truncate_rope_positions = truncate_rope_positions
         self.num_obj_ptr_tokens = int(num_obj_ptr_tokens)
         self.ma = copy.deepcopy(memory_attention).eval()
         self.last_details = {}
@@ -158,9 +160,14 @@ class RealReplayGraph(nn.Module):
         else:
             condition_positions = token_ids
         positions = torch.cat((condition_positions, getattr(self, f"tail_positions_{layer}")))
+        num_k_rope = k_heads.shape[-2] - self.num_obj_ptr_tokens
+        if self.truncate_rope_positions:
+            # Video C0 has no separate recent-frame slot before F7. The common
+            # tail table still reserves 4096 recent positions, so select only
+            # positions for keys that actually exist. Default replay is unchanged.
+            positions = positions[:num_k_rope]
         cos_k = self.all_cos.index_select(0, positions)
         sin_k = self.all_sin.index_select(0, positions)
-        num_k_rope = k_heads.shape[-2] - self.num_obj_ptr_tokens
         k_rope = rotate_real(k_heads[:, :, :num_k_rope], cos_k, sin_k)
         k_heads = torch.cat((k_rope, k_heads[:, :, num_k_rope:]), dim=-2)
         scores = q_heads @ k_heads.transpose(-2, -1) / math.sqrt(q_heads.shape[-1])

@@ -1,0 +1,6 @@
+{
+  "status": "FAIL",
+  "case_id": "bike_f07_o0",
+  "error": "RuntimeError: Reference/output name mismatch bike_f07_o0/C0: {'graph': [], 'reference': ['ca0', 'ca1', 'ca2', 'ca3', 'layer0', 'layer1', 'layer2', 'layer3', 'recent_scores0', 'recent_scores1', 'recent_scores2', 'recent_scores3', 'recent_v0', 'recent_v1', 'recent_v2', 'recent_v3']}",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\hp\\EfficientSAM2\\pc\\structured_memory\\v3_practical_u50\\src\\export_phase_c.py\", line 116, in export_case\n    raise RuntimeError(f\"Reference/output name mismatch {case_id}/{mode}: {missing}\")\nRuntimeError: Reference/output name mismatch bike_f07_o0/C0: {'graph': [], 'reference': ['ca0', 'ca1', 'ca2', 'ca3', 'layer0', 'layer1', 'layer2', 'layer3', 'recent_scores0', 'recent_scores1', 'recent_scores2', 'recent_scores3', 'recent_v0', 'recent_v1', 'recent_v2', 'recent_v3']}\n"
+}
