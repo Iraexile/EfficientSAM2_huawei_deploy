@@ -1,0 +1,8 @@
+$ <compiler> -std=c++17 -O2 -ffp-contract=off -Wall -Wextra -pedantic <common-sources> <program-source>
+program=test_smr_variants
+wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+build_exit_code=0
+program=smr_runner
+wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+build_exit_code=0
+compiler=g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0

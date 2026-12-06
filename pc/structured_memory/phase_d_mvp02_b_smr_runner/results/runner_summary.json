@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "suite": "pc_smoke",
+  "cases": 22,
+  "variants": 3,
+  "phases_per_case_variant": 4,
+  "timing_rows": 264,
+  "expected_timing_rows": 264,
+  "iterations_per_sample": 1,
+  "clock": "std::chrono::steady_clock",
+  "elapsed_unit": "ns",
+  "prepare_read_measured_contiguously": true,
+  "independent_phase_sum_used": false,
+  "comparison_count": 88,
+  "expected_comparison_count": 88,
+  "comparison_scope": "B1/B2 read and prepare_read versus B0; FP32 bytes, int64 IDs, capacities",
+  "checksum": "FNV-1a-64 over raw Feature, Position and int64 ID bytes",
+  "b0_history_find_comparisons_total": 16297560,
+  "performance_ranking": false,
+  "device_operations": false
+}

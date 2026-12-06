@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "real_history_cases": 20,
+  "unfiltered_control_cases": 2,
+  "real_case_variant_checks": 66,
+  "all_pairwise_case_comparisons": 66,
+  "comparison": "B0/B1, B0/B2 and B1/B2; raw FP32 memcmp and exact int64 order",
+  "compared_feature_values_per_variant": 785408,
+  "compared_position_values_per_variant": 785408,
+  "output_capacity_checks_per_case": 3,
+  "b2_zero_copy_ownership_cases": 20,
+  "b0_history_find_comparisons_total": 16297560,
+  "invalid_contract_checks": 15,
+  "invalid_contract_details": [
+    {"case": "B0/duplicate_id:REJECTED", "detail": "SMR IDs must be strictly increasing and unique"},
+    {"case": "B0/out_of_range_4096:REJECTED", "detail": "SMR ID outside [0,4095]"},
+    {"case": "B0/negative_id:REJECTED", "detail": "SMR ID outside [0,4095]"},
+    {"case": "B0/unsorted_ids:REJECTED", "detail": "SMR IDs must be strictly increasing and unique"},
+    {"case": "B0/count_203:REJECTED", "detail": "expected exactly 204 SMR IDs"},
+    {"case": "B1/duplicate_id:REJECTED", "detail": "token IDs must be strictly increasing and unique"},
+    {"case": "B1/out_of_range_4096:REJECTED", "detail": "token ID outside [0, 4095]"},
+    {"case": "B1/negative_id:REJECTED", "detail": "token ID outside [0, 4095]"},
+    {"case": "B1/unsorted_ids:REJECTED", "detail": "token IDs must be strictly increasing and unique"},
+    {"case": "B1/count_203:REJECTED", "detail": "expected exactly 204 token IDs"},
+    {"case": "B2/duplicate_id:REJECTED", "detail": "SMR IDs must be strictly increasing and unique"},
+    {"case": "B2/out_of_range_4096:REJECTED", "detail": "SMR ID outside [0,4095]"},
+    {"case": "B2/negative_id:REJECTED", "detail": "SMR ID outside [0,4095]"},
+    {"case": "B2/unsorted_ids:REJECTED", "detail": "SMR IDs must be strictly increasing and unique"},
+    {"case": "B2/count_203:REJECTED", "detail": "expected exactly 204 SMR IDs"}
+  ]
+}

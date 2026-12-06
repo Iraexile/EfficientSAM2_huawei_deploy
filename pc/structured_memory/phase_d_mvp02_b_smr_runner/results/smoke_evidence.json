@@ -1,0 +1,132 @@
+{
+  "schema": "phase-d-mvp02-b-pc-smoke-evidence/v1",
+  "status": "PASS",
+  "baseline_commit": "f90cda717d4eafdda9bf111e836a4f9cdbd51a59",
+  "reused_mvp01_b_commit": "846fab162f5632016c646b2b8ecbf241394c8c8a",
+  "task_id": "urn:uuid:e34b4e8c-6824-425f-9ab8-8dce57f8bff5",
+  "definition_sha256": "c4d17b195739c75cf2eb86775c91156aacbcc646e719fd78aa92b54ca0dcbdf2",
+  "input_manifest_sha256": "25f9698ccfadfc761a8d7366527f1a3705e30cd4079dcd573c440f4baa55647f",
+  "source_manifest_sha256": "121495babf5d7473075d19f9c5bb5be8173518a60edcce5c08003a72484117a8",
+  "build_evidence_sha256": "e46bb4e5bd1d79100875ec5a6ef0e3e2d34fac8acf9c8cc3366a1d368991b01b",
+  "combined_build_sha256": "519ca5b57a50ff13c427e406416446218eb62ff616dddc293b72dfe1a5c1d1d8",
+  "single_thread_native": true,
+  "performance_ranking": false,
+  "device_operations": false,
+  "asset_regeneration": false,
+  "formal_inference_entry_modified": false,
+  "programs": [
+    {
+      "program": "test_smr_variants",
+      "exit_code": 0,
+      "executable_sha256": "d8e57480fb566fdf86e5f590b8e3d1397c3d9cd4447d8acdee91214d0b641b4a",
+      "executable_bytes": 117728,
+      "run_exit_code": 0
+    },
+    {
+      "program": "smr_runner",
+      "exit_code": 0,
+      "executable_sha256": "c7874fa18ea39b81dfe7c2728e9d8884b472520377f63ca0eb6ec2048eaf6fac",
+      "executable_bytes": 117920,
+      "run_exit_code": 0
+    }
+  ],
+  "summaries": {
+    "correctness_summary.json": {
+      "status": "PASS",
+      "real_history_cases": 20,
+      "unfiltered_control_cases": 2,
+      "real_case_variant_checks": 66,
+      "all_pairwise_case_comparisons": 66,
+      "comparison": "B0/B1, B0/B2 and B1/B2; raw FP32 memcmp and exact int64 order",
+      "compared_feature_values_per_variant": 785408,
+      "compared_position_values_per_variant": 785408,
+      "output_capacity_checks_per_case": 3,
+      "b2_zero_copy_ownership_cases": 20,
+      "b0_history_find_comparisons_total": 16297560,
+      "invalid_contract_checks": 15,
+      "invalid_contract_details": [
+        {
+          "case": "B0/duplicate_id:REJECTED",
+          "detail": "SMR IDs must be strictly increasing and unique"
+        },
+        {
+          "case": "B0/out_of_range_4096:REJECTED",
+          "detail": "SMR ID outside [0,4095]"
+        },
+        {
+          "case": "B0/negative_id:REJECTED",
+          "detail": "SMR ID outside [0,4095]"
+        },
+        {
+          "case": "B0/unsorted_ids:REJECTED",
+          "detail": "SMR IDs must be strictly increasing and unique"
+        },
+        {
+          "case": "B0/count_203:REJECTED",
+          "detail": "expected exactly 204 SMR IDs"
+        },
+        {
+          "case": "B1/duplicate_id:REJECTED",
+          "detail": "token IDs must be strictly increasing and unique"
+        },
+        {
+          "case": "B1/out_of_range_4096:REJECTED",
+          "detail": "token ID outside [0, 4095]"
+        },
+        {
+          "case": "B1/negative_id:REJECTED",
+          "detail": "token ID outside [0, 4095]"
+        },
+        {
+          "case": "B1/unsorted_ids:REJECTED",
+          "detail": "token IDs must be strictly increasing and unique"
+        },
+        {
+          "case": "B1/count_203:REJECTED",
+          "detail": "expected exactly 204 token IDs"
+        },
+        {
+          "case": "B2/duplicate_id:REJECTED",
+          "detail": "SMR IDs must be strictly increasing and unique"
+        },
+        {
+          "case": "B2/out_of_range_4096:REJECTED",
+          "detail": "SMR ID outside [0,4095]"
+        },
+        {
+          "case": "B2/negative_id:REJECTED",
+          "detail": "SMR ID outside [0,4095]"
+        },
+        {
+          "case": "B2/unsorted_ids:REJECTED",
+          "detail": "SMR IDs must be strictly increasing and unique"
+        },
+        {
+          "case": "B2/count_203:REJECTED",
+          "detail": "expected exactly 204 SMR IDs"
+        }
+      ]
+    },
+    "runner_summary.json": {
+      "status": "PASS",
+      "suite": "pc_smoke",
+      "cases": 22,
+      "variants": 3,
+      "phases_per_case_variant": 4,
+      "timing_rows": 264,
+      "expected_timing_rows": 264,
+      "iterations_per_sample": 1,
+      "clock": "std::chrono::steady_clock",
+      "elapsed_unit": "ns",
+      "prepare_read_measured_contiguously": true,
+      "independent_phase_sum_used": false,
+      "comparison_count": 88,
+      "expected_comparison_count": 88,
+      "comparison_scope": "B1/B2 read and prepare_read versus B0; FP32 bytes, int64 IDs, capacities",
+      "checksum": "FNV-1a-64 over raw Feature, Position and int64 ID bytes",
+      "b0_history_find_comparisons_total": 16297560,
+      "performance_ranking": false,
+      "device_operations": false
+    }
+  }
+}
