@@ -1,0 +1,5109 @@
+{
+  "suite": "video_c1_c0_none",
+  "mode": "C0",
+  "diagnostic_injection": "none",
+  "final_acceptance_eligible": true,
+  "final_line": "PHASE_C_VIDEO_SMOKE_FAIL frames=8 violations=57 clip_wall_ms=112043 mode=C0 reference_injection=0",
+  "bf16_records": [
+    {
+      "frame": 0,
+      "raw_fp32": {
+        "count": 262144,
+        "max_absolute_error": 7.331371307373047e-05,
+        "mean_absolute_error": 7.150405305522689e-06,
+        "p90_absolute_error": 1.5139579772949219e-05,
+        "p99_absolute_error": 2.6415474712848793e-05,
+        "relative_l2": 1.1067114547155048e-05,
+        "violations": 0,
+        "nonfinite": 0,
+        "pass": true
+      },
+      "bank_bit_differences": 2437,
+      "bank_max_absolute_error": 0.015625,
+      "mismatch_reference_midpoint_distance": {
+        "min": 0.0,
+        "median": 3.3350661396980286e-06,
+        "p90": 1.1353939771652227e-05,
+        "max": 3.53008508682251e-05
+      },
+      "mismatches": [
+        {
+          "index": [
+            0,
+            0,
+            0,
+            12
+          ],
+          "expected_raw": 0.2250986397266388,
+          "actual_raw": 0.22509664297103882,
+          "expected_raw_bits": "3e668042",
+          "actual_raw_bits": "3e667fbc",
+          "expected_bank": 0.2255859375,
+          "actual_bank": 0.224609375,
+          "expected_bank_bits": "3e670000",
+          "actual_bank_bits": "3e660000",
+          "expected_signed_midpoint_distance": 9.834766387939453e-07,
+          "absolute_midpoint_distance": 9.834766387939453e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            4,
+            33
+          ],
+          "expected_raw": 0.014613564126193523,
+          "actual_raw": 0.014627110213041306,
+          "expected_raw_bits": "3c6f6dbb",
+          "actual_raw_bits": "3c6fa68c",
+          "expected_bank": 0.01458740234375,
+          "actual_bank": 0.0146484375,
+          "expected_bank_bits": "3c6f0000",
+          "actual_bank_bits": "3c700000",
+          "expected_signed_midpoint_distance": -4.355795681476593e-06,
+          "absolute_midpoint_distance": 4.355795681476593e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            5,
+            20
+          ],
+          "expected_raw": -0.044802226126194,
+          "actual_raw": -0.04479820653796196,
+          "expected_raw_bits": "bd37828a",
+          "actual_raw_bits": "bd377e53",
+          "expected_bank": -0.044921875,
+          "actual_bank": -0.044677734375,
+          "expected_bank_bits": "bd380000",
+          "actual_bank_bits": "bd370000",
+          "expected_signed_midpoint_distance": 2.421438694000244e-06,
+          "absolute_midpoint_distance": 2.421438694000244e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            5,
+            21
+          ],
+          "expected_raw": -0.5488356351852417,
+          "actual_raw": -0.5488158464431763,
+          "expected_raw_bits": "bf0c807e",
+          "actual_raw_bits": "bf0c7f32",
+          "expected_bank": -0.55078125,
+          "actual_bank": -0.546875,
+          "expected_bank_bits": "bf0d0000",
+          "actual_bank_bits": "bf0c0000",
+          "expected_signed_midpoint_distance": 7.510185241699219e-06,
+          "absolute_midpoint_distance": 7.510185241699219e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            7,
+            36
+          ],
+          "expected_raw": 0.0042237211018800735,
+          "actual_raw": 0.004228383302688599,
+          "expected_raw_bits": "3b8a6724",
+          "actual_raw_bits": "3b8a8e40",
+          "expected_bank": 0.00421142578125,
+          "actual_bank": 0.004241943359375,
+          "expected_bank_bits": "3b8a0000",
+          "actual_bank_bits": "3b8b0000",
+          "expected_signed_midpoint_distance": -2.9634684324264526e-06,
+          "absolute_midpoint_distance": 2.9634684324264526e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            8,
+            9
+          ],
+          "expected_raw": -0.0018106317147612572,
+          "actual_raw": -0.0018169116228818893,
+          "expected_raw_bits": "baed52b8",
+          "actual_raw_bits": "baee2570",
+          "expected_bank": -0.00180816650390625,
+          "actual_bank": -0.0018157958984375,
+          "expected_bank_bits": "baed0000",
+          "actual_bank_bits": "baee0000",
+          "expected_signed_midpoint_distance": -1.3494864106178284e-06,
+          "absolute_midpoint_distance": 1.3494864106178284e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            11,
+            49
+          ],
+          "expected_raw": -0.25293195247650146,
+          "actual_raw": -0.25292879343032837,
+          "expected_raw_bits": "be81804c",
+          "actual_raw_bits": "be817fe2",
+          "expected_bank": -0.25390625,
+          "actual_bank": -0.251953125,
+          "expected_bank_bits": "be820000",
+          "actual_bank_bits": "be810000",
+          "expected_signed_midpoint_distance": 2.2649765014648438e-06,
+          "absolute_midpoint_distance": 2.2649765014648438e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            11,
+            51
+          ],
+          "expected_raw": -0.0020372308790683746,
+          "actual_raw": -0.00202819611877203,
+          "expected_raw_bits": "bb058310",
+          "actual_raw_bits": "bb04eb7c",
+          "expected_bank": -0.002044677734375,
+          "actual_bank": -0.0020294189453125,
+          "expected_bank_bits": "bb060000",
+          "actual_bank_bits": "bb050000",
+          "expected_signed_midpoint_distance": 1.825392246246338e-07,
+          "absolute_midpoint_distance": 1.825392246246338e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            12,
+            28
+          ],
+          "expected_raw": 0.13623833656311035,
+          "actual_raw": 0.1362253725528717,
+          "expected_raw_bits": "3e0b8210",
+          "actual_raw_bits": "3e0b7eaa",
+          "expected_bank": 0.13671875,
+          "actual_bank": 0.1357421875,
+          "expected_bank_bits": "3e0c0000",
+          "actual_bank_bits": "3e0b0000",
+          "expected_signed_midpoint_distance": 7.867813110351562e-06,
+          "absolute_midpoint_distance": 7.867813110351562e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            12,
+            42
+          ],
+          "expected_raw": -0.21338269114494324,
+          "actual_raw": -0.21337801218032837,
+          "expected_raw_bits": "be5a80fe",
+          "actual_raw_bits": "be5a7fc4",
+          "expected_bank": -0.2138671875,
+          "actual_bank": -0.212890625,
+          "expected_bank_bits": "be5b0000",
+          "actual_bank_bits": "be5a0000",
+          "expected_signed_midpoint_distance": 3.7848949432373047e-06,
+          "absolute_midpoint_distance": 3.7848949432373047e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            13,
+            9
+          ],
+          "expected_raw": -0.04455609992146492,
+          "actual_raw": -0.04455302283167839,
+          "expected_raw_bits": "bd368075",
+          "actual_raw_bits": "bd367d3b",
+          "expected_bank": -0.044677734375,
+          "actual_bank": -0.04443359375,
+          "expected_bank_bits": "bd370000",
+          "actual_bank_bits": "bd360000",
+          "expected_signed_midpoint_distance": 4.3585896492004395e-07,
+          "absolute_midpoint_distance": 4.3585896492004395e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            15,
+            10
+          ],
+          "expected_raw": -0.001762188971042633,
+          "actual_raw": -0.0017505539581179619,
+          "expected_raw_bits": "bae6f940",
+          "actual_raw_bits": "bae572d8",
+          "expected_bank": -0.00176239013671875,
+          "actual_bank": -0.00174713134765625,
+          "expected_bank_bits": "bae70000",
+          "actual_bank_bits": "bae50000",
+          "expected_signed_midpoint_distance": 3.6135315895080566e-06,
+          "absolute_midpoint_distance": 3.6135315895080566e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            16,
+            54
+          ],
+          "expected_raw": -0.013146314769983292,
+          "actual_raw": -0.013156481087207794,
+          "expected_raw_bits": "bc5763a4",
+          "actual_raw_bits": "bc578e48",
+          "expected_bank": -0.01312255859375,
+          "actual_bank": -0.01318359375,
+          "expected_bank_bits": "bc570000",
+          "actual_bank_bits": "bc580000",
+          "expected_signed_midpoint_distance": -6.761401891708374e-06,
+          "absolute_midpoint_distance": 6.761401891708374e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            16,
+            61
+          ],
+          "expected_raw": 0.015684859827160835,
+          "actual_raw": 0.015693815425038338,
+          "expected_raw_bits": "3c807d89",
+          "actual_raw_bits": "3c809051",
+          "expected_bank": 0.015625,
+          "actual_bank": 0.0157470703125,
+          "expected_bank_bits": "3c800000",
+          "actual_bank_bits": "3c810000",
+          "expected_signed_midpoint_distance": -1.1753290891647339e-06,
+          "absolute_midpoint_distance": 1.1753290891647339e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            17,
+            55
+          ],
+          "expected_raw": 0.23193758726119995,
+          "actual_raw": 0.23193144798278809,
+          "expected_raw_bits": "3e6d810c",
+          "actual_raw_bits": "3e6d7f70",
+          "expected_bank": 0.232421875,
+          "actual_bank": 0.2314453125,
+          "expected_bank_bits": "3e6e0000",
+          "actual_bank_bits": "3e6d0000",
+          "expected_signed_midpoint_distance": 3.993511199951172e-06,
+          "absolute_midpoint_distance": 3.993511199951172e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            19,
+            46
+          ],
+          "expected_raw": -0.07447143644094467,
+          "actual_raw": -0.07445575296878815,
+          "expected_raw_bits": "bd98847b",
+          "actual_raw_bits": "bd987c42",
+          "expected_bank": -0.07470703125,
+          "actual_bank": -0.07421875,
+          "expected_bank_bits": "bd990000",
+          "actual_bank_bits": "bd980000",
+          "expected_signed_midpoint_distance": 8.545815944671631e-06,
+          "absolute_midpoint_distance": 8.545815944671631e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            20,
+            5
+          ],
+          "expected_raw": 0.02959371544420719,
+          "actual_raw": 0.029608406126499176,
+          "expected_raw_bits": "3cf26e85",
+          "actual_raw_bits": "3cf28d54",
+          "expected_bank": 0.029541015625,
+          "actual_bank": 0.0296630859375,
+          "expected_bank_bits": "3cf20000",
+          "actual_bank_bits": "3cf30000",
+          "expected_signed_midpoint_distance": -8.335337042808533e-06,
+          "absolute_midpoint_distance": 8.335337042808533e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            20,
+            25
+          ],
+          "expected_raw": 0.05993523821234703,
+          "actual_raw": 0.05993930622935295,
+          "expected_raw_bits": "3d757ea7",
+          "actual_raw_bits": "3d7582eb",
+          "expected_bank": 0.059814453125,
+          "actual_bank": 0.06005859375,
+          "expected_bank_bits": "3d750000",
+          "actual_bank_bits": "3d760000",
+          "expected_signed_midpoint_distance": -1.2852251529693604e-06,
+          "absolute_midpoint_distance": 1.2852251529693604e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            21,
+            44
+          ],
+          "expected_raw": -0.004227887839078903,
+          "actual_raw": -0.0042184507474303246,
+          "expected_raw_bits": "bb8a8a18",
+          "actual_raw_bits": "bb8a3aee",
+          "expected_bank": -0.004241943359375,
+          "actual_bank": -0.00421142578125,
+          "expected_bank_bits": "bb8b0000",
+          "actual_bank_bits": "bb8a0000",
+          "expected_signed_midpoint_distance": 1.2032687664031982e-06,
+          "absolute_midpoint_distance": 1.2032687664031982e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            22,
+            9
+          ],
+          "expected_raw": -0.000180855393409729,
+          "actual_raw": -0.0001765945926308632,
+          "expected_raw_bits": "b93da400",
+          "actual_raw_bits": "b9392c40",
+          "expected_bank": -0.0001811981201171875,
+          "actual_bank": -0.00017642974853515625,
+          "expected_bank_bits": "b93e0000",
+          "actual_bank_bits": "b9390000",
+          "expected_signed_midpoint_distance": 1.341104507446289e-07,
+          "absolute_midpoint_distance": 1.341104507446289e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            22,
+            10
+          ],
+          "expected_raw": 0.0003479793667793274,
+          "actual_raw": 0.0003526778891682625,
+          "expected_raw_bits": "39b67100",
+          "actual_raw_bits": "39b8e7a0",
+          "expected_bank": 0.000347137451171875,
+          "actual_bank": 0.0003528594970703125,
+          "expected_bank_bits": "39b60000",
+          "actual_bank_bits": "39b90000",
+          "expected_signed_midpoint_distance": -1.1175870895385742e-07,
+          "absolute_midpoint_distance": 1.1175870895385742e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            23,
+            56
+          ],
+          "expected_raw": -0.0012734858319163322,
+          "actual_raw": -0.001262434758245945,
+          "expected_raw_bits": "baa6eb18",
+          "actual_raw_bits": "baa57848",
+          "expected_bank": -0.00127410888671875,
+          "actual_bank": -0.00125885009765625,
+          "expected_bank_bits": "baa70000",
+          "actual_bank_bits": "baa50000",
+          "expected_signed_midpoint_distance": 3.191642463207245e-06,
+          "absolute_midpoint_distance": 3.191642463207245e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            25,
+            48
+          ],
+          "expected_raw": -0.016909874975681305,
+          "actual_raw": -0.016902225092053413,
+          "expected_raw_bits": "bc8a8694",
+          "actual_raw_bits": "bc8a7689",
+          "expected_bank": -0.0169677734375,
+          "actual_bank": -0.016845703125,
+          "expected_bank_bits": "bc8b0000",
+          "actual_bank_bits": "bc8a0000",
+          "expected_signed_midpoint_distance": 3.1366944313049316e-06,
+          "absolute_midpoint_distance": 3.1366944313049316e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            25,
+            57
+          ],
+          "expected_raw": -0.002836204133927822,
+          "actual_raw": -0.0028194887563586235,
+          "expected_raw_bits": "bb39df9c",
+          "actual_raw_bits": "bb38c72c",
+          "expected_bank": -0.002838134765625,
+          "actual_bank": -0.0028228759765625,
+          "expected_bank_bits": "bb3a0000",
+          "actual_bank_bits": "bb390000",
+          "expected_signed_midpoint_distance": 5.698762834072113e-06,
+          "absolute_midpoint_distance": 5.698762834072113e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            25,
+            58
+          ],
+          "expected_raw": -0.039921797811985016,
+          "actual_raw": -0.039910994470119476,
+          "expected_raw_bits": "bd23850a",
+          "actual_raw_bits": "bd2379b6",
+          "expected_bank": -0.0400390625,
+          "actual_bank": -0.039794921875,
+          "expected_bank_bits": "bd240000",
+          "actual_bank_bits": "bd230000",
+          "expected_signed_midpoint_distance": 4.805624485015869e-06,
+          "absolute_midpoint_distance": 4.805624485015869e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            27,
+            2
+          ],
+          "expected_raw": -0.003060542047023773,
+          "actual_raw": -0.003055945038795471,
+          "expected_raw_bits": "bb489360",
+          "actual_raw_bits": "bb484640",
+          "expected_bank": -0.0030670166015625,
+          "actual_bank": -0.0030517578125,
+          "expected_bank_bits": "bb490000",
+          "actual_bank_bits": "bb480000",
+          "expected_signed_midpoint_distance": 1.1548399925231934e-06,
+          "absolute_midpoint_distance": 1.1548399925231934e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            27,
+            8
+          ],
+          "expected_raw": -0.02985253557562828,
+          "actual_raw": -0.029844723641872406,
+          "expected_raw_bits": "bcf48d4e",
+          "actual_raw_bits": "bcf47cec",
+          "expected_bank": -0.0299072265625,
+          "actual_bank": -0.02978515625,
+          "expected_bank_bits": "bcf50000",
+          "actual_bank_bits": "bcf40000",
+          "expected_signed_midpoint_distance": 6.34416937828064e-06,
+          "absolute_midpoint_distance": 6.34416937828064e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            28,
+            7
+          ],
+          "expected_raw": 0.0489402711391449,
+          "actual_raw": 0.04895562306046486,
+          "expected_raw_bits": "3d487598",
+          "actual_raw_bits": "3d4885b1",
+          "expected_bank": 0.048828125,
+          "actual_bank": 0.049072265625,
+          "expected_bank_bits": "3d480000",
+          "actual_bank_bits": "3d490000",
+          "expected_signed_midpoint_distance": -9.924173355102539e-06,
+          "absolute_midpoint_distance": 9.924173355102539e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            28,
+            15
+          ],
+          "expected_raw": -0.1125456839799881,
+          "actual_raw": -0.11255040764808655,
+          "expected_raw_bits": "bde67e5a",
+          "actual_raw_bits": "bde680d4",
+          "expected_bank": -0.1123046875,
+          "actual_bank": -0.11279296875,
+          "expected_bank_bits": "bde60000",
+          "actual_bank_bits": "bde70000",
+          "expected_signed_midpoint_distance": -3.1441450119018555e-06,
+          "absolute_midpoint_distance": 3.1441450119018555e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            28,
+            38
+          ],
+          "expected_raw": -0.00389082171022892,
+          "actual_raw": -0.003899862989783287,
+          "expected_raw_bits": "bb7efd28",
+          "actual_raw_bits": "bb7f94d8",
+          "expected_bank": -0.0038909912109375,
+          "actual_bank": -0.00390625,
+          "expected_bank_bits": "bb7f0000",
+          "actual_bank_bits": "bb800000",
+          "expected_signed_midpoint_distance": 7.459893822669983e-06,
+          "absolute_midpoint_distance": 7.459893822669983e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            29,
+            33
+          ],
+          "expected_raw": -0.0017751501873135567,
+          "actual_raw": -0.0017713448032736778,
+          "expected_raw_bits": "bae8ac28",
+          "actual_raw_bits": "bae82c78",
+          "expected_bank": -0.00177764892578125,
+          "actual_bank": -0.00177001953125,
+          "expected_bank_bits": "bae90000",
+          "actual_bank_bits": "bae80000",
+          "expected_signed_midpoint_distance": 1.3159587979316711e-06,
+          "absolute_midpoint_distance": 1.3159587979316711e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            34,
+            5
+          ],
+          "expected_raw": 0.014614674262702465,
+          "actual_raw": 0.014618584886193275,
+          "expected_raw_bits": "3c6f7263",
+          "actual_raw_bits": "3c6f82ca",
+          "expected_bank": 0.01458740234375,
+          "actual_bank": 0.0146484375,
+          "expected_bank_bits": "3c6f0000",
+          "actual_bank_bits": "3c700000",
+          "expected_signed_midpoint_distance": -3.2456591725349426e-06,
+          "absolute_midpoint_distance": 3.2456591725349426e-06
+        }
+      ]
+    },
+    {
+      "frame": 1,
+      "raw_fp32": {
+        "count": 262144,
+        "max_absolute_error": 0.0003845095634460449,
+        "mean_absolute_error": 8.593741581797154e-06,
+        "p90_absolute_error": 1.7642974853515625e-05,
+        "p99_absolute_error": 3.910064697265625e-05,
+        "relative_l2": 1.5521228920432404e-05,
+        "violations": 119,
+        "nonfinite": 0,
+        "pass": false
+      },
+      "bank_bit_differences": 2892,
+      "bank_max_absolute_error": 0.015625,
+      "mismatch_reference_midpoint_distance": {
+        "min": 0.0,
+        "median": 3.884546458721161e-06,
+        "p90": 1.5108566731214524e-05,
+        "max": 0.0003553628921508789
+      },
+      "mismatches": [
+        {
+          "index": [
+            0,
+            0,
+            1,
+            25
+          ],
+          "expected_raw": 0.0007294481620192528,
+          "actual_raw": 0.0007425956428050995,
+          "expected_raw_bits": "3a3f3870",
+          "actual_raw_bits": "3a42aac0",
+          "expected_bank": 0.000728607177734375,
+          "actual_bank": 0.000743865966796875,
+          "expected_bank_bits": "3a3f0000",
+          "actual_bank_bits": "3a430000",
+          "expected_signed_midpoint_distance": -1.066364347934723e-06,
+          "absolute_midpoint_distance": 1.066364347934723e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            1,
+            39
+          ],
+          "expected_raw": 0.21142274141311646,
+          "actual_raw": 0.21142667531967163,
+          "expected_raw_bits": "3e587f34",
+          "actual_raw_bits": "3e58803c",
+          "expected_bank": 0.2109375,
+          "actual_bank": 0.2119140625,
+          "expected_bank_bits": "3e580000",
+          "actual_bank_bits": "3e590000",
+          "expected_signed_midpoint_distance": -3.039836883544922e-06,
+          "absolute_midpoint_distance": 3.039836883544922e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            1,
+            42
+          ],
+          "expected_raw": 0.15282964706420898,
+          "actual_raw": 0.1528356969356537,
+          "expected_raw_bits": "3e1c7f60",
+          "actual_raw_bits": "3e1c80f6",
+          "expected_bank": 0.15234375,
+          "actual_bank": 0.1533203125,
+          "expected_bank_bits": "3e1c0000",
+          "actual_bank_bits": "3e1d0000",
+          "expected_signed_midpoint_distance": -2.384185791015625e-06,
+          "absolute_midpoint_distance": 2.384185791015625e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            1,
+            49
+          ],
+          "expected_raw": 0.2919915020465851,
+          "actual_raw": 0.2919928729534149,
+          "expected_raw_bits": "3e957fe9",
+          "actual_raw_bits": "3e958017",
+          "expected_bank": 0.291015625,
+          "actual_bank": 0.29296875,
+          "expected_bank_bits": "3e950000",
+          "actual_bank_bits": "3e960000",
+          "expected_signed_midpoint_distance": -6.854534149169922e-07,
+          "absolute_midpoint_distance": 6.854534149169922e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            2,
+            15
+          ],
+          "expected_raw": -0.0005380511283874512,
+          "actual_raw": -0.0005315672606229782,
+          "expected_raw_bits": "ba0d0c00",
+          "actual_raw_bits": "ba0b58e0",
+          "expected_bank": -0.000537872314453125,
+          "actual_bank": -0.000530242919921875,
+          "expected_bank_bits": "ba0d0000",
+          "actual_bank_bits": "ba0b0000",
+          "expected_signed_midpoint_distance": -1.7285346984863281e-06,
+          "absolute_midpoint_distance": 1.7285346984863281e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            2,
+            45
+          ],
+          "expected_raw": 0.013016657903790474,
+          "actual_raw": 0.013033423572778702,
+          "expected_raw_bits": "3c5543d2",
+          "actual_raw_bits": "3c558a24",
+          "expected_bank": 0.01300048828125,
+          "actual_bank": 0.0130615234375,
+          "expected_bank_bits": "3c550000",
+          "actual_bank_bits": "3c560000",
+          "expected_signed_midpoint_distance": -1.4347955584526062e-05,
+          "absolute_midpoint_distance": 1.4347955584526062e-05
+        },
+        {
+          "index": [
+            0,
+            0,
+            4,
+            45
+          ],
+          "expected_raw": -0.1557692587375641,
+          "actual_raw": -0.15575039386749268,
+          "expected_raw_bits": "be1f81fa",
+          "actual_raw_bits": "be1f7d08",
+          "expected_bank": -0.15625,
+          "actual_bank": -0.1552734375,
+          "expected_bank_bits": "be200000",
+          "actual_bank_bits": "be1f0000",
+          "expected_signed_midpoint_distance": 7.539987564086914e-06,
+          "absolute_midpoint_distance": 7.539987564086914e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            5,
+            46
+          ],
+          "expected_raw": -0.05700846016407013,
+          "actual_raw": -0.05699843168258667,
+          "expected_raw_bits": "bd6981b4",
+          "actual_raw_bits": "bd697730",
+          "expected_bank": -0.05712890625,
+          "actual_bank": -0.056884765625,
+          "expected_bank_bits": "bd6a0000",
+          "actual_bank_bits": "bd690000",
+          "expected_signed_midpoint_distance": 1.6242265701293945e-06,
+          "absolute_midpoint_distance": 1.6242265701293945e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            5,
+            59
+          ],
+          "expected_raw": 0.0008315518498420715,
+          "actual_raw": 0.0008354438468813896,
+          "expected_raw_bits": "3a59fc80",
+          "actual_raw_bits": "3a5b01b0",
+          "expected_bank": 0.00083160400390625,
+          "actual_bank": 0.000835418701171875,
+          "expected_bank_bits": "3a5a0000",
+          "actual_bank_bits": "3a5b0000",
+          "expected_signed_midpoint_distance": 1.8551945686340332e-06,
+          "absolute_midpoint_distance": 1.8551945686340332e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            7,
+            11
+          ],
+          "expected_raw": -0.41700565814971924,
+          "actual_raw": -0.41699209809303284,
+          "expected_raw_bits": "bed581c4",
+          "actual_raw_bits": "bed57ffd",
+          "expected_bank": -0.41796875,
+          "actual_bank": -0.416015625,
+          "expected_bank_bits": "bed60000",
+          "actual_bank_bits": "bed50000",
+          "expected_signed_midpoint_distance": 1.3470649719238281e-05,
+          "absolute_midpoint_distance": 1.3470649719238281e-05
+        },
+        {
+          "index": [
+            0,
+            0,
+            7,
+            57
+          ],
+          "expected_raw": 0.0016261637210845947,
+          "actual_raw": 0.0016290433704853058,
+          "expected_raw_bits": "3ad52500",
+          "actual_raw_bits": "3ad585a0",
+          "expected_bank": 0.00162506103515625,
+          "actual_bank": 0.0016326904296875,
+          "expected_bank_bits": "3ad50000",
+          "actual_bank_bits": "3ad60000",
+          "expected_signed_midpoint_distance": -2.7120113372802734e-06,
+          "absolute_midpoint_distance": 2.7120113372802734e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            9,
+            16
+          ],
+          "expected_raw": -0.01727708801627159,
+          "actual_raw": -0.017270246520638466,
+          "expected_raw_bits": "bc8d88ae",
+          "actual_raw_bits": "bc8d7a55",
+          "expected_bank": -0.017333984375,
+          "actual_bank": -0.0172119140625,
+          "expected_bank_bits": "bc8e0000",
+          "actual_bank_bits": "bc8d0000",
+          "expected_signed_midpoint_distance": 4.1387975215911865e-06,
+          "absolute_midpoint_distance": 4.1387975215911865e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            10,
+            50
+          ],
+          "expected_raw": 0.039181433618068695,
+          "actual_raw": 0.039186663925647736,
+          "expected_raw_bits": "3d207cb6",
+          "actual_raw_bits": "3d208232",
+          "expected_bank": 0.0390625,
+          "actual_bank": 0.039306640625,
+          "expected_bank_bits": "3d200000",
+          "actual_bank_bits": "3d210000",
+          "expected_signed_midpoint_distance": -3.1366944313049316e-06,
+          "absolute_midpoint_distance": 3.1366944313049316e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            12,
+            44
+          ],
+          "expected_raw": -0.020204178988933563,
+          "actual_raw": -0.020196137949824333,
+          "expected_raw_bits": "bca5833c",
+          "actual_raw_bits": "bca5725f",
+          "expected_bank": -0.020263671875,
+          "actual_bank": -0.0201416015625,
+          "expected_bank_bits": "bca60000",
+          "actual_bank_bits": "bca50000",
+          "expected_signed_midpoint_distance": 1.5422701835632324e-06,
+          "absolute_midpoint_distance": 1.5422701835632324e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            13,
+            9
+          ],
+          "expected_raw": -0.014925211668014526,
+          "actual_raw": -0.014923060312867165,
+          "expected_raw_bits": "bc7488e0",
+          "actual_raw_bits": "bc747fda",
+          "expected_bank": -0.01495361328125,
+          "actual_bank": -0.014892578125,
+          "expected_bank_bits": "bc750000",
+          "actual_bank_bits": "bc740000",
+          "expected_signed_midpoint_distance": 2.115964889526367e-06,
+          "absolute_midpoint_distance": 2.115964889526367e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            17,
+            14
+          ],
+          "expected_raw": 0.501946210861206,
+          "actual_raw": 0.5019537806510925,
+          "expected_raw_bits": "3f007f8c",
+          "actual_raw_bits": "3f00800b",
+          "expected_bank": 0.5,
+          "actual_bank": 0.50390625,
+          "expected_bank_bits": "3f000000",
+          "actual_bank_bits": "3f010000",
+          "expected_signed_midpoint_distance": -6.9141387939453125e-06,
+          "absolute_midpoint_distance": 6.9141387939453125e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            19,
+            39
+          ],
+          "expected_raw": -0.1919008195400238,
+          "actual_raw": -0.191891610622406,
+          "expected_raw_bits": "be4481a6",
+          "actual_raw_bits": "be447f3c",
+          "expected_bank": -0.1923828125,
+          "actual_bank": -0.19140625,
+          "expected_bank_bits": "be450000",
+          "actual_bank_bits": "be440000",
+          "expected_signed_midpoint_distance": 6.288290023803711e-06,
+          "absolute_midpoint_distance": 6.288290023803711e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            19,
+            48
+          ],
+          "expected_raw": 0.005324451718479395,
+          "actual_raw": 0.005353858228772879,
+          "expected_raw_bits": "3bae78bd",
+          "actual_raw_bits": "3baf6f6b",
+          "expected_bank": 0.00531005859375,
+          "actual_bank": 0.005340576171875,
+          "expected_bank_bits": "3bae0000",
+          "actual_bank_bits": "3baf0000",
+          "expected_signed_midpoint_distance": -8.656643331050873e-07,
+          "absolute_midpoint_distance": 8.656643331050873e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            21,
+            2
+          ],
+          "expected_raw": 0.006818903610110283,
+          "actual_raw": 0.0068237679079174995,
+          "expected_raw_bits": "3bdf711c",
+          "actual_raw_bits": "3bdf99ea",
+          "expected_bank": 0.006805419921875,
+          "actual_bank": 0.0068359375,
+          "expected_bank_bits": "3bdf0000",
+          "actual_bank_bits": "3be00000",
+          "expected_signed_midpoint_distance": -1.775100827217102e-06,
+          "absolute_midpoint_distance": 1.775100827217102e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            21,
+            58
+          ],
+          "expected_raw": 0.4033142924308777,
+          "actual_raw": 0.40332433581352234,
+          "expected_raw_bits": "3ece7f36",
+          "actual_raw_bits": "3ece8087",
+          "expected_bank": 0.40234375,
+          "actual_bank": 0.404296875,
+          "expected_bank_bits": "3ece0000",
+          "actual_bank_bits": "3ecf0000",
+          "expected_signed_midpoint_distance": -6.020069122314453e-06,
+          "absolute_midpoint_distance": 6.020069122314453e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            22,
+            5
+          ],
+          "expected_raw": -0.006546299904584885,
+          "actual_raw": -0.006539493799209595,
+          "expected_raw_bits": "bbd68258",
+          "actual_raw_bits": "bbd64940",
+          "expected_bank": -0.006561279296875,
+          "actual_bank": -0.00653076171875,
+          "expected_bank_bits": "bbd70000",
+          "actual_bank_bits": "bbd60000",
+          "expected_signed_midpoint_distance": 2.7939677238464355e-07,
+          "absolute_midpoint_distance": 2.7939677238464355e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            22,
+            42
+          ],
+          "expected_raw": -0.006188686937093735,
+          "actual_raw": -0.006179191172122955,
+          "expected_raw_bits": "bbcaca78",
+          "actual_raw_bits": "bbca7ad0",
+          "expected_bank": -0.006195068359375,
+          "actual_bank": -0.00616455078125,
+          "expected_bank_bits": "bbcb0000",
+          "actual_bank_bits": "bbca0000",
+          "expected_signed_midpoint_distance": 8.877366781234741e-06,
+          "absolute_midpoint_distance": 8.877366781234741e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            23,
+            50
+          ],
+          "expected_raw": -0.09887106716632843,
+          "actual_raw": -0.0988774374127388,
+          "expected_raw_bits": "bdca7cea",
+          "actual_raw_bits": "bdca8041",
+          "expected_bank": -0.0986328125,
+          "actual_bank": -0.09912109375,
+          "expected_bank_bits": "bdca0000",
+          "actual_bank_bits": "bdcb0000",
+          "expected_signed_midpoint_distance": -5.885958671569824e-06,
+          "absolute_midpoint_distance": 5.885958671569824e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            24,
+            62
+          ],
+          "expected_raw": -0.0016886955127120018,
+          "actual_raw": -0.0016813771799206734,
+          "expected_raw_bits": "badd5738",
+          "actual_raw_bits": "badc61a8",
+          "expected_bank": -0.00168609619140625,
+          "actual_bank": -0.001678466796875,
+          "expected_bank_bits": "badd0000",
+          "actual_bank_bits": "badc0000",
+          "expected_signed_midpoint_distance": -1.2153759598731995e-06,
+          "absolute_midpoint_distance": 1.2153759598731995e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            26,
+            23
+          ],
+          "expected_raw": 0.06138751655817032,
+          "actual_raw": 0.061401743441820145,
+          "expected_raw_bits": "3d7b717a",
+          "actual_raw_bits": "3d7b8065",
+          "expected_bank": 0.061279296875,
+          "actual_bank": 0.0615234375,
+          "expected_bank_bits": "3d7b0000",
+          "actual_bank_bits": "3d7c0000",
+          "expected_signed_midpoint_distance": -1.3850629329681396e-05,
+          "absolute_midpoint_distance": 1.3850629329681396e-05
+        },
+        {
+          "index": [
+            0,
+            0,
+            27,
+            2
+          ],
+          "expected_raw": 0.018979746848344803,
+          "actual_raw": 0.018983785063028336,
+          "expected_raw_bits": "3c9b7b6a",
+          "actual_raw_bits": "3c9b83e2",
+          "expected_bank": 0.0189208984375,
+          "actual_bank": 0.01904296875,
+          "expected_bank_bits": "3c9b0000",
+          "actual_bank_bits": "3c9c0000",
+          "expected_signed_midpoint_distance": -2.1867454051971436e-06,
+          "absolute_midpoint_distance": 2.1867454051971436e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            29,
+            49
+          ],
+          "expected_raw": 0.11450419574975967,
+          "actual_raw": 0.114493228495121,
+          "expected_raw_bits": "3dea812d",
+          "actual_raw_bits": "3dea7b6d",
+          "expected_bank": 0.11474609375,
+          "actual_bank": 0.1142578125,
+          "expected_bank_bits": "3deb0000",
+          "actual_bank_bits": "3dea0000",
+          "expected_signed_midpoint_distance": 2.2426247596740723e-06,
+          "absolute_midpoint_distance": 2.2426247596740723e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            30,
+            2
+          ],
+          "expected_raw": 0.05383008345961571,
+          "actual_raw": 0.05383474379777908,
+          "expected_raw_bits": "3d5c7cef",
+          "actual_raw_bits": "3d5c81d2",
+          "expected_bank": 0.0537109375,
+          "actual_bank": 0.053955078125,
+          "expected_bank_bits": "3d5c0000",
+          "actual_bank_bits": "3d5d0000",
+          "expected_signed_midpoint_distance": -2.9243528842926025e-06,
+          "absolute_midpoint_distance": 2.9243528842926025e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            30,
+            38
+          ],
+          "expected_raw": 0.002466147765517235,
+          "actual_raw": 0.002458149567246437,
+          "expected_raw_bits": "3b219f18",
+          "actual_raw_bits": "3b2118e8",
+          "expected_bank": 0.002471923828125,
+          "actual_bank": 0.0024566650390625,
+          "expected_bank_bits": "3b220000",
+          "actual_bank_bits": "3b210000",
+          "expected_signed_midpoint_distance": 1.8533319234848022e-06,
+          "absolute_midpoint_distance": 1.8533319234848022e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            30,
+            42
+          ],
+          "expected_raw": 0.10424374043941498,
+          "actual_raw": 0.10427069664001465,
+          "expected_raw_bits": "3dd57dbe",
+          "actual_raw_bits": "3dd58be0",
+          "expected_bank": 0.10400390625,
+          "actual_bank": 0.1044921875,
+          "expected_bank_bits": "3dd50000",
+          "actual_bank_bits": "3dd60000",
+          "expected_signed_midpoint_distance": -4.306435585021973e-06,
+          "absolute_midpoint_distance": 4.306435585021973e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            31,
+            16
+          ],
+          "expected_raw": 0.04040302336215973,
+          "actual_raw": 0.04040605574846268,
+          "expected_raw_bits": "3d257da4",
+          "actual_raw_bits": "3d2580d2",
+          "expected_bank": 0.040283203125,
+          "actual_bank": 0.04052734375,
+          "expected_bank_bits": "3d250000",
+          "actual_bank_bits": "3d260000",
+          "expected_signed_midpoint_distance": -2.250075340270996e-06,
+          "absolute_midpoint_distance": 2.250075340270996e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            32,
+            13
+          ],
+          "expected_raw": -0.007584204897284508,
+          "actual_raw": -0.007573850452899933,
+          "expected_raw_bits": "bbf884ec",
+          "actual_raw_bits": "bbf82e10",
+          "expected_bank": -0.007598876953125,
+          "actual_bank": -0.007568359375,
+          "expected_bank_bits": "bbf90000",
+          "actual_bank_bits": "bbf80000",
+          "expected_signed_midpoint_distance": 5.867332220077515e-07,
+          "absolute_midpoint_distance": 5.867332220077515e-07
+        }
+      ]
+    },
+    {
+      "frame": 2,
+      "raw_fp32": {
+        "count": 262144,
+        "max_absolute_error": 0.00034612417221069336,
+        "mean_absolute_error": 8.566279657395981e-06,
+        "p90_absolute_error": 1.7642974853515625e-05,
+        "p99_absolute_error": 4.1604042053222656e-05,
+        "relative_l2": 1.540851933446773e-05,
+        "violations": 111,
+        "nonfinite": 0,
+        "pass": false
+      },
+      "bank_bit_differences": 2759,
+      "bank_max_absolute_error": 0.015625,
+      "mismatch_reference_midpoint_distance": {
+        "min": 0.0,
+        "median": 3.9637088775634766e-06,
+        "p90": 1.5151500701904298e-05,
+        "max": 0.00031301379203796387
+      },
+      "mismatches": [
+        {
+          "index": [
+            0,
+            0,
+            2,
+            13
+          ],
+          "expected_raw": -0.16162899136543274,
+          "actual_raw": -0.16161924600601196,
+          "expected_raw_bits": "be258212",
+          "actual_raw_bits": "be257f84",
+          "expected_bank": -0.162109375,
+          "actual_bank": -0.1611328125,
+          "expected_bank_bits": "be260000",
+          "actual_bank_bits": "be250000",
+          "expected_signed_midpoint_distance": 7.897615432739258e-06,
+          "absolute_midpoint_distance": 7.897615432739258e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            4,
+            51
+          ],
+          "expected_raw": 0.04796810820698738,
+          "actual_raw": 0.04797488823533058,
+          "expected_raw_bits": "3d447a35",
+          "actual_raw_bits": "3d448151",
+          "expected_bank": 0.0478515625,
+          "actual_bank": 0.048095703125,
+          "expected_bank_bits": "3d440000",
+          "actual_bank_bits": "3d450000",
+          "expected_signed_midpoint_distance": -5.5246055126190186e-06,
+          "absolute_midpoint_distance": 5.5246055126190186e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            6,
+            42
+          ],
+          "expected_raw": -0.24267512559890747,
+          "actual_raw": -0.24268034100532532,
+          "expected_raw_bits": "be787fd4",
+          "actual_raw_bits": "be788132",
+          "expected_bank": -0.2421875,
+          "actual_bank": -0.2431640625,
+          "expected_bank_bits": "be780000",
+          "actual_bank_bits": "be790000",
+          "expected_signed_midpoint_distance": -6.556510925292969e-07,
+          "absolute_midpoint_distance": 6.556510925292969e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            9,
+            20
+          ],
+          "expected_raw": 8.655060082674026e-05,
+          "actual_raw": 8.903909474611282e-05,
+          "expected_raw_bits": "38b58280",
+          "actual_raw_bits": "38baba80",
+          "expected_bank": 8.678436279296875e-05,
+          "actual_bank": 8.916854858398438e-05,
+          "expected_bank_bits": "38b60000",
+          "actual_bank_bits": "38bb0000",
+          "expected_signed_midpoint_distance": 4.6566128730773926e-09,
+          "absolute_midpoint_distance": 4.6566128730773926e-09
+        },
+        {
+          "index": [
+            0,
+            0,
+            10,
+            39
+          ],
+          "expected_raw": -0.09985949844121933,
+          "actual_raw": -0.0998494103550911,
+          "expected_raw_bits": "bdcc8323",
+          "actual_raw_bits": "bdcc7dd9",
+          "expected_bank": -0.10009765625,
+          "actual_bank": -0.099609375,
+          "expected_bank_bits": "bdcd0000",
+          "actual_bank_bits": "bdcc0000",
+          "expected_signed_midpoint_distance": 5.982816219329834e-06,
+          "absolute_midpoint_distance": 5.982816219329834e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            15,
+            14
+          ],
+          "expected_raw": 0.47948843240737915,
+          "actual_raw": 0.4794948399066925,
+          "expected_raw_bits": "3ef57f82",
+          "actual_raw_bits": "3ef58059",
+          "expected_bank": 0.478515625,
+          "actual_bank": 0.48046875,
+          "expected_bank_bits": "3ef50000",
+          "actual_bank_bits": "3ef60000",
+          "expected_signed_midpoint_distance": -3.7550926208496094e-06,
+          "absolute_midpoint_distance": 3.7550926208496094e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            17,
+            50
+          ],
+          "expected_raw": -0.0027242330834269524,
+          "actual_raw": -0.0027191899716854095,
+          "expected_raw_bits": "bb32890c",
+          "actual_raw_bits": "bb323470",
+          "expected_bank": -0.0027313232421875,
+          "actual_bank": -0.002716064453125,
+          "expected_bank_bits": "bb330000",
+          "actual_bank_bits": "bb320000",
+          "expected_signed_midpoint_distance": 5.392357707023621e-07,
+          "absolute_midpoint_distance": 5.392357707023621e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            18,
+            21
+          ],
+          "expected_raw": -0.0006564073264598846,
+          "actual_raw": -0.0006520356982946396,
+          "expected_raw_bits": "ba2c12c0",
+          "actual_raw_bits": "ba2aed60",
+          "expected_bank": -0.0006561279296875,
+          "actual_bank": -0.000652313232421875,
+          "expected_bank_bits": "ba2c0000",
+          "actual_bank_bits": "ba2b0000",
+          "expected_signed_midpoint_distance": -1.6279518604278564e-06,
+          "absolute_midpoint_distance": 1.6279518604278564e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            19,
+            11
+          ],
+          "expected_raw": 0.05260848253965378,
+          "actual_raw": 0.052614420652389526,
+          "expected_raw_bits": "3d577bfe",
+          "actual_raw_bits": "3d578238",
+          "expected_bank": 0.052490234375,
+          "actual_bank": 0.052734375,
+          "expected_bank_bits": "3d570000",
+          "actual_bank_bits": "3d580000",
+          "expected_signed_midpoint_distance": -3.822147846221924e-06,
+          "absolute_midpoint_distance": 3.822147846221924e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            20,
+            10
+          ],
+          "expected_raw": 0.01727236993610859,
+          "actual_raw": 0.017277728766202927,
+          "expected_raw_bits": "3c8d7ec9",
+          "actual_raw_bits": "3c8d8a06",
+          "expected_bank": 0.0172119140625,
+          "actual_bank": 0.017333984375,
+          "expected_bank_bits": "3c8d0000",
+          "actual_bank_bits": "3c8e0000",
+          "expected_signed_midpoint_distance": -5.792826414108276e-07,
+          "absolute_midpoint_distance": 5.792826414108276e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            20,
+            15
+          ],
+          "expected_raw": -0.0017211316153407097,
+          "actual_raw": -0.0017138198018074036,
+          "expected_raw_bits": "bae19798",
+          "actual_raw_bits": "bae0a240",
+          "expected_bank": -0.0017242431640625,
+          "actual_bank": -0.00171661376953125,
+          "expected_bank_bits": "bae20000",
+          "actual_bank_bits": "bae10000",
+          "expected_signed_midpoint_distance": 7.031485438346863e-07,
+          "absolute_midpoint_distance": 7.031485438346863e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            21,
+            27
+          ],
+          "expected_raw": 0.009183280169963837,
+          "actual_raw": 0.009188436903059483,
+          "expected_raw_bits": "3c167578",
+          "actual_raw_bits": "3c168b19",
+          "expected_bank": 0.0091552734375,
+          "actual_bank": 0.00921630859375,
+          "expected_bank_bits": "3c160000",
+          "actual_bank_bits": "3c170000",
+          "expected_signed_midpoint_distance": -2.51084566116333e-06,
+          "absolute_midpoint_distance": 2.51084566116333e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            22,
+            33
+          ],
+          "expected_raw": -0.0013433266431093216,
+          "actual_raw": -0.0013385480269789696,
+          "expected_raw_bits": "bab01290",
+          "actual_raw_bits": "baaf7238",
+          "expected_bank": -0.0013427734375,
+          "actual_bank": -0.00133514404296875,
+          "expected_bank_bits": "bab00000",
+          "actual_bank_bits": "baaf0000",
+          "expected_signed_midpoint_distance": -3.2614916563034058e-06,
+          "absolute_midpoint_distance": 3.2614916563034058e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            22,
+            59
+          ],
+          "expected_raw": 0.33300676941871643,
+          "actual_raw": 0.33301860094070435,
+          "expected_raw_bits": "3eaa7fdd",
+          "actual_raw_bits": "3eaa816a",
+          "expected_bank": 0.33203125,
+          "actual_bank": 0.333984375,
+          "expected_bank_bits": "3eaa0000",
+          "actual_bank_bits": "3eab0000",
+          "expected_signed_midpoint_distance": -1.043081283569336e-06,
+          "absolute_midpoint_distance": 1.043081283569336e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            22,
+            60
+          ],
+          "expected_raw": 0.00011168699711561203,
+          "actual_raw": 0.00012226682156324387,
+          "expected_raw_bits": "38ea3980",
+          "actual_raw_bits": "390034c0",
+          "expected_bank": 0.00011157989501953125,
+          "actual_bank": 0.0001220703125,
+          "expected_bank_bits": "38ea0000",
+          "actual_bank_bits": "39000000",
+          "expected_signed_midpoint_distance": -1.3131648302078247e-07,
+          "absolute_midpoint_distance": 1.3131648302078247e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            23,
+            31
+          ],
+          "expected_raw": -0.08618391305208206,
+          "actual_raw": -0.0861811637878418,
+          "expected_raw_bits": "bdb08131",
+          "actual_raw_bits": "bdb07fc0",
+          "expected_bank": -0.08642578125,
+          "actual_bank": -0.0859375,
+          "expected_bank_bits": "bdb10000",
+          "actual_bank_bits": "bdb00000",
+          "expected_signed_midpoint_distance": 2.2724270820617676e-06,
+          "absolute_midpoint_distance": 2.2724270820617676e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            27,
+            1
+          ],
+          "expected_raw": -0.0006302203983068466,
+          "actual_raw": -0.0006262455135583878,
+          "expected_raw_bits": "ba253560",
+          "actual_raw_bits": "ba242aa0",
+          "expected_bank": -0.000629425048828125,
+          "actual_bank": -0.0006256103515625,
+          "expected_bank_bits": "ba250000",
+          "actual_bank_bits": "ba240000",
+          "expected_signed_midpoint_distance": -1.1119991540908813e-06,
+          "absolute_midpoint_distance": 1.1119991540908813e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            28,
+            7
+          ],
+          "expected_raw": 0.06469528377056122,
+          "actual_raw": 0.06471537053585052,
+          "expected_raw_bits": "3d847ef6",
+          "actual_raw_bits": "3d84897e",
+          "expected_bank": 0.064453125,
+          "actual_bank": 0.06494140625,
+          "expected_bank_bits": "3d840000",
+          "actual_bank_bits": "3d850000",
+          "expected_signed_midpoint_distance": -1.9818544387817383e-06,
+          "absolute_midpoint_distance": 1.9818544387817383e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            28,
+            25
+          ],
+          "expected_raw": 0.08081148564815521,
+          "actual_raw": 0.08080790191888809,
+          "expected_raw_bits": "3da5807e",
+          "actual_raw_bits": "3da57e9d",
+          "expected_bank": 0.0810546875,
+          "actual_bank": 0.08056640625,
+          "expected_bank_bits": "3da60000",
+          "actual_bank_bits": "3da50000",
+          "expected_signed_midpoint_distance": 9.387731552124023e-07,
+          "absolute_midpoint_distance": 9.387731552124023e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            28,
+            33
+          ],
+          "expected_raw": 0.020305991172790527,
+          "actual_raw": 0.020340586081147194,
+          "expected_raw_bits": "3ca658c0",
+          "actual_raw_bits": "3ca6a14d",
+          "expected_bank": 0.020263671875,
+          "actual_bank": 0.0203857421875,
+          "expected_bank_bits": "3ca60000",
+          "actual_bank_bits": "3ca70000",
+          "expected_signed_midpoint_distance": -1.8715858459472656e-05,
+          "absolute_midpoint_distance": 1.8715858459472656e-05
+        },
+        {
+          "index": [
+            0,
+            0,
+            28,
+            47
+          ],
+          "expected_raw": -0.0018986929208040237,
+          "actual_raw": -0.0019058603793382645,
+          "expected_raw_bits": "baf8dd90",
+          "actual_raw_bits": "baf9ce10",
+          "expected_bank": -0.00189971923828125,
+          "actual_bank": -0.0019073486328125,
+          "expected_bank_bits": "baf90000",
+          "actual_bank_bits": "bafa0000",
+          "expected_signed_midpoint_distance": 2.7883797883987427e-06,
+          "absolute_midpoint_distance": 2.7883797883987427e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            32,
+            0
+          ],
+          "expected_raw": -0.1362304389476776,
+          "actual_raw": -0.13623395562171936,
+          "expected_raw_bits": "be0b7ffe",
+          "actual_raw_bits": "be0b80ea",
+          "expected_bank": -0.1357421875,
+          "actual_bank": -0.13671875,
+          "expected_bank_bits": "be0b0000",
+          "actual_bank_bits": "be0c0000",
+          "expected_signed_midpoint_distance": -2.9802322387695312e-08,
+          "absolute_midpoint_distance": 2.9802322387695312e-08
+        },
+        {
+          "index": [
+            0,
+            0,
+            32,
+            9
+          ],
+          "expected_raw": -0.003430301323533058,
+          "actual_raw": -0.0034158723428845406,
+          "expected_raw_bits": "bb60cee8",
+          "actual_raw_bits": "bb5fdcd4",
+          "expected_bank": -0.0034332275390625,
+          "actual_bank": -0.00341796875,
+          "expected_bank_bits": "bb610000",
+          "actual_bank_bits": "bb600000",
+          "expected_signed_midpoint_distance": 4.7031790018081665e-06,
+          "absolute_midpoint_distance": 4.7031790018081665e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            32,
+            13
+          ],
+          "expected_raw": -0.007311239838600159,
+          "actual_raw": -0.007296936586499214,
+          "expected_raw_bits": "bbef9320",
+          "actual_raw_bits": "bbef1b24",
+          "expected_bank": -0.00732421875,
+          "actual_bank": -0.007293701171875,
+          "expected_bank_bits": "bbf00000",
+          "actual_bank_bits": "bbef0000",
+          "expected_signed_midpoint_distance": 2.2798776626586914e-06,
+          "absolute_midpoint_distance": 2.2798776626586914e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            33,
+            48
+          ],
+          "expected_raw": -0.07545038312673569,
+          "actual_raw": -0.07543216645717621,
+          "expected_raw_bits": "bd9a85bb",
+          "actual_raw_bits": "bd9a7c2e",
+          "expected_bank": -0.07568359375,
+          "actual_bank": -0.0751953125,
+          "expected_bank_bits": "bd9b0000",
+          "actual_bank_bits": "bd9a0000",
+          "expected_signed_midpoint_distance": 1.0930001735687256e-05,
+          "absolute_midpoint_distance": 1.0930001735687256e-05
+        },
+        {
+          "index": [
+            0,
+            0,
+            34,
+            11
+          ],
+          "expected_raw": 0.10277501493692398,
+          "actual_raw": 0.10278665274381638,
+          "expected_raw_bits": "3dd27bb5",
+          "actual_raw_bits": "3dd281cf",
+          "expected_bank": 0.1025390625,
+          "actual_bank": 0.10302734375,
+          "expected_bank_bits": "3dd20000",
+          "actual_bank_bits": "3dd30000",
+          "expected_signed_midpoint_distance": -8.188188076019287e-06,
+          "absolute_midpoint_distance": 8.188188076019287e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            35,
+            49
+          ],
+          "expected_raw": 0.13223448395729065,
+          "actual_raw": 0.13234147429466248,
+          "expected_raw_bits": "3e07687a",
+          "actual_raw_bits": "3e078486",
+          "expected_bank": 0.1318359375,
+          "actual_bank": 0.1328125,
+          "expected_bank_bits": "3e070000",
+          "actual_bank_bits": "3e080000",
+          "expected_signed_midpoint_distance": -8.973479270935059e-05,
+          "absolute_midpoint_distance": 8.973479270935059e-05
+        },
+        {
+          "index": [
+            0,
+            0,
+            36,
+            21
+          ],
+          "expected_raw": 0.004588129930198193,
+          "actual_raw": 0.004599292762577534,
+          "expected_raw_bits": "3b965806",
+          "actual_raw_bits": "3b96b5aa",
+          "expected_bank": 0.00457763671875,
+          "actual_bank": 0.004608154296875,
+          "expected_bank_bits": "3b960000",
+          "actual_bank_bits": "3b970000",
+          "expected_signed_midpoint_distance": -4.7655776143074036e-06,
+          "absolute_midpoint_distance": 4.7655776143074036e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            36,
+            49
+          ],
+          "expected_raw": 0.0025229891762137413,
+          "actual_raw": 0.002500109374523163,
+          "expected_raw_bits": "3b2558bc",
+          "actual_raw_bits": "3b23d8e0",
+          "expected_bank": 0.0025177001953125,
+          "actual_bank": 0.00250244140625,
+          "expected_bank_bits": "3b250000",
+          "actual_bank_bits": "3b240000",
+          "expected_signed_midpoint_distance": -2.3404136300086975e-06,
+          "absolute_midpoint_distance": 2.3404136300086975e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            38,
+            51
+          ],
+          "expected_raw": -0.004476199857890606,
+          "actual_raw": -0.004513007588684559,
+          "expected_raw_bits": "bb92ad16",
+          "actual_raw_bits": "bb93e1da",
+          "expected_bank": -0.004486083984375,
+          "actual_bank": -0.0045166015625,
+          "expected_bank_bits": "bb930000",
+          "actual_bank_bits": "bb940000",
+          "expected_signed_midpoint_distance": 5.3746625781059265e-06,
+          "absolute_midpoint_distance": 5.3746625781059265e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            39,
+            50
+          ],
+          "expected_raw": 0.05754489079117775,
+          "actual_raw": 0.05748632550239563,
+          "expected_raw_bits": "3d6bb431",
+          "actual_raw_bits": "3d6b76c8",
+          "expected_bank": 0.0576171875,
+          "actual_bank": 0.057373046875,
+          "expected_bank_bits": "3d6c0000",
+          "actual_bank_bits": "3d6b0000",
+          "expected_signed_midpoint_distance": 4.9773603677749634e-05,
+          "absolute_midpoint_distance": 4.9773603677749634e-05
+        },
+        {
+          "index": [
+            0,
+            0,
+            39,
+            56
+          ],
+          "expected_raw": -0.4306994080543518,
+          "actual_raw": -0.4306491017341614,
+          "expected_raw_bits": "bedc84a2",
+          "actual_raw_bits": "bedc7e0a",
+          "expected_bank": -0.431640625,
+          "actual_bank": -0.4296875,
+          "expected_bank_bits": "bedd0000",
+          "actual_bank_bits": "bedc0000",
+          "expected_signed_midpoint_distance": 3.534555435180664e-05,
+          "absolute_midpoint_distance": 3.534555435180664e-05
+        }
+      ]
+    },
+    {
+      "frame": 3,
+      "raw_fp32": {
+        "count": 262144,
+        "max_absolute_error": 0.00020122528076171875,
+        "mean_absolute_error": 7.77822662034744e-06,
+        "p90_absolute_error": 1.621246337890625e-05,
+        "p99_absolute_error": 3.266334533691406e-05,
+        "relative_l2": 1.2890538460655289e-05,
+        "violations": 31,
+        "nonfinite": 0,
+        "pass": false
+      },
+      "bank_bit_differences": 2549,
+      "bank_max_absolute_error": 0.015625,
+      "mismatch_reference_midpoint_distance": {
+        "min": 0.0,
+        "median": 3.5334378480911255e-06,
+        "p90": 1.3035535812377932e-05,
+        "max": 0.00017511844635009766
+      },
+      "mismatches": [
+        {
+          "index": [
+            0,
+            0,
+            1,
+            22
+          ],
+          "expected_raw": -0.0013919845223426819,
+          "actual_raw": -0.0013781581073999405,
+          "expected_raw_bits": "bab67340",
+          "actual_raw_bits": "bab4a350",
+          "expected_bank": -0.0013885498046875,
+          "actual_bank": -0.00138092041015625,
+          "expected_bank_bits": "bab60000",
+          "actual_bank_bits": "bab50000",
+          "expected_signed_midpoint_distance": -3.7997961044311523e-07,
+          "absolute_midpoint_distance": 3.7997961044311523e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            2,
+            50
+          ],
+          "expected_raw": -0.0014768680557608604,
+          "actual_raw": -0.0014735981822013855,
+          "expected_raw_bits": "bac19378",
+          "actual_raw_bits": "bac125c0",
+          "expected_bank": -0.0014801025390625,
+          "actual_bank": -0.00147247314453125,
+          "expected_bank_bits": "bac20000",
+          "actual_bank_bits": "bac10000",
+          "expected_signed_midpoint_distance": 5.802139639854431e-07,
+          "absolute_midpoint_distance": 5.802139639854431e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            3,
+            9
+          ],
+          "expected_raw": -0.007736636325716972,
+          "actual_raw": -0.0077268630266189575,
+          "expected_raw_bits": "bbfd839c",
+          "actual_raw_bits": "bbfd31a0",
+          "expected_bank": -0.00775146484375,
+          "actual_bank": -0.007720947265625,
+          "expected_bank_bits": "bbfe0000",
+          "actual_bank_bits": "bbfd0000",
+          "expected_signed_midpoint_distance": 4.302710294723511e-07,
+          "absolute_midpoint_distance": 4.302710294723511e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            3,
+            53
+          ],
+          "expected_raw": -0.0008989740163087845,
+          "actual_raw": -0.0008938340470194817,
+          "expected_raw_bits": "ba6ba920",
+          "actual_raw_bits": "ba6a5030",
+          "expected_bank": -0.0009002685546875,
+          "actual_bank": -0.00089263916015625,
+          "expected_bank_bits": "ba6c0000",
+          "actual_bank_bits": "ba6a0000",
+          "expected_signed_midpoint_distance": 6.128102540969849e-07,
+          "absolute_midpoint_distance": 6.128102540969849e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            4,
+            40
+          ],
+          "expected_raw": 0.0052676722407341,
+          "actual_raw": 0.005263657309114933,
+          "expected_raw_bits": "3bac9c70",
+          "actual_raw_bits": "3bac7ac2",
+          "expected_bank": 0.005279541015625,
+          "actual_bank": 0.0052490234375,
+          "expected_bank_bits": "3bad0000",
+          "actual_bank_bits": "3bac0000",
+          "expected_signed_midpoint_distance": 3.390014171600342e-06,
+          "absolute_midpoint_distance": 3.390014171600342e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            8,
+            5
+          ],
+          "expected_raw": 0.0017901286482810974,
+          "actual_raw": 0.0017884457483887672,
+          "expected_raw_bits": "3aeaa2c0",
+          "actual_raw_bits": "3aea6a48",
+          "expected_bank": 0.00179290771484375,
+          "actual_bank": 0.0017852783203125,
+          "expected_bank_bits": "3aeb0000",
+          "actual_bank_bits": "3aea0000",
+          "expected_signed_midpoint_distance": 1.0356307029724121e-06,
+          "absolute_midpoint_distance": 1.0356307029724121e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            8,
+            50
+          ],
+          "expected_raw": -0.01812845654785633,
+          "actual_raw": -0.018120508641004562,
+          "expected_raw_bits": "bc948221",
+          "actual_raw_bits": "bc947176",
+          "expected_bank": -0.0181884765625,
+          "actual_bank": -0.01806640625,
+          "expected_bank_bits": "bc950000",
+          "actual_bank_bits": "bc940000",
+          "expected_signed_midpoint_distance": 1.0151416063308716e-06,
+          "absolute_midpoint_distance": 1.0151416063308716e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            8,
+            55
+          ],
+          "expected_raw": -0.04871322214603424,
+          "actual_raw": -0.04869573190808296,
+          "expected_raw_bits": "bd478784",
+          "actual_raw_bits": "bd47752d",
+          "expected_bank": -0.048828125,
+          "actual_bank": -0.048583984375,
+          "expected_bank_bits": "bd480000",
+          "actual_bank_bits": "bd470000",
+          "expected_signed_midpoint_distance": 7.167458534240723e-06,
+          "absolute_midpoint_distance": 7.167458534240723e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            9,
+            7
+          ],
+          "expected_raw": -0.00041067972779273987,
+          "actual_raw": -0.00040785688906908035,
+          "expected_raw_bits": "b9d75080",
+          "actual_raw_bits": "b9d5d5a0",
+          "expected_bank": -0.0004100799560546875,
+          "actual_bank": -0.000408172607421875,
+          "expected_bank_bits": "b9d70000",
+          "actual_bank_bits": "b9d60000",
+          "expected_signed_midpoint_distance": -3.5390257835388184e-07,
+          "absolute_midpoint_distance": 3.5390257835388184e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            9,
+            39
+          ],
+          "expected_raw": -0.04651353880763054,
+          "actual_raw": -0.04650454968214035,
+          "expected_raw_bits": "bd3e84fb",
+          "actual_raw_bits": "bd3e7b8e",
+          "expected_bank": -0.046630859375,
+          "actual_bank": -0.04638671875,
+          "expected_bank_bits": "bd3f0000",
+          "actual_bank_bits": "bd3e0000",
+          "expected_signed_midpoint_distance": 4.7497451305389404e-06,
+          "absolute_midpoint_distance": 4.7497451305389404e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            10,
+            44
+          ],
+          "expected_raw": -0.02093832567334175,
+          "actual_raw": -0.020933423191308975,
+          "expected_raw_bits": "bcab86da",
+          "actual_raw_bits": "bcab7c92",
+          "expected_bank": -0.02099609375,
+          "actual_bank": -0.0208740234375,
+          "expected_bank_bits": "bcac0000",
+          "actual_bank_bits": "bcab0000",
+          "expected_signed_midpoint_distance": 3.2670795917510986e-06,
+          "absolute_midpoint_distance": 3.2670795917510986e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            12,
+            9
+          ],
+          "expected_raw": 0.003685575909912586,
+          "actual_raw": 0.0036835409700870514,
+          "expected_raw_bits": "3b7189b4",
+          "actual_raw_bits": "3b716790",
+          "expected_bank": 0.003692626953125,
+          "actual_bank": 0.0036773681640625,
+          "expected_bank_bits": "3b720000",
+          "actual_bank_bits": "3b710000",
+          "expected_signed_midpoint_distance": 5.783513188362122e-07,
+          "absolute_midpoint_distance": 5.783513188362122e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            13,
+            13
+          ],
+          "expected_raw": -0.10083344578742981,
+          "actual_raw": -0.10082970559597015,
+          "expected_raw_bits": "bdce81c4",
+          "actual_raw_bits": "bdce7fce",
+          "expected_bank": -0.10107421875,
+          "actual_bank": -0.1005859375,
+          "expected_bank_bits": "bdcf0000",
+          "actual_bank_bits": "bdce0000",
+          "expected_signed_midpoint_distance": 3.3676624298095703e-06,
+          "absolute_midpoint_distance": 3.3676624298095703e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            13,
+            21
+          ],
+          "expected_raw": -0.03430572524666786,
+          "actual_raw": -0.03430136293172836,
+          "expected_raw_bits": "bd0c8429",
+          "actual_raw_bits": "bd0c7f96",
+          "expected_bank": -0.034423828125,
+          "actual_bank": -0.0341796875,
+          "expected_bank_bits": "bd0d0000",
+          "actual_bank_bits": "bd0c0000",
+          "expected_signed_midpoint_distance": 3.9674341678619385e-06,
+          "absolute_midpoint_distance": 3.9674341678619385e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            15,
+            46
+          ],
+          "expected_raw": -0.0013909908011555672,
+          "actual_raw": -0.0013694744557142258,
+          "expected_raw_bits": "bab651e8",
+          "actual_raw_bits": "bab37ff0",
+          "expected_bank": -0.0013885498046875,
+          "actual_bank": -0.00136566162109375,
+          "expected_bank_bits": "bab60000",
+          "actual_bank_bits": "bab30000",
+          "expected_signed_midpoint_distance": -1.3737007975578308e-06,
+          "absolute_midpoint_distance": 1.3737007975578308e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            16,
+            52
+          ],
+          "expected_raw": 0.0059301224537193775,
+          "actual_raw": 0.00594551395624876,
+          "expected_raw_bits": "3bc25179",
+          "actual_raw_bits": "3bc2d296",
+          "expected_bank": 0.00592041015625,
+          "actual_bank": 0.005950927734375,
+          "expected_bank_bits": "3bc20000",
+          "actual_bank_bits": "3bc30000",
+          "expected_signed_midpoint_distance": -5.546491593122482e-06,
+          "absolute_midpoint_distance": 5.546491593122482e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            16,
+            53
+          ],
+          "expected_raw": 0.0252054613083601,
+          "actual_raw": 0.025216059759259224,
+          "expected_raw_bits": "3cce7baf",
+          "actual_raw_bits": "3cce91e9",
+          "expected_bank": 0.025146484375,
+          "actual_bank": 0.0252685546875,
+          "expected_bank_bits": "3cce0000",
+          "actual_bank_bits": "3ccf0000",
+          "expected_signed_midpoint_distance": -2.0582228899002075e-06,
+          "absolute_midpoint_distance": 2.0582228899002075e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            18,
+            21
+          ],
+          "expected_raw": 0.015528371557593346,
+          "actual_raw": 0.015534603036940098,
+          "expected_raw_bits": "3c7e6ab6",
+          "actual_raw_bits": "3c7e84d9",
+          "expected_bank": 0.0155029296875,
+          "actual_bank": 0.01556396484375,
+          "expected_bank_bits": "3c7e0000",
+          "actual_bank_bits": "3c7f0000",
+          "expected_signed_midpoint_distance": -5.075708031654358e-06,
+          "absolute_midpoint_distance": 5.075708031654358e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            18,
+            29
+          ],
+          "expected_raw": 0.001895747147500515,
+          "actual_raw": 0.0018987329676747322,
+          "expected_raw_bits": "3af87ab8",
+          "actual_raw_bits": "3af8dee8",
+          "expected_bank": 0.00189208984375,
+          "actual_bank": 0.00189971923828125,
+          "expected_bank_bits": "3af80000",
+          "actual_bank_bits": "3af90000",
+          "expected_signed_midpoint_distance": -1.5739351511001587e-07,
+          "absolute_midpoint_distance": 1.5739351511001587e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            18,
+            46
+          ],
+          "expected_raw": -0.14013946056365967,
+          "actual_raw": -0.1401280164718628,
+          "expected_raw_bits": "be0f80b8",
+          "actual_raw_bits": "be0f7db8",
+          "expected_bank": -0.140625,
+          "actual_bank": -0.1396484375,
+          "expected_bank_bits": "be100000",
+          "actual_bank_bits": "be0f0000",
+          "expected_signed_midpoint_distance": 2.7418136596679688e-06,
+          "absolute_midpoint_distance": 2.7418136596679688e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            19,
+            48
+          ],
+          "expected_raw": -0.04626917093992233,
+          "actual_raw": -0.04624580219388008,
+          "expected_raw_bits": "bd3d84be",
+          "actual_raw_bits": "bd3d6c3d",
+          "expected_bank": -0.04638671875,
+          "actual_bank": -0.046142578125,
+          "expected_bank_bits": "bd3e0000",
+          "actual_bank_bits": "bd3d0000",
+          "expected_signed_midpoint_distance": 4.522502422332764e-06,
+          "absolute_midpoint_distance": 4.522502422332764e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            19,
+            53
+          ],
+          "expected_raw": -0.05871881544589996,
+          "actual_raw": -0.058708757162094116,
+          "expected_raw_bits": "bd708324",
+          "actual_raw_bits": "bd707898",
+          "expected_bank": -0.058837890625,
+          "actual_bank": -0.05859375,
+          "expected_bank_bits": "bd710000",
+          "actual_bank_bits": "bd700000",
+          "expected_signed_midpoint_distance": 2.995133399963379e-06,
+          "absolute_midpoint_distance": 2.995133399963379e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            20,
+            9
+          ],
+          "expected_raw": 0.08861635625362396,
+          "actual_raw": 0.08862413465976715,
+          "expected_raw_bits": "3db57c7e",
+          "actual_raw_bits": "3db58092",
+          "expected_bank": 0.08837890625,
+          "actual_bank": 0.0888671875,
+          "expected_bank_bits": "3db50000",
+          "actual_bank_bits": "3db60000",
+          "expected_signed_midpoint_distance": -6.690621376037598e-06,
+          "absolute_midpoint_distance": 6.690621376037598e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            20,
+            41
+          ],
+          "expected_raw": 0.08520452678203583,
+          "actual_raw": 0.08520951122045517,
+          "expected_raw_bits": "3dae7fb6",
+          "actual_raw_bits": "3dae8253",
+          "expected_bank": 0.0849609375,
+          "actual_bank": 0.08544921875,
+          "expected_bank_bits": "3dae0000",
+          "actual_bank_bits": "3daf0000",
+          "expected_signed_midpoint_distance": -5.513429641723633e-07,
+          "absolute_midpoint_distance": 5.513429641723633e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            21,
+            16
+          ],
+          "expected_raw": -0.02850571647286415,
+          "actual_raw": -0.028496086597442627,
+          "expected_raw_bits": "bce984d2",
+          "actual_raw_bits": "bce970a0",
+          "expected_bank": -0.028564453125,
+          "actual_bank": -0.0284423828125,
+          "expected_bank_bits": "bcea0000",
+          "actual_bank_bits": "bce90000",
+          "expected_signed_midpoint_distance": 2.298504114151001e-06,
+          "absolute_midpoint_distance": 2.298504114151001e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            21,
+            32
+          ],
+          "expected_raw": 0.00182280782610178,
+          "actual_raw": 0.0018349764868617058,
+          "expected_raw_bits": "3aeeeb48",
+          "actual_raw_bits": "3af08398",
+          "expected_bank": 0.00182342529296875,
+          "actual_bank": 0.00183868408203125,
+          "expected_bank_bits": "3aef0000",
+          "actual_bank_bits": "3af10000",
+          "expected_signed_midpoint_distance": 3.1972303986549377e-06,
+          "absolute_midpoint_distance": 3.1972303986549377e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            21,
+            50
+          ],
+          "expected_raw": -0.03503652289509773,
+          "actual_raw": -0.035034023225307465,
+          "expected_raw_bits": "bd0f8275",
+          "actual_raw_bits": "bd0f7fd6",
+          "expected_bank": -0.03515625,
+          "actual_bank": -0.034912109375,
+          "expected_bank_bits": "bd100000",
+          "actual_bank_bits": "bd0f0000",
+          "expected_signed_midpoint_distance": 2.343207597732544e-06,
+          "absolute_midpoint_distance": 2.343207597732544e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            21,
+            59
+          ],
+          "expected_raw": 0.0570051409304142,
+          "actual_raw": 0.057018015533685684,
+          "expected_raw_bits": "3d697e39",
+          "actual_raw_bits": "3d698bb9",
+          "expected_bank": 0.056884765625,
+          "actual_bank": 0.05712890625,
+          "expected_bank_bits": "3d690000",
+          "actual_bank_bits": "3d6a0000",
+          "expected_signed_midpoint_distance": -1.695007085800171e-06,
+          "absolute_midpoint_distance": 1.695007085800171e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            22,
+            17
+          ],
+          "expected_raw": 0.014728749170899391,
+          "actual_raw": 0.014740917831659317,
+          "expected_raw_bits": "3c7150da",
+          "actual_raw_bits": "3c7183e4",
+          "expected_bank": 0.01470947265625,
+          "actual_bank": 0.0147705078125,
+          "expected_bank_bits": "3c710000",
+          "actual_bank_bits": "3c720000",
+          "expected_signed_midpoint_distance": -1.1241063475608826e-05,
+          "absolute_midpoint_distance": 1.1241063475608826e-05
+        },
+        {
+          "index": [
+            0,
+            0,
+            26,
+            9
+          ],
+          "expected_raw": 0.11986147612333298,
+          "actual_raw": 0.11988497525453568,
+          "expected_raw_bits": "3df579ef",
+          "actual_raw_bits": "3df58641",
+          "expected_bank": 0.11962890625,
+          "actual_bank": 0.1201171875,
+          "expected_bank_bits": "3df50000",
+          "actual_bank_bits": "3df60000",
+          "expected_signed_midpoint_distance": -1.1570751667022705e-05,
+          "absolute_midpoint_distance": 1.1570751667022705e-05
+        },
+        {
+          "index": [
+            0,
+            0,
+            27,
+            47
+          ],
+          "expected_raw": -0.8535220623016357,
+          "actual_raw": -0.8535107374191284,
+          "expected_raw_bits": "bf5a806c",
+          "actual_raw_bits": "bf5a7fae",
+          "expected_bank": -0.85546875,
+          "actual_bank": -0.8515625,
+          "expected_bank_bits": "bf5b0000",
+          "actual_bank_bits": "bf5a0000",
+          "expected_signed_midpoint_distance": 6.4373016357421875e-06,
+          "absolute_midpoint_distance": 6.4373016357421875e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            28,
+            36
+          ],
+          "expected_raw": 0.028134044259786606,
+          "actual_raw": 0.028143558651208878,
+          "expected_raw_bits": "3ce6795e",
+          "actual_raw_bits": "3ce68d52",
+          "expected_bank": 0.028076171875,
+          "actual_bank": 0.0281982421875,
+          "expected_bank_bits": "3ce60000",
+          "actual_bank_bits": "3ce70000",
+          "expected_signed_midpoint_distance": -3.162771463394165e-06,
+          "absolute_midpoint_distance": 3.162771463394165e-06
+        }
+      ]
+    },
+    {
+      "frame": 4,
+      "raw_fp32": {
+        "count": 262144,
+        "max_absolute_error": 0.0005724877119064331,
+        "mean_absolute_error": 7.744387272801134e-06,
+        "p90_absolute_error": 1.609325408935547e-05,
+        "p99_absolute_error": 3.057718276977539e-05,
+        "relative_l2": 1.349263073948959e-05,
+        "violations": 90,
+        "nonfinite": 0,
+        "pass": false
+      },
+      "bank_bit_differences": 2682,
+      "bank_max_absolute_error": 0.0078125,
+      "mismatch_reference_midpoint_distance": {
+        "min": 0.0,
+        "median": 3.6349520087242126e-06,
+        "p90": 1.2267380952835086e-05,
+        "max": 0.00019984692335128784
+      },
+      "mismatches": [
+        {
+          "index": [
+            0,
+            0,
+            1,
+            23
+          ],
+          "expected_raw": 0.007958568632602692,
+          "actual_raw": 0.007966160774230957,
+          "expected_raw_bits": "3c0264a8",
+          "actual_raw_bits": "3c028480",
+          "expected_bank": 0.0079345703125,
+          "actual_bank": 0.00799560546875,
+          "expected_bank_bits": "3c020000",
+          "actual_bank_bits": "3c030000",
+          "expected_signed_midpoint_distance": -6.51925802230835e-06,
+          "absolute_midpoint_distance": 6.51925802230835e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            1,
+            24
+          ],
+          "expected_raw": -0.00497334823012352,
+          "actual_raw": -0.004958419129252434,
+          "expected_raw_bits": "bba2f778",
+          "actual_raw_bits": "bba27a3c",
+          "expected_bank": -0.004974365234375,
+          "actual_bank": -0.00494384765625,
+          "expected_bank_bits": "bba30000",
+          "actual_bank_bits": "bba20000",
+          "expected_signed_midpoint_distance": 1.4241784811019897e-05,
+          "absolute_midpoint_distance": 1.4241784811019897e-05
+        },
+        {
+          "index": [
+            0,
+            0,
+            3,
+            45
+          ],
+          "expected_raw": 0.08031664043664932,
+          "actual_raw": 0.08032872527837753,
+          "expected_raw_bits": "3da47d0d",
+          "actual_raw_bits": "3da48363",
+          "expected_bank": 0.080078125,
+          "actual_bank": 0.08056640625,
+          "expected_bank_bits": "3da40000",
+          "actual_bank_bits": "3da50000",
+          "expected_signed_midpoint_distance": -5.62518835067749e-06,
+          "absolute_midpoint_distance": 5.62518835067749e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            4,
+            46
+          ],
+          "expected_raw": -0.009130293503403664,
+          "actual_raw": -0.009114673361182213,
+          "expected_raw_bits": "bc15973a",
+          "actual_raw_bits": "bc1555b6",
+          "expected_bank": -0.0091552734375,
+          "actual_bank": -0.00909423828125,
+          "expected_bank_bits": "bc160000",
+          "actual_bank_bits": "bc150000",
+          "expected_signed_midpoint_distance": 5.537644028663635e-06,
+          "absolute_midpoint_distance": 5.537644028663635e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "expected_raw": 0.03057759441435337,
+          "actual_raw": 0.030578630045056343,
+          "expected_raw_bits": "3cfa7ddd",
+          "actual_raw_bits": "3cfa8009",
+          "expected_bank": 0.030517578125,
+          "actual_bank": 0.0306396484375,
+          "expected_bank_bits": "3cfa0000",
+          "actual_bank_bits": "3cfb0000",
+          "expected_signed_midpoint_distance": -1.0188668966293335e-06,
+          "absolute_midpoint_distance": 1.0188668966293335e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            6,
+            61
+          ],
+          "expected_raw": -0.09838598221540451,
+          "actual_raw": -0.09840216487646103,
+          "expected_raw_bits": "bdc97e97",
+          "actual_raw_bits": "bdc98713",
+          "expected_bank": -0.09814453125,
+          "actual_bank": -0.0986328125,
+          "expected_bank_bits": "bdc90000",
+          "actual_bank_bits": "bdca0000",
+          "expected_signed_midpoint_distance": -2.689659595489502e-06,
+          "absolute_midpoint_distance": 2.689659595489502e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            7,
+            12
+          ],
+          "expected_raw": -0.6191501021385193,
+          "actual_raw": -0.6191375851631165,
+          "expected_raw_bits": "bf1e809f",
+          "actual_raw_bits": "bf1e7fcd",
+          "expected_bank": -0.62109375,
+          "actual_bank": -0.6171875,
+          "expected_bank_bits": "bf1f0000",
+          "actual_bank_bits": "bf1e0000",
+          "expected_signed_midpoint_distance": 9.47713851928711e-06,
+          "absolute_midpoint_distance": 9.47713851928711e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            7,
+            56
+          ],
+          "expected_raw": 0.040645189583301544,
+          "actual_raw": 0.04065261408686638,
+          "expected_raw_bits": "3d267b92",
+          "actual_raw_bits": "3d26835b",
+          "expected_bank": 0.04052734375,
+          "actual_bank": 0.040771484375,
+          "expected_bank_bits": "3d260000",
+          "actual_bank_bits": "3d270000",
+          "expected_signed_midpoint_distance": -4.2244791984558105e-06,
+          "absolute_midpoint_distance": 4.2244791984558105e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            10,
+            51
+          ],
+          "expected_raw": -0.0012909742072224617,
+          "actual_raw": -0.0012846020981669426,
+          "expected_raw_bits": "baa935e8",
+          "actual_raw_bits": "baa86018",
+          "expected_bank": -0.00128936767578125,
+          "actual_bank": -0.00128173828125,
+          "expected_bank_bits": "baa90000",
+          "actual_bank_bits": "baa80000",
+          "expected_signed_midpoint_distance": -2.2081658244132996e-06,
+          "absolute_midpoint_distance": 2.2081658244132996e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            10,
+            62
+          ],
+          "expected_raw": -0.0072473082691431046,
+          "actual_raw": -0.007255254313349724,
+          "expected_raw_bits": "bbed7ad4",
+          "actual_raw_bits": "bbedbd7c",
+          "expected_bank": -0.007232666015625,
+          "actual_bank": -0.00726318359375,
+          "expected_bank_bits": "bbed0000",
+          "actual_bank_bits": "bbee0000",
+          "expected_signed_midpoint_distance": -6.165355443954468e-07,
+          "absolute_midpoint_distance": 6.165355443954468e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            14,
+            62
+          ],
+          "expected_raw": -0.05651962757110596,
+          "actual_raw": -0.0565141960978508,
+          "expected_raw_bits": "bd678120",
+          "actual_raw_bits": "bd677b6e",
+          "expected_bank": -0.056640625,
+          "actual_bank": -0.056396484375,
+          "expected_bank_bits": "bd680000",
+          "actual_bank_bits": "bd670000",
+          "expected_signed_midpoint_distance": 1.0728836059570312e-06,
+          "absolute_midpoint_distance": 1.0728836059570312e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            15,
+            20
+          ],
+          "expected_raw": 0.00041130930185317993,
+          "actual_raw": 0.00040904898196458817,
+          "expected_raw_bits": "39d7a500",
+          "actual_raw_bits": "39d675a0",
+          "expected_bank": 0.0004119873046875,
+          "actual_bank": 0.000408172607421875,
+          "expected_bank_bits": "39d80000",
+          "actual_bank_bits": "39d60000",
+          "expected_signed_midpoint_distance": 2.7567148208618164e-07,
+          "absolute_midpoint_distance": 2.7567148208618164e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            15,
+            21
+          ],
+          "expected_raw": -0.11157732456922531,
+          "actual_raw": -0.11156803369522095,
+          "expected_raw_bits": "bde482a7",
+          "actual_raw_bits": "bde47dc8",
+          "expected_bank": -0.11181640625,
+          "actual_bank": -0.111328125,
+          "expected_bank_bits": "bde50000",
+          "actual_bank_bits": "bde40000",
+          "expected_signed_midpoint_distance": 5.058944225311279e-06,
+          "absolute_midpoint_distance": 5.058944225311279e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            17,
+            10
+          ],
+          "expected_raw": 0.0002786880359053612,
+          "actual_raw": 0.000284404493868351,
+          "expected_raw_bits": "39921ce0",
+          "actual_raw_bits": "39951c20",
+          "expected_bank": 0.000278472900390625,
+          "actual_bank": 0.0002841949462890625,
+          "expected_bank_bits": "39920000",
+          "actual_bank_bits": "39950000",
+          "expected_signed_midpoint_distance": -7.385388016700745e-07,
+          "absolute_midpoint_distance": 7.385388016700745e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            17,
+            25
+          ],
+          "expected_raw": 0.004377322271466255,
+          "actual_raw": 0.004383834544569254,
+          "expected_raw_bits": "3b8f6fa4",
+          "actual_raw_bits": "3b8fa645",
+          "expected_bank": 0.004364013671875,
+          "actual_bank": 0.00439453125,
+          "expected_bank_bits": "3b8f0000",
+          "actual_bank_bits": "3b900000",
+          "expected_signed_midpoint_distance": -1.950189471244812e-06,
+          "absolute_midpoint_distance": 1.950189471244812e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            19,
+            47
+          ],
+          "expected_raw": 0.04406292736530304,
+          "actual_raw": 0.04407404363155365,
+          "expected_raw_bits": "3d347b54",
+          "actual_raw_bits": "3d3486fc",
+          "expected_bank": 0.0439453125,
+          "actual_bank": 0.044189453125,
+          "expected_bank_bits": "3d340000",
+          "actual_bank_bits": "3d350000",
+          "expected_signed_midpoint_distance": -4.455447196960449e-06,
+          "absolute_midpoint_distance": 4.455447196960449e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            20,
+            27
+          ],
+          "expected_raw": -0.22510626912117004,
+          "actual_raw": -0.22509658336639404,
+          "expected_raw_bits": "be668242",
+          "actual_raw_bits": "be667fb8",
+          "expected_bank": -0.2255859375,
+          "actual_bank": -0.224609375,
+          "expected_bank_bits": "be670000",
+          "actual_bank_bits": "be660000",
+          "expected_signed_midpoint_distance": 8.612871170043945e-06,
+          "absolute_midpoint_distance": 8.612871170043945e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            21,
+            9
+          ],
+          "expected_raw": -6.037857383489609e-05,
+          "actual_raw": -6.126612424850464e-05,
+          "expected_raw_bits": "b87d3f00",
+          "actual_raw_bits": "b8807c00",
+          "expected_bank": -6.031990051269531e-05,
+          "actual_bank": -6.103515625e-05,
+          "expected_bank_bits": "b87d0000",
+          "actual_bank_bits": "b8800000",
+          "expected_signed_midpoint_distance": -6.05359673500061e-08,
+          "absolute_midpoint_distance": 6.05359673500061e-08
+        },
+        {
+          "index": [
+            0,
+            0,
+            21,
+            16
+          ],
+          "expected_raw": -0.00170929916203022,
+          "actual_raw": -0.0016981344670057297,
+          "expected_raw_bits": "bae00a90",
+          "actual_raw_bits": "bade93f0",
+          "expected_bank": -0.001708984375,
+          "actual_bank": -0.00170135498046875,
+          "expected_bank_bits": "bae00000",
+          "actual_bank_bits": "badf0000",
+          "expected_signed_midpoint_distance": -3.4999102354049683e-06,
+          "absolute_midpoint_distance": 3.4999102354049683e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            21,
+            27
+          ],
+          "expected_raw": 0.0018755439668893814,
+          "actual_raw": 0.0018841344863176346,
+          "expected_raw_bits": "3af5d4d0",
+          "actual_raw_bits": "3af6f510",
+          "expected_bank": 0.0018768310546875,
+          "actual_bank": 0.00188446044921875,
+          "expected_bank_bits": "3af60000",
+          "actual_bank_bits": "3af70000",
+          "expected_signed_midpoint_distance": 2.5276094675064087e-06,
+          "absolute_midpoint_distance": 2.5276094675064087e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            22,
+            7
+          ],
+          "expected_raw": -0.005722057074308395,
+          "actual_raw": -0.005718270316720009,
+          "expected_raw_bits": "bbbb8018",
+          "actual_raw_bits": "bbbb6054",
+          "expected_bank": -0.0057373046875,
+          "actual_bank": -0.005706787109375,
+          "expected_bank_bits": "bbbc0000",
+          "actual_bank_bits": "bbbb0000",
+          "expected_signed_midpoint_distance": 1.1175870895385742e-08,
+          "absolute_midpoint_distance": 1.1175870895385742e-08
+        },
+        {
+          "index": [
+            0,
+            0,
+            22,
+            16
+          ],
+          "expected_raw": 0.20556625723838806,
+          "actual_raw": 0.20558136701583862,
+          "expected_raw_bits": "3e527ff6",
+          "actual_raw_bits": "3e5283ec",
+          "expected_bank": 0.205078125,
+          "actual_bank": 0.2060546875,
+          "expected_bank_bits": "3e520000",
+          "actual_bank_bits": "3e530000",
+          "expected_signed_midpoint_distance": -1.4901161193847656e-07,
+          "absolute_midpoint_distance": 1.4901161193847656e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            23,
+            18
+          ],
+          "expected_raw": -0.07202274352312088,
+          "actual_raw": -0.07201835513114929,
+          "expected_raw_bits": "bd9380a9",
+          "actual_raw_bits": "bd937e5c",
+          "expected_bank": -0.072265625,
+          "actual_bank": -0.07177734375,
+          "expected_bank_bits": "bd940000",
+          "actual_bank_bits": "bd930000",
+          "expected_signed_midpoint_distance": 1.259148120880127e-06,
+          "absolute_midpoint_distance": 1.259148120880127e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            23,
+            46
+          ],
+          "expected_raw": -0.44043248891830444,
+          "actual_raw": -0.4404275417327881,
+          "expected_raw_bits": "bee1805e",
+          "actual_raw_bits": "bee17fb8",
+          "expected_bank": -0.44140625,
+          "actual_bank": -0.439453125,
+          "expected_bank_bits": "bee20000",
+          "actual_bank_bits": "bee10000",
+          "expected_signed_midpoint_distance": 2.8014183044433594e-06,
+          "absolute_midpoint_distance": 2.8014183044433594e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            25,
+            13
+          ],
+          "expected_raw": -0.002011442556977272,
+          "actual_raw": -0.002000482752919197,
+          "expected_raw_bits": "bb03d268",
+          "actual_raw_bits": "bb031a88",
+          "expected_bank": -0.00201416015625,
+          "actual_bank": -0.0019989013671875,
+          "expected_bank_bits": "bb040000",
+          "actual_bank_bits": "bb030000",
+          "expected_signed_midpoint_distance": 4.911795258522034e-06,
+          "absolute_midpoint_distance": 4.911795258522034e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            25,
+            28
+          ],
+          "expected_raw": 0.4501942992210388,
+          "actual_raw": 0.4501975178718567,
+          "expected_raw_bits": "3ee67fde",
+          "actual_raw_bits": "3ee6804a",
+          "expected_bank": 0.44921875,
+          "actual_bank": 0.451171875,
+          "expected_bank_bits": "3ee60000",
+          "actual_bank_bits": "3ee70000",
+          "expected_signed_midpoint_distance": -1.0132789611816406e-06,
+          "absolute_midpoint_distance": 1.0132789611816406e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            26,
+            8
+          ],
+          "expected_raw": -0.014931203797459602,
+          "actual_raw": -0.014916189014911652,
+          "expected_raw_bits": "bc74a202",
+          "actual_raw_bits": "bc746308",
+          "expected_bank": -0.01495361328125,
+          "actual_bank": -0.014892578125,
+          "expected_bank_bits": "bc750000",
+          "actual_bank_bits": "bc740000",
+          "expected_signed_midpoint_distance": 8.108094334602356e-06,
+          "absolute_midpoint_distance": 8.108094334602356e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            28,
+            37
+          ],
+          "expected_raw": -0.004961859434843063,
+          "actual_raw": -0.004957502707839012,
+          "expected_raw_bits": "bba29718",
+          "actual_raw_bits": "bba2728c",
+          "expected_bank": -0.004974365234375,
+          "actual_bank": -0.00494384765625,
+          "expected_bank_bits": "bba30000",
+          "actual_bank_bits": "bba20000",
+          "expected_signed_midpoint_distance": 2.7529895305633545e-06,
+          "absolute_midpoint_distance": 2.7529895305633545e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            29,
+            54
+          ],
+          "expected_raw": 0.01205350924283266,
+          "actual_raw": 0.012057634070515633,
+          "expected_raw_bits": "3c457c15",
+          "actual_raw_bits": "3c458d62",
+          "expected_bank": 0.01202392578125,
+          "actual_bank": 0.0120849609375,
+          "expected_bank_bits": "3c450000",
+          "actual_bank_bits": "3c460000",
+          "expected_signed_midpoint_distance": -9.34116542339325e-07,
+          "absolute_midpoint_distance": 9.34116542339325e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            30,
+            21
+          ],
+          "expected_raw": -0.022523626685142517,
+          "actual_raw": -0.0225210078060627,
+          "expected_raw_bits": "bcb88378",
+          "actual_raw_bits": "bcb87dfa",
+          "expected_bank": -0.0225830078125,
+          "actual_bank": -0.0224609375,
+          "expected_bank_bits": "bcb90000",
+          "actual_bank_bits": "bcb80000",
+          "expected_signed_midpoint_distance": 1.6540288925170898e-06,
+          "absolute_midpoint_distance": 1.6540288925170898e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            30,
+            25
+          ],
+          "expected_raw": 0.020446522161364555,
+          "actual_raw": 0.020452823489904404,
+          "expected_raw_bits": "3ca77f77",
+          "actual_raw_bits": "3ca78cae",
+          "expected_bank": 0.0203857421875,
+          "actual_bank": 0.0205078125,
+          "expected_bank_bits": "3ca70000",
+          "actual_bank_bits": "3ca80000",
+          "expected_signed_midpoint_distance": -2.551823854446411e-07,
+          "absolute_midpoint_distance": 2.551823854446411e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            31,
+            9
+          ],
+          "expected_raw": 0.018242675811052322,
+          "actual_raw": 0.01825655996799469,
+          "expected_raw_bits": "3c9571aa",
+          "actual_raw_bits": "3c958ec8",
+          "expected_bank": 0.0181884765625,
+          "actual_bank": 0.018310546875,
+          "expected_bank_bits": "3c950000",
+          "actual_bank_bits": "3c960000",
+          "expected_signed_midpoint_distance": -6.835907697677612e-06,
+          "absolute_midpoint_distance": 6.835907697677612e-06
+        }
+      ]
+    },
+    {
+      "frame": 5,
+      "raw_fp32": {
+        "count": 262144,
+        "max_absolute_error": 0.0003452301025390625,
+        "mean_absolute_error": 7.885706978849605e-06,
+        "p90_absolute_error": 1.6450881958007812e-05,
+        "p99_absolute_error": 3.230571746826172e-05,
+        "relative_l2": 1.3099695745781594e-05,
+        "violations": 23,
+        "nonfinite": 0,
+        "pass": false
+      },
+      "bank_bit_differences": 2647,
+      "bank_max_absolute_error": 0.015625,
+      "mismatch_reference_midpoint_distance": {
+        "min": 0.0,
+        "median": 3.548339009284973e-06,
+        "p90": 1.2993812561035156e-05,
+        "max": 0.00012452900409698486
+      },
+      "mismatches": [
+        {
+          "index": [
+            0,
+            0,
+            0,
+            19
+          ],
+          "expected_raw": 0.07349233329296112,
+          "actual_raw": 0.0734846442937851,
+          "expected_raw_bits": "3d968326",
+          "actual_raw_bits": "3d967f1e",
+          "expected_bank": 0.07373046875,
+          "actual_bank": 0.0732421875,
+          "expected_bank_bits": "3d970000",
+          "actual_bank_bits": "3d960000",
+          "expected_signed_midpoint_distance": 6.0051679611206055e-06,
+          "absolute_midpoint_distance": 6.0051679611206055e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            1,
+            8
+          ],
+          "expected_raw": -0.0018898434937000275,
+          "actual_raw": -0.001887512393295765,
+          "expected_raw_bits": "baf7b4a0",
+          "actual_raw_bits": "baf76668",
+          "expected_bank": -0.00189208984375,
+          "actual_bank": -0.00188446044921875,
+          "expected_bank_bits": "baf80000",
+          "actual_bank_bits": "baf70000",
+          "expected_signed_midpoint_distance": 1.5683472156524658e-06,
+          "absolute_midpoint_distance": 1.5683472156524658e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            1,
+            25
+          ],
+          "expected_raw": 0.02190360426902771,
+          "actual_raw": 0.021916300058364868,
+          "expected_raw_bits": "3cb36f30",
+          "actual_raw_bits": "3cb389d0",
+          "expected_bank": 0.0218505859375,
+          "actual_bank": 0.02197265625,
+          "expected_bank_bits": "3cb30000",
+          "actual_bank_bits": "3cb40000",
+          "expected_signed_midpoint_distance": -8.016824722290039e-06,
+          "absolute_midpoint_distance": 8.016824722290039e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            1,
+            45
+          ],
+          "expected_raw": -0.38769978284835815,
+          "actual_raw": -0.3876872956752777,
+          "expected_raw_bits": "bec68096",
+          "actual_raw_bits": "bec67ef3",
+          "expected_bank": -0.388671875,
+          "actual_bank": -0.38671875,
+          "expected_bank_bits": "bec70000",
+          "actual_bank_bits": "bec60000",
+          "expected_signed_midpoint_distance": 4.470348358154297e-06,
+          "absolute_midpoint_distance": 4.470348358154297e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            2,
+            50
+          ],
+          "expected_raw": 0.005840699188411236,
+          "actual_raw": 0.005845790728926659,
+          "expected_raw_bits": "3bbf6356",
+          "actual_raw_bits": "3bbf8e0c",
+          "expected_bank": 0.005828857421875,
+          "actual_bank": 0.005859375,
+          "expected_bank_bits": "3bbf0000",
+          "actual_bank_bits": "3bc00000",
+          "expected_signed_midpoint_distance": -3.4170225262641907e-06,
+          "absolute_midpoint_distance": 3.4170225262641907e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            2,
+            59
+          ],
+          "expected_raw": 0.04015311598777771,
+          "actual_raw": 0.04016133397817612,
+          "expected_raw_bits": "3d247798",
+          "actual_raw_bits": "3d248036",
+          "expected_bank": 0.0400390625,
+          "actual_bank": 0.040283203125,
+          "expected_bank_bits": "3d240000",
+          "actual_bank_bits": "3d250000",
+          "expected_signed_midpoint_distance": -8.016824722290039e-06,
+          "absolute_midpoint_distance": 8.016824722290039e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            4,
+            46
+          ],
+          "expected_raw": -0.022768761962652206,
+          "actual_raw": -0.02276608720421791,
+          "expected_raw_bits": "bcba858e",
+          "actual_raw_bits": "bcba7ff2",
+          "expected_bank": -0.0228271484375,
+          "actual_bank": -0.022705078125,
+          "expected_bank_bits": "bcbb0000",
+          "actual_bank_bits": "bcba0000",
+          "expected_signed_midpoint_distance": 2.648681402206421e-06,
+          "absolute_midpoint_distance": 2.648681402206421e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            5,
+            46
+          ],
+          "expected_raw": -0.014989698305726051,
+          "actual_raw": -0.01498262956738472,
+          "expected_raw_bits": "bc75975a",
+          "actual_raw_bits": "bc7579b4",
+          "expected_bank": -0.0150146484375,
+          "actual_bank": -0.01495361328125,
+          "expected_bank_bits": "bc760000",
+          "actual_bank_bits": "bc750000",
+          "expected_signed_midpoint_distance": 5.5674463510513306e-06,
+          "absolute_midpoint_distance": 5.5674463510513306e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            6,
+            54
+          ],
+          "expected_raw": -0.025082770735025406,
+          "actual_raw": -0.02508629858493805,
+          "expected_raw_bits": "bccd7a62",
+          "actual_raw_bits": "bccd81c8",
+          "expected_bank": -0.0250244140625,
+          "actual_bank": -0.025146484375,
+          "expected_bank_bits": "bccd0000",
+          "actual_bank_bits": "bcce0000",
+          "expected_signed_midpoint_distance": -2.678483724594116e-06,
+          "absolute_midpoint_distance": 2.678483724594116e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            10,
+            12
+          ],
+          "expected_raw": -0.001244228333234787,
+          "actual_raw": -0.0012343255802989006,
+          "expected_raw_bits": "baa31560",
+          "actual_raw_bits": "baa1c918",
+          "expected_bank": -0.00124359130859375,
+          "actual_bank": -0.0012359619140625,
+          "expected_bank_bits": "baa30000",
+          "actual_bank_bits": "baa20000",
+          "expected_signed_midpoint_distance": -3.1776726245880127e-06,
+          "absolute_midpoint_distance": 3.1776726245880127e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            10,
+            44
+          ],
+          "expected_raw": 0.02007382921874523,
+          "actual_raw": 0.020082276314496994,
+          "expected_raw_bits": "3ca471df",
+          "actual_raw_bits": "3ca48396",
+          "expected_bank": 0.02001953125,
+          "actual_bank": 0.0201416015625,
+          "expected_bank_bits": "3ca40000",
+          "actual_bank_bits": "3ca50000",
+          "expected_signed_midpoint_distance": -6.737187504768372e-06,
+          "absolute_midpoint_distance": 6.737187504768372e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            10,
+            48
+          ],
+          "expected_raw": -0.2407238781452179,
+          "actual_raw": -0.24071305990219116,
+          "expected_raw_bits": "be768052",
+          "actual_raw_bits": "be767d7c",
+          "expected_bank": -0.2412109375,
+          "actual_bank": -0.240234375,
+          "expected_bank_bits": "be770000",
+          "actual_bank_bits": "be760000",
+          "expected_signed_midpoint_distance": 1.2218952178955078e-06,
+          "absolute_midpoint_distance": 1.2218952178955078e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            10,
+            52
+          ],
+          "expected_raw": -0.007165968418121338,
+          "actual_raw": -0.007155660539865494,
+          "expected_raw_bits": "bbead080",
+          "actual_raw_bits": "bbea7a08",
+          "expected_bank": -0.007171630859375,
+          "actual_bank": -0.00714111328125,
+          "expected_bank_bits": "bbeb0000",
+          "actual_bank_bits": "bbea0000",
+          "expected_signed_midpoint_distance": 9.59634780883789e-06,
+          "absolute_midpoint_distance": 9.59634780883789e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            12,
+            44
+          ],
+          "expected_raw": -0.12427017837762833,
+          "actual_raw": -0.12426257878541946,
+          "expected_raw_bits": "bdfe815d",
+          "actual_raw_bits": "bdfe7d61",
+          "expected_bank": -0.12451171875,
+          "actual_bank": -0.1240234375,
+          "expected_bank_bits": "bdff0000",
+          "actual_bank_bits": "bdfe0000",
+          "expected_signed_midpoint_distance": 2.600252628326416e-06,
+          "absolute_midpoint_distance": 2.600252628326416e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            12,
+            52
+          ],
+          "expected_raw": 0.017508504912257195,
+          "actual_raw": 0.01751718856394291,
+          "expected_raw_bits": "3c8f6dff",
+          "actual_raw_bits": "3c8f8035",
+          "expected_bank": 0.0174560546875,
+          "actual_bank": 0.017578125,
+          "expected_bank_bits": "3c8f0000",
+          "actual_bank_bits": "3c900000",
+          "expected_signed_midpoint_distance": -8.584931492805481e-06,
+          "absolute_midpoint_distance": 8.584931492805481e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            13,
+            47
+          ],
+          "expected_raw": -0.24854925274848938,
+          "actual_raw": -0.2485344409942627,
+          "expected_raw_bits": "be7e83b2",
+          "actual_raw_bits": "be7e7fd0",
+          "expected_bank": -0.2490234375,
+          "actual_bank": -0.248046875,
+          "expected_bank_bits": "be7f0000",
+          "actual_bank_bits": "be7e0000",
+          "expected_signed_midpoint_distance": 1.4096498489379883e-05,
+          "absolute_midpoint_distance": 1.4096498489379883e-05
+        },
+        {
+          "index": [
+            0,
+            0,
+            13,
+            52
+          ],
+          "expected_raw": 0.0014152051880955696,
+          "actual_raw": 0.0014243526384234428,
+          "expected_raw_bits": "3ab97e68",
+          "actual_raw_bits": "3abab158",
+          "expected_bank": 0.00141143798828125,
+          "actual_bank": 0.00142669677734375,
+          "expected_bank_bits": "3ab90000",
+          "actual_bank_bits": "3abb0000",
+          "expected_signed_midpoint_distance": -4.7497451305389404e-08,
+          "absolute_midpoint_distance": 4.7497451305389404e-08
+        },
+        {
+          "index": [
+            0,
+            0,
+            14,
+            30
+          ],
+          "expected_raw": -0.1850586235523224,
+          "actual_raw": -0.1850574016571045,
+          "expected_raw_bits": "be3d8002",
+          "actual_raw_bits": "be3d7fb0",
+          "expected_bank": -0.185546875,
+          "actual_bank": -0.1845703125,
+          "expected_bank_bits": "be3e0000",
+          "actual_bank_bits": "be3d0000",
+          "expected_signed_midpoint_distance": 2.9802322387695312e-08,
+          "absolute_midpoint_distance": 2.9802322387695312e-08
+        },
+        {
+          "index": [
+            0,
+            0,
+            16,
+            36
+          ],
+          "expected_raw": -0.0010105473920702934,
+          "actual_raw": -0.0010023675858974457,
+          "expected_raw_bits": "ba847458",
+          "actual_raw_bits": "ba8361e0",
+          "expected_bank": -0.001007080078125,
+          "actual_bank": -0.00099945068359375,
+          "expected_bank_bits": "ba840000",
+          "actual_bank_bits": "ba830000",
+          "expected_signed_midpoint_distance": -3.473833203315735e-07,
+          "absolute_midpoint_distance": 3.473833203315735e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            18,
+            48
+          ],
+          "expected_raw": -0.016297971829771996,
+          "actual_raw": -0.016292866319417953,
+          "expected_raw_bits": "bc858353",
+          "actual_raw_bits": "bc85789e",
+          "expected_bank": -0.016357421875,
+          "actual_bank": -0.0162353515625,
+          "expected_bank_bits": "bc860000",
+          "actual_bank_bits": "bc850000",
+          "expected_signed_midpoint_distance": 1.5851110219955444e-06,
+          "absolute_midpoint_distance": 1.5851110219955444e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            23,
+            16
+          ],
+          "expected_raw": 0.0028505725786089897,
+          "actual_raw": 0.0028661517426371574,
+          "expected_raw_bits": "3b3ad0ac",
+          "actual_raw_bits": "3b3bd60c",
+          "expected_bank": 0.0028533935546875,
+          "actual_bank": 0.00286865234375,
+          "expected_bank_bits": "3b3b0000",
+          "actual_bank_bits": "3b3c0000",
+          "expected_signed_midpoint_distance": 4.8084184527397156e-06,
+          "absolute_midpoint_distance": 4.8084184527397156e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            23,
+            51
+          ],
+          "expected_raw": -0.09692516922950745,
+          "actual_raw": -0.09691941738128662,
+          "expected_raw_bits": "bdc680b4",
+          "actual_raw_bits": "bdc67db0",
+          "expected_bank": -0.09716796875,
+          "actual_bank": -0.0966796875,
+          "expected_bank_bits": "bdc70000",
+          "actual_bank_bits": "bdc60000",
+          "expected_signed_midpoint_distance": 1.341104507446289e-06,
+          "absolute_midpoint_distance": 1.341104507446289e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            24,
+            5
+          ],
+          "expected_raw": -0.011690905317664146,
+          "actual_raw": -0.011678235605359077,
+          "expected_raw_bits": "bc3f8b36",
+          "actual_raw_bits": "bc3f5612",
+          "expected_bank": -0.01171875,
+          "actual_bank": -0.01165771484375,
+          "expected_bank_bits": "bc400000",
+          "actual_bank_bits": "bc3f0000",
+          "expected_signed_midpoint_distance": 2.6728957891464233e-06,
+          "absolute_midpoint_distance": 2.6728957891464233e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            24,
+            17
+          ],
+          "expected_raw": 0.00100678950548172,
+          "actual_raw": 0.001011814922094345,
+          "expected_raw_bits": "3a83f640",
+          "actual_raw_bits": "3a849ee0",
+          "expected_bank": 0.001007080078125,
+          "actual_bank": 0.00101470947265625,
+          "expected_bank_bits": "3a840000",
+          "actual_bank_bits": "3a850000",
+          "expected_signed_midpoint_distance": 3.5241246223449707e-06,
+          "absolute_midpoint_distance": 3.5241246223449707e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            24,
+            26
+          ],
+          "expected_raw": -0.19873422384262085,
+          "actual_raw": -0.19872760772705078,
+          "expected_raw_bits": "be4b80fc",
+          "actual_raw_bits": "be4b7f40",
+          "expected_bank": -0.19921875,
+          "actual_bank": -0.1982421875,
+          "expected_bank_bits": "be4c0000",
+          "actual_bank_bits": "be4b0000",
+          "expected_signed_midpoint_distance": 3.7550926208496094e-06,
+          "absolute_midpoint_distance": 3.7550926208496094e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            27,
+            13
+          ],
+          "expected_raw": 0.057494308799505234,
+          "actual_raw": 0.057500921189785004,
+          "expected_raw_bits": "3d6b7f27",
+          "actual_raw_bits": "3d6b8616",
+          "expected_bank": 0.057373046875,
+          "actual_bank": 0.0576171875,
+          "expected_bank_bits": "3d6b0000",
+          "actual_bank_bits": "3d6c0000",
+          "expected_signed_midpoint_distance": -8.083879947662354e-07,
+          "absolute_midpoint_distance": 8.083879947662354e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            28,
+            35
+          ],
+          "expected_raw": -0.48339512944221497,
+          "actual_raw": -0.4834118187427521,
+          "expected_raw_bits": "bef77f91",
+          "actual_raw_bits": "bef781c1",
+          "expected_bank": -0.482421875,
+          "actual_bank": -0.484375,
+          "expected_bank_bits": "bef70000",
+          "actual_bank_bits": "bef80000",
+          "expected_signed_midpoint_distance": -3.3080577850341797e-06,
+          "absolute_midpoint_distance": 3.3080577850341797e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            28,
+            57
+          ],
+          "expected_raw": -0.00018972903490066528,
+          "actual_raw": -0.00017360597848892212,
+          "expected_raw_bits": "b946f200",
+          "actual_raw_bits": "b9360a00",
+          "expected_bank": -0.00018978118896484375,
+          "actual_bank": -0.0001735687255859375,
+          "expected_bank_bits": "b9470000",
+          "actual_bank_bits": "b9360000",
+          "expected_signed_midpoint_distance": 4.246830940246582e-07,
+          "absolute_midpoint_distance": 4.246830940246582e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            30,
+            40
+          ],
+          "expected_raw": -0.006289033219218254,
+          "actual_raw": -0.0063026063144207,
+          "expected_raw_bits": "bbce143c",
+          "actual_raw_bits": "bbce8618",
+          "expected_bank": -0.00628662109375,
+          "actual_bank": -0.006317138671875,
+          "expected_bank_bits": "bbce0000",
+          "actual_bank_bits": "bbcf0000",
+          "expected_signed_midpoint_distance": -1.284666359424591e-05,
+          "absolute_midpoint_distance": 1.284666359424591e-05
+        },
+        {
+          "index": [
+            0,
+            0,
+            32,
+            13
+          ],
+          "expected_raw": 0.021911367774009705,
+          "actual_raw": 0.021925128996372223,
+          "expected_raw_bits": "3cb37f78",
+          "actual_raw_bits": "3cb39c54",
+          "expected_bank": 0.0218505859375,
+          "actual_bank": 0.02197265625,
+          "expected_bank_bits": "3cb30000",
+          "actual_bank_bits": "3cb40000",
+          "expected_signed_midpoint_distance": -2.5331974029541016e-07,
+          "absolute_midpoint_distance": 2.5331974029541016e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            33,
+            12
+          ],
+          "expected_raw": -0.009013786911964417,
+          "actual_raw": -0.008994342759251595,
+          "expected_raw_bits": "bc13ae90",
+          "actual_raw_bits": "bc135d02",
+          "expected_bank": -0.009033203125,
+          "actual_bank": -0.00897216796875,
+          "expected_bank_bits": "bc140000",
+          "actual_bank_bits": "bc130000",
+          "expected_signed_midpoint_distance": 1.1101365089416504e-05,
+          "absolute_midpoint_distance": 1.1101365089416504e-05
+        },
+        {
+          "index": [
+            0,
+            0,
+            33,
+            57
+          ],
+          "expected_raw": 0.06419886648654938,
+          "actual_raw": 0.06421153992414474,
+          "expected_raw_bits": "3d837ab2",
+          "actual_raw_bits": "3d838157",
+          "expected_bank": 0.06396484375,
+          "actual_bank": 0.064453125,
+          "expected_bank_bits": "3d830000",
+          "actual_bank_bits": "3d840000",
+          "expected_signed_midpoint_distance": -1.0117888450622559e-05,
+          "absolute_midpoint_distance": 1.0117888450622559e-05
+        }
+      ]
+    },
+    {
+      "frame": 6,
+      "raw_fp32": {
+        "count": 262144,
+        "max_absolute_error": 0.0002491474151611328,
+        "mean_absolute_error": 7.532507373286812e-06,
+        "p90_absolute_error": 1.5795230865478516e-05,
+        "p99_absolute_error": 2.956390380859375e-05,
+        "relative_l2": 1.2225697191060903e-05,
+        "violations": 22,
+        "nonfinite": 0,
+        "pass": false
+      },
+      "bank_bit_differences": 2483,
+      "bank_max_absolute_error": 0.015625,
+      "mismatch_reference_midpoint_distance": {
+        "min": 0.0,
+        "median": 3.419816493988037e-06,
+        "p90": 1.1686980724334718e-05,
+        "max": 0.00010943412780761719
+      },
+      "mismatches": [
+        {
+          "index": [
+            0,
+            0,
+            0,
+            19
+          ],
+          "expected_raw": 0.0969269648194313,
+          "actual_raw": 0.09691981226205826,
+          "expected_raw_bits": "3dc681a5",
+          "actual_raw_bits": "3dc67de5",
+          "expected_bank": 0.09716796875,
+          "actual_bank": 0.0966796875,
+          "expected_bank_bits": "3dc70000",
+          "actual_bank_bits": "3dc60000",
+          "expected_signed_midpoint_distance": 3.1366944313049316e-06,
+          "absolute_midpoint_distance": 3.1366944313049316e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            1,
+            52
+          ],
+          "expected_raw": 0.002415974624454975,
+          "actual_raw": 0.0024258745834231377,
+          "expected_raw_bits": "3b1e5554",
+          "actual_raw_bits": "3b1efb6c",
+          "expected_bank": 0.002410888671875,
+          "actual_bank": 0.0024261474609375,
+          "expected_bank_bits": "3b1e0000",
+          "actual_bank_bits": "3b1f0000",
+          "expected_signed_midpoint_distance": -2.543441951274872e-06,
+          "absolute_midpoint_distance": 2.543441951274872e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            1,
+            53
+          ],
+          "expected_raw": 0.5761656165122986,
+          "actual_raw": 0.5761830806732178,
+          "expected_raw_bits": "3f137f97",
+          "actual_raw_bits": "3f1380bc",
+          "expected_bank": 0.57421875,
+          "actual_bank": 0.578125,
+          "expected_bank_bits": "3f130000",
+          "actual_bank_bits": "3f140000",
+          "expected_signed_midpoint_distance": -6.258487701416016e-06,
+          "absolute_midpoint_distance": 6.258487701416016e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            4,
+            9
+          ],
+          "expected_raw": -0.0060303471982479095,
+          "actual_raw": -0.006021777167916298,
+          "expected_raw_bits": "bbc59a38",
+          "actual_raw_bits": "bbc55254",
+          "expected_bank": -0.00604248046875,
+          "actual_bank": -0.006011962890625,
+          "expected_bank_bits": "bbc60000",
+          "actual_bank_bits": "bbc50000",
+          "expected_signed_midpoint_distance": 3.125518560409546e-06,
+          "absolute_midpoint_distance": 3.125518560409546e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            4,
+            50
+          ],
+          "expected_raw": 0.0004431856796145439,
+          "actual_raw": 0.00045490171760320663,
+          "expected_raw_bits": "39e85b60",
+          "actual_raw_bits": "39ee7fe0",
+          "expected_bank": 0.0004425048828125,
+          "actual_bank": 0.000453948974609375,
+          "expected_bank_bits": "39e80000",
+          "actual_bank_bits": "39ee0000",
+          "expected_signed_midpoint_distance": -2.728775143623352e-07,
+          "absolute_midpoint_distance": 2.728775143623352e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            6,
+            47
+          ],
+          "expected_raw": -0.5019599795341492,
+          "actual_raw": -0.5019500255584717,
+          "expected_raw_bits": "bf008073",
+          "actual_raw_bits": "bf007fcc",
+          "expected_bank": -0.50390625,
+          "actual_bank": -0.5,
+          "expected_bank_bits": "bf010000",
+          "actual_bank_bits": "bf000000",
+          "expected_signed_midpoint_distance": 6.854534149169922e-06,
+          "absolute_midpoint_distance": 6.854534149169922e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            9,
+            36
+          ],
+          "expected_raw": -9.599141776561737e-05,
+          "actual_raw": -9.090546518564224e-05,
+          "expected_raw_bits": "b8c94f00",
+          "actual_raw_bits": "b8bea480",
+          "expected_bank": -9.584426879882812e-05,
+          "actual_bank": -9.107589721679688e-05,
+          "expected_bank_bits": "b8c90000",
+          "actual_bank_bits": "b8bf0000",
+          "expected_signed_midpoint_distance": -9.12696123123169e-08,
+          "absolute_midpoint_distance": 9.12696123123169e-08
+        },
+        {
+          "index": [
+            0,
+            0,
+            10,
+            5
+          ],
+          "expected_raw": -0.01861439272761345,
+          "actual_raw": -0.01861708052456379,
+          "expected_raw_bits": "bc987d36",
+          "actual_raw_bits": "bc9882d9",
+          "expected_bank": -0.0185546875,
+          "actual_bank": -0.0186767578125,
+          "expected_bank_bits": "bc980000",
+          "actual_bank_bits": "bc990000",
+          "expected_signed_midpoint_distance": -1.3299286365509033e-06,
+          "absolute_midpoint_distance": 1.3299286365509033e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            10,
+            16
+          ],
+          "expected_raw": -0.2939462661743164,
+          "actual_raw": -0.29393571615219116,
+          "expected_raw_bits": "be968020",
+          "actual_raw_bits": "be967ebe",
+          "expected_bank": -0.294921875,
+          "actual_bank": -0.29296875,
+          "expected_bank_bits": "be970000",
+          "actual_bank_bits": "be960000",
+          "expected_signed_midpoint_distance": 9.5367431640625e-07,
+          "absolute_midpoint_distance": 9.5367431640625e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            12,
+            60
+          ],
+          "expected_raw": -0.09643732011318207,
+          "actual_raw": -0.0964321717619896,
+          "expected_raw_bits": "bdc580ee",
+          "actual_raw_bits": "bdc57e3b",
+          "expected_bank": -0.0966796875,
+          "actual_bank": -0.09619140625,
+          "expected_bank_bits": "bdc60000",
+          "actual_bank_bits": "bdc50000",
+          "expected_signed_midpoint_distance": 1.773238182067871e-06,
+          "absolute_midpoint_distance": 1.773238182067871e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            13,
+            4
+          ],
+          "expected_raw": -0.0017603933811187744,
+          "actual_raw": -0.0017571737989783287,
+          "expected_raw_bits": "bae6bd00",
+          "actual_raw_bits": "bae650f8",
+          "expected_bank": -0.00176239013671875,
+          "actual_bank": -0.0017547607421875,
+          "expected_bank_bits": "bae70000",
+          "actual_bank_bits": "bae60000",
+          "expected_signed_midpoint_distance": 1.817941665649414e-06,
+          "absolute_midpoint_distance": 1.817941665649414e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            14,
+            48
+          ],
+          "expected_raw": -0.0010143434628844261,
+          "actual_raw": -0.001009596511721611,
+          "expected_raw_bits": "ba84f3b8",
+          "actual_raw_bits": "ba845470",
+          "expected_bank": -0.00101470947265625,
+          "actual_bank": -0.001007080078125,
+          "expected_bank_bits": "ba850000",
+          "actual_bank_bits": "ba840000",
+          "expected_signed_midpoint_distance": 3.448687493801117e-06,
+          "absolute_midpoint_distance": 3.448687493801117e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            15,
+            47
+          ],
+          "expected_raw": -0.06238839030265808,
+          "actual_raw": -0.06237475574016571,
+          "expected_raw_bits": "bd7f8af8",
+          "actual_raw_bits": "bd7f7cac",
+          "expected_bank": -0.0625,
+          "actual_bank": -0.062255859375,
+          "expected_bank_bits": "bd800000",
+          "actual_bank_bits": "bd7f0000",
+          "expected_signed_midpoint_distance": 1.0460615158081055e-05,
+          "absolute_midpoint_distance": 1.0460615158081055e-05
+        },
+        {
+          "index": [
+            0,
+            0,
+            15,
+            52
+          ],
+          "expected_raw": -0.03234971687197685,
+          "actual_raw": -0.03234367072582245,
+          "expected_raw_bits": "bd048123",
+          "actual_raw_bits": "bd047acc",
+          "expected_bank": -0.032470703125,
+          "actual_bank": -0.0322265625,
+          "expected_bank_bits": "bd050000",
+          "actual_bank_bits": "bd040000",
+          "expected_signed_midpoint_distance": 1.084059476852417e-06,
+          "absolute_midpoint_distance": 1.084059476852417e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            16,
+            10
+          ],
+          "expected_raw": 0.1086340993642807,
+          "actual_raw": 0.10864434391260147,
+          "expected_raw_bits": "3dde7b8e",
+          "actual_raw_bits": "3dde80ed",
+          "expected_bank": 0.1083984375,
+          "actual_bank": 0.10888671875,
+          "expected_bank_bits": "3dde0000",
+          "actual_bank_bits": "3ddf0000",
+          "expected_signed_midpoint_distance": -8.478760719299316e-06,
+          "absolute_midpoint_distance": 8.478760719299316e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            16,
+            53
+          ],
+          "expected_raw": -0.00425927247852087,
+          "actual_raw": -0.004249011166393757,
+          "expected_raw_bits": "bb8b915e",
+          "actual_raw_bits": "bb8b3b4a",
+          "expected_bank": -0.0042724609375,
+          "actual_bank": -0.004241943359375,
+          "expected_bank_bits": "bb8c0000",
+          "actual_bank_bits": "bb8b0000",
+          "expected_signed_midpoint_distance": 2.0703300833702087e-06,
+          "absolute_midpoint_distance": 2.0703300833702087e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            16,
+            55
+          ],
+          "expected_raw": -0.008396411314606667,
+          "actual_raw": -0.00838552974164486,
+          "expected_raw_bits": "bc09911a",
+          "actual_raw_bits": "bc096376",
+          "expected_bank": -0.0084228515625,
+          "actual_bank": -0.00836181640625,
+          "expected_bank_bits": "bc0a0000",
+          "actual_bank_bits": "bc090000",
+          "expected_signed_midpoint_distance": 4.077330231666565e-06,
+          "absolute_midpoint_distance": 4.077330231666565e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            18,
+            53
+          ],
+          "expected_raw": -0.4228595495223999,
+          "actual_raw": -0.4228464663028717,
+          "expected_raw_bits": "bed8810c",
+          "actual_raw_bits": "bed87f55",
+          "expected_bank": -0.423828125,
+          "actual_bank": -0.421875,
+          "expected_bank_bits": "bed90000",
+          "actual_bank_bits": "bed80000",
+          "expected_signed_midpoint_distance": 7.987022399902344e-06,
+          "absolute_midpoint_distance": 7.987022399902344e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            20,
+            11
+          ],
+          "expected_raw": 0.0003691837191581726,
+          "actual_raw": 0.0003670156002044678,
+          "expected_raw_bits": "39c18f00",
+          "actual_raw_bits": "39c06c00",
+          "expected_bank": 0.000370025634765625,
+          "actual_bank": 0.0003662109375,
+          "expected_bank_bits": "39c20000",
+          "actual_bank_bits": "39c00000",
+          "expected_signed_midpoint_distance": 1.1175870895385742e-07,
+          "absolute_midpoint_distance": 1.1175870895385742e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            21,
+            2
+          ],
+          "expected_raw": 0.003582343924790621,
+          "actual_raw": 0.0035975039936602116,
+          "expected_raw_bits": "3b6ac5c2",
+          "actual_raw_bits": "3b6bc41a",
+          "expected_bank": 0.0035858154296875,
+          "actual_bank": 0.00360107421875,
+          "expected_bank_bits": "3b6b0000",
+          "actual_bank_bits": "3b6c0000",
+          "expected_signed_midpoint_distance": 4.157889634370804e-06,
+          "absolute_midpoint_distance": 4.157889634370804e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            21,
+            50
+          ],
+          "expected_raw": -0.002679523080587387,
+          "actual_raw": -0.0026724087074398994,
+          "expected_raw_bits": "bb2f9af0",
+          "actual_raw_bits": "bb2f2394",
+          "expected_bank": -0.002685546875,
+          "actual_bank": -0.0026702880859375,
+          "expected_bank_bits": "bb300000",
+          "actual_bank_bits": "bb2f0000",
+          "expected_signed_midpoint_distance": 1.605600118637085e-06,
+          "absolute_midpoint_distance": 1.605600118637085e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            22,
+            12
+          ],
+          "expected_raw": -2.8636306524276733e-05,
+          "actual_raw": -2.6638619601726532e-05,
+          "expected_raw_bits": "b7f03800",
+          "actual_raw_bits": "b7df7600",
+          "expected_bank": -2.86102294921875e-05,
+          "actual_bank": -2.658367156982422e-05,
+          "expected_bank_bits": "b7f00000",
+          "actual_bank_bits": "b7df0000",
+          "expected_signed_midpoint_distance": -3.3527612686157227e-08,
+          "absolute_midpoint_distance": 3.3527612686157227e-08
+        },
+        {
+          "index": [
+            0,
+            0,
+            24,
+            4
+          ],
+          "expected_raw": -0.005581865087151527,
+          "actual_raw": -0.005567565560340881,
+          "expected_raw_bits": "bbb6e814",
+          "actual_raw_bits": "bbb67020",
+          "expected_bank": -0.005584716796875,
+          "actual_bank": -0.00555419921875,
+          "expected_bank_bits": "bbb70000",
+          "actual_bank_bits": "bbb60000",
+          "expected_signed_midpoint_distance": 1.2407079339027405e-05,
+          "absolute_midpoint_distance": 1.2407079339027405e-05
+        },
+        {
+          "index": [
+            0,
+            0,
+            24,
+            5
+          ],
+          "expected_raw": -0.00201533455401659,
+          "actual_raw": -0.0020004138350486755,
+          "expected_raw_bits": "bb0413b4",
+          "actual_raw_bits": "bb031960",
+          "expected_bank": -0.00201416015625,
+          "actual_bank": -0.0019989013671875,
+          "expected_bank_bits": "bb040000",
+          "actual_bank_bits": "bb030000",
+          "expected_signed_midpoint_distance": -6.454996764659882e-06,
+          "absolute_midpoint_distance": 6.454996764659882e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            24,
+            23
+          ],
+          "expected_raw": -0.2163236141204834,
+          "actual_raw": -0.21628540754318237,
+          "expected_raw_bits": "be5d83f0",
+          "actual_raw_bits": "be5d79ec",
+          "expected_bank": -0.216796875,
+          "actual_bank": -0.2158203125,
+          "expected_bank_bits": "be5e0000",
+          "actual_bank_bits": "be5d0000",
+          "expected_signed_midpoint_distance": 1.5020370483398438e-05,
+          "absolute_midpoint_distance": 1.5020370483398438e-05
+        },
+        {
+          "index": [
+            0,
+            0,
+            26,
+            12
+          ],
+          "expected_raw": 0.02776060253381729,
+          "actual_raw": 0.027773022651672363,
+          "expected_raw_bits": "3ce36a34",
+          "actual_raw_bits": "3ce38440",
+          "expected_bank": 0.0277099609375,
+          "actual_bank": 0.02783203125,
+          "expected_bank_bits": "3ce30000",
+          "actual_bank_bits": "3ce40000",
+          "expected_signed_midpoint_distance": -1.039355993270874e-05,
+          "absolute_midpoint_distance": 1.039355993270874e-05
+        },
+        {
+          "index": [
+            0,
+            0,
+            26,
+            19
+          ],
+          "expected_raw": 0.299801230430603,
+          "actual_raw": 0.29980573058128357,
+          "expected_raw_bits": "3e997f8c",
+          "actual_raw_bits": "3e998023",
+          "expected_bank": 0.298828125,
+          "actual_bank": 0.30078125,
+          "expected_bank_bits": "3e990000",
+          "actual_bank_bits": "3e9a0000",
+          "expected_signed_midpoint_distance": -3.4570693969726562e-06,
+          "absolute_midpoint_distance": 3.4570693969726562e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            26,
+            57
+          ],
+          "expected_raw": -0.02558189630508423,
+          "actual_raw": -0.025573227554559708,
+          "expected_raw_bits": "bcd19120",
+          "actual_raw_bits": "bcd17ef2",
+          "expected_bank": -0.025634765625,
+          "actual_bank": -0.0255126953125,
+          "expected_bank_bits": "bcd20000",
+          "actual_bank_bits": "bcd10000",
+          "expected_signed_midpoint_distance": 8.165836334228516e-06,
+          "absolute_midpoint_distance": 8.165836334228516e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            29,
+            12
+          ],
+          "expected_raw": 0.1674792766571045,
+          "actual_raw": 0.16749873757362366,
+          "expected_raw_bits": "3e2b7fb0",
+          "actual_raw_bits": "3e2b84ca",
+          "expected_bank": 0.1669921875,
+          "actual_bank": 0.16796875,
+          "expected_bank_bits": "3e2b0000",
+          "actual_bank_bits": "3e2c0000",
+          "expected_signed_midpoint_distance": -1.1920928955078125e-06,
+          "absolute_midpoint_distance": 1.1920928955078125e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            29,
+            13
+          ],
+          "expected_raw": 0.003462061285972595,
+          "actual_raw": 0.003472385462373495,
+          "expected_raw_bits": "3b62e3c0",
+          "actual_raw_bits": "3b6390f6",
+          "expected_bank": 0.0034637451171875,
+          "actual_bank": 0.00347900390625,
+          "expected_bank_bits": "3b630000",
+          "actual_bank_bits": "3b640000",
+          "expected_signed_midpoint_distance": 5.945563316345215e-06,
+          "absolute_midpoint_distance": 5.945563316345215e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            30,
+            60
+          ],
+          "expected_raw": -0.0008634617552161217,
+          "actual_raw": -0.0008644340559840202,
+          "expected_raw_bits": "ba6259f0",
+          "actual_raw_bits": "ba629b30",
+          "expected_bank": -0.00086212158203125,
+          "actual_bank": -0.000865936279296875,
+          "expected_bank_bits": "ba620000",
+          "actual_bank_bits": "ba630000",
+          "expected_signed_midpoint_distance": -5.671754479408264e-07,
+          "absolute_midpoint_distance": 5.671754479408264e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            33,
+            6
+          ],
+          "expected_raw": -0.013945531100034714,
+          "actual_raw": -0.013947190716862679,
+          "expected_raw_bits": "bc647bcc",
+          "actual_raw_bits": "bc6482c2",
+          "expected_bank": -0.013916015625,
+          "actual_bank": -0.01397705078125,
+          "expected_bank_bits": "bc640000",
+          "actual_bank_bits": "bc650000",
+          "expected_signed_midpoint_distance": -1.0021030902862549e-06,
+          "absolute_midpoint_distance": 1.0021030902862549e-06
+        }
+      ]
+    },
+    {
+      "frame": 7,
+      "raw_fp32": {
+        "count": 262144,
+        "max_absolute_error": 0.0001704692840576172,
+        "mean_absolute_error": 7.839877117499228e-06,
+        "p90_absolute_error": 1.6450881958007812e-05,
+        "p99_absolute_error": 3.2007694244384766e-05,
+        "relative_l2": 1.2743891952210226e-05,
+        "violations": 4,
+        "nonfinite": 0,
+        "pass": false
+      },
+      "bank_bit_differences": 2653,
+      "bank_max_absolute_error": 0.015625,
+      "mismatch_reference_midpoint_distance": {
+        "min": 0.0,
+        "median": 3.7178397178649902e-06,
+        "p90": 1.323819160461426e-05,
+        "max": 5.9625133872032166e-05
+      },
+      "mismatches": [
+        {
+          "index": [
+            0,
+            0,
+            1,
+            17
+          ],
+          "expected_raw": 0.11059397459030151,
+          "actual_raw": 0.11059938371181488,
+          "expected_raw_bits": "3de27f18",
+          "actual_raw_bits": "3de281ee",
+          "expected_bank": 0.1103515625,
+          "actual_bank": 0.11083984375,
+          "expected_bank_bits": "3de20000",
+          "actual_bank_bits": "3de30000",
+          "expected_signed_midpoint_distance": -1.7285346984863281e-06,
+          "absolute_midpoint_distance": 1.7285346984863281e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            2,
+            15
+          ],
+          "expected_raw": -0.09546111524105072,
+          "actual_raw": -0.09545651078224182,
+          "expected_raw_bits": "bdc3811e",
+          "actual_raw_bits": "bdc37eb4",
+          "expected_bank": -0.095703125,
+          "actual_bank": -0.09521484375,
+          "expected_bank_bits": "bdc40000",
+          "actual_bank_bits": "bdc30000",
+          "expected_signed_midpoint_distance": 2.130866050720215e-06,
+          "absolute_midpoint_distance": 2.130866050720215e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            3,
+            11
+          ],
+          "expected_raw": -0.36425861716270447,
+          "actual_raw": -0.36424192786216736,
+          "expected_raw_bits": "beba801b",
+          "actual_raw_bits": "beba7deb",
+          "expected_bank": -0.365234375,
+          "actual_bank": -0.36328125,
+          "expected_bank_bits": "bebb0000",
+          "actual_bank_bits": "beba0000",
+          "expected_signed_midpoint_distance": 8.046627044677734e-07,
+          "absolute_midpoint_distance": 8.046627044677734e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            3,
+            38
+          ],
+          "expected_raw": -0.07788604497909546,
+          "actual_raw": -0.07787837833166122,
+          "expected_raw_bits": "bd9f82b8",
+          "actual_raw_bits": "bd9f7eb3",
+          "expected_bank": -0.078125,
+          "actual_bank": -0.07763671875,
+          "expected_bank_bits": "bda00000",
+          "actual_bank_bits": "bd9f0000",
+          "expected_signed_midpoint_distance": 5.185604095458984e-06,
+          "absolute_midpoint_distance": 5.185604095458984e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            6,
+            33
+          ],
+          "expected_raw": -0.020815227180719376,
+          "actual_raw": -0.020810216665267944,
+          "expected_raw_bits": "bcaa84b2",
+          "actual_raw_bits": "bcaa7a30",
+          "expected_bank": -0.0208740234375,
+          "actual_bank": -0.020751953125,
+          "expected_bank_bits": "bcab0000",
+          "actual_bank_bits": "bcaa0000",
+          "expected_signed_midpoint_distance": 2.2388994693756104e-06,
+          "absolute_midpoint_distance": 2.2388994693756104e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            7,
+            5
+          ],
+          "expected_raw": 0.1218251958489418,
+          "actual_raw": 0.12182766944169998,
+          "expected_raw_bits": "3df97f7d",
+          "actual_raw_bits": "3df980c9",
+          "expected_bank": 0.12158203125,
+          "actual_bank": 0.1220703125,
+          "expected_bank_bits": "3df90000",
+          "actual_bank_bits": "3dfa0000",
+          "expected_signed_midpoint_distance": -9.760260581970215e-07,
+          "absolute_midpoint_distance": 9.760260581970215e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            9,
+            35
+          ],
+          "expected_raw": -0.0009071994572877884,
+          "actual_raw": -0.0009006122127175331,
+          "expected_raw_bits": "ba6dd120",
+          "actual_raw_bits": "ba6c1710",
+          "expected_bank": -0.00090789794921875,
+          "actual_bank": -0.0009002685546875,
+          "expected_bank_bits": "ba6e0000",
+          "actual_bank_bits": "ba6c0000",
+          "expected_signed_midpoint_distance": 1.2088567018508911e-06,
+          "absolute_midpoint_distance": 1.2088567018508911e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            10,
+            20
+          ],
+          "expected_raw": 0.000387728214263916,
+          "actual_raw": 0.0003906451165676117,
+          "expected_raw_bits": "39cb4800",
+          "actual_raw_bits": "39cccf80",
+          "expected_bank": 0.0003871917724609375,
+          "actual_bank": 0.0003910064697265625,
+          "expected_bank_bits": "39cb0000",
+          "actual_bank_bits": "39cd0000",
+          "expected_signed_midpoint_distance": -4.172325134277344e-07,
+          "absolute_midpoint_distance": 4.172325134277344e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            11,
+            9
+          ],
+          "expected_raw": -0.0031992346048355103,
+          "actual_raw": -0.0031946534290909767,
+          "expected_raw_bits": "bb51aa40",
+          "actual_raw_bits": "bb515d64",
+          "expected_bank": -0.003204345703125,
+          "actual_bank": -0.0031890869140625,
+          "expected_bank_bits": "bb520000",
+          "actual_bank_bits": "bb510000",
+          "expected_signed_midpoint_distance": 2.518296241760254e-06,
+          "absolute_midpoint_distance": 2.518296241760254e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            11,
+            50
+          ],
+          "expected_raw": -0.015170915052294731,
+          "actual_raw": -0.015166506171226501,
+          "expected_raw_bits": "bc788f6e",
+          "actual_raw_bits": "bc787cf0",
+          "expected_bank": -0.01519775390625,
+          "actual_bank": -0.01513671875,
+          "expected_bank_bits": "bc790000",
+          "actual_bank_bits": "bc780000",
+          "expected_signed_midpoint_distance": 3.67872416973114e-06,
+          "absolute_midpoint_distance": 3.67872416973114e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            13,
+            56
+          ],
+          "expected_raw": -0.6191433072090149,
+          "actual_raw": -0.6191397309303284,
+          "expected_raw_bits": "bf1e802d",
+          "actual_raw_bits": "bf1e7ff1",
+          "expected_bank": -0.62109375,
+          "actual_bank": -0.6171875,
+          "expected_bank_bits": "bf1f0000",
+          "actual_bank_bits": "bf1e0000",
+          "expected_signed_midpoint_distance": 2.682209014892578e-06,
+          "absolute_midpoint_distance": 2.682209014892578e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            14,
+            35
+          ],
+          "expected_raw": -0.00047693029046058655,
+          "actual_raw": -0.0004733297973871231,
+          "expected_raw_bits": "b9fa0c80",
+          "actual_raw_bits": "b9f82940",
+          "expected_bank": -0.000476837158203125,
+          "actual_bank": -0.0004730224609375,
+          "expected_bank_bits": "b9fa0000",
+          "actual_bank_bits": "b9f80000",
+          "expected_signed_midpoint_distance": -8.605420589447021e-07,
+          "absolute_midpoint_distance": 8.605420589447021e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            15,
+            30
+          ],
+          "expected_raw": -0.0001705065369606018,
+          "actual_raw": -0.00017208606004714966,
+          "expected_raw_bits": "b932ca00",
+          "actual_raw_bits": "b9347200",
+          "expected_bank": -0.00017070770263671875,
+          "actual_bank": -0.000171661376953125,
+          "expected_bank_bits": "b9330000",
+          "actual_bank_bits": "b9340000",
+          "expected_signed_midpoint_distance": 2.7567148208618164e-07,
+          "absolute_midpoint_distance": 2.7567148208618164e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            15,
+            51
+          ],
+          "expected_raw": -0.006399830803275108,
+          "actual_raw": -0.0063913483172655106,
+          "expected_raw_bits": "bbd1b5ac",
+          "actual_raw_bits": "bbd16e84",
+          "expected_bank": -0.00640869140625,
+          "actual_bank": -0.006378173828125,
+          "expected_bank_bits": "bbd20000",
+          "actual_bank_bits": "bbd10000",
+          "expected_signed_midpoint_distance": 6.398186087608337e-06,
+          "absolute_midpoint_distance": 6.398186087608337e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            16,
+            30
+          ],
+          "expected_raw": 0.04113847762346268,
+          "actual_raw": 0.04113738238811493,
+          "expected_raw_bits": "3d2880d2",
+          "actual_raw_bits": "3d287fac",
+          "expected_bank": 0.041259765625,
+          "actual_bank": 0.041015625,
+          "expected_bank_bits": "3d290000",
+          "actual_bank_bits": "3d280000",
+          "expected_signed_midpoint_distance": 7.82310962677002e-07,
+          "absolute_midpoint_distance": 7.82310962677002e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            16,
+            49
+          ],
+          "expected_raw": -0.03259608894586563,
+          "actual_raw": -0.03258673474192619,
+          "expected_raw_bits": "bd05837a",
+          "actual_raw_bits": "bd0579ab",
+          "expected_bank": -0.03271484375,
+          "actual_bank": -0.032470703125,
+          "expected_bank_bits": "bd060000",
+          "actual_bank_bits": "bd050000",
+          "expected_signed_midpoint_distance": 3.3155083656311035e-06,
+          "absolute_midpoint_distance": 3.3155083656311035e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            17,
+            56
+          ],
+          "expected_raw": -0.002864849753677845,
+          "actual_raw": -0.0028602173551917076,
+          "expected_raw_bits": "bb3bc034",
+          "actual_raw_bits": "bb3b727c",
+          "expected_bank": -0.00286865234375,
+          "actual_bank": -0.0028533935546875,
+          "expected_bank_bits": "bb3c0000",
+          "actual_bank_bits": "bb3b0000",
+          "expected_signed_midpoint_distance": 3.826804459095001e-06,
+          "absolute_midpoint_distance": 3.826804459095001e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            17,
+            61
+          ],
+          "expected_raw": 0.24755671620368958,
+          "actual_raw": 0.24756133556365967,
+          "expected_raw_bits": "3e7d7f82",
+          "actual_raw_bits": "3e7d80b8",
+          "expected_bank": 0.2470703125,
+          "actual_bank": 0.248046875,
+          "expected_bank_bits": "3e7d0000",
+          "actual_bank_bits": "3e7e0000",
+          "expected_signed_midpoint_distance": -1.8775463104248047e-06,
+          "absolute_midpoint_distance": 1.8775463104248047e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            20,
+            30
+          ],
+          "expected_raw": 0.024229684844613075,
+          "actual_raw": 0.02423475682735443,
+          "expected_raw_bits": "3cc67d55",
+          "actual_raw_bits": "3cc687f8",
+          "expected_bank": 0.024169921875,
+          "actual_bank": 0.0242919921875,
+          "expected_bank_bits": "3cc60000",
+          "actual_bank_bits": "3cc70000",
+          "expected_signed_midpoint_distance": -1.2721866369247437e-06,
+          "absolute_midpoint_distance": 1.2721866369247437e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            20,
+            35
+          ],
+          "expected_raw": -0.0012780334800481796,
+          "actual_raw": -0.0012694615870714188,
+          "expected_raw_bits": "baa783b0",
+          "actual_raw_bits": "baa66410",
+          "expected_bank": -0.00128173828125,
+          "actual_bank": -0.0012664794921875,
+          "expected_bank_bits": "baa80000",
+          "actual_bank_bits": "baa60000",
+          "expected_signed_midpoint_distance": 1.0989606380462646e-07,
+          "absolute_midpoint_distance": 1.0989606380462646e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            21,
+            15
+          ],
+          "expected_raw": -0.0075707752257585526,
+          "actual_raw": -0.007586907595396042,
+          "expected_raw_bits": "bbf81444",
+          "actual_raw_bits": "bbf89b98",
+          "expected_bank": -0.007568359375,
+          "actual_bank": -0.007598876953125,
+          "expected_bank_bits": "bbf80000",
+          "actual_bank_bits": "bbf90000",
+          "expected_signed_midpoint_distance": -1.2842938303947449e-05,
+          "absolute_midpoint_distance": 1.2842938303947449e-05
+        },
+        {
+          "index": [
+            0,
+            0,
+            21,
+            26
+          ],
+          "expected_raw": -0.009680084884166718,
+          "actual_raw": -0.009671837091445923,
+          "expected_raw_bits": "bc1e9938",
+          "actual_raw_bits": "bc1e76a0",
+          "expected_bank": -0.00970458984375,
+          "actual_bank": -0.0096435546875,
+          "expected_bank_bits": "bc1f0000",
+          "actual_bank_bits": "bc1e0000",
+          "expected_signed_midpoint_distance": 6.012618541717529e-06,
+          "absolute_midpoint_distance": 6.012618541717529e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            21,
+            31
+          ],
+          "expected_raw": -0.0028108181431889534,
+          "actual_raw": -0.0027982117608189583,
+          "expected_raw_bits": "bb3835b4",
+          "actual_raw_bits": "bb376234",
+          "expected_bank": -0.0028076171875,
+          "actual_bank": -0.0027923583984375,
+          "expected_bank_bits": "bb380000",
+          "actual_bank_bits": "bb370000",
+          "expected_signed_midpoint_distance": -4.4284388422966e-06,
+          "absolute_midpoint_distance": 4.4284388422966e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            23,
+            5
+          ],
+          "expected_raw": -0.013766532763838768,
+          "actual_raw": -0.01376236230134964,
+          "expected_raw_bits": "bc618d06",
+          "actual_raw_bits": "bc617b88",
+          "expected_bank": -0.0137939453125,
+          "actual_bank": -0.01373291015625,
+          "expected_bank_bits": "bc620000",
+          "actual_bank_bits": "bc610000",
+          "expected_signed_midpoint_distance": 3.1050294637680054e-06,
+          "absolute_midpoint_distance": 3.1050294637680054e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            23,
+            58
+          ],
+          "expected_raw": 0.0037151118740439415,
+          "actual_raw": 0.0037169521674513817,
+          "expected_raw_bits": "3b73793c",
+          "actual_raw_bits": "3b73981c",
+          "expected_bank": 0.0037078857421875,
+          "actual_bank": 0.00372314453125,
+          "expected_bank_bits": "3b730000",
+          "actual_bank_bits": "3b740000",
+          "expected_signed_midpoint_distance": -4.032626748085022e-07,
+          "absolute_midpoint_distance": 4.032626748085022e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            24,
+            17
+          ],
+          "expected_raw": 0.002452242188155651,
+          "actual_raw": 0.002445838414132595,
+          "expected_raw_bits": "3b20b5cc",
+          "actual_raw_bits": "3b204a5c",
+          "expected_bank": 0.0024566650390625,
+          "actual_bank": 0.00244140625,
+          "expected_bank_bits": "3b210000",
+          "actual_bank_bits": "3b200000",
+          "expected_signed_midpoint_distance": 3.2065436244010925e-06,
+          "absolute_midpoint_distance": 3.2065436244010925e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            25,
+            9
+          ],
+          "expected_raw": 0.09985417127609253,
+          "actual_raw": 0.09985288232564926,
+          "expected_raw_bits": "3dcc8058",
+          "actual_raw_bits": "3dcc7fab",
+          "expected_bank": 0.10009765625,
+          "actual_bank": 0.099609375,
+          "expected_bank_bits": "3dcd0000",
+          "actual_bank_bits": "3dcc0000",
+          "expected_signed_midpoint_distance": 6.556510925292969e-07,
+          "absolute_midpoint_distance": 6.556510925292969e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            25,
+            58
+          ],
+          "expected_raw": 0.148922860622406,
+          "actual_raw": 0.14893069863319397,
+          "expected_raw_bits": "3e187f3c",
+          "actual_raw_bits": "3e18814a",
+          "expected_bank": 0.1484375,
+          "actual_bank": 0.1494140625,
+          "expected_bank_bits": "3e180000",
+          "actual_bank_bits": "3e190000",
+          "expected_signed_midpoint_distance": -2.9206275939941406e-06,
+          "absolute_midpoint_distance": 2.9206275939941406e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            26,
+            10
+          ],
+          "expected_raw": 0.3584039807319641,
+          "actual_raw": 0.35839611291885376,
+          "expected_raw_bits": "3eb780ba",
+          "actual_raw_bits": "3eb77fb2",
+          "expected_bank": 0.359375,
+          "actual_bank": 0.357421875,
+          "expected_bank_bits": "3eb80000",
+          "actual_bank_bits": "3eb70000",
+          "expected_signed_midpoint_distance": 5.543231964111328e-06,
+          "absolute_midpoint_distance": 5.543231964111328e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            27,
+            9
+          ],
+          "expected_raw": 0.001696818508207798,
+          "actual_raw": 0.0016993246972560883,
+          "expected_raw_bits": "3ade67c8",
+          "actual_raw_bits": "3adebbe0",
+          "expected_bank": 0.0016937255859375,
+          "actual_bank": 0.00170135498046875,
+          "expected_bank_bits": "3ade0000",
+          "actual_bank_bits": "3adf0000",
+          "expected_signed_midpoint_distance": -7.217749953269958e-07,
+          "absolute_midpoint_distance": 7.217749953269958e-07
+        },
+        {
+          "index": [
+            0,
+            0,
+            30,
+            54
+          ],
+          "expected_raw": -0.0038595758378505707,
+          "actual_raw": -0.0038527948781847954,
+          "expected_raw_bits": "bb7cf0f0",
+          "actual_raw_bits": "bb7c7f2c",
+          "expected_bank": -0.0038604736328125,
+          "actual_bank": -0.00384521484375,
+          "expected_bank_bits": "bb7d0000",
+          "actual_bank_bits": "bb7c0000",
+          "expected_signed_midpoint_distance": 6.731599569320679e-06,
+          "absolute_midpoint_distance": 6.731599569320679e-06
+        },
+        {
+          "index": [
+            0,
+            0,
+            31,
+            38
+          ],
+          "expected_raw": 0.0002579428255558014,
+          "actual_raw": 0.0002470342442393303,
+          "expected_raw_bits": "39873c80",
+          "actual_raw_bits": "39818460",
+          "expected_bank": 0.0002574920654296875,
+          "actual_bank": 0.000247955322265625,
+          "expected_bank_bits": "39870000",
+          "actual_bank_bits": "39820000",
+          "expected_signed_midpoint_distance": -5.029141902923584e-07,
+          "absolute_midpoint_distance": 5.029141902923584e-07
+        }
+      ]
+    }
+  ],
+  "smr_records": [
+    {
+      "layer": 0,
+      "score_error": {
+        "count": 4096,
+        "max_absolute_error": 4.312954843044281e-06,
+        "mean_absolute_error": 2.5067195208450244e-08,
+        "p90_absolute_error": 3.600143827497959e-08,
+        "p99_absolute_error": 4.0378217818215496e-07,
+        "relative_l2": 0.00032522270102030876,
+        "violations": 0,
+        "nonfinite": 0,
+        "pass": true
+      },
+      "id_source": "stable_argsort_derivation_only",
+      "reported_positional_differences": 0,
+      "actual_positional_differences": 0,
+      "derived_positional_differences": 0,
+      "derived_ids_match_native_report": true,
+      "native_ids_match_stable_derivation": true,
+      "recall_at_204": 1.0,
+      "jaccard_at_204": 1.0,
+      "replaced_count": 0,
+      "inserted_count": 0,
+      "replaced_ids": [],
+      "inserted_ids": [],
+      "replaced_reference_attention_mass": 0.0,
+      "replaced_reference_mass_fraction": 0.0,
+      "inserted_native_attention_mass": 0.0,
+      "reference_top204_score": 0.0009556309087201953,
+      "reference_top205_score": 0.0009555871947668493,
+      "reference_boundary_gap": 4.371395334601402e-08,
+      "native_top204_score": 0.0009557419689372182,
+      "native_top205_score": 0.0009555817232467234,
+      "native_boundary_gap": 1.6024569049477577e-07,
+      "reference_scores_at_threshold": 1,
+      "native_scores_at_threshold": 1,
+      "rank_spearman": 0.9999998510465867,
+      "selected_ids_canonical_ascending": true
+    },
+    {
+      "layer": 1,
+      "score_error": {
+        "count": 4096,
+        "max_absolute_error": 3.3556134440004826e-06,
+        "mean_absolute_error": 3.886702115707408e-08,
+        "p90_absolute_error": 7.252674549818039e-08,
+        "p99_absolute_error": 5.459005478769542e-07,
+        "relative_l2": 0.0004915922162917509,
+        "violations": 0,
+        "nonfinite": 0,
+        "pass": true
+      },
+      "id_source": "stable_argsort_derivation_only",
+      "reported_positional_differences": 0,
+      "actual_positional_differences": 0,
+      "derived_positional_differences": 0,
+      "derived_ids_match_native_report": true,
+      "native_ids_match_stable_derivation": true,
+      "recall_at_204": 1.0,
+      "jaccard_at_204": 1.0,
+      "replaced_count": 0,
+      "inserted_count": 0,
+      "replaced_ids": [],
+      "inserted_ids": [],
+      "replaced_reference_attention_mass": 0.0,
+      "replaced_reference_mass_fraction": 0.0,
+      "inserted_native_attention_mass": 0.0,
+      "reference_top204_score": 0.0005032173357903957,
+      "reference_top205_score": 0.0004996693460270762,
+      "reference_boundary_gap": 3.5479897633194923e-06,
+      "native_top204_score": 0.0005030834581702948,
+      "native_top205_score": 0.0004996318020857871,
+      "native_boundary_gap": 3.4516560845077038e-06,
+      "reference_scores_at_threshold": 1,
+      "native_scores_at_threshold": 1,
+      "rank_spearman": 0.999999336956495,
+      "selected_ids_canonical_ascending": true
+    },
+    {
+      "layer": 2,
+      "score_error": {
+        "count": 4096,
+        "max_absolute_error": 5.276873707771301e-06,
+        "mean_absolute_error": 1.7280179620549063e-08,
+        "p90_absolute_error": 1.2703821994364262e-08,
+        "p99_absolute_error": 2.2764143068343737e-07,
+        "relative_l2": 0.0002036131098082379,
+        "violations": 0,
+        "nonfinite": 0,
+        "pass": true
+      },
+      "id_source": "stable_argsort_derivation_only",
+      "reported_positional_differences": 0,
+      "actual_positional_differences": 0,
+      "derived_positional_differences": 0,
+      "derived_ids_match_native_report": true,
+      "native_ids_match_stable_derivation": true,
+      "recall_at_204": 1.0,
+      "jaccard_at_204": 1.0,
+      "replaced_count": 0,
+      "inserted_count": 0,
+      "replaced_ids": [],
+      "inserted_ids": [],
+      "replaced_reference_attention_mass": 0.0,
+      "replaced_reference_mass_fraction": 0.0,
+      "inserted_native_attention_mass": 0.0,
+      "reference_top204_score": 0.0010059637716040015,
+      "reference_top205_score": 0.0010059098713099957,
+      "reference_boundary_gap": 5.390029400587082e-08,
+      "native_top204_score": 0.0010059692431241274,
+      "native_top205_score": 0.001005898928269744,
+      "native_boundary_gap": 7.031485438346863e-08,
+      "reference_scores_at_threshold": 1,
+      "native_scores_at_threshold": 1,
+      "rank_spearman": 0.9999999235151291,
+      "selected_ids_canonical_ascending": true
+    },
+    {
+      "layer": 3,
+      "score_error": {
+        "count": 4096,
+        "max_absolute_error": 3.1674280762672424e-06,
+        "mean_absolute_error": 1.8924453559776566e-08,
+        "p90_absolute_error": 2.572051016613841e-08,
+        "p99_absolute_error": 3.629393177106977e-07,
+        "relative_l2": 0.00027679381299766523,
+        "violations": 0,
+        "nonfinite": 0,
+        "pass": true
+      },
+      "id_source": "stable_argsort_derivation_only",
+      "reported_positional_differences": 0,
+      "actual_positional_differences": 0,
+      "derived_positional_differences": 0,
+      "derived_ids_match_native_report": true,
+      "native_ids_match_stable_derivation": true,
+      "recall_at_204": 1.0,
+      "jaccard_at_204": 1.0,
+      "replaced_count": 0,
+      "inserted_count": 0,
+      "replaced_ids": [],
+      "inserted_ids": [],
+      "replaced_reference_attention_mass": 0.0,
+      "replaced_reference_mass_fraction": 0.0,
+      "inserted_native_attention_mass": 0.0,
+      "reference_top204_score": 0.0008617205312475562,
+      "reference_top205_score": 0.000859602412674576,
+      "reference_boundary_gap": 2.1181185729801655e-06,
+      "native_top204_score": 0.0008617194835096598,
+      "native_top205_score": 0.0008596049156039953,
+      "native_boundary_gap": 2.114567905664444e-06,
+      "reference_scores_at_threshold": 1,
+      "native_scores_at_threshold": 1,
+      "rank_spearman": 0.999999922118145,
+      "selected_ids_canonical_ascending": true
+    }
+  ],
+  "check_lines": [
+    "CHECK F00 mask_logits max_abs=0 cos=1 violations=0",
+    "CHECK F00 object_score max_abs=0 cos=1 violations=0",
+    "CHECK F00 obj_ptr max_abs=0 cos=1 violations=0",
+    "CHECK F00 memory_encoder max_abs=7.33137131e-05 cos=1 violations=0",
+    "CHECK_BANK F00 memory_bank different_bits=2437 total=262144 max_abs=0.015625 first_index=12 actual=0.224609 expected=0.225586",
+    "CHECK F01 encoder_curr max_abs=2.85804272e-05 cos=1 violations=0",
+    "CHECK F01 encoder_curr_pos max_abs=5.96046448e-08 cos=1 violations=0",
+    "CHECK F01 memory0 max_abs=0.015625 cos=0.999999979 violations=1",
+    "CHECK F01 memory_pos0 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F01 memory1 max_abs=0.015625 cos=0.999999979 violations=1",
+    "CHECK F01 memory_pos1 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F01 memory2 max_abs=0.015625 cos=0.999999979 violations=1",
+    "CHECK F01 memory_pos2 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F01 memory3 max_abs=0.015625 cos=0.999999979 violations=1",
+    "CHECK F01 memory_pos3 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F01 MA max_abs=0.00236222148 cos=0.999999997 violations=1",
+    "CHECK F01 mask_logits max_abs=0.00586223602 cos=1 violations=1",
+    "CHECK F01 object_score max_abs=0.000190734863 cos=1 violations=0",
+    "CHECK F01 memory_encoder max_abs=0.000384509563 cos=1 violations=1",
+    "CHECK_BANK F01 memory_bank different_bits=2892 total=262144 max_abs=0.015625 first_index=89 actual=0.000743866 expected=0.000728607",
+    "CHECK F02 encoder_curr max_abs=2.83978879e-05 cos=1 violations=0",
+    "CHECK F02 encoder_curr_pos max_abs=5.96046448e-08 cos=1 violations=0",
+    "CHECK F02 memory0 max_abs=0.015625 cos=0.999999977 violations=1",
+    "CHECK F02 memory_pos0 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F02 memory1 max_abs=0.015625 cos=0.999999977 violations=1",
+    "CHECK F02 memory_pos1 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F02 memory2 max_abs=0.015625 cos=0.999999977 violations=1",
+    "CHECK F02 memory_pos2 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F02 memory3 max_abs=0.015625 cos=0.999999977 violations=1",
+    "CHECK F02 memory_pos3 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F02 MA max_abs=0.00330358744 cos=0.999999997 violations=1",
+    "CHECK_INT F02 smr_token_ids0 different=0 total=204",
+    "CHECK_INT F02 smr_token_ids1 different=0 total=204",
+    "CHECK_INT F02 smr_token_ids2 different=0 total=204",
+    "CHECK_INT F02 smr_token_ids3 different=0 total=204",
+    "CHECK F02 mask_logits max_abs=0.00567245483 cos=1 violations=1",
+    "CHECK F02 object_score max_abs=0.000102996826 cos=1 violations=0",
+    "CHECK F02 memory_encoder max_abs=0.000346124172 cos=1 violations=1",
+    "CHECK_BANK F02 memory_bank different_bits=2759 total=262144 max_abs=0.015625 first_index=141 actual=-0.161133 expected=-0.162109",
+    "CHECK F03 encoder_curr max_abs=3.02270055e-05 cos=1 violations=0",
+    "CHECK F03 encoder_curr_pos max_abs=5.96046448e-08 cos=1 violations=0",
+    "CHECK F03 memory0 max_abs=0.015625 cos=0.999999978 violations=1",
+    "CHECK F03 memory_pos0 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F03 memory1 max_abs=0.015625 cos=0.999999978 violations=1",
+    "CHECK F03 memory_pos1 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F03 memory2 max_abs=0.015625 cos=0.999999978 violations=1",
+    "CHECK F03 memory_pos2 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F03 memory3 max_abs=0.015625 cos=0.999999978 violations=1",
+    "CHECK F03 memory_pos3 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F03 MA max_abs=0.0020865798 cos=0.999999998 violations=1",
+    "CHECK_INT F03 smr_token_ids0 different=0 total=204",
+    "CHECK_INT F03 smr_token_ids1 different=0 total=204",
+    "CHECK_INT F03 smr_token_ids2 different=0 total=204",
+    "CHECK_INT F03 smr_token_ids3 different=0 total=204",
+    "CHECK F03 mask_logits max_abs=0.00554275513 cos=1 violations=1",
+    "CHECK F03 object_score max_abs=8.01086426e-05 cos=1 violations=0",
+    "CHECK F03 memory_encoder max_abs=0.000201225281 cos=1 violations=1",
+    "CHECK_BANK F03 memory_bank different_bits=2549 total=262144 max_abs=0.015625 first_index=86 actual=-0.00138092 expected=-0.00138855",
+    "CHECK F04 encoder_curr max_abs=3.34009528e-05 cos=1 violations=0",
+    "CHECK F04 encoder_curr_pos max_abs=5.96046448e-08 cos=1 violations=0",
+    "CHECK F04 memory0 max_abs=0.015625 cos=0.999999978 violations=1",
+    "CHECK F04 memory_pos0 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F04 memory1 max_abs=0.015625 cos=0.999999978 violations=1",
+    "CHECK F04 memory_pos1 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F04 memory2 max_abs=0.015625 cos=0.999999978 violations=1",
+    "CHECK F04 memory_pos2 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F04 memory3 max_abs=0.015625 cos=0.999999978 violations=1",
+    "CHECK F04 memory_pos3 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F04 MA max_abs=0.0024844408 cos=0.999999998 violations=1",
+    "CHECK_INT F04 smr_token_ids0 different=0 total=204",
+    "CHECK_INT F04 smr_token_ids1 different=0 total=204",
+    "CHECK_INT F04 smr_token_ids2 different=0 total=204",
+    "CHECK_INT F04 smr_token_ids3 different=0 total=204",
+    "CHECK F04 mask_logits max_abs=0.0047492981 cos=1 violations=1",
+    "CHECK F04 object_score max_abs=0 cos=1 violations=0",
+    "CHECK F04 memory_encoder max_abs=0.000572487712 cos=1 violations=1",
+    "CHECK_BANK F04 memory_bank different_bits=2682 total=262144 max_abs=0.0078125 first_index=87 actual=0.00799561 expected=0.00793457",
+    "CHECK F05 encoder_curr max_abs=3.6239624e-05 cos=1 violations=0",
+    "CHECK F05 encoder_curr_pos max_abs=5.96046448e-08 cos=1 violations=0",
+    "CHECK F05 memory0 max_abs=0.015625 cos=0.999999978 violations=1",
+    "CHECK F05 memory_pos0 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F05 memory1 max_abs=0.015625 cos=0.999999978 violations=1",
+    "CHECK F05 memory_pos1 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F05 memory2 max_abs=0.015625 cos=0.999999978 violations=1",
+    "CHECK F05 memory_pos2 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F05 memory3 max_abs=0.015625 cos=0.999999978 violations=1",
+    "CHECK F05 memory_pos3 max_abs=2.38418579e-07 cos=1 violations=0",
+    "CHECK F05 MA max_abs=0.00278236717 cos=0.999999998 violations=1",
+    "CHECK_INT F05 smr_token_ids0 different=0 total=204",
+    "CHECK_INT F05 smr_token_ids1 different=0 total=204",
+    "CHECK_INT F05 smr_token_ids2 different=0 total=204",
+    "CHECK_INT F05 smr_token_ids3 different=0 total=204",
+    "CHECK F05 mask_logits max_abs=0.00511550903 cos=1 violations=1",
+    "CHECK F05 object_score max_abs=4.76837158e-05 cos=1 violations=0",
+    "CHECK F05 memory_encoder max_abs=0.000345230103 cos=1 violations=1",
+    "CHECK_BANK F05 memory_bank different_bits=2647 total=262144 max_abs=0.015625 first_index=19 actual=0.0732422 expected=0.0737305",
+    "CHECK F06 encoder_curr max_abs=2.64942646e-05 cos=1 violations=0",
+    "CHECK F06 encoder_curr_pos max_abs=5.96046448e-08 cos=1 violations=0",
+    "CHECK F06 memory0 max_abs=0.015625 cos=0.999999978 violations=1",
+    "CHECK F06 memory_pos0 max_abs=3.57627869e-07 cos=1 violations=0",
+    "CHECK F06 memory1 max_abs=0.015625 cos=0.999999978 violations=1",
+    "CHECK F06 memory_pos1 max_abs=3.57627869e-07 cos=1 violations=0",
+    "CHECK F06 memory2 max_abs=0.015625 cos=0.999999978 violations=1",
+    "CHECK F06 memory_pos2 max_abs=3.57627869e-07 cos=1 violations=0",
+    "CHECK F06 memory3 max_abs=0.015625 cos=0.999999978 violations=1",
+    "CHECK F06 memory_pos3 max_abs=3.57627869e-07 cos=1 violations=0",
+    "CHECK F06 MA max_abs=0.00208476186 cos=0.999999998 violations=1",
+    "CHECK_INT F06 smr_token_ids0 different=0 total=204",
+    "CHECK_INT F06 smr_token_ids1 different=0 total=204",
+    "CHECK_INT F06 smr_token_ids2 different=0 total=204",
+    "CHECK_INT F06 smr_token_ids3 different=0 total=204",
+    "CHECK F06 mask_logits max_abs=0.00507926941 cos=1 violations=1",
+    "CHECK F06 object_score max_abs=6.67572021e-05 cos=1 violations=0",
+    "CHECK F06 memory_encoder max_abs=0.000249147415 cos=1 violations=1",
+    "CHECK_BANK F06 memory_bank different_bits=2483 total=262144 max_abs=0.015625 first_index=19 actual=0.0966797 expected=0.097168",
+    "CHECK F07 encoder_curr max_abs=2.78651714e-05 cos=1 violations=0",
+    "CHECK F07 encoder_curr_pos max_abs=5.96046448e-08 cos=1 violations=0",
+    "CHECK F07 memory0 max_abs=0.015625 cos=0.999999977 violations=1",
+    "CHECK F07 memory_pos0 max_abs=3.57627869e-07 cos=1 violations=0",
+    "CHECK F07 memory1 max_abs=0.015625 cos=0.999999978 violations=1",
+    "CHECK F07 memory_pos1 max_abs=3.57627869e-07 cos=1 violations=0",
+    "CHECK F07 memory2 max_abs=0.015625 cos=0.999999976 violations=1",
+    "CHECK F07 memory_pos2 max_abs=3.57627869e-07 cos=1 violations=0",
+    "CHECK F07 memory3 max_abs=0.015625 cos=0.999999977 violations=1",
+    "CHECK F07 memory_pos3 max_abs=3.57627869e-07 cos=1 violations=0",
+    "CHECK F07 MA max_abs=0.00192864984 cos=0.999999998 violations=1",
+    "CHECK_INT F07 smr_token_ids0 different=0 total=204",
+    "CHECK F07 smr_mass0 max_abs=4.31295484e-06 cos=0.999999947 violations=0",
+    "CHECK_INT F07 smr_token_ids1 different=0 total=204",
+    "CHECK F07 smr_mass1 max_abs=3.35561344e-06 cos=0.999999879 violations=0",
+    "CHECK_INT F07 smr_token_ids2 different=0 total=204",
+    "CHECK F07 smr_mass2 max_abs=5.27687371e-06 cos=0.999999979 violations=0",
+    "CHECK_INT F07 smr_token_ids3 different=0 total=204",
+    "CHECK F07 smr_mass3 max_abs=3.16742808e-06 cos=0.999999962 violations=0",
+    "CHECK F07 mask_logits max_abs=0.00466060638 cos=1 violations=1",
+    "CHECK F07 object_score max_abs=6.48498535e-05 cos=1 violations=0",
+    "CHECK F07 memory_encoder max_abs=0.000170469284 cos=1 violations=1",
+    "CHECK_BANK F07 memory_bank different_bits=2653 total=262144 max_abs=0.015625 first_index=81 actual=0.11084 expected=0.110352"
+  ],
+  "historical_phase_c_fail_preserved": true,
+  "historical_phase_a_fail_preserved": true
+}

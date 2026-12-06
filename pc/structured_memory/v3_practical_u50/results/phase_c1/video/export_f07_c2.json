@@ -1,0 +1,314 @@
+{
+  "model": "model.ms",
+  "onnx_sha256": "236a8e9a4ab4346b454f37e6e9852b3525604f59b50446e64f01324afb4f9ffa",
+  "inputs": [
+    "curr",
+    "curr_pos",
+    "memory0",
+    "memory_pos0",
+    "memory1",
+    "memory_pos1",
+    "memory2",
+    "memory_pos2",
+    "memory3",
+    "memory_pos3"
+  ],
+  "input_dtypes": {
+    "curr": "float32",
+    "curr_pos": "float32",
+    "memory0": "float32",
+    "memory_pos0": "float32",
+    "memory1": "float32",
+    "memory_pos1": "float32",
+    "memory2": "float32",
+    "memory_pos2": "float32",
+    "memory3": "float32",
+    "memory_pos3": "float32"
+  },
+  "input_shapes": {
+    "curr": [
+      4096,
+      1,
+      256
+    ],
+    "curr_pos": [
+      4096,
+      1,
+      256
+    ],
+    "memory0": [
+      9240,
+      1,
+      64
+    ],
+    "memory_pos0": [
+      9240,
+      1,
+      64
+    ],
+    "memory1": [
+      9240,
+      1,
+      64
+    ],
+    "memory_pos1": [
+      9240,
+      1,
+      64
+    ],
+    "memory2": [
+      9240,
+      1,
+      64
+    ],
+    "memory_pos2": [
+      9240,
+      1,
+      64
+    ],
+    "memory3": [
+      9240,
+      1,
+      64
+    ],
+    "memory_pos3": [
+      9240,
+      1,
+      64
+    ]
+  },
+  "output_names": [
+    "output",
+    "block_ids0",
+    "block_ids1",
+    "block_ids2",
+    "block_ids3",
+    "smr_token_ids0",
+    "smr_token_ids1",
+    "smr_token_ids2",
+    "smr_token_ids3",
+    "smr_mass0",
+    "smr_mass1",
+    "smr_mass2",
+    "smr_mass3"
+  ],
+  "ort_checks": [
+    {
+      "shape": [
+        4096,
+        1,
+        256
+      ],
+      "max_absolute_error": 5.185604095458984e-06,
+      "relative_l2": 4.0534817458137695e-07,
+      "violations": 0,
+      "nonfinite": 0,
+      "pass": true,
+      "output": "output"
+    },
+    {
+      "shape": [
+        128
+      ],
+      "exact_equal": true,
+      "different_elements": 0,
+      "output": "block_ids0"
+    },
+    {
+      "shape": [
+        128
+      ],
+      "exact_equal": true,
+      "different_elements": 0,
+      "output": "block_ids1"
+    },
+    {
+      "shape": [
+        128
+      ],
+      "exact_equal": true,
+      "different_elements": 0,
+      "output": "block_ids2"
+    },
+    {
+      "shape": [
+        128
+      ],
+      "exact_equal": true,
+      "different_elements": 0,
+      "output": "block_ids3"
+    },
+    {
+      "shape": [
+        204
+      ],
+      "exact_equal": true,
+      "different_elements": 0,
+      "output": "smr_token_ids0"
+    },
+    {
+      "shape": [
+        204
+      ],
+      "exact_equal": true,
+      "different_elements": 0,
+      "output": "smr_token_ids1"
+    },
+    {
+      "shape": [
+        204
+      ],
+      "exact_equal": true,
+      "different_elements": 0,
+      "output": "smr_token_ids2"
+    },
+    {
+      "shape": [
+        204
+      ],
+      "exact_equal": true,
+      "different_elements": 0,
+      "output": "smr_token_ids3"
+    },
+    {
+      "shape": [
+        4096
+      ],
+      "max_absolute_error": 7.450580596923828e-09,
+      "relative_l2": 9.688537829788402e-07,
+      "violations": 0,
+      "nonfinite": 0,
+      "pass": true,
+      "output": "smr_mass0"
+    },
+    {
+      "shape": [
+        4096
+      ],
+      "max_absolute_error": 2.9336661100387573e-08,
+      "relative_l2": 5.9859821703867055e-06,
+      "violations": 0,
+      "nonfinite": 0,
+      "pass": true,
+      "output": "smr_mass1"
+    },
+    {
+      "shape": [
+        4096
+      ],
+      "max_absolute_error": 1.4901161193847656e-08,
+      "relative_l2": 8.038001055865607e-07,
+      "violations": 0,
+      "nonfinite": 0,
+      "pass": true,
+      "output": "smr_mass2"
+    },
+    {
+      "shape": [
+        4096
+      ],
+      "max_absolute_error": 6.51925802230835e-09,
+      "relative_l2": 1.0689590226320433e-06,
+      "violations": 0,
+      "nonfinite": 0,
+      "pass": true,
+      "output": "smr_mass3"
+    }
+  ],
+  "dynamic_check": null,
+  "onnx_bytes": 200059324,
+  "status": "PASS",
+  "frame": 7,
+  "mode": "C2",
+  "num_obj_ptr_tokens": 28,
+  "history_counts": [
+    1020,
+    1020,
+    1020,
+    1020
+  ],
+  "independent_reference_checks": [
+    {
+      "shape": [
+        4096,
+        1,
+        256
+      ],
+      "max_absolute_error": 7.62939453125e-06,
+      "relative_l2": 9.156031524071295e-07,
+      "violations": 0,
+      "nonfinite": 0,
+      "pass": true,
+      "output": "output"
+    },
+    {
+      "shape": [
+        128
+      ],
+      "exact_equal": true,
+      "different_elements": 0,
+      "output": "block_ids0"
+    },
+    {
+      "shape": [
+        128
+      ],
+      "exact_equal": true,
+      "different_elements": 0,
+      "output": "block_ids1"
+    },
+    {
+      "shape": [
+        128
+      ],
+      "exact_equal": true,
+      "different_elements": 0,
+      "output": "block_ids2"
+    },
+    {
+      "shape": [
+        128
+      ],
+      "exact_equal": true,
+      "different_elements": 0,
+      "output": "block_ids3"
+    },
+    {
+      "shape": [
+        204
+      ],
+      "exact_equal": true,
+      "different_elements": 0,
+      "output": "smr_token_ids0"
+    },
+    {
+      "shape": [
+        204
+      ],
+      "exact_equal": true,
+      "different_elements": 0,
+      "output": "smr_token_ids1"
+    },
+    {
+      "shape": [
+        204
+      ],
+      "exact_equal": true,
+      "different_elements": 0,
+      "output": "smr_token_ids2"
+    },
+    {
+      "shape": [
+        204
+      ],
+      "exact_equal": true,
+      "different_elements": 0,
+      "output": "smr_token_ids3"
+    }
+  ],
+  "diagnostic_smr_mass_outputs": true,
+  "smr_mass_reference": "exported PyTorch graph; MA and IDs independently matched to original causal Runtime",
+  "source_reference_manifest_sha256": "d2ea8531f700ff8b21be71a8eaee237587b7d01d4d8abd3e44acc0fb50c899b8",
+  "protocol_sha256": "3e2b0882bcfcde273e6b557bbea85f9ede747b516d822a6197a923480aacbf89",
+  "block_id_inputs": []
+}

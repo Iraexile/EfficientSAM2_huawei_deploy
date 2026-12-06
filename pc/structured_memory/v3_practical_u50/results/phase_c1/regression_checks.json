@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "checks": {
+    "bf16_rne_below_midpoint": true,
+    "bf16_midpoint_value": true,
+    "signed_midpoint_distance": true,
+    "absolute_midpoint_distance": true,
+    "c0_default_output_contract": true,
+    "c2_default_output_contract": true,
+    "mass_outputs_are_opt_in": true,
+    "canonical_ids_ascending": true,
+    "diagnostic_injection_forbidden_in_final_acceptance": true,
+    "frozen_tolerance": true
+  },
+  "formal_phase_c_graph_modified": false,
+  "note": "Only the separate video diagnostic graph has optional mass outputs; default output contracts remain unchanged."
+}

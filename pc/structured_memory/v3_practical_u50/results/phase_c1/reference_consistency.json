@@ -1,0 +1,670 @@
+{
+  "status": "PASS",
+  "frames": [
+    {
+      "frame": 0,
+      "tensors": {
+        "mask_logits.npy": {
+          "shape": [
+            1,
+            1,
+            1024,
+            1024
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "object_score_logits.npy": {
+          "shape": [
+            1,
+            1
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory_encoder_fp32.npy": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        }
+      },
+      "causal_bf16_bank": {
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0
+      }
+    },
+    {
+      "frame": 1,
+      "tensors": {
+        "mask_logits.npy": {
+          "shape": [
+            1,
+            1,
+            1024,
+            1024
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "object_score_logits.npy": {
+          "shape": [
+            1,
+            1
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory_encoder_fp32.npy": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "curr.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "curr_pos.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory.npy": {
+          "shape": [
+            4100,
+            1,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory_pos.npy": {
+          "shape": [
+            4100,
+            1,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "output.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        }
+      },
+      "causal_bf16_bank": {
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0
+      }
+    },
+    {
+      "frame": 2,
+      "tensors": {
+        "mask_logits.npy": {
+          "shape": [
+            1,
+            1,
+            1024,
+            1024
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "object_score_logits.npy": {
+          "shape": [
+            1,
+            1
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory_encoder_fp32.npy": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "curr.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "curr_pos.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory.npy": {
+          "shape": [
+            8200,
+            1,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory_pos.npy": {
+          "shape": [
+            8200,
+            1,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "output.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        }
+      },
+      "causal_bf16_bank": {
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0
+      }
+    },
+    {
+      "frame": 3,
+      "tensors": {
+        "mask_logits.npy": {
+          "shape": [
+            1,
+            1,
+            1024,
+            1024
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "object_score_logits.npy": {
+          "shape": [
+            1,
+            1
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory_encoder_fp32.npy": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "curr.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "curr_pos.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory.npy": {
+          "shape": [
+            12300,
+            1,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory_pos.npy": {
+          "shape": [
+            12300,
+            1,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "output.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        }
+      },
+      "causal_bf16_bank": {
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0
+      }
+    },
+    {
+      "frame": 4,
+      "tensors": {
+        "mask_logits.npy": {
+          "shape": [
+            1,
+            1,
+            1024,
+            1024
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "object_score_logits.npy": {
+          "shape": [
+            1,
+            1
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory_encoder_fp32.npy": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "curr.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "curr_pos.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory.npy": {
+          "shape": [
+            16400,
+            1,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory_pos.npy": {
+          "shape": [
+            16400,
+            1,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "output.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        }
+      },
+      "causal_bf16_bank": {
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0
+      }
+    },
+    {
+      "frame": 5,
+      "tensors": {
+        "mask_logits.npy": {
+          "shape": [
+            1,
+            1,
+            1024,
+            1024
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "object_score_logits.npy": {
+          "shape": [
+            1,
+            1
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory_encoder_fp32.npy": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "curr.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "curr_pos.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory.npy": {
+          "shape": [
+            20500,
+            1,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory_pos.npy": {
+          "shape": [
+            20500,
+            1,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "output.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        }
+      },
+      "causal_bf16_bank": {
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0
+      }
+    },
+    {
+      "frame": 6,
+      "tensors": {
+        "mask_logits.npy": {
+          "shape": [
+            1,
+            1,
+            1024,
+            1024
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "object_score_logits.npy": {
+          "shape": [
+            1,
+            1
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory_encoder_fp32.npy": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "curr.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "curr_pos.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory.npy": {
+          "shape": [
+            24600,
+            1,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory_pos.npy": {
+          "shape": [
+            24600,
+            1,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "output.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        }
+      },
+      "causal_bf16_bank": {
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ],
+        "bitwise_equal": true,
+        "max_absolute_error": 0.0
+      }
+    },
+    {
+      "frame": 7,
+      "tensors": {
+        "mask_logits.npy": {
+          "shape": [
+            1,
+            1,
+            1024,
+            1024
+          ],
+          "bitwise_equal": false,
+          "max_absolute_error": 10.704301357269287
+        },
+        "object_score_logits.npy": {
+          "shape": [
+            1,
+            1
+          ],
+          "bitwise_equal": false,
+          "max_absolute_error": 0.2227792739868164
+        },
+        "memory_encoder_fp32.npy": {
+          "shape": [
+            1,
+            64,
+            64,
+            64
+          ],
+          "bitwise_equal": false,
+          "max_absolute_error": 0.26639169082045555
+        },
+        "curr.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "curr_pos.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory.npy": {
+          "shape": [
+            28700,
+            1,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "memory_pos.npy": {
+          "shape": [
+            28700,
+            1,
+            64
+          ],
+          "bitwise_equal": true,
+          "max_absolute_error": 0.0
+        },
+        "output.npy": {
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "bitwise_equal": false,
+          "max_absolute_error": 2.1086140871047974
+        }
+      },
+      "causal_bf16_bank": {
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ],
+        "bitwise_equal": false,
+        "max_absolute_error": 0.266357421875
+      }
+    }
+  ],
+  "f0_f6_all_common_tensors_bitwise_equal": true,
+  "f7_pre_ma_inputs_bitwise_equal": true,
+  "f7_ma_and_downstream_expected_to_differ": true,
+  "e0_event_count": 4,
+  "e0_all_events_original_path": true,
+  "interpretation": "F1-F6 are the same E0 causal stages in both references; F7 C0 is the required original-path control."
+}

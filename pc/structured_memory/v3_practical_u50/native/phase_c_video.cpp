@@ -48,6 +48,21 @@ bool LoadF32(const std::string &path, FTensor *dst, std::vector<int64_t> shape =
     return ReadFile(path, dst->data.data(), dst->data.size() * sizeof(float));
 }
 
+bool FileExists(const std::string &path) {
+    struct stat st {};
+    return stat(path.c_str(), &st) == 0;
+}
+
+void WriteF32(const std::string &path, const FTensor &value) {
+    std::ofstream out(path, std::ios::binary | std::ios::trunc);
+    out.write(reinterpret_cast<const char *>(value.data.data()), value.data.size() * sizeof(float));
+}
+
+void WriteI64(const std::string &path, const IntTensor &value) {
+    std::ofstream out(path, std::ios::binary | std::ios::trunc);
+    out.write(reinterpret_cast<const char *>(value.data.data()), value.data.size() * sizeof(int64_t));
+}
+
 int CompareIds(const std::vector<int64_t> &actual, const std::string &path) {
     std::vector<int64_t> expected(actual.size());
     if (!ReadFile(path, expected.data(), expected.size() * sizeof(int64_t))) return -1;
@@ -210,10 +225,49 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
         }
         report.flush();
     };
+    auto checkBank = [&](const FTensor &value, const std::string &path,
+                         const std::string &label, std::ofstream &report) {
+        std::vector<float> expected(value.data.size());
+        if (!ReadFile(path, expected.data(), expected.size() * sizeof(float))) {
+            violations++;
+            report << "CHECK_BANK " << label << " read_error=1\n";
+            return;
+        }
+        int different = 0;
+        double maxAbs = 0;
+        size_t first = 0;
+        for (size_t i = 0; i < value.data.size(); i++) {
+            uint32_t actualBits = 0, expectedBits = 0;
+            memcpy(&actualBits, &value.data[i], sizeof(float));
+            memcpy(&expectedBits, &expected[i], sizeof(float));
+            if (actualBits != expectedBits) {
+                if (different == 0) first = i;
+                different++;
+            }
+            maxAbs = std::max(maxAbs, std::fabs(static_cast<double>(value.data[i]) - expected[i]));
+        }
+        violations += different != 0 ? 1 : 0;
+        report << "CHECK_BANK " << label << " different_bits=" << different
+               << " total=" << value.data.size() << " max_abs=" << maxAbs;
+        if (different != 0) {
+            report << " first_index=" << first << " actual=" << value.data[first]
+                   << " expected=" << expected[first];
+        }
+        report << "\n";
+        report.flush();
+    };
     try {
         ModelGuard encoder, maskPrompt, track, memB, memS;
         std::string err;
         const std::string models = root + "/models/";
+        std::ifstream modeInput(models + "native_mode.txt");
+        std::string mode;
+        std::getline(modeInput, mode);
+        while (!mode.empty() && (mode.back() == '\r' || mode.back() == '\n' ||
+                                 mode.back() == ' ' || mode.back() == '\t')) mode.pop_back();
+        if (mode != "C0" && mode != "C2") return "ERR native_mode.txt must contain C0 or C2";
+        const bool online = mode == "C2";
+        bool referenceInjection = false;
         const std::vector<std::pair<ModelGuard *, std::string>> shared = {
             {&encoder, "image_encoder.ms"}, {&maskPrompt, "mask_prompt.ms"},
             {&track, "samheads_track.ms"}, {&memB, "memenc_binarize.ms"},
@@ -306,6 +360,14 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
                                fn + " memory" + std::to_string(layer), report);
                     checkFloat(memoryPositions[layer], root + "/models/" + fn + "/ref_memory_pos" + std::to_string(layer) + ".bin",
                                fn + " memory_pos" + std::to_string(layer), report);
+                    const std::string injection = root + "/models/" + fn + "/inject_memory" + std::to_string(layer) + ".bin";
+                    if (FileExists(injection)) {
+                        FTensor frozen;
+                        if (!LoadF32(injection, &frozen, memories[layer].shape)) return fn + " ERR injected memory";
+                        memories[layer] = std::move(frozen);
+                        referenceInjection = true;
+                        report << "REFERENCE_INJECTION " << fn << " memory" << layer << " diagnostic_only=1\n";
+                    }
                     inputs["memory" + std::to_string(layer)] = AsBytes(memories[layer]);
                     inputs["memory_pos" + std::to_string(layer)] = AsBytes(memoryPositions[layer]);
                 }
@@ -320,26 +382,38 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
                 FTensor maOutput;
                 if (!GetOutF32(outputs, "output", &maOutput)) return fn + " ERR MA output";
                 checkFloat(maOutput, root + "/models/" + fn + "/ref_0.bin", fn + " MA", report);
-                int blockBase = frame == 7 ? 1 : -1;
-                if (frame == 7) {
+                if (frame == 7 && online) {
                     for (int layer = 0; layer < 4; layer++) {
                         IntTensor ids;
                         std::string name = "block_ids" + std::to_string(layer);
                         if (!GetOutI64(outputs, name, &ids)) return fn + " ERR " + name;
-                        checkIds(ids, root + "/models/F07/ref_" + std::to_string(blockBase + layer) + ".bin",
+                        checkIds(ids, root + "/models/F07/ref_" + std::to_string(1 + layer) + ".bin",
                                  fn + " " + name, report);
+                        WriteI64(root + "/diag_F07_" + name + ".bin", ids);
                     }
                 }
                 if (frame >= 2) {
                     SmrEntry entry;
-                    int base = frame == 7 ? 5 : 1;
+                    int base = frame == 7 && online ? 5 : 1;
                     for (int layer = 0; layer < 4; layer++) {
                         IntTensor ids;
                         std::string name = "smr_token_ids" + std::to_string(layer);
                         if (!GetOutI64(outputs, name, &ids) || ids.data.size() != 204) return fn + " ERR " + name;
                         checkIds(ids, root + "/models/" + fn + "/ref_" + std::to_string(base + layer) + ".bin",
                                  fn + " " + name, report);
+                        if (frame == 7) WriteI64(root + "/diag_F07_" + name + ".bin", ids);
                         entry.ids[layer] = std::move(ids.data);
+                        if (frame == 7) {
+                            FTensor mass;
+                            const std::string massName = "smr_mass" + std::to_string(layer);
+                            if (!GetOutF32(outputs, massName, &mass) || mass.data.size() != 4096) {
+                                return fn + " ERR diagnostic " + massName;
+                            }
+                            const int massBase = online ? 9 : 5;
+                            checkFloat(mass, root + "/models/F07/ref_" + std::to_string(massBase + layer) + ".bin",
+                                       fn + " " + massName, report);
+                            WriteF32(root + "/diag_" + fn + "_" + massName + ".bin", mass);
+                        }
                     }
                     fifo.push_back(std::move(entry));
                     if (fifo.size() > 5) fifo.erase(fifo.begin());
@@ -379,12 +453,56 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
             if (!e.empty()) return fn + " " + e;
             FTensor memoryFeature;
             if (!GetOutF32(memoryOutputs, "maskmem_features", &memoryFeature)) return fn + " ERR memory feature";
+            WriteF32(root + "/diag_" + fn + "_memory_encoder.bin", memoryFeature);
             checkFloat(memoryFeature, root + "/inputs/" + fn + "/memory_encoder.bin", fn + " memory_encoder", report);
+            const std::string frozenPixPath = root + "/inputs/" + fn + "/diag_pix_feat.bin";
+            if (FileExists(frozenPixPath)) {
+                if (frame == 0) {
+                    WriteF32(root + "/diag_F00_causal_pix_feat.bin", fpn2);
+                    WriteF32(root + "/diag_F00_causal_mask.bin", maskHr);
+                    WriteF32(root + "/diag_F00_causal_score.bin", score);
+                }
+                FTensor frozenPix, frozenMask, frozenScore;
+                if (!LoadF32(frozenPixPath, &frozenPix, fpn2.shape) ||
+                    !LoadF32(root + "/inputs/" + fn + "/diag_mask.bin", &frozenMask, maskHr.shape) ||
+                    !LoadF32(root + "/inputs/" + fn + "/diag_score.bin", &frozenScore, score.shape)) {
+                    return fn + " ERR frozen same-input diagnostic tensors";
+                }
+                std::map<std::string, std::vector<char>> frozenInputs{
+                    {"pix_feat", AsBytes(frozenPix)}, {"pred_masks_high_res", AsBytes(frozenMask)},
+                    {"object_score_logits", AsBytes(frozenScore)},
+                };
+                std::string frozenError = FeedInputs(memoryModel.model(), frozenInputs);
+                OH_AI_TensorHandleArray frozenOutputs{};
+                double frozenMs = 0;
+                if (frozenError.empty()) frozenError = PredictTimed(memoryModel.model(), &frozenOutputs, &frozenMs);
+                if (!frozenError.empty()) return fn + " frozen same-input diagnostic " + frozenError;
+                FTensor frozenFeature;
+                if (!GetOutF32(frozenOutputs, "maskmem_features", &frozenFeature)) {
+                    return fn + " ERR frozen same-input diagnostic output";
+                }
+                WriteF32(root + "/diag_" + fn + "_frozen_memory_encoder.bin", frozenFeature);
+                checkFloat(frozenFeature, root + "/inputs/" + fn + "/memory_encoder.bin",
+                           fn + " frozen_same_input_memory_encoder", report);
+                report << "DIAGNOSTIC " << fn
+                       << " frozen_same_input_memory_encoder affects_causal_state=0 final_acceptance_eligible=0\n";
+            }
+            const std::string memoryInjection = root + "/inputs/" + fn + "/inject_memory_encoder.bin";
+            if (FileExists(memoryInjection)) {
+                FTensor frozen;
+                if (!LoadF32(memoryInjection, &frozen, memoryFeature.shape) ||
+                    frozen.data.size() != memoryFeature.data.size()) return fn + " ERR injected memory encoder";
+                memoryFeature = std::move(frozen);
+                referenceInjection = true;
+                report << "REFERENCE_INJECTION " << fn << " memory_encoder diagnostic_only=1\n";
+            }
+            FTensor rounded = memoryFeature;
+            for (float &value : rounded.data) value = BF16Round(value);
+            checkBank(rounded, root + "/inputs/" + fn + "/memory_bank.bin", fn + " memory_bank", report);
             BankEntry entry;
             entry.frame = frame;
             entry.isCond = frame == 0;
-            Tok64(memoryFeature.data, &entry.feat);
-            for (float &value : entry.feat) value = BF16Round(value);
+            Tok64(rounded.data, &entry.feat);
             entry.ptr = objPtr.data;
             if (score.data[0] <= 0) entry.ptr = noObjPtr;
             bank.push_back(std::move(entry));
@@ -396,10 +514,12 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
             report.flush();
         }
         double total = NowMs() - clipStart;
-        report << "PHASE_C_VIDEO_SMOKE_" << (violations == 0 ? "PASS" : "FAIL")
-               << " frames=8 violations=" << violations << " clip_wall_ms=" << total << "\n";
+        const bool accepted = violations == 0 && !referenceInjection;
+        report << "PHASE_C_VIDEO_SMOKE_" << (accepted ? "PASS" : "FAIL")
+               << " frames=8 violations=" << violations << " clip_wall_ms=" << total
+               << " mode=" << mode << " reference_injection=" << (referenceInjection ? 1 : 0) << "\n";
         csv.close();
-        return violations == 0 ? "PHASE_C_VIDEO_SMOKE_PASS frames=8" : "PHASE_C_VIDEO_SMOKE_FAIL";
+        return accepted ? "PHASE_C_VIDEO_SMOKE_PASS frames=8" : "PHASE_C_VIDEO_SMOKE_FAIL";
     } catch (const std::exception &e) {
         return std::string("ERR Phase C video exception: ") + e.what();
     }

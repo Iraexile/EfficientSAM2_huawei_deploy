@@ -60,7 +60,9 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_PUT(self):
         parts = self.path.strip("/").split("/")
-        if len(parts) != 3 or parts[0] != "upload" or parts[1] not in suites() or parts[2] not in {"probe.txt", "samples.csv", "app_error.txt", "video_report.txt"}:
+        if (len(parts) != 3 or parts[0] != "upload" or parts[1] not in suites()
+                or parts[2] not in {"probe.txt", "samples.csv", "app_error.txt", "video_report.txt"}
+                and not (parts[2].startswith("diag_") and parts[2].endswith(".bin"))):
             self.send_error(404)
             return
         size = int(self.headers.get("Content-Length", "0"))

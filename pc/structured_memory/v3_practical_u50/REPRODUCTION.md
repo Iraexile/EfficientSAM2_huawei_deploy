@@ -289,3 +289,67 @@ pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/b1_app_ada
 ```
 
 生成 `MVP05_PHASE_C_ONLINE_ARCHITECTURE.md`、`MVP05_PHASE_C_CORRECTNESS_REPORT.md`、`MVP05_PHASE_C_ONLINE_PERFORMANCE_REPORT.md` 和 `MVP05_PHASE_C_RESEARCH_DECISION.md`。严格验收输出 `results/phase_c/strict_validation.json` 与 `evidence_manifest.json`；四层在线性能主判据与移动端语义门独立记录。本轮八帧执行与证据链完整，但 `native_causal_video_correctness=false`，所以严格验收为 FAIL 且脚本返回非零，属于已记录的算法验收结果而非证据生成异常。恢复入口时必须先恢复 video adapter，再恢复 B.1 adapter，并逐文件核对备份 SHA-256。大型模型、Tensor、bundle 与设备日志不提交，发布其清单、哈希和可提交的 CSV/JSON 统计证据。
+
+
+## 10. Phase C.1：Native Causal Correctness
+
+冻结协议为 `configs/phase_c1_protocol.json`，基准 Commit `22eb7fa54adaf92f9362c268407f255615e5b3ad`。U50-S64-P1、S64、预算和 `atol=rtol=1e-4` 不变；只诊断 `native_causal_video_correctness`。Phase C 四层在线性能主判据 PASS、合并延迟降低 11.594%、Phase C 严格 FAIL 和历史 Phase A FAIL 均保留。
+
+### 10.1 E0 参考、跨后端诊断与离线回归
+
+```bash
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/capture_phase_c1_e0.py
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/recover_phase_c1_e0_memory.py
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/audit_phase_c1_reference.py
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/export_phase_c1_f07.py
+wsl.exe -d Ubuntu -- bash -lc "bash /mnt/c/Users/hp/EfficientSAM2/pc/structured_memory/v3_practical_u50/src/convert_phase_c1_wsl.sh"
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/diagnose_phase_c1_ulp.py
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/regression_phase_c1.py
+```
+
+E0 参考为 dog-agility F0–F7 全程 C0，只使用首帧 GT。F00 的 fpn2／obj_ptr 复用已验证相同的共同 E0 首帧特征。`diagnose_phase_c1_ulp.py` 是单 ULP 的 ORT 干预诊断，不具备最终验收资格；不得以参考写回、midpoint clamp 或容差放宽替代根因定位。C0／C2 的 F7 新诊断图先通过 ORT，再转换为 MS。
+
+### 10.2 签名应用与三个独立设备套件
+
+```bash
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/app_adapter.py
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/b1_app_adapter.py
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/phase_c_video_app_adapter.py
+powershell.exe -NoProfile -Command "& 'C:\Users\hp\EfficientSAM2\experiments\build_diag_hap.bat'"
+"D:/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe" install -r entry/build/default/outputs/default/entry-default-signed.hap
+"D:/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe" rport tcp:8720 tcp:8720
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/phase_c_device_server.py
+```
+
+`phase_c_video_app_adapter.py` 在 apply 时把 `native/Mvp05PhaseC.ets` 复制到应用页面；仅修改源 ETS 后必须重新同步并构建，不能只重建 C++。HAP 身份记录在 `results/phase_c1/hap_manifest.json`：原始 C0 HAP SHA-256 为 `7e5ebe500944e3f02285268c9c7e96d0db61fc8658b71fa77234ded6ca990334`，冻结诊断和最终 C2 HAP SHA-256 为 `538de6e037443a1ef13581383958958f0771898a2e1fdfe60d3cfc547e848df9`。
+
+服务保持运行，在另一终端依次执行；每个套件完整回传后再准备下一个，避免覆盖单一工作队列：
+
+```bash
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/prepare_phase_c1.py --mode C0 --injection none
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/run_phase_c1_device.py --suite video_c1_c0_none
+python pc/structured_memory/v3_practical_u50/src/analyze_phase_c1.py --suite video_c1_c0_none
+
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/prepare_phase_c1.py --mode C0 --injection frozen-memory-inputs
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/run_phase_c1_device.py --suite video_c1_c0_frozen_memory_inputs
+python pc/structured_memory/v3_practical_u50/src/analyze_phase_c1_frozen_memory.py
+
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/prepare_phase_c1.py --mode C2 --injection none
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/run_phase_c1_device.py --suite video_c1_c2_none
+python pc/structured_memory/v3_practical_u50/src/analyze_phase_c1.py --suite video_c1_c2_none
+```
+
+全程 C0 使用新建的 E0 参考。最终 C2 仍沿用 Phase C Smoke：F1–F6 以 C0 建立因果状态，只有 F7 执行在线 C2。冻结同输入套件只增加只读 Predict 诊断，不修改因果 Bank，`final_acceptance_eligible=false`。最终 C2 必须回传四层实际 native SMR IDs；缺失时分析器只能标记 `stable_argsort_derivation_only`，严格验收拒绝把推导 IDs 冒充原生回传。
+
+完整科学 FAIL 的 runner 退出码为 1，区别于基础设施异常。不要删除失败轮次或把科学 FAIL 当断连重跑；主机等待中断但手机仍运行时只能使用 `--attach`。`native_mode.txt` 以显式 LF 写入，原生读取兼容 CR/LF/空格。USB 反向映射和 CRLF 两次执行前事故记录在 `results/phase_c1/infrastructure_incidents.json`，原始 CRLF 证据已归档，不计为数值实验。
+
+### 10.3 验收、报告与恢复
+
+```bash
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/validate_phase_c1.py
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/write_phase_c1_report.py
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/phase_c_video_app_adapter.py --restore
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/b1_app_adapter.py --restore
+```
+
+`results/phase_c1/strict_validation.json` 分开记录原生数值门和证据完整性，`evidence_manifest.json` 覆盖 C0、冻结同输入及最终 C2 的报告、探针、样本与诊断二进制 SHA-256。根因报告为 `MVP05_PHASE_C1_NATIVE_CAUSAL_ROOT_CAUSE.md`。BF16 CSV 和 SMR JSON 保存逐帧差异、实际 ID 集合、Recall／Jaccard、Top204／205 间隔、同分数、排序相关性和替换 Mass。F7 SMR 在当帧 MA 后写 FIFO；片段没有 F8，不得虚构后续帧影响。正式性能图未改，不重复无关 ABBA；大型参考、模型、bundle、原始设备 Tensor 和预测图片不提交。

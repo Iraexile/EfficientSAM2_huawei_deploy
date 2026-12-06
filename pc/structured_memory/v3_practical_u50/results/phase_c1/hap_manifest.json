@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "c0_no_injection_hap": {
+    "bytes": 136072395,
+    "sha256": "7e5ebe500944e3f02285268c9c7e96d0db61fc8658b71fa77234ded6ca990334"
+  },
+  "diagnostic_and_final_hap": {
+    "bytes": 136071859,
+    "sha256": "538de6e037443a1ef13581383958958f0771898a2e1fdfe60d3cfc547e848df9",
+    "installed": true,
+    "native_library_present": true,
+    "video_page_sha256": "479ffeb9f9b98f6b56c039059c004c6c958f771a5f6b6796753433c3a3e94351"
+  },
+  "fixes": [
+    "native_mode CRLF tolerance and LF bundle writing",
+    "return and upload exact native F7 SMR and block IDs",
+    "optional non-causal frozen same-input Memory Encoder diagnostics"
+  ]
+}

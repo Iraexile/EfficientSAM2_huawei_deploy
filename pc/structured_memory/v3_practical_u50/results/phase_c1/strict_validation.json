@@ -1,0 +1,39 @@
+{
+  "status": "FAIL",
+  "evidence_validation": "PASS",
+  "native_causal_video_correctness": false,
+  "final_c0": [
+    "FAIL",
+    "57"
+  ],
+  "final_c2": [
+    "FAIL",
+    "58"
+  ],
+  "first_c0_failure": "CHECK_BANK F00 memory_bank different_bits=2437 total=262144 max_abs=0.015625 first_index=12 actual=0.224609 expected=0.225586",
+  "f01_f06_common_check_count": 104,
+  "checks": {
+    "protocol_base_commit": true,
+    "tolerances_unchanged": true,
+    "e0_reference_consistency": true,
+    "memory_encoder_reference": true,
+    "f07_exports": true,
+    "single_ulp_intervention": true,
+    "offline_regressions": true,
+    "frozen_same_input_cross_backend_diagnostic": true,
+    "c0_complete_no_injection": true,
+    "c2_complete_no_injection": true,
+    "c2_actual_native_smr_ids": true,
+    "f01_f06_common_e0_outcomes_reproduced": true,
+    "phase_c_performance_preserved": true,
+    "phase_c_strict_fail_preserved": true,
+    "historical_phase_a_fail_preserved": true
+  },
+  "native_numerical_repair_implemented": false,
+  "infrastructure_crlf_repair_implemented": true,
+  "repair_note": "Only the test-harness CRLF defect was fixed. No tolerance relaxation, reference write-back, midpoint clamp or algorithm change is permitted without a located numerical implementation defect.",
+  "phase_c_performance_primary": "PASS",
+  "phase_c_combined_reduction_percent": 11.593670975325722,
+  "phase_c_strict_validation": "FAIL",
+  "historical_phase_a": "FAIL"
+}

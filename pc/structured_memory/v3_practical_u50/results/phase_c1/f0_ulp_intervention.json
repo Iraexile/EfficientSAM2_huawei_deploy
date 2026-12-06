@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "diagnostic_only": true,
+  "final_acceptance_eligible": false,
+  "intervention": "Only F0 token=2014 channel=43 changes from BF16 2.25 to 2.265625 in all four F1 memory inputs",
+  "baseline_max_absolute_error": 8.64267349243164e-06,
+  "intervention_max_absolute_error": 0.002375960350036621,
+  "intervention_flat_index": 496546,
+  "intervention_index": [
+    1939,
+    0,
+    162
+  ],
+  "intervention_actual": -0.30895236134529114,
+  "reference_expected": -0.31132832169532776,
+  "intervention_delta_from_baseline": 0.002375781536102295,
+  "phase_c_native_max_absolute_error": 0.00236222148,
+  "phase_c_native_flat_index": 496546,
+  "phase_c_native_actual": -0.308966,
+  "phase_c_native_expected": -0.311328,
+  "same_argmax_as_native": true,
+  "absolute_max_error_difference_from_native": 1.3738870036620991e-05,
+  "interpretation": "The single BF16 midpoint flip reproduces the native F1 MA failure location and magnitude; no algorithm or tolerance is changed."
+}

@@ -1,0 +1,236 @@
+{
+  "status": "PASS",
+  "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "records": [
+    {
+      "frame": 0,
+      "shape": [
+        1,
+        64,
+        64,
+        64
+      ],
+      "raw_reference": "artifacts/phase_c1_video/e0_reference/F00/memory_encoder_fp32.npy",
+      "raw_reference_sha256": "68040fa861377d2add7e7997cd6621b264a212d476d76d11aff33132314d60c2",
+      "causal_bf16_storage_exact": true,
+      "ort_check": {
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ],
+        "max_absolute_error": 2.6226043701171875e-06,
+        "relative_l2": 3.4883785815509327e-07,
+        "violations": 0,
+        "nonfinite": 0,
+        "pass": true
+      },
+      "onnx_sha256": "df1647e66cb2946b5bebfee45ef1c13b4d804e17e6bf371d146cead01e036701",
+      "reference_stage": "original PyTorch Memory Encoder output before BF16 memory-bank rounding"
+    },
+    {
+      "frame": 1,
+      "shape": [
+        1,
+        64,
+        64,
+        64
+      ],
+      "raw_reference": "artifacts/phase_c1_video/e0_reference/F01/memory_encoder_fp32.npy",
+      "raw_reference_sha256": "385f01a316e984fb34cdf415546ef9a1d974fd1d2e059389eb9445b9e80272a3",
+      "causal_bf16_storage_exact": true,
+      "ort_check": {
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ],
+        "max_absolute_error": 3.6716461181640625e-05,
+        "relative_l2": 4.607633854902815e-06,
+        "violations": 0,
+        "nonfinite": 0,
+        "pass": true
+      },
+      "onnx_sha256": "14cb51c82ae3d3c9c282547a6ff82312cad20c6de9c23d68a1f1aa51601b2223",
+      "reference_stage": "original PyTorch Memory Encoder output before BF16 memory-bank rounding"
+    },
+    {
+      "frame": 2,
+      "shape": [
+        1,
+        64,
+        64,
+        64
+      ],
+      "raw_reference": "artifacts/phase_c1_video/e0_reference/F02/memory_encoder_fp32.npy",
+      "raw_reference_sha256": "78d4a49e62a10c73e7b64417f89c0cea3e408d3f06ab394bd04d395c2b783859",
+      "causal_bf16_storage_exact": true,
+      "ort_check": {
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ],
+        "max_absolute_error": 2.7894973754882812e-05,
+        "relative_l2": 3.6007477319799364e-06,
+        "violations": 0,
+        "nonfinite": 0,
+        "pass": true
+      },
+      "onnx_sha256": "14cb51c82ae3d3c9c282547a6ff82312cad20c6de9c23d68a1f1aa51601b2223",
+      "reference_stage": "original PyTorch Memory Encoder output before BF16 memory-bank rounding"
+    },
+    {
+      "frame": 3,
+      "shape": [
+        1,
+        64,
+        64,
+        64
+      ],
+      "raw_reference": "artifacts/phase_c1_video/e0_reference/F03/memory_encoder_fp32.npy",
+      "raw_reference_sha256": "ea6a297293760ec89a046efe495540898a2ecb1ebb07e232a7fe7be41f4fe2a8",
+      "causal_bf16_storage_exact": true,
+      "ort_check": {
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ],
+        "max_absolute_error": 2.9101967811584473e-05,
+        "relative_l2": 2.944978405139409e-06,
+        "violations": 0,
+        "nonfinite": 0,
+        "pass": true
+      },
+      "onnx_sha256": "14cb51c82ae3d3c9c282547a6ff82312cad20c6de9c23d68a1f1aa51601b2223",
+      "reference_stage": "original PyTorch Memory Encoder output before BF16 memory-bank rounding"
+    },
+    {
+      "frame": 4,
+      "shape": [
+        1,
+        64,
+        64,
+        64
+      ],
+      "raw_reference": "artifacts/phase_c1_video/e0_reference/F04/memory_encoder_fp32.npy",
+      "raw_reference_sha256": "f10d7e2a0cb8f6cfded1a118579933d061e4614810f33d7c84f6a671738dc8b4",
+      "causal_bf16_storage_exact": true,
+      "ort_check": {
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ],
+        "max_absolute_error": 2.8699636459350586e-05,
+        "relative_l2": 3.4892848361778306e-06,
+        "violations": 0,
+        "nonfinite": 0,
+        "pass": true
+      },
+      "onnx_sha256": "14cb51c82ae3d3c9c282547a6ff82312cad20c6de9c23d68a1f1aa51601b2223",
+      "reference_stage": "original PyTorch Memory Encoder output before BF16 memory-bank rounding"
+    },
+    {
+      "frame": 5,
+      "shape": [
+        1,
+        64,
+        64,
+        64
+      ],
+      "raw_reference": "artifacts/phase_c1_video/e0_reference/F05/memory_encoder_fp32.npy",
+      "raw_reference_sha256": "37325b7515a9168ed6ecffeba11a34416ef9c0e279cfbba1eb6bdedbd0978c71",
+      "causal_bf16_storage_exact": true,
+      "ort_check": {
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ],
+        "max_absolute_error": 3.337860107421875e-05,
+        "relative_l2": 3.537018756105681e-06,
+        "violations": 0,
+        "nonfinite": 0,
+        "pass": true
+      },
+      "onnx_sha256": "14cb51c82ae3d3c9c282547a6ff82312cad20c6de9c23d68a1f1aa51601b2223",
+      "reference_stage": "original PyTorch Memory Encoder output before BF16 memory-bank rounding"
+    },
+    {
+      "frame": 6,
+      "shape": [
+        1,
+        64,
+        64,
+        64
+      ],
+      "raw_reference": "artifacts/phase_c1_video/e0_reference/F06/memory_encoder_fp32.npy",
+      "raw_reference_sha256": "892e61640d9b41f97b5be135f257436b9b5b118e8c5361ba5c9f7f04a497f7bc",
+      "causal_bf16_storage_exact": true,
+      "ort_check": {
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ],
+        "max_absolute_error": 2.893805503845215e-05,
+        "relative_l2": 3.722019528140663e-06,
+        "violations": 0,
+        "nonfinite": 0,
+        "pass": true
+      },
+      "onnx_sha256": "14cb51c82ae3d3c9c282547a6ff82312cad20c6de9c23d68a1f1aa51601b2223",
+      "reference_stage": "original PyTorch Memory Encoder output before BF16 memory-bank rounding"
+    },
+    {
+      "frame": 7,
+      "shape": [
+        1,
+        64,
+        64,
+        64
+      ],
+      "raw_reference": "artifacts/phase_c1_video/e0_reference/F07/memory_encoder_fp32.npy",
+      "raw_reference_sha256": "e27a690f8e088e0d5886c0cb7557503e777e2dfc0b953dfe6317a579580b7111",
+      "causal_bf16_storage_exact": true,
+      "ort_check": {
+        "shape": [
+          1,
+          64,
+          64,
+          64
+        ],
+        "max_absolute_error": 3.1113624572753906e-05,
+        "relative_l2": 4.1453340600128286e-06,
+        "violations": 0,
+        "nonfinite": 0,
+        "pass": true
+      },
+      "onnx_sha256": "14cb51c82ae3d3c9c282547a6ff82312cad20c6de9c23d68a1f1aa51601b2223",
+      "reference_stage": "original PyTorch Memory Encoder output before BF16 memory-bank rounding"
+    }
+  ],
+  "full_video_rerun": false,
+  "frozen_causal_tensors_only": true,
+  "all_causal_bf16_storage_exact": true,
+  "all_ort_checks_pass": true,
+  "source_reference_manifest_sha256": "09217115066620ae9301909f5965f4fc573fbf0396e0d66218f9a83405459f67"
+}

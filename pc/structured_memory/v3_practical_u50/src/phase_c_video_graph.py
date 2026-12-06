@@ -22,18 +22,23 @@ def canonical_ascending(ids: torch.Tensor) -> torch.Tensor:
     return (one_hot * ids.unsqueeze(1)).sum(dim=0)
 
 
-def video_output_names(mode: str, smr_fifo_update: bool) -> list[str]:
+def video_output_names(mode: str, smr_fifo_update: bool, include_smr_mass: bool = False) -> list[str]:
     names = VIDEO_OUTPUT_NAMES[mode]
-    return names if smr_fifo_update else (["output"] + [f"block_ids{layer}" for layer in range(4)] if mode == "C2" else ["output"])
+    names = names if smr_fifo_update else (["output"] + [f"block_ids{layer}" for layer in range(4)] if mode == "C2" else ["output"])
+    if include_smr_mass and smr_fifo_update:
+        names = names + [f"smr_mass{layer}" for layer in range(4)]
+    return names
 
 
 class PhaseCVideoGraph(nn.Module):
-    def __init__(self, memory_attention, mode, history_masks, num_obj_ptr_tokens, smr_fifo_update=True):
+    def __init__(self, memory_attention, mode, history_masks, num_obj_ptr_tokens,
+                 smr_fifo_update=True, include_smr_mass=False):
         super().__init__()
         if mode not in VIDEO_OUTPUT_NAMES:
             raise ValueError(mode)
         self.mode = mode
         self.smr_fifo_update = bool(smr_fifo_update)
+        self.include_smr_mass = bool(include_smr_mass)
         self.graph = make_phase_c_graph(
             memory_attention, mode, history_masks, num_obj_ptr_tokens,
             diagnostic=True, variable_memory_layout=(mode == "C0"),
@@ -48,10 +53,14 @@ class PhaseCVideoGraph(nn.Module):
             result.extend(outputs[f"block_ids{layer}"] for layer in range(4))
         if not self.smr_fifo_update:
             return tuple(result)
+        masses = []
         for layer in range(4):
             # Exact original SMR: softmax over the 4096 recent-frame keys,
             # mean over 4096 Queries, then Top-204 for this layer's FIFO entry.
             mass = torch.softmax(outputs[f"recent_scores{layer}"], dim=-1).mean(dim=0)
+            masses.append(mass)
             ids = torch.topk(mass, 204, largest=True, sorted=True).indices
             result.append(canonical_ascending(ids))
+        if self.include_smr_mass:
+            result.extend(masses)
         return tuple(result)

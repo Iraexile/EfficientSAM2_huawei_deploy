@@ -1,0 +1,19 @@
+{
+  "scientific_results_filtered": false,
+  "incidents": [
+    {
+      "kind": "usb_reverse_port_disconnected",
+      "observed_device_message": "SUITE_ERROR Failed to connect to the server",
+      "native_execution_started": false,
+      "action": "Restored hdc reverse tcp:8720 mapping and relaunched the suite."
+    },
+    {
+      "kind": "windows_crlf_native_mode",
+      "observed_probe": "ERR native_mode.txt must contain C0 or C2; MVP05_PHASE_C_VIDEO_EXIT=1",
+      "native_model_execution_started": false,
+      "archived_raw_evidence": "results/raw/phase_c/cpu/video_attempts/video_c1_c0_none_20261206T021644Z",
+      "action": "Write native_mode.txt as explicit LF bytes and trim trailing CR/LF/space/tab in the native reader; rebuilt and reinstalled the HAP."
+    }
+  ],
+  "note": "These infrastructure failures are not counted as native numerical PASS or FAIL experiments and did not overwrite scientific results."
+}

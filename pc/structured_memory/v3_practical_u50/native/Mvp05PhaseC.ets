@@ -73,7 +73,23 @@ struct Mvp05PhaseC {
         const log = dir + '/probe.txt';
         const result = await taskpool.execute(runVideo, dir, log, job.threads) as string;
         hilog.info(0x1234, 'SAM2PHASECVIDEO', '%{public}s', job.suite + '\n' + result);
-        for (const name of ['probe.txt', 'samples.csv', 'video_report.txt']) {
+        const names = ['probe.txt', 'samples.csv', 'video_report.txt'];
+        for (let frame = 0; frame <= 7; frame++) {
+          const fn = 'F' + frame.toString().padStart(2, '0');
+          names.push('diag_' + fn + '_memory_encoder.bin');
+          names.push('diag_' + fn + '_frozen_memory_encoder.bin');
+          if (frame === 0) {
+            names.push('diag_F00_causal_pix_feat.bin', 'diag_F00_causal_mask.bin', 'diag_F00_causal_score.bin');
+          }
+          if (frame === 7) {
+            for (let layer = 0; layer < 4; layer++) {
+              names.push('diag_F07_smr_mass' + layer.toString() + '.bin');
+              names.push('diag_F07_smr_token_ids' + layer.toString() + '.bin');
+              names.push('diag_F07_block_ids' + layer.toString() + '.bin');
+            }
+          }
+        }
+        for (const name of names) {
           if (!fs.accessSync(dir + '/' + name)) continue;
           const file = fs.openSync(dir + '/' + name, fs.OpenMode.READ_ONLY);
           const bytes = new ArrayBuffer(fs.statSync(file.fd).size);

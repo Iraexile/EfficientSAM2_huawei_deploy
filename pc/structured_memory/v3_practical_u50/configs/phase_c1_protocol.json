@@ -1,0 +1,32 @@
+{
+  "protocol_id": "V3-MVP05-C1-native-causal-correctness-v1",
+  "base_commit": "22eb7fa54adaf92f9362c268407f255615e5b3ad",
+  "frozen_algorithm": "U50-S64-P1",
+  "sequence": "dog-agility",
+  "subset": "train",
+  "frames": "F0-F7",
+  "backend": "MindSpore Lite CPU",
+  "threads": 4,
+  "precision": "FP32",
+  "float_atol": 0.0001,
+  "float_rtol": 0.0001,
+  "integer_requirement": "exact",
+  "controls": {
+    "e0_all_frames": true,
+    "same_recovered_jpeg_inputs": true,
+    "diagnostic_reference_injection_allowed": true,
+    "diagnostic_injection_forbidden_in_final_acceptance": true
+  },
+  "preserved_results": {
+    "phase_c_performance_primary": "PASS",
+    "phase_c_combined_reduction_percent": 11.594,
+    "phase_c_strict_validation": "FAIL",
+    "historical_phase_a": "FAIL"
+  },
+  "forbidden": [
+    "tolerance_relaxation",
+    "sampling_or_budget_changes",
+    "post_hoc_failure_filtering",
+    "new_compression_algorithm_or_kernel"
+  ]
+}
