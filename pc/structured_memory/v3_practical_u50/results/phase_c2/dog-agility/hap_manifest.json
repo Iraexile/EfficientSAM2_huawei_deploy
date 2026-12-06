@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "sequence": "dog-agility",
+  "phase": "V3-MVP05 Phase C.2",
+  "hap": "entry/build/default/outputs/default/entry-default-signed.hap",
+  "sha256": "3e5f8e81648535b94eb938c80fc44a54833b9de1bacd7e1534ad1f8da5e8ca9c",
+  "build": "BUILD SUCCESSFUL",
+  "install": "install bundle successfully",
+  "native_cpp_and_arkts_compiled": true,
+  "port_forward": "existing tcp:8720 tcp:8720 reverse mapping verified with hdc fport ls",
+  "application_adapters": [
+    "app_adapter.py",
+    "b1_app_adapter.py",
+    "phase_c_video_app_adapter.py"
+  ]
+}

@@ -63,6 +63,27 @@ void WriteI64(const std::string &path, const IntTensor &value) {
     out.write(reinterpret_cast<const char *>(value.data.data()), value.data.size() * sizeof(int64_t));
 }
 
+bool ValidIdContract(const IntTensor &value, size_t count, int64_t maximum) {
+    if (value.data.size() != count) return false;
+    for (size_t i = 0; i < count; i++) {
+        if (value.data[i] < 0 || value.data[i] > maximum) return false;
+        if (i && value.data[i - 1] >= value.data[i]) return false;
+    }
+    return true;
+}
+
+bool AllFinite(const FTensor &value) {
+    for (float item : value.data) if (!std::isfinite(item)) return false;
+    return true;
+}
+
+int LoadInteger(const std::string &path, int fallback) {
+    std::ifstream input(path);
+    int value = fallback;
+    if (!input.is_open() || !(input >> value) || value <= 0) return fallback;
+    return value;
+}
+
 int CompareIds(const std::vector<int64_t> &actual, const std::string &path) {
     std::vector<int64_t> expected(actual.size());
     if (!ReadFile(path, expected.data(), expected.size() * sizeof(int64_t))) return -1;
@@ -77,6 +98,7 @@ double NowMs() {
 }
 
 struct SmrEntry {
+    int frame = -1;
     std::array<std::vector<int64_t>, 4> ids;
 };
 
@@ -118,10 +140,16 @@ void BuildVideoMemory(
         const BankEntry &entry = bank[index];
         const std::vector<int64_t> *ids = nullptr;
         if (fifo.size() == 5) {
-            if (bank.size() != 7 || index < 1 || index > 5) {
+            if (bank.size() < 7 || historyBegin < 1 || index < historyBegin ||
+                index >= historyBegin + 5 || historyBegin + 5 >= bank.size()) {
                 throw std::runtime_error("SMR FIFO/history cardinality mismatch");
             }
-            ids = &fifo[index - 1].ids[layer];
+            const size_t fifoIndex = index - historyBegin;
+            // An SMR entry produced at frame N+1 masks history frame N.
+            if (fifo[fifoIndex].frame != entry.frame + 1) {
+                throw std::runtime_error("SMR FIFO producer/consumer frame mismatch");
+            }
+            ids = &fifo[fifoIndex].ids[layer];
         }
         AppendFeature(entry, ids, frame - entry.frame - 1, maskmemPosTok, tposEnc,
                       &memory->data, &memoryPos->data);
@@ -266,7 +294,11 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
         while (!mode.empty() && (mode.back() == '\r' || mode.back() == '\n' ||
                                  mode.back() == ' ' || mode.back() == '\t')) mode.pop_back();
         if (mode != "C0" && mode != "C2") return "ERR native_mode.txt must contain C0 or C2";
-        const bool online = mode == "C2";
+        const bool onlineMode = mode == "C2";
+        const bool phaseC2 = FileExists(models + "phase_c2.txt");
+        const int frameCount = phaseC2 ? LoadInteger(models + "native_frames.txt", 18) : 8;
+        const int onlineStart = phaseC2 ? LoadInteger(models + "native_online_start.txt", 7) : 7;
+        if (phaseC2 && (frameCount != 18 || onlineStart != 7)) return "ERR invalid Phase C.2 frame contract";
         bool referenceInjection = false;
         const std::vector<std::pair<ModelGuard *, std::string>> shared = {
             {&encoder, "image_encoder.ms"}, {&maskPrompt, "mask_prompt.ms"},
@@ -298,9 +330,10 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
         Tok64(maskmemPos, &maskmemPosTok);
         std::vector<BankEntry> bank;
         std::vector<SmrEntry> fifo;
-        for (int frame = 0; frame <= 7; frame++) {
+        for (int frame = 0; frame < frameCount; frame++) {
             const double frameStart = NowMs();
             const std::string fn = FrameName(frame);
+            const bool online = onlineMode && frame >= onlineStart;
             report << "FRAME " << fn << " bank=" << bank.size() << " fifo=" << fifo.size() << "\n";
             FTensor image, fpn0, fpn1, fpn2, pos0, pos1, pos2;
             if (!LoadF32(root + "/inputs/" + fn + "/image.bin", &image, {1, 3, 1024, 1024})) {
@@ -381,36 +414,50 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
                 if (!e.empty()) return fn + " " + e;
                 FTensor maOutput;
                 if (!GetOutF32(outputs, "output", &maOutput)) return fn + " ERR MA output";
+                if (phaseC2 && !AllFinite(maOutput)) return fn + " ERR nonfinite MA output";
                 checkFloat(maOutput, root + "/models/" + fn + "/ref_0.bin", fn + " MA", report);
-                if (frame == 7 && online) {
+                if (online) {
                     for (int layer = 0; layer < 4; layer++) {
                         IntTensor ids;
                         std::string name = "block_ids" + std::to_string(layer);
                         if (!GetOutI64(outputs, name, &ids)) return fn + " ERR " + name;
-                        checkIds(ids, root + "/models/F07/ref_" + std::to_string(1 + layer) + ".bin",
+                        if (phaseC2 && !ValidIdContract(ids, 128, 255)) return fn + " ERR Block ID contract";
+                        checkIds(ids, root + "/models/" + fn + "/ref_" + std::to_string(1 + layer) + ".bin",
                                  fn + " " + name, report);
-                        WriteI64(root + "/diag_F07_" + name + ".bin", ids);
+                        if (phaseC2 || frame == 7) WriteI64(root + "/diag_" + fn + "_" + name + ".bin", ids);
+                        if (phaseC2) {
+                            FTensor scores;
+                            const std::string scoreName = "block_scores" + std::to_string(layer);
+                            if (!GetOutF32(outputs, scoreName, &scores) || scores.data.size() != 256 ||
+                                !AllFinite(scores)) return fn + " ERR " + scoreName;
+                            checkFloat(scores, root + "/models/" + fn + "/ref_" + std::to_string(13 + layer) + ".bin",
+                                       fn + " " + scoreName, report);
+                            WriteF32(root + "/diag_" + fn + "_" + scoreName + ".bin", scores);
+                        }
                     }
                 }
                 if (frame >= 2) {
                     SmrEntry entry;
-                    int base = frame == 7 && online ? 5 : 1;
+                    entry.frame = frame;
+                    const int base = online ? 5 : 1;
                     for (int layer = 0; layer < 4; layer++) {
                         IntTensor ids;
                         std::string name = "smr_token_ids" + std::to_string(layer);
                         if (!GetOutI64(outputs, name, &ids) || ids.data.size() != 204) return fn + " ERR " + name;
+                        if (phaseC2 && !ValidIdContract(ids, 204, 4095)) return fn + " ERR SMR ID contract";
                         checkIds(ids, root + "/models/" + fn + "/ref_" + std::to_string(base + layer) + ".bin",
                                  fn + " " + name, report);
-                        if (frame == 7) WriteI64(root + "/diag_F07_" + name + ".bin", ids);
+                        if (phaseC2 || frame == 7) WriteI64(root + "/diag_" + fn + "_" + name + ".bin", ids);
                         entry.ids[layer] = std::move(ids.data);
-                        if (frame == 7) {
+                        if (phaseC2 || frame == 7) {
                             FTensor mass;
                             const std::string massName = "smr_mass" + std::to_string(layer);
-                            if (!GetOutF32(outputs, massName, &mass) || mass.data.size() != 4096) {
+                            if (!GetOutF32(outputs, massName, &mass) || mass.data.size() != 4096 ||
+                                (phaseC2 && !AllFinite(mass))) {
                                 return fn + " ERR diagnostic " + massName;
                             }
                             const int massBase = online ? 9 : 5;
-                            checkFloat(mass, root + "/models/F07/ref_" + std::to_string(massBase + layer) + ".bin",
+                            checkFloat(mass, root + "/models/" + fn + "/ref_" + std::to_string(massBase + layer) + ".bin",
                                        fn + " " + massName, report);
                             WriteF32(root + "/diag_" + fn + "_" + massName + ".bin", mass);
                         }
@@ -441,6 +488,13 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
                 checkFloat(maskHr, root + "/inputs/" + fn + "/mask_logits.bin", fn + " mask_logits", report);
                 checkFloat(score, root + "/inputs/" + fn + "/object_score_logits.bin", fn + " object_score", report);
             }
+            if (phaseC2) {
+                if (!AllFinite(maskHr) || !AllFinite(score) || !AllFinite(fpn2)) {
+                    return fn + " ERR nonfinite prediction or encoder feature";
+                }
+                WriteF32(root + "/diag_" + fn + "_mask_logits.bin", maskHr);
+                WriteF32(root + "/diag_" + fn + "_object_score.bin", score);
+            }
             ModelGuard &memoryModel = frame == 0 ? memB : memS;
             double memoryMs = 0;
             std::map<std::string, std::vector<char>> memoryInputs{
@@ -453,6 +507,7 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
             if (!e.empty()) return fn + " " + e;
             FTensor memoryFeature;
             if (!GetOutF32(memoryOutputs, "maskmem_features", &memoryFeature)) return fn + " ERR memory feature";
+            if (phaseC2 && !AllFinite(memoryFeature)) return fn + " ERR nonfinite Memory Encoder output";
             WriteF32(root + "/diag_" + fn + "_memory_encoder.bin", memoryFeature);
             checkFloat(memoryFeature, root + "/inputs/" + fn + "/memory_encoder.bin", fn + " memory_encoder", report);
             const std::string frozenPixPath = root + "/inputs/" + fn + "/diag_pix_feat.bin";
@@ -498,6 +553,7 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
             }
             FTensor rounded = memoryFeature;
             for (float &value : rounded.data) value = BF16Round(value);
+            if (phaseC2) WriteF32(root + "/diag_" + fn + "_memory_bank.bin", rounded);
             checkBank(rounded, root + "/inputs/" + fn + "/memory_bank.bin", fn + " memory_bank", report);
             BankEntry entry;
             entry.frame = frame;
@@ -514,6 +570,15 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
             report.flush();
         }
         double total = NowMs() - clipStart;
+        if (phaseC2) {
+            const bool structuralPass = !referenceInjection;
+            report << "PHASE_C2_VIDEO_" << (structuralPass ? "PASS" : "FAIL")
+                   << " frames=" << frameCount << " diagnostic_failures=" << violations
+                   << " clip_wall_ms=" << total << " mode=" << mode
+                   << " reference_injection=" << (referenceInjection ? 1 : 0) << "\n";
+            csv.close();
+            return structuralPass ? "PHASE_C2_VIDEO_PASS frames=18" : "PHASE_C2_VIDEO_FAIL";
+        }
         const bool accepted = violations == 0 && !referenceInjection;
         report << "PHASE_C_VIDEO_SMOKE_" << (accepted ? "PASS" : "FAIL")
                << " frames=8 violations=" << violations << " clip_wall_ms=" << total

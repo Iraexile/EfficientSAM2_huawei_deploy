@@ -1,0 +1,32 @@
+{
+  "status": "RECOVERED",
+  "scope": "host_application_entry_restore_only",
+  "scientific_results_modified": false,
+  "initial_error": "RuntimeError: backup identity mismatch cmake",
+  "root_cause": "Repeated Phase C video adapter apply refreshed state.json hashes while preserving the original shared-file backups, so the video backup state was not internally consistent. The older shared-file backup was not used.",
+  "recovery_actions": [
+    "Verified every existing B1 backup file against artifacts/b1_app_adapter_backup/state.json before changing the application entry.",
+    "Deleted only the two Phase C video entry files added by this experiment.",
+    "Ran b1_app_adapter.py --restore to restore the three shared files from the self-consistent B1 backups.",
+    "Verified the restored SHA-256 values, absence of Phase C and B1 entry files, and retention of the CPU entry."
+  ],
+  "deleted_phase_c_files": [
+    "entry/src/main/ets/pages/Mvp05PhaseC.ets",
+    "entry/src/main/ets/gpuprobe/Mvp05PhaseCAbility.ets"
+  ],
+  "deleted_b1_files_by_adapter": [
+    "entry/src/main/ets/pages/Mvp05B1.ets",
+    "entry/src/main/ets/gpuprobe/Mvp05B1Ability.ets"
+  ],
+  "restored_shared_file_sha256": {
+    "entry/src/main/cpp/CMakeLists.txt": "150ebce1fec30000bcb08818a2b6555dc613875e86aeef315c890577d2733829",
+    "entry/src/main/module.json5": "3986a3f098d686b3a8d60f7daf52f71fa9cabee865a4f92959b25aaea38c6bb3",
+    "entry/src/main/resources/base/profile/main_pages.json": "c5ac481693c80217eb7a052c8b5a7f68c6d0167e2d0f5e24afc307a314531920"
+  },
+  "retained_cpu_files": [
+    "entry/src/main/ets/pages/Mvp05Cpu.ets",
+    "entry/src/main/ets/gpuprobe/Mvp05CpuAbility.ets"
+  ],
+  "installed_hap_sha256": "3e5f8e81648535b94eb938c80fc44a54833b9de1bacd7e1534ad1f8da5e8ca9c",
+  "note": "No application source, model, graph, native result, or installed HAP used by the completed experiments was rebuilt or modified by this restore incident."
+}

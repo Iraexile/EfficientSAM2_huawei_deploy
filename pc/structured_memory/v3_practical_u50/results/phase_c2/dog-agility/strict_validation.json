@@ -1,0 +1,3144 @@
+{
+  "status": "PASS",
+  "sequence": "dog-agility",
+  "evidence_status": "PASS",
+  "research_status": "PASS",
+  "quality_status": "PASS",
+  "structural_status": "PASS",
+  "generalization_authorized": true,
+  "protocol_sha256": "c09c47abca51fe77d970a6b05d5794d3b79d4c5a5c036bb52b40c8bc227c349d",
+  "failures": [],
+  "file_count": 626,
+  "files": [
+    {
+      "path": "configs/phase_c2_protocol.json",
+      "bytes": 5992,
+      "sha256": "c09c47abca51fe77d970a6b05d5794d3b79d4c5a5c036bb52b40c8bc227c349d"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/analysis.json",
+      "bytes": 5433,
+      "sha256": "72fb6248139064ab5cab20a7cee89c9aa0179e9e7a95930f5f09b68a0cf950e1"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/bank_pair_metrics.csv",
+      "bytes": 3066,
+      "sha256": "d63a1c9e805eda13cba412516e950f73e382a8f74230c278d9c219523a1da94d"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/block_metrics.csv",
+      "bytes": 15881,
+      "sha256": "a78935d78fed8a7f1166cca6344ff594419d5b0028f54d5a75a46b2ae2b03366"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/capture_manifest.json",
+      "bytes": 23516,
+      "sha256": "26f3410ba116f31be47ff371387d922f47d4ce1988011923845b978c5f68f23c"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/export_manifest.json",
+      "bytes": 236130,
+      "sha256": "b39a43ceb22f4a70fafd432e86c67d97bf78b81b64412336156b7d16698f889c"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/fifo_metrics.csv",
+      "bytes": 23089,
+      "sha256": "15cbd3c3caee4033fb44134c0c21e384411dbc117b1e4646c7a7f5a9c9261bd2"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/frame_metrics.csv",
+      "bytes": 5896,
+      "sha256": "efebc6099976cf00138cfed2961943b0ab2c3a028c53dc90c70a1c889c723064"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/hap_manifest.json",
+      "bytes": 560,
+      "sha256": "7ab4360d8dbf172259f4e3c151c1b20240c8c776f1acf6b76ef22c9a7bb73d63"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/logits_pair_metrics.csv",
+      "bytes": 5147,
+      "sha256": "94d39e480f26d89ffd9d162c237a1c8538be3dc541f0813795a95cebafe17d2f"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/m0_bundle_manifest.json",
+      "bytes": 80464,
+      "sha256": "ec5125c4272ba6641bde5eb04ffd3a1439f288d4e66cc34de47e2757571d914a"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/m2_bundle_manifest.json",
+      "bytes": 94720,
+      "sha256": "a2dd8a7a68903e0b97ad7104f9dc356f307ce7bf7703691d16bfe2bc1bafe7b0"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/memory_metrics.csv",
+      "bytes": 2253,
+      "sha256": "9cf527a415b75fa5972a00e94de216bf43cd52718ae94ac89046290120b2ae07"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/pair_frame_metrics.csv",
+      "bytes": 14601,
+      "sha256": "2717e08ccf4944c95dcf0b49652a0f5743b8ea8f1cfedcfed4de7bd33ca34989"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/pair_summary.csv",
+      "bytes": 868,
+      "sha256": "962fbfc95b678f07fa4951b8664c4f11342548b6c0f76b855fe9699eb36e1686"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/core_frames.json",
+      "bytes": 906,
+      "sha256": "8f52d330978400e7879e0168cfb55eb49b0538ca0e5c4b6e340dc85607b8bb2f"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/curves/boundary_f_curve.png",
+      "bytes": 65347,
+      "sha256": "b376b1f32d4588f9f973da6a2e9cd3ca54f1175856e2a434e167b9b67fa1108b"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/curves/j_curve.png",
+      "bytes": 60494,
+      "sha256": "f83cbad499f533d969e0f6bc72a723fad6c2021b1fcc51cf3ab0dcad6a4f1c52"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/curves/jf_curve.png",
+      "bytes": 61459,
+      "sha256": "6466a1b44ebf0cd6a8f8ee54434ad1707c1a90485931ab57f99da8f3146f8e07"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/differences/F00.png",
+      "bytes": 221240,
+      "sha256": "885469ea47bd3afc418c1c0c6be94dcad23865ad882ac0582eb2660c9080fd74"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/differences/F01.png",
+      "bytes": 228581,
+      "sha256": "5284d5e7347257152777a60aacf0157f6d97db4d7d55989a0a3731ea816673a2"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/differences/F02.png",
+      "bytes": 227474,
+      "sha256": "bc016d535316dfa501a63e62341794903ca596d73851fd7c39d1cc73d95537bd"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/differences/F03.png",
+      "bytes": 225920,
+      "sha256": "4f8ff4a04f9421becdfec8ca026c23d9645f4380c865916210b24e8cafad8c53"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/differences/F04.png",
+      "bytes": 227570,
+      "sha256": "c3fe36a27cc3ab029b03276660d752439fbf89b640675383c38fe4a2cf257b07"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/differences/F05.png",
+      "bytes": 227511,
+      "sha256": "f9122b8177383d4f65cc4ac83fa7dc1979ce56e418e361b8f44e058593fe3b6d"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/differences/F06.png",
+      "bytes": 226235,
+      "sha256": "030cef7d79ea9e2db2d8d20620cfd3bef20de8447814d256a569746c6e6b8c1f"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/differences/F07.png",
+      "bytes": 232426,
+      "sha256": "1956263a6b885877fc848f42e31a9ffb05c305f55b0a697334b1e7dfe7d6771a"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/differences/F08.png",
+      "bytes": 228895,
+      "sha256": "2629280ee791e19b0e3379d36a6c9e0097d2836df55c41caca80238223736225"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/differences/F09.png",
+      "bytes": 228536,
+      "sha256": "436b6f1c968b18d3f382049517719b96cad3530addd731bc67786bc65ad32a7b"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/differences/F10.png",
+      "bytes": 229517,
+      "sha256": "8c373b3fae89bcaffde089c234e45a4e0fd7979bea3a99181b557a8ea2d9e8b9"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/differences/F11.png",
+      "bytes": 231672,
+      "sha256": "05ea8449713f8507e9447afd3998b1dc2326eb0d164abec0bfca4eedcd287fe5"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/differences/F12.png",
+      "bytes": 234939,
+      "sha256": "e9f9cf6f6b56049334029cbb721ee8898f16c7c5a17c19720140edc103480bbe"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/differences/F13.png",
+      "bytes": 230171,
+      "sha256": "082dee903eb897853712c794d82abbb079b1bd3b1f26cf5cccf0327819a0248c"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/differences/F14.png",
+      "bytes": 228707,
+      "sha256": "dfb2d842b0c4c6fb1d411f94c6e64906c79226f6d799ce2bc904a00459fbdc8c"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/differences/F15.png",
+      "bytes": 229999,
+      "sha256": "f53de39b3edf55d94e2cf20a9c74889d9da270810c9b6ec651e0b6fb067c75b9"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/differences/F16.png",
+      "bytes": 228850,
+      "sha256": "281daffd2b5b3408a52eeaca727bd9deb10d117cf6383de7a145f7dec9440fb9"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/differences/F17.png",
+      "bytes": 230908,
+      "sha256": "c0e81915dd49cda684ba261b04e95d9096c8b313bd7efe3f9c3491616e3bb503"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/dog-agility_six_column_overlay.mp4",
+      "bytes": 2551531,
+      "sha256": "497ab5a0d012dceb10af05ed3c17596b59dc31bc03e59bf8f7040ae6e723a3c8"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/six_column/F00.png",
+      "bytes": 258320,
+      "sha256": "3a1d244c08d13ee097354f64cf3b4bb7d47ff2dd8f039a79e8bc127938c3d9c7"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/six_column/F01.png",
+      "bytes": 253961,
+      "sha256": "068b2b203c95a4710e6dad9d869f6fde3420d00e09e7883d34396d499b92304a"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/six_column/F02.png",
+      "bytes": 250968,
+      "sha256": "ba820cfcf3fb698c593efca8fa744fbc72e162c2f3b055a88ca5ec4966d9e6c5"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/six_column/F03.png",
+      "bytes": 248039,
+      "sha256": "c28e5c5f5b46a0f1d4bfb644570548935602ff1f8d8f48c486f665268577bce2"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/six_column/F04.png",
+      "bytes": 247890,
+      "sha256": "401b0ded3b2b6f8e77cf091ec897152ba756743012dad6e1719b074fc5ae221c"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/six_column/F05.png",
+      "bytes": 248128,
+      "sha256": "689c1d06633b888c90221a5fd4c58b207652051a1dc30c6c6525ab1267897214"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/six_column/F06.png",
+      "bytes": 249957,
+      "sha256": "a93d9cb231f162395d73b601b91864e0545a9941922884fa5ad1039af4336385"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/six_column/F07.png",
+      "bytes": 261162,
+      "sha256": "d6506e526f7c550e4af4bc4cc716ff75bc87c61bf9e26adea8a7d0dcc627ccf4"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/six_column/F08.png",
+      "bytes": 261558,
+      "sha256": "144be21aa382c69c3295e0f72a9310890e8b726493bc9f3a17e086f69cac3aad"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/six_column/F09.png",
+      "bytes": 262500,
+      "sha256": "4d04d0715350888b500da90c0f76851e38a943c787a7f033ced038f3132c628b"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/six_column/F10.png",
+      "bytes": 269405,
+      "sha256": "5e6be2b6f7bac03359b7dc7126e0bd5bc7bffb146c4177708e3728d006338968"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/six_column/F11.png",
+      "bytes": 278323,
+      "sha256": "5a7d7fcd06574e8ff195c2587f36a33341726d5c70fc48388fdbc4a9ec4a5b0e"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/six_column/F12.png",
+      "bytes": 284723,
+      "sha256": "7e166b7c473899fca3e102ff863c7f7080676b7389bd463986691a75db0d4a20"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/six_column/F13.png",
+      "bytes": 270956,
+      "sha256": "736891d32c9a00a286dc0093d9ceb979aeae2abdec7fdd9b5ed1b501c668ca0b"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/six_column/F14.png",
+      "bytes": 268509,
+      "sha256": "9f039cebd3ff78f08e167e29ece4c078f329b0d0437a4ea604a6c7af6d6b5af8"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/six_column/F15.png",
+      "bytes": 269305,
+      "sha256": "017104c5510d3b342fbac32b2ea8f4a1d592a228680245283eea23d8809db3f6"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/six_column/F16.png",
+      "bytes": 267706,
+      "sha256": "5bcac6194e01688648a160b466f78879653d7a147f47fe548b09ac465e72217e"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/six_column/F17.png",
+      "bytes": 263904,
+      "sha256": "39ab06b598047937c41952e34a95e9413f522face0173bb8c8b8f00b6c5147cf"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/video_validation.json",
+      "bytes": 98,
+      "sha256": "ddac3bb9fe3de17f2a3af168d90e14e5276186a60f0410b10129f72271b2be1d"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/qualitative/visualization_manifest.json",
+      "bytes": 7607,
+      "sha256": "2941106c9b1606b3dbce0db867d45c6592efc2bf8b6e6bc0a23848c72c885530"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/smr_metrics.csv",
+      "bytes": 46654,
+      "sha256": "6a7299a0e0b58e9efb09ae76af4b579c365687b314624e33ea7cc6c1c67d8058"
+    },
+    {
+      "path": "results/phase_c2/dog-agility/video_metrics.csv",
+      "bytes": 708,
+      "sha256": "e4ef8fbfca1f08c3c081f886049edd73367826e08c31b6d0f6ddc7c94ab3adf3"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M0/dog-agility/00000.png",
+      "bytes": 2872,
+      "sha256": "24f9e95e19e2e30ac8b6967574c3bf5aa940b1033e21ece7a8fd38ec099c7a94"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M0/dog-agility/00001.png",
+      "bytes": 2608,
+      "sha256": "18bcc20a67aabe78ff4ac7642e6d6143e6a4e48a829971abe346b67c76cc4ce5"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M0/dog-agility/00002.png",
+      "bytes": 2784,
+      "sha256": "1584233d40b883a4956eb02a387289d2f56430979f92d52130e76116de28cb61"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M0/dog-agility/00003.png",
+      "bytes": 2637,
+      "sha256": "12508e263d98104d14cc0628db79278280cf45ec8a830f29924b824dcb238f85"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M0/dog-agility/00004.png",
+      "bytes": 2796,
+      "sha256": "cbb1499c2d1ade828c974db063406f7928c85c1b0efd8f6c8599afd38b41ff7e"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M0/dog-agility/00005.png",
+      "bytes": 2552,
+      "sha256": "a9a2ce6b69257c4cec91d50e9e576b2832b9349e3245981ef741cba3bf2b81e6"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M0/dog-agility/00006.png",
+      "bytes": 2692,
+      "sha256": "52ec8a252a353fce8ff14a00c7f2e9ad9613a6373f0cc5444a8f12ef7f2f5946"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M0/dog-agility/00007.png",
+      "bytes": 2908,
+      "sha256": "8827ca9ea808195087b513065ceada2aed3996338650c8ee6a5ab21775dde585"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M0/dog-agility/00008.png",
+      "bytes": 2895,
+      "sha256": "4e39e6f1019f15553409a178b1c15a2cdbfef44b5ab953059d095b9441cbd254"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M0/dog-agility/00009.png",
+      "bytes": 2957,
+      "sha256": "1e88cd9f8cfbe14cb9817bbe9989ebc2d2535adb37db0434021d691b8c9246f9"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M0/dog-agility/00010.png",
+      "bytes": 3321,
+      "sha256": "1be7aceabbc0e563835bcf900df176c5ce41a7e5bc06e0a35882e052282845f3"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M0/dog-agility/00011.png",
+      "bytes": 3587,
+      "sha256": "044673421a2929ee0db381993b58558f79a4ca3697a7b74982c262a53cacedb3"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M0/dog-agility/00012.png",
+      "bytes": 3713,
+      "sha256": "9c9131344d35ac7486fb2c9122624d83aa8a5cf4bf3185da6cbcbc75e35427a0"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M0/dog-agility/00013.png",
+      "bytes": 3043,
+      "sha256": "b22e2c4098505fd185885bec372943deae657bd9de90b4dd44178ad2f563655a"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M0/dog-agility/00014.png",
+      "bytes": 3298,
+      "sha256": "311b31e4a126e421db4dabbda534bba616446ff5974a4025a17c0dd4f633392a"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M0/dog-agility/00015.png",
+      "bytes": 3365,
+      "sha256": "c340c2c4c4e00a00d88cedd72c044a032dd6ffbe89bfc2d18882d2f8614e1665"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M0/dog-agility/00016.png",
+      "bytes": 3204,
+      "sha256": "e59f7cba11d8676618258a5e130bd2e156960b6a359663b49c784c9193f6d15e"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M0/dog-agility/00017.png",
+      "bytes": 3117,
+      "sha256": "0d8fd603a36928cbbc5761b229c21aec1c3dcded72159adb4e438aeb9fef22c3"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M2/dog-agility/00000.png",
+      "bytes": 2872,
+      "sha256": "24f9e95e19e2e30ac8b6967574c3bf5aa940b1033e21ece7a8fd38ec099c7a94"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M2/dog-agility/00001.png",
+      "bytes": 2608,
+      "sha256": "18bcc20a67aabe78ff4ac7642e6d6143e6a4e48a829971abe346b67c76cc4ce5"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M2/dog-agility/00002.png",
+      "bytes": 2784,
+      "sha256": "1584233d40b883a4956eb02a387289d2f56430979f92d52130e76116de28cb61"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M2/dog-agility/00003.png",
+      "bytes": 2637,
+      "sha256": "12508e263d98104d14cc0628db79278280cf45ec8a830f29924b824dcb238f85"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M2/dog-agility/00004.png",
+      "bytes": 2796,
+      "sha256": "cbb1499c2d1ade828c974db063406f7928c85c1b0efd8f6c8599afd38b41ff7e"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M2/dog-agility/00005.png",
+      "bytes": 2552,
+      "sha256": "a9a2ce6b69257c4cec91d50e9e576b2832b9349e3245981ef741cba3bf2b81e6"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M2/dog-agility/00006.png",
+      "bytes": 2692,
+      "sha256": "52ec8a252a353fce8ff14a00c7f2e9ad9613a6373f0cc5444a8f12ef7f2f5946"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M2/dog-agility/00007.png",
+      "bytes": 2911,
+      "sha256": "32ccc92a6ffa206eba08aaa31d057a9e85bec42bcb2b3019035ffd03cfb6c6ae"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M2/dog-agility/00008.png",
+      "bytes": 2908,
+      "sha256": "0f6f994504a3bc8de076652a86f8684249b35ddc6bed1037b528931fbc393189"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M2/dog-agility/00009.png",
+      "bytes": 2942,
+      "sha256": "45138b7044fbc45dd27b8fdc78e0857b1736ccecde48e352f2f9fa16aa59e56c"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M2/dog-agility/00010.png",
+      "bytes": 3314,
+      "sha256": "d6143e3e3c8e0eab6f5a3e2275004ad99c453a3ba2777cc85cb6cf3193524fbc"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M2/dog-agility/00011.png",
+      "bytes": 3587,
+      "sha256": "b216732294b2b64703392ee07292d2354edc6f64d47e5634c74183ae372cc88f"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M2/dog-agility/00012.png",
+      "bytes": 3699,
+      "sha256": "148ead922fbed0c6ce714196a4d8801a0fcc3899fa1a0d86338edbe86921d855"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M2/dog-agility/00013.png",
+      "bytes": 3053,
+      "sha256": "bba7b404fdacbde17aff01b85715ee59e49b64bb9254fd2835786ba59a09a45f"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M2/dog-agility/00014.png",
+      "bytes": 3315,
+      "sha256": "3b0c3ac72b5b4509073ab88cc39b3ace95693d0407bb115eb53f28c729559c7d"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M2/dog-agility/00015.png",
+      "bytes": 3361,
+      "sha256": "222d6dcd974008834ac8dadb08956363512972b7c4a43cc976ff64fbb2440abb"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M2/dog-agility/00016.png",
+      "bytes": 3223,
+      "sha256": "e6f9c7ea4536d49e4892e2c38448c03ca994bb78686e0917cd7afd8891acc3d3"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/M2/dog-agility/00017.png",
+      "bytes": 3100,
+      "sha256": "a4246a5a498ea760b11dc9e6521ae43cffb400a81fff77a88ebddd5ccbf31fb5"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R0/dog-agility/00000.png",
+      "bytes": 2870,
+      "sha256": "641e2b3307c053ad823b87919e01336a6d73b91a5fcdc61c54e437d5ec72e08e"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R0/dog-agility/00001.png",
+      "bytes": 2604,
+      "sha256": "0f627868782eb8882e0f091d2aeb9381f3aee3b9414bbcb18b9bf8518f9878c1"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R0/dog-agility/00002.png",
+      "bytes": 2778,
+      "sha256": "06c4c7cbf8b1d9b9f6818a6965af962e045f90031286ea2654dba134c9ba18c4"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R0/dog-agility/00003.png",
+      "bytes": 2643,
+      "sha256": "c503683de46866fd7c2b5c2893b1e4288d8e0834315d4e7e312879f39f988f39"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R0/dog-agility/00004.png",
+      "bytes": 2799,
+      "sha256": "cb639c49227a9cf0ec5f5aad93ce0286bde1d7aa9fbbf537ceb38b1e4cc3acff"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R0/dog-agility/00005.png",
+      "bytes": 2546,
+      "sha256": "1a9c76d6fe80ccc48030fa48cdc3852b85ed34d37ec4323b327090400104d178"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R0/dog-agility/00006.png",
+      "bytes": 2676,
+      "sha256": "4d9857367ca221c761a42f8bcc64f6dbdb097e538a917ffa5c85c9b5ebe0908f"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R0/dog-agility/00007.png",
+      "bytes": 2907,
+      "sha256": "50f6336a9c6da2449199dc213c2ba11f6845897a2efecd2f248704bd47cb09b0"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R0/dog-agility/00008.png",
+      "bytes": 2897,
+      "sha256": "a8b909aefb25e63f0c99b7200b44d5e2cd718290e10b7c9ab96ab5a69a29425f"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R0/dog-agility/00009.png",
+      "bytes": 2968,
+      "sha256": "494be33b904df6adbfd914e610fb4cd48565c407c6669a878004eb82995db77b"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R0/dog-agility/00010.png",
+      "bytes": 3337,
+      "sha256": "42c2fb8b00e55a20c205b5ae1436c7b0114838d138d894144f4e895627dbc79d"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R0/dog-agility/00011.png",
+      "bytes": 3590,
+      "sha256": "0a6d491f1bea05fbfa29384152642362c2d7c8fdc71a0f90de813fd86e6859cb"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R0/dog-agility/00012.png",
+      "bytes": 3717,
+      "sha256": "d65d8199792c55906ef15a1a968e286aafe94bfe90b8d65e04e80f6c4dccc926"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R0/dog-agility/00013.png",
+      "bytes": 3041,
+      "sha256": "2e991dcafe5d0ea018eb3b26cdeaa7b2b76091777e5713366e25ff397d2f25b9"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R0/dog-agility/00014.png",
+      "bytes": 3299,
+      "sha256": "2b5560d4598dc82500d23e1961833d7ccd0ca3f1126fdbcf4c21eeb2bea356f4"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R0/dog-agility/00015.png",
+      "bytes": 3356,
+      "sha256": "ade32ba2db750c8aeb091f357862d8ed6120b345f9b3f1d4ca664c115479088e"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R0/dog-agility/00016.png",
+      "bytes": 3212,
+      "sha256": "5f05a11c1e8af54467310188e5193ac872b8a53724fec82efdcfa01e9227cf78"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R0/dog-agility/00017.png",
+      "bytes": 3114,
+      "sha256": "3c0841f8ae69eff606a571b4032781dcb7ae5a0c112c4f8f4bb53f32b75f762b"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R2/dog-agility/00000.png",
+      "bytes": 2870,
+      "sha256": "641e2b3307c053ad823b87919e01336a6d73b91a5fcdc61c54e437d5ec72e08e"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R2/dog-agility/00001.png",
+      "bytes": 2604,
+      "sha256": "0f627868782eb8882e0f091d2aeb9381f3aee3b9414bbcb18b9bf8518f9878c1"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R2/dog-agility/00002.png",
+      "bytes": 2778,
+      "sha256": "06c4c7cbf8b1d9b9f6818a6965af962e045f90031286ea2654dba134c9ba18c4"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R2/dog-agility/00003.png",
+      "bytes": 2643,
+      "sha256": "c503683de46866fd7c2b5c2893b1e4288d8e0834315d4e7e312879f39f988f39"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R2/dog-agility/00004.png",
+      "bytes": 2799,
+      "sha256": "cb639c49227a9cf0ec5f5aad93ce0286bde1d7aa9fbbf537ceb38b1e4cc3acff"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R2/dog-agility/00005.png",
+      "bytes": 2546,
+      "sha256": "1a9c76d6fe80ccc48030fa48cdc3852b85ed34d37ec4323b327090400104d178"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R2/dog-agility/00006.png",
+      "bytes": 2676,
+      "sha256": "4d9857367ca221c761a42f8bcc64f6dbdb097e538a917ffa5c85c9b5ebe0908f"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R2/dog-agility/00007.png",
+      "bytes": 2912,
+      "sha256": "f542ac3128bc69cc11b319ac1584e2ffc23f7b8e442136f3a50045b1eaa9514d"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R2/dog-agility/00008.png",
+      "bytes": 2911,
+      "sha256": "f540f23f177320c0a3063121967e4f28fc503b8c9140edea38ba1ce9c9729e0b"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R2/dog-agility/00009.png",
+      "bytes": 2964,
+      "sha256": "04d8fb1c94fd0c5dba0a22f6b4563f8d8fe685b51df586f26ab35dcc2456b043"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R2/dog-agility/00010.png",
+      "bytes": 3318,
+      "sha256": "b65e89e2d804fc28098fe7364ed97ff124c43d4b781fe890f6324a55836f5205"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R2/dog-agility/00011.png",
+      "bytes": 3592,
+      "sha256": "a61259b6c33c39fdaf864bada8ce06f9114820b65ad3c856e55263c2082da9bf"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R2/dog-agility/00012.png",
+      "bytes": 3714,
+      "sha256": "ab6190b2cf7c246b925e08b6ccd8e91ce8511240d2c2ffdc9b8ebbfb6c3286b7"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R2/dog-agility/00013.png",
+      "bytes": 3050,
+      "sha256": "32cbc0b8531062cf9d9dea63af2460cecc61eb482f1422a00bd32f589b1aff59"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R2/dog-agility/00014.png",
+      "bytes": 3315,
+      "sha256": "3c17c17aed046a68ca2cae0b6dbe76c4121292fafd32070debbd3d225c9e085c"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R2/dog-agility/00015.png",
+      "bytes": 3365,
+      "sha256": "faa44f8ba0a0bba247b7e5c6698b69e31e221d6aa290f7bd7507686d99d0c9ce"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R2/dog-agility/00016.png",
+      "bytes": 3211,
+      "sha256": "a24f7c18423635397f6db9cfd8d4097f7185bac63d77acca659e2a85fa186ac3"
+    },
+    {
+      "path": "results/phase_c2/predictions/dog-agility/R2/dog-agility/00017.png",
+      "bytes": 3113,
+      "sha256": "dec73064ea0b7d9eb124f40e06d637eaae217a7e27f0805ef42959854497664d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F00_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "4657e33bae135166dc69ce2ec22c59afd5c931bfe6ba22d53ced8b7774457e2a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F00_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "b72235cb71304e26cb9f5020b16eb6640561ca459467f7c5ef7372ef484f8da9"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F00_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "84e952ae70347909dcd1c7d28300abe6fe6ccfd53772cfc7f3d530f19f3c244b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F00_object_score.bin",
+      "bytes": 4,
+      "sha256": "80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F01_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "0c3375beb5401a7241beb59b8a7525a5930da5ed2b2955156983f1de0309a575"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F01_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "3dbda6bd7638ff273ca63b1032a3707bba055781a49a4d257254f83860536869"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F01_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "73c48424a21d0ae6bdcf8aeb3e9974b027db8546e97b91d513208066f9e5ea82"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F01_object_score.bin",
+      "bytes": 4,
+      "sha256": "750761f8f9f150a4f54f4753d9d099aaf5bd85e5f52c97294d778411b6b2dfc3"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F02_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "89d3c2cc9c1ebce8357f739ef221a55c4f9fae4db4a2d8a8764a1c7262e0090d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F02_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "c610b3b81c00e1624980a4e725829ba7ce85e2051badcca4bd533ed84fa60c5a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F02_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "116dc9436ea69b454a399c4978c5720c906c89a8f8113e82fb886e26ae4ed670"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F02_object_score.bin",
+      "bytes": 4,
+      "sha256": "1c2d4eb380dcb6606fcd708c37aeb9c0078e40c0dd1a6f139101582a339ccf87"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F02_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "1faf0445419bc2c95571391af8c9fea003e72228fd66fd966617c91a8c75da6d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F02_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "3ffebad71d5b4801d777d1c1b15cf3577c9b123acbcfdc9561ba69d65f87f1fa"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F02_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "179237d70b82ccd7cf368e2214590994af48700cb6d2cfa23f9c9b52f32e6030"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F02_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "4a3ad71b5584fcc0d4f422612d4089dfd1b2e828d4ac1cf8df0c5ec9cb205711"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F02_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "a8c51b0c3ab68e947b52eb58d99af12c556137cfd8da86fc2888593b99e8ce87"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F02_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "e711c08a05a092be5a1212e05074e4a943e371d08fc08ba7c1431db5f3fcc614"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F02_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "280ebd663b1d03f5f8a0f7eb5bb3c012f610ee0ddc9afe73afe9edb1e7521d8a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F02_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "75a24f26e10e514495302b1d95f4d086cd2a691fc74742e930ac249f8cc742e2"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F03_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "3ecd32d2dac229493d5b66c50403420aecac37bc14b1b6e9f35d5e73fe854fad"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F03_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "4b3e9d0d11adac851566924e85a784eb00f925071faf6783e0b7600fdad777ad"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F03_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "44a22b32defd3c0fc66ad80bc358dbe763ab53849f7b0a3b021db1bc722fdf44"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F03_object_score.bin",
+      "bytes": 4,
+      "sha256": "c4c5f71c8c349f04a3cf53fce10b191d39125b830fe7b1275873f934ffa8f1d1"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F03_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "7a23c83145e8a647d8c3595edd8e6c4abd28f8c92ee09fec940c856eca6d57bd"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F03_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "c26bba97c217da14392ac78a6131e01deab55ed9ba13696fafa5ef74e40ae899"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F03_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "87801aad3680e32c1d2af1dea2104c354f2f082035452c7befa4cddc142a0102"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F03_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "9990f39c0c9c1e15ec7bf233378f70407ee8bfb885c712e3b8df521982490b4e"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F03_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "21ce36d70ec04c73552827372aec8be85c87caef9fe4d2c1a1f43b5574bb5a1f"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F03_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "558e2c35644d29002580733eb010bab9c38bcb2ce28b1a0ab49a16b5313d3809"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F03_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "6012064620fb3d4797979668afa39af88af4c4f4bca4a85dfb56be06dc066848"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F03_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "a613fdd06e678565a60f5091fe78187b7a25a06908c0272f7faa54f381f1d8c0"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F04_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "3f13805d960311651dde68acce8e71d5c16678df2fbfe99c8f030e75ddfe0df1"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F04_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "da9a63f2e181001c92470dea3326d6d0da96ee679145630602aacc47e8b7f8dc"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F04_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "623dcceaf7cd23472d691ecff340c934a1fa127ceb18745d2f115ed5102a3dc6"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F04_object_score.bin",
+      "bytes": 4,
+      "sha256": "99839160fef91ba662912e50a5d99794ac3ba2ac7ef759e608dea8e59ad8e46b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F04_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "81bfa105318ea701dd855fdbc0f8afcf0940f7c8a7d77c240a0b8462444468ec"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F04_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "9caa48e0f8c6fde661f193cc6de94450110fa7f22b86ac138e71fa2b81360b31"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F04_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "efca51c04e8446002a91cddb28d9ec0520191ad650a07c9b3cf26bcb11c4452c"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F04_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "d567ec9f9ba1ee5be973bd7217673a6aa8120f57cee71b19dbb9d6de15714907"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F04_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "2e4d84381c757db2eea7546c06f8ef37f11fc9a6b491c347bf84a0ab699c52e5"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F04_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "ea00314aa263e0b5e098f74d62ec66b895780646948fbf81c93e0e2277a4f4a3"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F04_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "8a6af3c3276776ffef6407d5f6c64378e1d1b37cc6098045eba8c7b5fdb6f4dd"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F04_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "3ab1dd3642ff8b45a6c91e3fa4c7b3b2bb12eca11a6ef77644a5d9dfb9a3f55b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F05_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "44ba23c8bdeaa5b214f234b92485a999171b7fa0646e9adf6cd0c1a2530819cb"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F05_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "88ae1465a260d51371845f2d8941244c9ad0a5daf03435f8ad9235bac3a25778"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F05_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "5d47aead173b915050a5cd9b8363d42f44da0d78b6c6fe4fcf6d2127d5e0287b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F05_object_score.bin",
+      "bytes": 4,
+      "sha256": "8a291fb9f669a110c0070086852f14036342e3e0833d82b11185303a5d66b4e1"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F05_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "e1312cb13066311d0128aa7b61d83c5fa17210afaf91e3e808b414f8233f4666"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F05_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "7e9ff909a2c5e611ac6b3f625c406e09d3cf5b3162ff17f7e7bf7aafd732251f"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F05_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "3da25944e9ece11858513b369ebf452a1543069dcc288206bb9ed2c5804bbab7"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F05_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "a4ca0247ad2064d9cf1cbf2158c77b24c459465f2fd6e8ae8cac81988adbd8fa"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F05_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "55cd0fee82485452f510eefcf212378035446737cc48ce9e5a7105cea72b027d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F05_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "61c06b3e1704116f016e02497179b313613d74d4ba495535fad5d2f3bcc53486"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F05_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "5f305081713878a91fe4da479b30d5bc62c1993f883779bb1ca9e161de2b3d9b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F05_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "6d28bbb707e1ffeb999fab14f9a3857c8a97ee8efff67776f171760986d02f72"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F06_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "42f2eec1ce55b64a16efa17b5749b7b8ed443a2397497eabf73a2b04c30281a5"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F06_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "b66ddef95d0bede2c6c10e0fa833def0b07d3bc2679048d18559c96d2672b099"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F06_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "74d139cd037b4dc984679f5e01aabdfcffee660deca160dc30757b528f650c45"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F06_object_score.bin",
+      "bytes": 4,
+      "sha256": "82e545f4d744fac35fddd20cca39a556e41c57cf0c0abf5b4c7dd36ddcbd31c2"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F06_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "eeb861f899f1378fbe0a0e55dd26990ca9abe8bdfbb01b3d8fc83e486cd4647b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F06_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "92389ef2485b536aabfecf158232ef978058e0668823466d949fadfed7b22ed0"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F06_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "c6810b6d4582d2428039fe4f2cf0979f1d5400fd87d7627cdd5d32489e71c35f"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F06_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "ca9a78d93039d6a4b5124b1890eccd134996b7274789fb36a52a603729f9e67e"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F06_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "8de047ae30f7450096c6edb5b14be893b09ae6998c467a3d89b3def785253a51"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F06_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "0b78b2d5014b2dd9cabfbf72cf7282ca98d7f6ce4d69360b1f47d49255421c34"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F06_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "f80e2ded939241f0585d157e053a8eaa18d8fabb11a64edafb946bc387eefe34"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F06_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "1703980e53230df2b5bc0a4e696876dfbabd1aaaf23beeccdb60c408c7e05004"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F07_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "4889c0ae7aa62cc52b6c0bf5bd953347116c9b2fb702580e14183a264703d285"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F07_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "1d53d83f42cdc177489d7e11bb445666698edabaa6cc4aa0c8be55a0cbdf77dd"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F07_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "2efaca7018ccd21a5d80d7e2e77b304c66cdcba539a466b1d387593eee428bf7"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F07_object_score.bin",
+      "bytes": 4,
+      "sha256": "b41e96c3d2292f4c41da94cc26a3ecf3739add4dcac9add1785c75de05ada299"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F07_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "39e30c9cc5f3a6d8e84fa360a0388a3a0d9846e9f93b31f308d1929938f2c72a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F07_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "d49d1828c5293039894d1fa23fd57097b82c3de800f4587439ffd72e2a88cadc"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F07_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "daaec1c0cf3b47f282d8b81c74da7e3527f447a03e446ca912af4fc0c5f4ad91"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F07_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "79e9d5f347fb88bd015b0562d9abd79ae03c0d70956afce559732ce68b7c5281"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F07_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "6b87a312cf713d872bac8cac9a2e086c07cc60f21020e8f817346880be7739e2"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F07_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "0aecf4d666696afe3289962ede416c4d7a1ee6a929e5d56e57807aa745940c73"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F07_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "37f89ade48f281434785feb14819f79db2553469fe5cbe38ea657b6fcc580944"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F07_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "8e3bede126d05c6a56cb8be7ef39a05a0daef52b4d4adb638543271b92f3b517"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F08_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "b54f136f42207b47856eb4cc23e5b3124175c5a834f98c34b8b4fc92679cbaa4"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F08_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "5fc2f4968f9e8a0f6b474795e1ec166631ad4a96d38d16edc2e88537be14940b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F08_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "8e2417a07506d5b191f966b59d59a2ce835d29a73d9b3d494aac4a53f7d1cd22"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F08_object_score.bin",
+      "bytes": 4,
+      "sha256": "ba9df49dbc61d9778bcd96e545d2cddbb62b460922e085f0b0e663bd3c41fbce"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F08_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "ae2b6f2c699db756f956bd9e44d3d59c013f5d890e763ffe0c3152dd7ac7d399"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F08_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "5f9e9772be414c67f87af5e26dd8c20a83825969909f890e928203c52cfa76bf"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F08_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "d5abd7efd07100f954177a6346a03453ca740c20350bb86aabf0cefc018e3043"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F08_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "e5267656071b79f879859db63b8f976b88c8deb200673292a50be392bee10f28"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F08_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "5abc42a0381227b2e68135ece042abc670d4ce604cfacebbe3bd88f824915998"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F08_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "3fedb46d924716dcfab5dc3a5fe0bb0633db5db2fdc6e680057e972d3d6cc1cf"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F08_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "f6044d23de1a3c1fc950a735de9ab9653b564526d5547436d8b6f2c9daa4f895"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F08_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "a760a21332aeebcbf75a0fe50f77c46f8462350b5a005098974454cdef1d2a14"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F09_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "8824fffb47c8a96db7a9259bc1632f8de1ce99874e91743de6cb076421cc400a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F09_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "339eb42ac19d5236bf048865bd2fd8250342b7028af8ec1176a8d824ba311fb3"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F09_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "0bb0e1f409fa6b6846891607774c786fb92f9b78a0a2965c47da93e6ebdb9079"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F09_object_score.bin",
+      "bytes": 4,
+      "sha256": "16d27063cc0178c6e0b385e3be441d5b85a74e6649a848e5d53c3dcc3724dcea"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F09_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "3ce3fb0c3597355baaab05df799aff77a404c65ac9905af584ce2e8204ffea0d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F09_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "cfeaa0bd4f92783d6e349bd925649c46d1817792ca660d35f3f89c8243736903"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F09_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "57c721f1634522b409054667e1a9cdcd8720c03117c04d79a169bc17912fbd17"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F09_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "f66b25e5dc88aee45153abf7c2bf1118025f4213bb530a92ddde1193a14f6217"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F09_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "008a62ff04987fb21af72c31514de5f3ee40f27165d8829eafecbda8cdd5df33"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F09_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "2ad0e33e8d5edd3030e2abc3acb0116ac60a58bafd4791532c5926d0923a7117"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F09_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "ff01baca45d6312fa4d3d18d505422474080ca2d73c4e421eff7eb46a03d2e5f"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F09_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "d9fd2c6bf99e345c333cf64318c4a26c2d3d1a932225dc3de94e219854cc90ab"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F10_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "7c22fe24689ab455b415f5f9b8501d69e689b201e78eaed6d44762ea11792d6f"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F10_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "6298ff8cd931e88d5877bd14fa0aa51b5fa284e4a7a626d440f34a4dfc4b15c7"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F10_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "c713fc3d42d95d82a84cc5f34d9c7e034ae39c252f63c1a2d1b85ceb410b9ba6"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F10_object_score.bin",
+      "bytes": 4,
+      "sha256": "eb2238fc34cd90eece6140774b665989b08c63b366fc5720b68d6dfef09e93ba"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F10_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "bab078b970c5dbef9d0c7c27d88034445464a604648454e4e6048120590ed38e"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F10_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "f19f82ad7dc34fa7d7640a9416b849d3082c77d1e2beed2c2cdf65a93e35897a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F10_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "f5fca56d48e341d2196ea7329aeedc3c1df161cf01c81d3ea34a35e75bace646"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F10_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "f6ae6729bc6099c76a43bc64d9d80b5aec10fa4169febc90757c9aab7a9a05cf"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F10_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "343b414b01330c054f8ee0d1e0aca00493342c4b865100c60012ff5440adf54a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F10_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "632c93dd5629893ce46dab5feb2aa1ea87046286a9347910fac7a18d5bd5d8b7"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F10_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "848d5a61c731ed217d0ead2be87c8e55f5ac8a008feb3b719b581e8128c3812c"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F10_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "cde7b51089df23f5d805f45e96efb822f19bce6bbdedb81bbfd09e6ada345cdc"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F11_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "0fff1c1ef4526a09a98e89c8b4b38a594538817a5779d19601463d053c61c189"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F11_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "59e7aaa17da0042465501e3ce1504c4457a70c500b30376233882a9f7a704066"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F11_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "acc9f9896c4bed122d66a4ede73c65934dab532fe3842d3d443d43dc9d298b90"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F11_object_score.bin",
+      "bytes": 4,
+      "sha256": "fb0775fd5e105bab991a482fc18d00176b7aa2bf39538286690172641375490b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F11_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "4dbc9200d67dea34049957e31833a14d1e4c2549289c20b5ed2710415450eb12"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F11_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "3ef938652d5de6b79f1273a639683de0872e55a61b7f5cbbde6b283b649bdce6"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F11_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "c0d1746193fc5700918eb0b659953962890053b94988725f00ed13ca561a8d31"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F11_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "75796294a2670d83a5a5601ee1290fccb38513d02d60859c0425aa8a6b875e6d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F11_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "872cb583ab26aa53df05235a283871f68305e3012ad94cee93829d653f60e5b4"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F11_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "ed21bc17d016309d7a61eda50861af525318673d087e1c630254db2bf383ec51"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F11_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "098596b6901ff6cdd787ed595d82cea147a40f4ed5fdd01fbf9a7b437584e4b4"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F11_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "7e68468d3a680cde774f06869fbeaad2fa4b96c029854f2df5caeaa31e125199"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F12_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "4c22c76c5c876a66740df9b871d5916f5175a5611e95c9929a5673e9b4351860"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F12_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "abb3b3968367e7fb3ca28abeef0a4eb5413cf2a9e46c272b31bf27474846b423"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F12_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "402554446c5f1d86391bf0bc21c4ae777ffe6e11a1efac8ed5f8b74993f38680"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F12_object_score.bin",
+      "bytes": 4,
+      "sha256": "047a69e414e8697894cf09e984cef30f4bebd2dbedb9b4d0361876fff7d8720e"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F12_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "c0ac081412a98ce6d9169bab546733d901c88f0ab14852b097fed657e0d4e38c"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F12_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "4fdf9992df0819d5df66080db8c1a1397dc51e0ae40a4ae1c07ae938a2905dec"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F12_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "f2276ba6b6b98a39ce0c6759b8b55034bff2e81e6b23421c082c2db785f4f9f4"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F12_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "4ed471ee377486cf526175f64fabd3694cdecbb2215a0f6b178ba1b966c3284f"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F12_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "70e9e63c617623fcfece245c93b3569fb2a6f164f3e8747ee81d0e0064c6447b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F12_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "37d569b3124eb6813e2c5eb0f2fc0692f3c98060f82d9504c55022b9cbf45a8b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F12_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "cbf1cd930fba7eae910c62b6e5d2a813a16ec0bc72515b7826588428e54513a3"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F12_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "e98600135bfed23778687025d3308c8a9f6f40717e6b9d8bcfd7d5bb7689a7b6"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F13_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "5dd93adca50be056a5709657022d786eae3f31c904f77ec0f8e686c52a302f5a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F13_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "9470c087f1c8781a109c436e45743f826b410577897b6978f9bcef0ae196c70f"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F13_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "5eaba2c1f7d64c4b552e4f01023e8980d844ab365640048ab13d8d33052bd186"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F13_object_score.bin",
+      "bytes": 4,
+      "sha256": "724e0bdfcde851c980e40f8d55f80fc494bf611ed5801416411668dff6792c71"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F13_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "012a57ace0d68e9ac90ac113ed0bf940a9f6cc38677f380df56c8b32f535a16d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F13_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "3341b743750b3cdd4caea1964e729a63a686dad759b994f0a70612f58511bc80"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F13_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "50724d96d112b4fad5b7a3ab8c899503aa2a5f159fffcc74636261f266865619"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F13_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "19d458d7dfe23c32e4a230ec6ee05729e3239684fedc73048cd621be49bd668d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F13_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "8a5e6a12c0f62f7e0162b15e133424189f1b78f5fa5938d48e465b2b7577bfe8"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F13_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "9b13e388e766ad0c5a09bf33a6ebbd39a26fbc635be964e4cab33c014755933b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F13_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "c3a796222fce0bfd59ab4a30b6ff215afd9f9902187a2b33f2f61e787a9a0d04"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F13_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "e672af456cd0b08dd9b2104a551b0eb81d81573c181c271084c750bd104cae70"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F14_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "c1822c072022f8fc66d4e44616a92ad37bb951b0e94a9a6f9854ad144d8a8716"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F14_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "3feacd2d8cd195e5660bd62d104fdcb87fdd5e720bcaf689ddbed802e60b26ae"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F14_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "3bdc73003e81b37a7f8ef35a1ae58da4769771d34060f1b6384488bbeabdfbcd"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F14_object_score.bin",
+      "bytes": 4,
+      "sha256": "fa864df8cb5341c92a552b2001b669f91330b82d410342febf045ad96972e2b7"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F14_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "00e205ea8494788d0d0bd5b9c6e4ea4c6f924ce36c17902885cc954c04ba093a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F14_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "54579d3b2de29ac2e76fa19ab4ee46da88f998250fdd7f734713277296eda79a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F14_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "2d324ba6a25499d9414e8d7e7768196328866ba79516a4a2340be9eea6eb0c26"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F14_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "f0146860fa2615d63bcce30eed882b165cd2baf33b3acd7373df93456dc26de7"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F14_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "e1dc105d74359028cca6a6ddf8fce420f9ba50695e5543610520c36bf096b213"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F14_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "7f9fe159f3e395581a81e6b11a6b9f0f0c1f5d0a35e6daddc7cf61a81e787f88"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F14_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "9dda486a2a5a15700befc5666f5435c950a881b2e298e0faeeab3af34a9a5b7e"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F14_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "ec45a1484e8a6af8df8063905434b4756ed3df0899ff143454b9da800ea8ec7c"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F15_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "396603b81df0e9cba188059ba77a49dea54d174343b2213ae791f9ba237da10c"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F15_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "dad5d132bfe85c5bfabca0709c92fcfff1041ad683d3ac9acb546062a9fd86b5"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F15_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "3d526dac4c4463ee46f9b0a013bc912a88ecdc1380a43d4ca41f157ebe1e0825"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F15_object_score.bin",
+      "bytes": 4,
+      "sha256": "e1c537d27cf7436cb50174fa41a6457173ce70b671daddaf2d146b4f26ca556c"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F15_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "4f884511a64e47afeab3840dddc473be296cbd911e792ecc7405945ed609ee00"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F15_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "7aae405017f8df134e77c6149b5d9dbef67b515e97356e9634b249a2766dbb14"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F15_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "a6c1be95e85a82786d2750677619c664a98b5c14bb430bc045ef81eef1bac91d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F15_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "6052dad26633c72142cec2ec5100fe76a45a859bc7d6fe0bc8a8803fc1b97d2c"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F15_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "388f4e32ed78710c45489efbf17eb7cdb1b88c5d17f44f991945657133c117c1"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F15_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "895f0590735a9ff7e9ed93b9d5f44bc644e9c3774ac97760f04de2c70a8aa0b8"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F15_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "ff0fc96359ed3dcc06484e264593012025620af434d2a0a190fce5b212a3e3dc"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F15_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "fd261ff1ea128e6c9739f46987edf544ab6b369255bff56321b67c01de0084e8"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F16_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "53b2c0adee0f417a825c81a6f42bd568c5eac213b37c9c5d97ef74509a8dc57a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F16_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "2f658611d91b3f3400056736182d61861f54bce35962cc5b596873d5d036b7f1"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F16_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "ac9e3e90682fe7f378e8a5d3cda58607db3badd44a2309674f5b93bea466f90e"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F16_object_score.bin",
+      "bytes": 4,
+      "sha256": "a24f2efca27b15e1875de422a21d6c02d11a1791729b725727023dba515fbdf8"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F16_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "79cd16db6cba1ab8584688ae741e618c49a6bbf4da0b7755c0ef9614aec67ab9"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F16_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "6cf89bd0803eba5d26ff41d99feee17af265c9c08047dc61251ec1202590928b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F16_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "ddda61182a779944273f1dd2231b9a8a78709d46cd09f0fd42ae10fde8c388cb"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F16_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "18215c9c0a50c4f7d4c2932b739b6e4e9f545d5ddbd9499cbc760bde283fb732"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F16_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "355e116ad16f2d4e5eb8125cc9b45d738d6f33da197eb86521ee17f6491796bd"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F16_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "b89023b0d2aecfef652a31f6471aa9c0a331856439ce719b17e542d58ff994c2"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F16_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "568d724895b104313a49bfd045a074ed76072dba169397b34a3446d4ae369f05"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F16_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "32d81d5b5adb837045e693397f4e5f4962303cbc0c20e78767d3d5df840b33ac"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F17_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "561c8ce69deef25f3d61f2a5ba665e20cf40fd49b9eb2260a1d340897e46978b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F17_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "58b83024e3e4839f00a0ba20a84e4d4585f992bdc870bed1059c4319a11dc8bd"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F17_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "6c39be8f54ff2d2bba9ccca567b3bfaa1fd571650221d6d01337ee33daa81c53"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F17_object_score.bin",
+      "bytes": 4,
+      "sha256": "b729e953a6803d3f8a79687b1ea7a0f0caeb9d40d22d69105bb495b3f2aae876"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F17_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "7bce5840067e4bacbb714c5a1a5159dad42bbc0cae15f384616ab998030dcbb3"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F17_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "f41202787510dd51a8fd35d2b7c74d528cf90079ad5cf98cd8c5780b3b2f753f"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F17_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "17c8d488af892b38e6347ee02e1f33bfe3a13b13320e398e4dc82e99b695d64f"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F17_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "25b43bf10db0bf68fba2d3a163f4e6098f679fe91311b3a8bde452e093de1945"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F17_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "014401b800bf5b0c1d2e176430cd9947c9a9d89f4b27e98df51b80018c506b7e"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F17_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "bc87fbdb4f8094dc5f1e426a64401afcee47943b94075e90fa0dbabd43ea04c8"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F17_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "20bce3810a8c9575532d210046e037bba86b888b702751a1b3cadb2f1c4e82d7"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/diag_F17_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "3ff07647bab36fa8ae68273873204a4208d6f279f0d812ed21d79047d86e5581"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/probe.txt",
+      "bytes": 57,
+      "sha256": "208b400f277a3c2280b897c38d6df623a9ee108e453f50f2386e1bb5808e7245"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/samples.csv",
+      "bytes": 832,
+      "sha256": "6e5319a6630fa733dd2f3f7f0e81417146f13f88011d4e94344e2a6bfa67d679"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m0/video_report.txt",
+      "bytes": 42559,
+      "sha256": "cceda12bacc829ff344f07973a7ca5996adfaf72b7b94236fa81d1feb21530b0"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F00_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "4657e33bae135166dc69ce2ec22c59afd5c931bfe6ba22d53ced8b7774457e2a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F00_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "b72235cb71304e26cb9f5020b16eb6640561ca459467f7c5ef7372ef484f8da9"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F00_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "84e952ae70347909dcd1c7d28300abe6fe6ccfd53772cfc7f3d530f19f3c244b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F00_object_score.bin",
+      "bytes": 4,
+      "sha256": "80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F01_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "0c3375beb5401a7241beb59b8a7525a5930da5ed2b2955156983f1de0309a575"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F01_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "3dbda6bd7638ff273ca63b1032a3707bba055781a49a4d257254f83860536869"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F01_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "73c48424a21d0ae6bdcf8aeb3e9974b027db8546e97b91d513208066f9e5ea82"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F01_object_score.bin",
+      "bytes": 4,
+      "sha256": "750761f8f9f150a4f54f4753d9d099aaf5bd85e5f52c97294d778411b6b2dfc3"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F02_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "89d3c2cc9c1ebce8357f739ef221a55c4f9fae4db4a2d8a8764a1c7262e0090d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F02_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "c610b3b81c00e1624980a4e725829ba7ce85e2051badcca4bd533ed84fa60c5a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F02_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "116dc9436ea69b454a399c4978c5720c906c89a8f8113e82fb886e26ae4ed670"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F02_object_score.bin",
+      "bytes": 4,
+      "sha256": "1c2d4eb380dcb6606fcd708c37aeb9c0078e40c0dd1a6f139101582a339ccf87"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F02_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "1faf0445419bc2c95571391af8c9fea003e72228fd66fd966617c91a8c75da6d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F02_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "3ffebad71d5b4801d777d1c1b15cf3577c9b123acbcfdc9561ba69d65f87f1fa"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F02_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "179237d70b82ccd7cf368e2214590994af48700cb6d2cfa23f9c9b52f32e6030"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F02_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "4a3ad71b5584fcc0d4f422612d4089dfd1b2e828d4ac1cf8df0c5ec9cb205711"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F02_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "a8c51b0c3ab68e947b52eb58d99af12c556137cfd8da86fc2888593b99e8ce87"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F02_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "e711c08a05a092be5a1212e05074e4a943e371d08fc08ba7c1431db5f3fcc614"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F02_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "280ebd663b1d03f5f8a0f7eb5bb3c012f610ee0ddc9afe73afe9edb1e7521d8a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F02_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "75a24f26e10e514495302b1d95f4d086cd2a691fc74742e930ac249f8cc742e2"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F03_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "3ecd32d2dac229493d5b66c50403420aecac37bc14b1b6e9f35d5e73fe854fad"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F03_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "4b3e9d0d11adac851566924e85a784eb00f925071faf6783e0b7600fdad777ad"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F03_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "44a22b32defd3c0fc66ad80bc358dbe763ab53849f7b0a3b021db1bc722fdf44"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F03_object_score.bin",
+      "bytes": 4,
+      "sha256": "c4c5f71c8c349f04a3cf53fce10b191d39125b830fe7b1275873f934ffa8f1d1"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F03_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "7a23c83145e8a647d8c3595edd8e6c4abd28f8c92ee09fec940c856eca6d57bd"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F03_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "c26bba97c217da14392ac78a6131e01deab55ed9ba13696fafa5ef74e40ae899"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F03_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "87801aad3680e32c1d2af1dea2104c354f2f082035452c7befa4cddc142a0102"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F03_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "9990f39c0c9c1e15ec7bf233378f70407ee8bfb885c712e3b8df521982490b4e"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F03_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "21ce36d70ec04c73552827372aec8be85c87caef9fe4d2c1a1f43b5574bb5a1f"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F03_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "558e2c35644d29002580733eb010bab9c38bcb2ce28b1a0ab49a16b5313d3809"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F03_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "6012064620fb3d4797979668afa39af88af4c4f4bca4a85dfb56be06dc066848"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F03_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "a613fdd06e678565a60f5091fe78187b7a25a06908c0272f7faa54f381f1d8c0"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F04_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "3f13805d960311651dde68acce8e71d5c16678df2fbfe99c8f030e75ddfe0df1"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F04_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "da9a63f2e181001c92470dea3326d6d0da96ee679145630602aacc47e8b7f8dc"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F04_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "623dcceaf7cd23472d691ecff340c934a1fa127ceb18745d2f115ed5102a3dc6"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F04_object_score.bin",
+      "bytes": 4,
+      "sha256": "99839160fef91ba662912e50a5d99794ac3ba2ac7ef759e608dea8e59ad8e46b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F04_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "81bfa105318ea701dd855fdbc0f8afcf0940f7c8a7d77c240a0b8462444468ec"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F04_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "9caa48e0f8c6fde661f193cc6de94450110fa7f22b86ac138e71fa2b81360b31"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F04_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "efca51c04e8446002a91cddb28d9ec0520191ad650a07c9b3cf26bcb11c4452c"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F04_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "d567ec9f9ba1ee5be973bd7217673a6aa8120f57cee71b19dbb9d6de15714907"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F04_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "2e4d84381c757db2eea7546c06f8ef37f11fc9a6b491c347bf84a0ab699c52e5"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F04_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "ea00314aa263e0b5e098f74d62ec66b895780646948fbf81c93e0e2277a4f4a3"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F04_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "8a6af3c3276776ffef6407d5f6c64378e1d1b37cc6098045eba8c7b5fdb6f4dd"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F04_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "3ab1dd3642ff8b45a6c91e3fa4c7b3b2bb12eca11a6ef77644a5d9dfb9a3f55b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F05_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "44ba23c8bdeaa5b214f234b92485a999171b7fa0646e9adf6cd0c1a2530819cb"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F05_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "88ae1465a260d51371845f2d8941244c9ad0a5daf03435f8ad9235bac3a25778"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F05_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "5d47aead173b915050a5cd9b8363d42f44da0d78b6c6fe4fcf6d2127d5e0287b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F05_object_score.bin",
+      "bytes": 4,
+      "sha256": "8a291fb9f669a110c0070086852f14036342e3e0833d82b11185303a5d66b4e1"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F05_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "e1312cb13066311d0128aa7b61d83c5fa17210afaf91e3e808b414f8233f4666"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F05_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "7e9ff909a2c5e611ac6b3f625c406e09d3cf5b3162ff17f7e7bf7aafd732251f"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F05_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "3da25944e9ece11858513b369ebf452a1543069dcc288206bb9ed2c5804bbab7"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F05_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "a4ca0247ad2064d9cf1cbf2158c77b24c459465f2fd6e8ae8cac81988adbd8fa"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F05_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "55cd0fee82485452f510eefcf212378035446737cc48ce9e5a7105cea72b027d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F05_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "61c06b3e1704116f016e02497179b313613d74d4ba495535fad5d2f3bcc53486"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F05_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "5f305081713878a91fe4da479b30d5bc62c1993f883779bb1ca9e161de2b3d9b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F05_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "6d28bbb707e1ffeb999fab14f9a3857c8a97ee8efff67776f171760986d02f72"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F06_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "42f2eec1ce55b64a16efa17b5749b7b8ed443a2397497eabf73a2b04c30281a5"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F06_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "b66ddef95d0bede2c6c10e0fa833def0b07d3bc2679048d18559c96d2672b099"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F06_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "74d139cd037b4dc984679f5e01aabdfcffee660deca160dc30757b528f650c45"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F06_object_score.bin",
+      "bytes": 4,
+      "sha256": "82e545f4d744fac35fddd20cca39a556e41c57cf0c0abf5b4c7dd36ddcbd31c2"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F06_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "eeb861f899f1378fbe0a0e55dd26990ca9abe8bdfbb01b3d8fc83e486cd4647b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F06_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "92389ef2485b536aabfecf158232ef978058e0668823466d949fadfed7b22ed0"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F06_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "c6810b6d4582d2428039fe4f2cf0979f1d5400fd87d7627cdd5d32489e71c35f"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F06_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "ca9a78d93039d6a4b5124b1890eccd134996b7274789fb36a52a603729f9e67e"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F06_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "8de047ae30f7450096c6edb5b14be893b09ae6998c467a3d89b3def785253a51"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F06_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "0b78b2d5014b2dd9cabfbf72cf7282ca98d7f6ce4d69360b1f47d49255421c34"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F06_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "f80e2ded939241f0585d157e053a8eaa18d8fabb11a64edafb946bc387eefe34"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F06_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "1703980e53230df2b5bc0a4e696876dfbabd1aaaf23beeccdb60c408c7e05004"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_block_ids0.bin",
+      "bytes": 1024,
+      "sha256": "87cdbe0805d11f8bace0bf19c58dd631022ec8568bbb5ba97bb97bad8ae08324"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_block_ids1.bin",
+      "bytes": 1024,
+      "sha256": "bd7a06225a7bae1e9ff1422e856517192040a1d1fbe07c3ec3d78bba44ce17fd"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_block_ids2.bin",
+      "bytes": 1024,
+      "sha256": "52eaa814211cf1b6c811d4f247d27bc0cb84ae116493bcb50538ff0729f0739d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_block_ids3.bin",
+      "bytes": 1024,
+      "sha256": "2bab916829b993f504070d6a0ae13621df984c46d1e8711a432430cecc3e2e2a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_block_scores0.bin",
+      "bytes": 1024,
+      "sha256": "ad2e975d20ba09392d91f8cb4e8fdf8e50f10d702c6061da4e1c889207bbefb5"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_block_scores1.bin",
+      "bytes": 1024,
+      "sha256": "2f095643398de242a5f4fc503b9696b6eb4d575514c0ceefa1f5b086f6ed8048"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_block_scores2.bin",
+      "bytes": 1024,
+      "sha256": "76bc2b030b7715e2f6d7d88bf9f923e925ddf421e24a82c3d015efef48cd1a80"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_block_scores3.bin",
+      "bytes": 1024,
+      "sha256": "a75889460ba535c59e0de4aec4589e67bbbdc5b2425b8ea479cf7d6f8e0a4d05"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "504eff8a5356baa44c63ef209bbd68748078868477ddf47ca7f890a379f523ed"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "85409c3e033eced6e5a7b91badc04474f77132882cc10c592e8721162a1cf105"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "abc0eb09801fa5189ff4d3add461d44db61b87f3c8ac6e2832094b5b2c02890d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_object_score.bin",
+      "bytes": 4,
+      "sha256": "a793bce6afe91f10f929a133b3731f2625fccf5708902b7fdb142e8d107bbf33"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "39e30c9cc5f3a6d8e84fa360a0388a3a0d9846e9f93b31f308d1929938f2c72a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "7ca7cc4030f6d6e98e324a47ad4d50b5dfcff8fcf1380ccf29f6eb0fd03229ad"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "12a5dca6f7ce6479abc4ee357776a9278620c0eba7ee985243a4e6a0c754e0db"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "b25eae2793452b9a1e013c48c4e4fb18ad28aa6cca29f0e0c4fb09c70490ec7d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "6b87a312cf713d872bac8cac9a2e086c07cc60f21020e8f817346880be7739e2"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "a7af62651ca0f4fe1c68f3bc1efd265281a0a79708167c054162b1d6372ec1ee"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "9d0951feff494f131f97e46a9a50f00ae102b33b8ea80593b34ba41c4071cc0e"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F07_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "f5b33ad3aeedd3ca7b671951a474f4fafda996d4bd4a1051cfc0f1596621d0a3"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_block_ids0.bin",
+      "bytes": 1024,
+      "sha256": "bd417aa94adbc212d0591ea285b90ae48e760dc348fb3e55e351a5088db9a288"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_block_ids1.bin",
+      "bytes": 1024,
+      "sha256": "4148591f2f888930da323de2f8dfb155fa64d2734dca5352a2d7ca93092c4786"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_block_ids2.bin",
+      "bytes": 1024,
+      "sha256": "486d784205c57db7329ced02aa5bcc96b393fbe4c89bf74443be4b38ccce0920"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_block_ids3.bin",
+      "bytes": 1024,
+      "sha256": "2d9b5c1799246aed8bcfd13b1fafcf3ca3ae39ac6b3353f04155ada4c0efc550"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_block_scores0.bin",
+      "bytes": 1024,
+      "sha256": "d2879e271d45d4019eb08c590ee98243047dbae29ee16642d89b3ab6415fdfb7"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_block_scores1.bin",
+      "bytes": 1024,
+      "sha256": "67cf86fa20a07afd9ab4aaa5834a535a7e1035ff758a72fd228d68fc3d115e9c"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_block_scores2.bin",
+      "bytes": 1024,
+      "sha256": "a3c1fb4bc7195f07fa1baa109b165bcbf7bf5cfd9399d24404d4e9871ff6ec25"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_block_scores3.bin",
+      "bytes": 1024,
+      "sha256": "859a1fab3467038b24c849e8a2cda4855032ded3cdfda2415575ca354565c8e2"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "e5c40fa00845480d72e1f4ab0458c380f365879c7d84df8cf5534207e873e1ed"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "84564e51bb2e00f61fd256597d79a8f76569f03a1a31c3856ef991270f9947d4"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "3783b11c143de5ea8658c490d140eb61d0a33d039eb8684eba7d0d0d99b4bbc8"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_object_score.bin",
+      "bytes": 4,
+      "sha256": "fd06e60c0a68acee637d87e7d0a642f1e371ef53283508bab3918236cf40c2c3"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "d5fb9d226e2c98b7f6cd1806ccac5e9cf216e41875ab7441530a4bf45007252c"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "09c86b3638f2c75ef04b5ddc0ec00fab93caf1db12365e4d50ffa37f1531ebb6"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "2779ce05a681714095b47102592bd838505ead39b1f9fcf4f6dd3b07956d21e7"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "f3ccc746d9140cb2f841cd0bc9a2a7e7ada153126b462ad4d27fee65f06cee21"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "3f171f2852f1e11f5be3fc6eef3104b32a393b5c577bb695c63dd2c3127e70fa"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "0d074889d3176dde9838c8f3e1dfa69c8450e3c9a755ea04595ea875b4bdc85a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "2ee80ee0ce58c5dc205ba13aa0cfb0e140988cb255cce5a686f20ba93e2c0397"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F08_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "67e8ad1a1da97280f83aac74d2eb9739d33e1e0d2f356b31030f0d7569485cc9"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_block_ids0.bin",
+      "bytes": 1024,
+      "sha256": "a50fb2bc4239d511a270248d09ac1c31c7bb6c046de3b3f38b4d2d0b4967c7f6"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_block_ids1.bin",
+      "bytes": 1024,
+      "sha256": "7e398908481e60316b879668b9807e8e4b6aad98252122476f2e05a7ea6544b2"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_block_ids2.bin",
+      "bytes": 1024,
+      "sha256": "5d7e1bb3d5773b3363824b1e763975b83676d422626924e27daf838ab97acf19"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_block_ids3.bin",
+      "bytes": 1024,
+      "sha256": "360371cd644aeb947684799b84b559162cd4d60fd1fb57a4a085a2ec512bd75a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_block_scores0.bin",
+      "bytes": 1024,
+      "sha256": "9786ab20d3e8c50aea64ee3204bb6c86ed335ad1512eea08cb4e64654671f781"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_block_scores1.bin",
+      "bytes": 1024,
+      "sha256": "98008603b2e107c6742f6fc4266b6dfa190b838db706d7c0ec835dc0e53fad94"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_block_scores2.bin",
+      "bytes": 1024,
+      "sha256": "695d3366733efb9c94b4d93754e0471bd1f62487000cd2fe433121b4e8bd8569"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_block_scores3.bin",
+      "bytes": 1024,
+      "sha256": "ab1adabd7a01f999c6434a0fe02a2da4a569960f3f580261a3f76730dfa21db1"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "4eeb83998f1f11c1f1077d008f69e2b7fd604f030e9f0a21e25f565ed29ca3c7"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "5a1dfad17155abbf298ac48f0807e14511da8a4e36c55495c3e82f83b5e4a556"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "4d87e32c0c49354e412046ed51548e43842e648fd39ef77dced697ebd59b6b57"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_object_score.bin",
+      "bytes": 4,
+      "sha256": "5b251a7478333c2735f50c25ea1bfa70a8059f47ed0c0b4d13a4fdd32a05a6a2"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "30e8b67fec6adbb1eb8d3fa0d6478e75b1e5c06fce28e6f28790f28d08360d05"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "2b582642767d9bde74e53855132f15a3543bfd4950ad8be1c8ee4c76182f4bf3"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "e2956b23dd9e9611beca94dd57fb7cd8bec9fa8bf15f2029bded226224d8ea7e"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "937a44bd9cf49eed82685a1cf8c177531fa19e2cb414b8cc3e2a9a43fbeeeddf"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "ee1f70d35e4335ca480ac7b44380819130468cd40431d1f4aea4d7f6128006c8"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "2802bea533f4f80d5e0f69a8b513ff08eb8343499d54f9fe7915dd6459954e3b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "b25d1527ff75349485e5bb7c66050d81db0fb7a1f70d61b2f06c7c0edc1e15a5"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F09_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "89a7cd486d873453d8c8735bebc5fe3f41e9afdfce6d677647e9e963e0a3c8eb"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_block_ids0.bin",
+      "bytes": 1024,
+      "sha256": "e61877d7850b814cfcce6159dcad7a948c9b3e83bb7d0ec4adcb08e23c024b10"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_block_ids1.bin",
+      "bytes": 1024,
+      "sha256": "d5547c4d3cad2b4ae88be9c21f51d1ec4e2c66baae28c9a4eeec07fac5a5693b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_block_ids2.bin",
+      "bytes": 1024,
+      "sha256": "a7cf5bea5fd77be8de2e25b9fca1eabc1f2d161f7dc6fab70c0897b55f787acc"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_block_ids3.bin",
+      "bytes": 1024,
+      "sha256": "29fdea52a4a4955a819ff46c13fd9db7076bd6933474ac598613b45d13990e20"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_block_scores0.bin",
+      "bytes": 1024,
+      "sha256": "859b706b03ffeb8d83a0781bcb599abd95ec2c06a5844797d0f16b191bc398f4"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_block_scores1.bin",
+      "bytes": 1024,
+      "sha256": "5c8f2d49b90d7baf20cbee2cbb2327c11839edd811b4ddbe083077047ee50a4e"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_block_scores2.bin",
+      "bytes": 1024,
+      "sha256": "5c672bfe0bf67c3251a29b630bb1f4be936dfe568b1d2142f7a0453338e783c3"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_block_scores3.bin",
+      "bytes": 1024,
+      "sha256": "6ae39a301c1d60057e0d381a58cd1e8f1a1d6a575061959faa52c615a87b63e5"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "cb7c17c28349f6fb726ee83a280b281aae0af0486d76894f91362358eb9b18d9"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "482309f937c59c3e0cb0854e26696f241e7c4544eb1460b449f3c8b67be477f7"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "50d870de12f3a14b592ff10fad4a641860c31e31c88ac0997bd966428605e883"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_object_score.bin",
+      "bytes": 4,
+      "sha256": "a9c59a7d5dbe60cc577c34a9e81af3b903070cd6beea82ff1a766f2ada38b9b4"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "c1a29d693b8585097faa84da8b95e09b0eda9e543bc11abe3ada16d12803e952"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "cecb6a24a3f3d123b69ff8cf6f3b2a434f1fcd7006086c00058f1098935f9fd8"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "8f16e6e69bc16eb525bf4d9df036cd6577a2b60491b1d191a3add37bfaf8724e"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "8f6118af8d882610831513481316f92c923a72692a0f21a2564dd748fe50a7af"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "89a52a7d78dc2761982f28435d81c3fd2af9ce1ebc13b1bd9fed18c68624cc56"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "26f1f323eb31af7199085f7b15866b8a3ff287e5f1436499d26b843610b50975"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "b0d634c7c6e82d9b7e06883e819645dfbd582b2b09aa30c418b5d321de568f52"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F10_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "bd4575a3f248d214f8f50e6afd167b2ad22d4699ff02cf7b8388bc225993d2f2"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_block_ids0.bin",
+      "bytes": 1024,
+      "sha256": "800175c42353311f988e39bbad53bd08528043670fcee561b2330d6ae4b842e5"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_block_ids1.bin",
+      "bytes": 1024,
+      "sha256": "7ea36f7a7239c74f00fc71aa4a95b8e98303eb2f5a6b0b4d3e33ae9cf4e19cd5"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_block_ids2.bin",
+      "bytes": 1024,
+      "sha256": "0771d3b2a86d06c6ca352e217364339b41f5dccd8f8b6b2dddc89961cc60f039"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_block_ids3.bin",
+      "bytes": 1024,
+      "sha256": "720c74a85715ed38abaf8bbad774d3334cd97587ba9b43498e340082d0605c04"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_block_scores0.bin",
+      "bytes": 1024,
+      "sha256": "2fe698821dfd73980d1f86a864303effd7fcfe7381e0cebfa9278bf33a5910a1"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_block_scores1.bin",
+      "bytes": 1024,
+      "sha256": "8a0db635a807f3de703b759aef95854962204ecd9d413eff31e4200a4389f2ee"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_block_scores2.bin",
+      "bytes": 1024,
+      "sha256": "91d85b739eaa7f351eb0c4fd594ad71d9ca4bcf6232b59ad77fc8135dc7b9c3a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_block_scores3.bin",
+      "bytes": 1024,
+      "sha256": "bf74bdb6792d46ff5459fe686030ebe9bb81d044abeee08de01c78176c273dbb"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "475b02efa4be27b765638cea6c2b333d77ae9b2da0a62cef0e4804c304acb9e8"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "a4adb885dc3edfbdabd619a484083326f015a671dc8538d80d9bd3b1a0724ab1"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "54078c0a7c363853ca5e24196e6d65385e0dfe7e5dd437167657385dd4abee32"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_object_score.bin",
+      "bytes": 4,
+      "sha256": "4e613fb717273588e7c9774597ea275cf7901d49c8b592b6ab1d2f8ddb7d21e4"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "0273c55868a4b0396491845a3d6570ed502c9722d83c175248be0991fca94abd"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "24bd7f531c712ba55c554191dd9635bf8e64bbcae8f9e4d8583a364a823c608f"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "556569ba08a737ce996a7be5815fd1b45d8d2a168be05363154fc6e235758c1e"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "4bd9f4e07b41b3e075a5b8ba32f4aed29f9d9a4ed4bb2fd2e031d0968a44de69"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "fdcee835ef2e7896a9c1cb2bedef7b8d30aba4fad71982881db67b38c167c21f"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "f8458444630015e3b7045f54fbd0ad18f5e0bdde8eedb7c636bcc785a3de5055"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "ebd400f51c2dcd8e758bce0a0e0112cca3af6710762241f2efb6c03e037a386b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F11_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "d7710f966ccb14a4b3db9072be1704842530ff408c829990b163f8f380e1fa0d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_block_ids0.bin",
+      "bytes": 1024,
+      "sha256": "34bb8c81b20cf4775dec38a15b22f2d728131d2e834520e156c52839a29a975b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_block_ids1.bin",
+      "bytes": 1024,
+      "sha256": "c590ae9c6786e831d04450708fed3e7e4d811bf3535101fdbae9bf5427ace5c3"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_block_ids2.bin",
+      "bytes": 1024,
+      "sha256": "a989a07bfeeca0ea281bc37479c8cf51ea7d91d5c4592871c366f1e2bf194f31"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_block_ids3.bin",
+      "bytes": 1024,
+      "sha256": "7e91457c487064fa8d985459a9d6773bdb188586ced50dce53708e7077c970ff"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_block_scores0.bin",
+      "bytes": 1024,
+      "sha256": "9678191aba78eb822dc6c9da528e24fa8b0246175a2348c9b17fc64fc240ba5e"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_block_scores1.bin",
+      "bytes": 1024,
+      "sha256": "a10b6ef0d517fb9698e707a539920c012dc1316623023ca96bdfff64a9307979"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_block_scores2.bin",
+      "bytes": 1024,
+      "sha256": "392a8ffc266172e9522c69e9a347931c25b09fef0af53ea7f068f5e2eb5da045"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_block_scores3.bin",
+      "bytes": 1024,
+      "sha256": "b70012ba37754fec673d04bf95fe6700a402a985a228ad2b7bd1b3fa58fce74c"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "a30a0a664bd4ac1f89b209f8bfb089c385d2204238e385493b5e36753ddba0fc"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "3259660b2a89620b2e25ec6f59907d3f287be351b837423056fc32b5546f3e9d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "33f5a5040616cc04d23549b77e2b063dad0517d7111c598ff71d7ef68aa2e91f"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_object_score.bin",
+      "bytes": 4,
+      "sha256": "f1e071dfa58af782d0c09428e6a0dccd3a0d0913f27c8950cfb5be2b434117b0"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "5a34522dffc1e42575c6718a660b01d70555fa66585d6ded44c24ee280bdda23"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "1581aca5174f5051635893b5c3a36c79f80f1d7f9ac4282c5c1a4ba0894ccd41"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "ec5b4cce6e9be2eed80b72c8089638d91acdc8941766386c68f6ee0de74660d3"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "a6fbaa30e83d366ac3afc4ed89940ab45fd4c6dc6b52c2af09218b4649030f1c"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "e1061375cec8e2ea74a62f0df8aea39324847a8ff6c38d6709b0e6a5c76b32aa"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "17de454edccb7f8d7f5397ce8b523186ebf369e5f25627177cd0d99fab2482f7"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "ba2a7cbbdf7c951ff1ccdb5da081b5234d035624c8a92bc93900b4c5fec68d82"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F12_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "16e31a6b74069ca7578bc5ca4754bcf2c0265f50625afc48dfbcb0ee4725fbca"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_block_ids0.bin",
+      "bytes": 1024,
+      "sha256": "0a95f5ee267ae0f93853d27bb34eb630388d65aa29a78a800884e65d158ab1b4"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_block_ids1.bin",
+      "bytes": 1024,
+      "sha256": "f521bab64de982e25f8b77b802b9bacd55ec3d3ca406e529320c4843ad064997"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_block_ids2.bin",
+      "bytes": 1024,
+      "sha256": "478ab8570806005fe9ef08e1c047534ae9fba6cd5a470eb697fb40f9f0c04e6c"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_block_ids3.bin",
+      "bytes": 1024,
+      "sha256": "fd84df7c0c0d101c65b5b0cb1cef33ed0e198ee6c339b088d458f6e721cd3abd"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_block_scores0.bin",
+      "bytes": 1024,
+      "sha256": "e48044691ce006337eb6ebcc91dd8092155e1f17dfd03955627ac98cf86d31a4"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_block_scores1.bin",
+      "bytes": 1024,
+      "sha256": "909dbe5546fad7baac4aed48d75270da57bdfebe9a1800c51f6022d888f14823"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_block_scores2.bin",
+      "bytes": 1024,
+      "sha256": "b37a601a40b1fa84f12eba6384339d1e414efe5e6ad60e77971bd36b8a605755"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_block_scores3.bin",
+      "bytes": 1024,
+      "sha256": "058d3a4dc8b05e67d30e26e4335c089a3a9d22a57db0d112606279069c04f05d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "ddbec4251f93fe97c43803ef88aee937f68f4babbb2a03dfc1b05a302aa557da"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "477906894b1d63175c7d3788d8602a748908be647e9dd9f4648283c2e68a169f"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "508f06c6a43aa6b167dac8b8caf3c4801c1bfd1e985b7fb6108d724d5e11c6ad"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_object_score.bin",
+      "bytes": 4,
+      "sha256": "7d6bf2cf616f9e0c09ad267bb774ba2de3d8d8d8391094c2554f4c444f0d74d9"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "01f109256076d60c58b0121333b2bd5d0422f2b7d0b9fbe0701ca2f83cd449d5"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "e79544d2c21221b50cd62f50e1185380232beebfb44789431010a5449d03c4d8"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "854fc6c5062b8685b6c649edf8c2c644a90098207b46f5098b4547d4292f87a5"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "abced86803e95ba32f9b1c3b5e8232b99c695970eba03c3003c9b4413b29e4c0"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "50f0140f745b18a83be469d329813e5d72141e1000b2d00fe0ad0d1c7b57497b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "25490b44b9949cefce05ebba6cef0a4c66226f6c79f398c3a9888a29ebed3c51"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "e9ddc09ff4096ea34f0cc9f498461a715059f89153d8964d1403c78ac6882dab"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F13_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "eb06d7b3a70d34557c70ed78b5240f6eff12f4618d20ecab596310c1004228ff"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_block_ids0.bin",
+      "bytes": 1024,
+      "sha256": "a621adb4c65da19f96a2cbd75016d10368a33083c424ebef5a179263d14c746b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_block_ids1.bin",
+      "bytes": 1024,
+      "sha256": "bddbcac73acfaca2e9bb2ed678142529e5cb8ead990603c2f4a86c417f83a317"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_block_ids2.bin",
+      "bytes": 1024,
+      "sha256": "e01683a68f7288e0470e15c62ab3641150c80d53a1f25c03b60471dbd4b67dcc"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_block_ids3.bin",
+      "bytes": 1024,
+      "sha256": "284b87a2aeec428d8364567123fda76c42e31f027287623da84f5448f58e970d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_block_scores0.bin",
+      "bytes": 1024,
+      "sha256": "cd2abde66a3824c2100fae7bc6382b3ae7fa026f606180f3c57d62d19f552da8"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_block_scores1.bin",
+      "bytes": 1024,
+      "sha256": "3376d0e6c7793ed318460b0f7ef36add09134ccb906df64a1c97c6cf8edefdde"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_block_scores2.bin",
+      "bytes": 1024,
+      "sha256": "079f77308dd3bd73df8ab36a41045f7042aa71d08e05fa4b9e6a769693b2cf46"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_block_scores3.bin",
+      "bytes": 1024,
+      "sha256": "98883db8131fff88df2ceb4af9b838c9222b7fe17bf1c9cbc398539c1e43ecb8"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "97ad84a79599286d66b26f9cc4e4754e9467f3c8b091d224470eab2bb0bff108"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "4bcc8ff1b879ea155829d5983bfe5a18708dd1010f7ca5e3165acef923c086e1"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "c2335e49a8655b90ae1aa36b6540010054bfc135ba21eac29279ee496fe72206"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_object_score.bin",
+      "bytes": 4,
+      "sha256": "31755ec78722cd6e8bca2c396e21c36f39c052db3fb086bea1542a8e5e4645b1"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "1c99539003f8db41dc40ae7ed6294cb3411757f2664cd0daff4eb126fb991630"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "4a5dbfbbc0079fe24ad91e2cd508df1129705bc2392f3739f4bf5ca45a402c3e"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "7c5bbb022ae25defcc612a2ae5faf346697abc91d5292cefcd49cc25599f9522"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "16cc91cf09fc196ccbc4a5fb71cf67f16ad011b525f5dda7922d0ead4c54c119"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "a222285dc9d4955128b9f2a0bce388735c8d64989170addabb994f98906ed3a8"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "30a510930111382025daf13aea73e3c468cb659cf8ba115570d80f420089ad9c"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "7d3db9d226d01220e1d316988489f6a95535b11648785f2092b30a941c1d2941"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F14_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "82e09450b6a9aaed03221677ce72b33f63d73c6bfa3cf457fc6d4890794ea4b5"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_block_ids0.bin",
+      "bytes": 1024,
+      "sha256": "137f5456787050129d34200995a722252f88bf4536b7888414203718d66d1e04"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_block_ids1.bin",
+      "bytes": 1024,
+      "sha256": "daf8939d19d74d733b8c5b8a40e24ae3886ff9ebaf19c35249844b73e49915c4"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_block_ids2.bin",
+      "bytes": 1024,
+      "sha256": "a06e3528f88b398290ee87eb2fcbfafdddf6cf80bf5a4d6ce46f3ee5bd8e4ff2"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_block_ids3.bin",
+      "bytes": 1024,
+      "sha256": "150faba9fa2da280f058aa903701ac3ef1e20e850824a3fc1a4ba517c66927ec"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_block_scores0.bin",
+      "bytes": 1024,
+      "sha256": "49eb1ee1e6cd524a816e7e7bcf36edff872873dd8fef47735abdc1135e0e4e18"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_block_scores1.bin",
+      "bytes": 1024,
+      "sha256": "f8cacfa7e7fb9807c2e95267fb7e9485bfc18ba4a115d7245ce73004953c3982"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_block_scores2.bin",
+      "bytes": 1024,
+      "sha256": "b32e00ea3c907da794cb16eb0f97f8a932269f6adf6f6e1efa461c940370b720"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_block_scores3.bin",
+      "bytes": 1024,
+      "sha256": "e9b7d117dc375e2ffd97327bbc76154f8052ef68924babf952f35c9436c97dd0"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "1595b4af4eac572e21f38ee8ab4ed2d4cfec53ab68b3d4fabfd5fad635976d1d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "ce4f982d7e517643d17093f266aeda774a191eb5586fc52f739812efa36fcd61"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "5d68fb62bafdd0b356c8a56dca70d326b18e3b9de7e44749d856675e973b4628"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_object_score.bin",
+      "bytes": 4,
+      "sha256": "0d01b19739f567d657d662976d5f44344780961cdfa103c43bbf245b31814599"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "fb67841bf2dad4bc70495a2e4999e6b59a914b5871241de99cb78e5e363c52ff"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "c97328cceaaa0a2f701a3359f75d3d4c3ccd0a019cc7f5ff16c568a6a2dc7421"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "9f4664b5cb4e15e9dadb1c3c17d7e33ad11c09c8a131189936e195d3f65981ab"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "5f2ec1f8065f9545a7eaf52b443e19034c49bb5dd60a18826cf71d88c65e4c11"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "f3f0c86d4eb4fc5597c2804d40c372e6bfff59f72f0a829ac2fe46301918cebb"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "ed0631abb7cf58440d8d52bb43314bd2bafb30bf1e926c73b978a77441bbe7f0"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "74d9adf972ae0978895530e76b4ba990f5d6d575112ecb8d717a3946f96472da"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F15_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "efbd943098145369cc7eb84c6829ee14898f21b2a7fd721464ef207fc6e9e759"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_block_ids0.bin",
+      "bytes": 1024,
+      "sha256": "2594c0b9044610a30fa67abd1578d9592e589487c38309f666215a593312c9c9"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_block_ids1.bin",
+      "bytes": 1024,
+      "sha256": "d31ecc822833a3764e5a3ae002c6be37abb80107f1559b8c5091167dc1016a79"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_block_ids2.bin",
+      "bytes": 1024,
+      "sha256": "e6c927f7ec54037e5ff2464d976c14218b507691ba5b3629d5ea9f240f084c4c"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_block_ids3.bin",
+      "bytes": 1024,
+      "sha256": "ea05ba79b3d34bac3702aa4088338303cb566d8970f6b8853b5b7ab87f66954f"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_block_scores0.bin",
+      "bytes": 1024,
+      "sha256": "59e5c52549ebb544fdf215b7448b8b3d20450bc63d2cec6db905a5c0a4d6b43b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_block_scores1.bin",
+      "bytes": 1024,
+      "sha256": "2ae517b08ddc383ae59e48c622e8efd8908c1b257bedbea70e6bddf68643586e"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_block_scores2.bin",
+      "bytes": 1024,
+      "sha256": "134823fb9ad6c60394f1be6ff1b6d2c784c1217b8f10caf0cb087c87e7f387d1"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_block_scores3.bin",
+      "bytes": 1024,
+      "sha256": "c89cdd5a2dacf68ca7ad5396b73eafec39bfd4cb0c0286075762d39b6bb651e3"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "26056157c27d5d44efe3ad57a7eee1dd3da0e287a801e64badf7338863e3b19b"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "f50f97cd8ddc758f773cb756de2199a743798b09d630547555b95a08becde508"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "38bb1852bbe4f7b72a65d8fed0916a30404aedb54a9342564e8d5b1ff406db88"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_object_score.bin",
+      "bytes": 4,
+      "sha256": "990934ea29a618772e936d3504b291a9a976461e49e79f109483521ff7ef0ae4"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "0d8cdfa545572d506d7a213350719522b1491c1beb98d8c47e0de0ca3b19d539"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "5ab1871d1a8d96fbdfa120568340ab1b92c1e9c68d7c52fd70d75a270426fb89"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "93ce4d9bbdfa38e0378f500556668dbad8b401fe489506936a3f9608cec8f09a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "2a6cfd2cb2a79b37e6b03aaf5be55420982ca70c2f7ddaccd734e9b92b6e56f7"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "5735f3ffea3b4d0e978495e11099aebcc0b9be25d3be2bf387c90d466f4ebf6c"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "3b31fcc36cc5fd9de7bed89a197b2e6792dbaa8bc66997814de00a26190d2a4e"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "af28e3b0d3faad86aabc62ded51c1381839075b40045aad835d7252539660f67"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F16_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "4ffdcb8b470c911071e654de0049e5b663052132c6aae03bc288b7b781502000"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_block_ids0.bin",
+      "bytes": 1024,
+      "sha256": "d9127f7e1fa0c3a5bb3f7b0b6c4c2069ddf12f9bb6a3e4f8250dceb56ff65cd9"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_block_ids1.bin",
+      "bytes": 1024,
+      "sha256": "0c11537d94114f184f19f7db23d868a6035531e1870d7cf9af29511b3bdff922"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_block_ids2.bin",
+      "bytes": 1024,
+      "sha256": "6f7d77ab717323654123e189ce7cb538bd1efdee78e8b442022be3c5514de0db"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_block_ids3.bin",
+      "bytes": 1024,
+      "sha256": "1cb564d5f5cd73dad21f820a36449fff76dbd7692fc0e4131a3f2ca45a70a6a2"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_block_scores0.bin",
+      "bytes": 1024,
+      "sha256": "aeeaec3000cb1fbe4004644efb813941d2e319338d7771441b6f88b98b371bf1"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_block_scores1.bin",
+      "bytes": 1024,
+      "sha256": "51f6da09a3f3e63b33d575e14fcadf8f81d73dff0e74625bb6983440a39cbd04"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_block_scores2.bin",
+      "bytes": 1024,
+      "sha256": "c28c5bd32cdea47e5cf56fc5d9e24646e0fd09c33f8e7e636bf5fad1c6899630"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_block_scores3.bin",
+      "bytes": 1024,
+      "sha256": "a5ef97e7c02371707fc6cafdf1f8950dbe4b58d20108ca73089de23f0b365c35"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_mask_logits.bin",
+      "bytes": 4194304,
+      "sha256": "2f6b8d5bd5dee548f0c0b50e9ea596baa160f62c7a21e71cc45047e674f8ef72"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "fa0424608bf14c205be8b9fa682844bd8d53aaa76c552456ddac87fff8234e64"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_memory_encoder.bin",
+      "bytes": 1048576,
+      "sha256": "8aef05d66e91b7246061178149d7df73da85b9eac6700fdb11cf4bc1f85e5da8"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_object_score.bin",
+      "bytes": 4,
+      "sha256": "5f3802a8acfb72cd6e276570e049e182edbbc79f2dfd6eba5bd7faf146b8f915"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_smr_mass0.bin",
+      "bytes": 16384,
+      "sha256": "6fa84035dea415bfc762fae2adef6009de670a252c0664f0b5237de13a38e356"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_smr_mass1.bin",
+      "bytes": 16384,
+      "sha256": "8a753862b4d552270a21c6dee78d679974d1e0b5d556aab313c0d03fc3a50518"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_smr_mass2.bin",
+      "bytes": 16384,
+      "sha256": "5086a7abc6a24af39753f9ff8dcc463f3dd2ea0279a9c9939d4174da55802deb"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_smr_mass3.bin",
+      "bytes": 16384,
+      "sha256": "866b953df02654b6ca7c0dc3eccb0f59be5eb6137ffe9a43f228d31d44554e9d"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "aa8b2aff5c99e547d9f650f2e6512fc097620d12d4afb463feeaf6995451647c"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "07fc3122d49aa1e8b3fffdbe02a82326a953ac4c5cf78cfb340adf5d1529238a"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "d6973c71c0f1b6c6b5bbf8b308b93a368bd09bc0ee312a170b159260f34deab1"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/diag_F17_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "bd793f3791942d52d88bceae6c8a870956fc52d24374ae0659e3f3acd2cd4a17"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/probe.txt",
+      "bytes": 57,
+      "sha256": "208b400f277a3c2280b897c38d6df623a9ee108e453f50f2386e1bb5808e7245"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/samples.csv",
+      "bytes": 826,
+      "sha256": "7bad92c0be32344e2e084de8dcc06d1e111249b3906a1092f65aa8696d548f96"
+    },
+    {
+      "path": "results/raw/phase_c/cpu/video_c2_dogagility_m2/video_report.txt",
+      "bytes": 50772,
+      "sha256": "4318d6926e674831a2adeecbeda286523712a168362c810939a970dba0a78716"
+    }
+  ]
+}

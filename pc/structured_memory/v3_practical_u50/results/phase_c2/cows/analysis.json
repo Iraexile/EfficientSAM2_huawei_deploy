@@ -1,0 +1,189 @@
+{
+  "status": "PASS",
+  "quality_status": "PASS",
+  "structural_status": "PASS",
+  "sequence": "cows",
+  "frames": "F0-F17",
+  "short_clip_not_official_full_davis": true,
+  "protocol_sha256": "c09c47abca51fe77d970a6b05d5794d3b79d4c5a5c036bb52b40c8bc227c349d",
+  "structure": {
+    "R0": {
+      "status": "PASS",
+      "frames": 18,
+      "nonfinite": 0,
+      "online_frames": [],
+      "reference_injection": false
+    },
+    "R2": {
+      "status": "PASS",
+      "frames": 18,
+      "nonfinite": 0,
+      "online_frames": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "reference_injection": false
+    },
+    "M0": {
+      "status": "PASS",
+      "checks": {
+        "final_structural_pass": true,
+        "18_samples": true,
+        "all_predictions_finite": true,
+        "all_memory_and_bank_finite": true,
+        "block_file_count": true,
+        "no_reference_injection": true
+      },
+      "frames": 18,
+      "suite": "video_c2_cows_m0",
+      "final_line": "PHASE_C2_VIDEO_PASS frames=18 diagnostic_failures=150 clip_wall_ms=265766 mode=C0 reference_injection=0",
+      "online_frames": [],
+      "reference_injection": false,
+      "clip_wall_ms": 265766.0
+    },
+    "M2": {
+      "status": "PASS",
+      "checks": {
+        "final_structural_pass": true,
+        "18_samples": true,
+        "all_predictions_finite": true,
+        "all_memory_and_bank_finite": true,
+        "block_file_count": true,
+        "no_reference_injection": true
+      },
+      "frames": 18,
+      "suite": "video_c2_cows_m2",
+      "final_line": "PHASE_C2_VIDEO_PASS frames=18 diagnostic_failures=188 clip_wall_ms=245493 mode=C2 reference_injection=0",
+      "online_frames": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "reference_injection": false,
+      "clip_wall_ms": 245493.0
+    }
+  },
+  "pair_decisions": {
+    "R0/R2": {
+      "status": "PASS",
+      "scopes": {
+        "full": {
+          "delta_J": 8.826995084248674e-05,
+          "delta_F": 0.00022080413400754942,
+          "delta_J&F": 0.0001545370424250083,
+          "mean_pass": true
+        },
+        "post_f7": {
+          "delta_J": 0.00013641719675657043,
+          "delta_F": 0.0003412427525571219,
+          "delta_J&F": 0.000238829974656831,
+          "mean_pass": true
+        }
+      },
+      "minimum_frame_delta_J": -0.0001442731041484402,
+      "minimum_frame_delta_J&F": -2.4959705606120153e-05,
+      "worst_J_frame": 16,
+      "worst_J&F_frame": 7,
+      "worst_frame_pass": true,
+      "sustained_runs": [],
+      "sustained_pass": true
+    },
+    "R0/M0": {
+      "status": "PASS",
+      "scopes": {
+        "full": {
+          "delta_J": -0.00011190897398662708,
+          "delta_F": -0.0008819997032230085,
+          "delta_J&F": -0.0004969543386048211,
+          "mean_pass": true
+        },
+        "post_f7": {
+          "delta_J": -0.00012604010395699352,
+          "delta_F": -0.0010131790980317497,
+          "delta_J&F": -0.0005696096009943818,
+          "mean_pass": true
+        }
+      },
+      "minimum_frame_delta_J": -0.00028960842276348764,
+      "minimum_frame_delta_J&F": -0.004029651838418191,
+      "worst_J_frame": 13,
+      "worst_J&F_frame": 11,
+      "worst_frame_pass": true,
+      "sustained_runs": [],
+      "sustained_pass": true
+    },
+    "R2/M2": {
+      "status": "PASS",
+      "scopes": {
+        "full": {
+          "delta_J": -7.78127780352349e-05,
+          "delta_F": -0.00042492140807468156,
+          "delta_J&F": -0.0002513670930549615,
+          "mean_pass": true
+        },
+        "post_f7": {
+          "delta_J": -7.334598294120561e-05,
+          "delta_F": -0.00030678536916615355,
+          "delta_J&F": -0.00019006567605368968,
+          "mean_pass": true
+        }
+      },
+      "minimum_frame_delta_J": -0.0002053601247316017,
+      "minimum_frame_delta_J&F": -0.000995743131565252,
+      "worst_J_frame": 13,
+      "worst_J&F_frame": 6,
+      "worst_frame_pass": true,
+      "sustained_runs": [],
+      "sustained_pass": true
+    },
+    "M0/M2": {
+      "status": "PASS",
+      "scopes": {
+        "full": {
+          "delta_J": 0.00012236614679387892,
+          "delta_F": 0.0006778824291558764,
+          "delta_J&F": 0.0004001242879748679,
+          "mean_pass": true
+        },
+        "post_f7": {
+          "delta_J": 0.0001891113177723583,
+          "delta_F": 0.001047636481422718,
+          "delta_J&F": 0.0006183738995975231,
+          "mean_pass": true
+        }
+      },
+      "minimum_frame_delta_J": -4.04814693673039e-05,
+      "minimum_frame_delta_J&F": -9.266421339804154e-06,
+      "worst_J_frame": 16,
+      "worst_J&F_frame": 9,
+      "worst_frame_pass": true,
+      "sustained_runs": [],
+      "sustained_pass": true
+    }
+  },
+  "worst_report_frame": 11,
+  "worst_report_pair": "M0/M2",
+  "generalization_authorized": false,
+  "native_numerical_diagnostics_not_injected": true,
+  "smr_rows": 128,
+  "block_rows": 44,
+  "fifo_rows": 440,
+  "fifo_mapping_assertions": "Native producer=N+1 to consumer=N assertions passed; host compares those exact frame-indexed files"
+}

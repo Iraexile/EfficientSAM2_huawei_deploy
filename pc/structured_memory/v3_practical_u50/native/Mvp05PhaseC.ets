@@ -74,19 +74,21 @@ struct Mvp05PhaseC {
         const result = await taskpool.execute(runVideo, dir, log, job.threads) as string;
         hilog.info(0x1234, 'SAM2PHASECVIDEO', '%{public}s', job.suite + '\n' + result);
         const names = ['probe.txt', 'samples.csv', 'video_report.txt'];
-        for (let frame = 0; frame <= 7; frame++) {
+        for (let frame = 0; frame <= 24; frame++) {
           const fn = 'F' + frame.toString().padStart(2, '0');
           names.push('diag_' + fn + '_memory_encoder.bin');
           names.push('diag_' + fn + '_frozen_memory_encoder.bin');
+          names.push('diag_' + fn + '_memory_bank.bin');
+          names.push('diag_' + fn + '_mask_logits.bin');
+          names.push('diag_' + fn + '_object_score.bin');
+          for (let layer = 0; layer < 4; layer++) {
+            names.push('diag_' + fn + '_smr_mass' + layer.toString() + '.bin');
+            names.push('diag_' + fn + '_smr_token_ids' + layer.toString() + '.bin');
+            names.push('diag_' + fn + '_block_ids' + layer.toString() + '.bin');
+            names.push('diag_' + fn + '_block_scores' + layer.toString() + '.bin');
+          }
           if (frame === 0) {
             names.push('diag_F00_causal_pix_feat.bin', 'diag_F00_causal_mask.bin', 'diag_F00_causal_score.bin');
-          }
-          if (frame === 7) {
-            for (let layer = 0; layer < 4; layer++) {
-              names.push('diag_F07_smr_mass' + layer.toString() + '.bin');
-              names.push('diag_F07_smr_token_ids' + layer.toString() + '.bin');
-              names.push('diag_F07_block_ids' + layer.toString() + '.bin');
-            }
           }
         }
         for (const name of names) {

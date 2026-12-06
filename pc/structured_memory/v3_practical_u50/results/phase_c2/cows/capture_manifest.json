@@ -1,0 +1,1021 @@
+{
+  "status": "PASS",
+  "protocol_sha256": "c09c47abca51fe77d970a6b05d5794d3b79d4c5a5c036bb52b40c8bc227c349d",
+  "sequence": "cows",
+  "runs": {
+    "R0": {
+      "status": "PASS",
+      "run_id": "R0",
+      "config": "E0",
+      "sequence": "cows",
+      "frames": "F0-F17",
+      "frame_count": 18,
+      "frame_names": [
+        "00000",
+        "00001",
+        "00002",
+        "00003",
+        "00004",
+        "00005",
+        "00006",
+        "00007",
+        "00008",
+        "00009",
+        "00010",
+        "00011",
+        "00012",
+        "00013",
+        "00014",
+        "00015",
+        "00016",
+        "00017"
+      ],
+      "object_ids": [
+        1
+      ],
+      "first_frame_ground_truth_only": true,
+      "reference_injection": false,
+      "condition_memory_unmodified": true,
+      "online_selection_frames": [],
+      "online_event_count": 0,
+      "wall_time_s_quality_only_not_profiling": 8.532462199989823,
+      "raw_fp32_bf16_bank_checks": [
+        {
+          "frame": 0,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 1,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 2,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 3,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 4,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 5,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 6,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 7,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 8,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 9,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 10,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 11,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 12,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 13,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 14,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 15,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 16,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 17,
+          "object": 0,
+          "bf16_exact": true
+        }
+      ],
+      "logits_shape": [
+        18,
+        1,
+        480,
+        854
+      ],
+      "mask_shape": [
+        18,
+        1,
+        480,
+        854
+      ]
+    },
+    "R2": {
+      "status": "PASS",
+      "run_id": "R2",
+      "config": "U50-S64-P1",
+      "sequence": "cows",
+      "frames": "F0-F17",
+      "frame_count": 18,
+      "frame_names": [
+        "00000",
+        "00001",
+        "00002",
+        "00003",
+        "00004",
+        "00005",
+        "00006",
+        "00007",
+        "00008",
+        "00009",
+        "00010",
+        "00011",
+        "00012",
+        "00013",
+        "00014",
+        "00015",
+        "00016",
+        "00017"
+      ],
+      "object_ids": [
+        1
+      ],
+      "first_frame_ground_truth_only": true,
+      "reference_injection": false,
+      "condition_memory_unmodified": true,
+      "online_selection_frames": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "online_event_count": 44,
+      "wall_time_s_quality_only_not_profiling": 6.741499499999918,
+      "raw_fp32_bf16_bank_checks": [
+        {
+          "frame": 0,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 1,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 2,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 3,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 4,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 5,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 6,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 7,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 8,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 9,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 10,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 11,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 12,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 13,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 14,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 15,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 16,
+          "object": 0,
+          "bf16_exact": true
+        },
+        {
+          "frame": 17,
+          "object": 0,
+          "bf16_exact": true
+        }
+      ],
+      "logits_shape": [
+        18,
+        1,
+        480,
+        854
+      ],
+      "mask_shape": [
+        18,
+        1,
+        480,
+        854
+      ]
+    }
+  },
+  "r0_r2_f0_f6_common_tensor_count": 82,
+  "r0_r2_f0_f6_all_common_tensors_bitwise_equal": true,
+  "common_pre_online_checks": [
+    {
+      "frame": 0,
+      "name": "mask_logits.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 0,
+      "name": "memory_encoder_fp32.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 0,
+      "name": "obj_ptr.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 0,
+      "name": "object_score_logits.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 1,
+      "name": "curr.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 1,
+      "name": "curr_pos.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 1,
+      "name": "history_mask0.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 1,
+      "name": "history_mask1.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 1,
+      "name": "history_mask2.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 1,
+      "name": "history_mask3.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 1,
+      "name": "mask_logits.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 1,
+      "name": "memory.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 1,
+      "name": "memory_encoder_fp32.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 1,
+      "name": "memory_pos.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 1,
+      "name": "obj_ptr.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 1,
+      "name": "object_score_logits.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 1,
+      "name": "output.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 2,
+      "name": "curr.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 2,
+      "name": "curr_pos.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 2,
+      "name": "history_mask0.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 2,
+      "name": "history_mask1.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 2,
+      "name": "history_mask2.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 2,
+      "name": "history_mask3.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 2,
+      "name": "mask_logits.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 2,
+      "name": "memory.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 2,
+      "name": "memory_encoder_fp32.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 2,
+      "name": "memory_pos.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 2,
+      "name": "obj_ptr.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 2,
+      "name": "object_score_logits.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 2,
+      "name": "output.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 3,
+      "name": "curr.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 3,
+      "name": "curr_pos.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 3,
+      "name": "history_mask0.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 3,
+      "name": "history_mask1.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 3,
+      "name": "history_mask2.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 3,
+      "name": "history_mask3.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 3,
+      "name": "mask_logits.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 3,
+      "name": "memory.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 3,
+      "name": "memory_encoder_fp32.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 3,
+      "name": "memory_pos.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 3,
+      "name": "obj_ptr.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 3,
+      "name": "object_score_logits.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 3,
+      "name": "output.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 4,
+      "name": "curr.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 4,
+      "name": "curr_pos.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 4,
+      "name": "history_mask0.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 4,
+      "name": "history_mask1.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 4,
+      "name": "history_mask2.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 4,
+      "name": "history_mask3.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 4,
+      "name": "mask_logits.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 4,
+      "name": "memory.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 4,
+      "name": "memory_encoder_fp32.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 4,
+      "name": "memory_pos.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 4,
+      "name": "obj_ptr.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 4,
+      "name": "object_score_logits.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 4,
+      "name": "output.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 5,
+      "name": "curr.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 5,
+      "name": "curr_pos.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 5,
+      "name": "history_mask0.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 5,
+      "name": "history_mask1.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 5,
+      "name": "history_mask2.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 5,
+      "name": "history_mask3.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 5,
+      "name": "mask_logits.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 5,
+      "name": "memory.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 5,
+      "name": "memory_encoder_fp32.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 5,
+      "name": "memory_pos.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 5,
+      "name": "obj_ptr.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 5,
+      "name": "object_score_logits.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 5,
+      "name": "output.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 6,
+      "name": "curr.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 6,
+      "name": "curr_pos.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 6,
+      "name": "history_mask0.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 6,
+      "name": "history_mask1.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 6,
+      "name": "history_mask2.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 6,
+      "name": "history_mask3.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 6,
+      "name": "mask_logits.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 6,
+      "name": "memory.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 6,
+      "name": "memory_encoder_fp32.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 6,
+      "name": "memory_pos.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 6,
+      "name": "obj_ptr.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 6,
+      "name": "object_score_logits.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    },
+    {
+      "frame": 6,
+      "name": "output.npy",
+      "exact_equal": true,
+      "max_absolute_error": 0.0
+    }
+  ],
+  "input_recovery": {
+    "status": "PASS",
+    "height": 480,
+    "width": 854,
+    "capture_image_label_shift": 1,
+    "shifted_checks": [
+      {
+        "frame": 1,
+        "source_jpeg": "00001.jpg",
+        "exact_equal": true,
+        "max_absolute_error": 0.0
+      },
+      {
+        "frame": 2,
+        "source_jpeg": "00002.jpg",
+        "exact_equal": true,
+        "max_absolute_error": 0.0
+      },
+      {
+        "frame": 3,
+        "source_jpeg": "00003.jpg",
+        "exact_equal": true,
+        "max_absolute_error": 0.0
+      },
+      {
+        "frame": 4,
+        "source_jpeg": "00004.jpg",
+        "exact_equal": true,
+        "max_absolute_error": 0.0
+      },
+      {
+        "frame": 5,
+        "source_jpeg": "00005.jpg",
+        "exact_equal": true,
+        "max_absolute_error": 0.0
+      },
+      {
+        "frame": 6,
+        "source_jpeg": "00006.jpg",
+        "exact_equal": true,
+        "max_absolute_error": 0.0
+      },
+      {
+        "frame": 7,
+        "source_jpeg": "00007.jpg",
+        "exact_equal": true,
+        "max_absolute_error": 0.0
+      },
+      {
+        "frame": 8,
+        "source_jpeg": "00008.jpg",
+        "exact_equal": true,
+        "max_absolute_error": 0.0
+      },
+      {
+        "frame": 9,
+        "source_jpeg": "00009.jpg",
+        "exact_equal": true,
+        "max_absolute_error": 0.0
+      },
+      {
+        "frame": 10,
+        "source_jpeg": "00010.jpg",
+        "exact_equal": true,
+        "max_absolute_error": 0.0
+      },
+      {
+        "frame": 11,
+        "source_jpeg": "00011.jpg",
+        "exact_equal": true,
+        "max_absolute_error": 0.0
+      },
+      {
+        "frame": 12,
+        "source_jpeg": "00012.jpg",
+        "exact_equal": true,
+        "max_absolute_error": 0.0
+      },
+      {
+        "frame": 13,
+        "source_jpeg": "00013.jpg",
+        "exact_equal": true,
+        "max_absolute_error": 0.0
+      },
+      {
+        "frame": 14,
+        "source_jpeg": "00014.jpg",
+        "exact_equal": true,
+        "max_absolute_error": 0.0
+      },
+      {
+        "frame": 15,
+        "source_jpeg": "00015.jpg",
+        "exact_equal": true,
+        "max_absolute_error": 0.0
+      },
+      {
+        "frame": 16,
+        "source_jpeg": "00016.jpg",
+        "exact_equal": true,
+        "max_absolute_error": 0.0
+      },
+      {
+        "frame": 17,
+        "source_jpeg": "00017.jpg",
+        "exact_equal": true,
+        "max_absolute_error": 0.0
+      }
+    ],
+    "inputs": [
+      {
+        "frame": 0,
+        "source_jpeg": "00000.jpg",
+        "source_jpeg_sha256": "a9354bbee4c9eb396c1a86222406e8f279dc755355d13b9bb93b8c95b15e2c4d",
+        "image_sha256": "847eaa0c4f17835be203389acbe79524ad5078d372e0dd73ae70590e380add5d"
+      },
+      {
+        "frame": 1,
+        "source_jpeg": "00001.jpg",
+        "source_jpeg_sha256": "d2000d13aafbf10af85cc9e77cb196d38cd5edeb592096a8042c2e20ec5c5647",
+        "image_sha256": "eadb19ddf28fa1ae1d50c293235b4120ebcce47f72b5341c58a7be38eb419bb4"
+      },
+      {
+        "frame": 2,
+        "source_jpeg": "00002.jpg",
+        "source_jpeg_sha256": "eea3e565aa536499e910b4d07d48a9cb7f0fb2cca055b035bafa0bfe00348036",
+        "image_sha256": "5b704a4094afa99b06daf7ede06f0b5bfafa9d6d84b67d632c036713b0362820"
+      },
+      {
+        "frame": 3,
+        "source_jpeg": "00003.jpg",
+        "source_jpeg_sha256": "9c231b22ad594f2f16692865a85521596a82eea300945aca021b72765af9b59b",
+        "image_sha256": "023f02b69bc737f5ee3d9fef2f69959362f132a67d29b1d14c262bdd16800aff"
+      },
+      {
+        "frame": 4,
+        "source_jpeg": "00004.jpg",
+        "source_jpeg_sha256": "6a0a9236c8295e2bc8bbc6aa953bb7ab386232a17ea988e355dae0b98a124105",
+        "image_sha256": "234b2c3641cd968154bc3d100af0aad8ccb9622c7ea6225411a1f534845c117c"
+      },
+      {
+        "frame": 5,
+        "source_jpeg": "00005.jpg",
+        "source_jpeg_sha256": "086b0e247064a969784922d191bc6d5da3262291b6c7612f0b5e9b85c63cfc3d",
+        "image_sha256": "603bc7d1a8da9a9ce968e46aef04a2474b92cbb1bd8936bc0d447abbe42f58f7"
+      },
+      {
+        "frame": 6,
+        "source_jpeg": "00006.jpg",
+        "source_jpeg_sha256": "9752afc9b5e8d7c8f3c9f816f6509b17e8cbeef080533f94e0d5261501a0e2a4",
+        "image_sha256": "691dc41fefe733f3fc0a48fe3e316a6867a5c870fc0b9a5602d91e6ba53159cc"
+      },
+      {
+        "frame": 7,
+        "source_jpeg": "00007.jpg",
+        "source_jpeg_sha256": "c68877ca65c043cc6400a60668dc3e7e8c47d8db8f316bfe52d17205a7fd3583",
+        "image_sha256": "f84279338b66e994cf630148e2bbdfd97c8f632b797585ba9f2fa4d486082575"
+      },
+      {
+        "frame": 8,
+        "source_jpeg": "00008.jpg",
+        "source_jpeg_sha256": "20a6fbc2e086b73b6ea4db0ffe34b42b79d24685bb8fa38b20347d60fdd18757",
+        "image_sha256": "bc80a8eb93502521f24c25669db7320bbd177af45300910bdabd1972e172a4fb"
+      },
+      {
+        "frame": 9,
+        "source_jpeg": "00009.jpg",
+        "source_jpeg_sha256": "6f7d87311da7ea8914e96f60ec442a3f908fb46b61ac86135884caa81e190569",
+        "image_sha256": "c93db30479551f47d4eda7205b0d2e9f27ae7631812f52f825897090a2f2ad25"
+      },
+      {
+        "frame": 10,
+        "source_jpeg": "00010.jpg",
+        "source_jpeg_sha256": "e11f4ead4d4ab04ae352c23b1a41ba820de0e96ffb353bbbce0261a2541754da",
+        "image_sha256": "71c3d108aedf303a86170707b24db0faa7fac7f31a16f431fe48a8f835c81b94"
+      },
+      {
+        "frame": 11,
+        "source_jpeg": "00011.jpg",
+        "source_jpeg_sha256": "30ab483c232f23331f9134d4944ea96796b9101326cece9e7d9b59a414e1e237",
+        "image_sha256": "17e88071b31bd37ad894f54f208cb340665611417936ed8c6a8b17b043ae93b1"
+      },
+      {
+        "frame": 12,
+        "source_jpeg": "00012.jpg",
+        "source_jpeg_sha256": "a7fe00ea5f47e379b24c89633eb73dcca714ed5f3b88f72162100b052a2ee721",
+        "image_sha256": "5031378238a03cb2ae4e5013a13766784d23bad2698e6735aaf45390ce1326dd"
+      },
+      {
+        "frame": 13,
+        "source_jpeg": "00013.jpg",
+        "source_jpeg_sha256": "de99ec4350767f203e7e4ba8a09c1b7238a5e821c5c96b21792f7a552b9d6044",
+        "image_sha256": "4a591d2b89c0cf699acf982bda6de709b269e842c66b402a69d0ef7ec0e486ec"
+      },
+      {
+        "frame": 14,
+        "source_jpeg": "00014.jpg",
+        "source_jpeg_sha256": "6c4878ac723321344d9b70875d7110997013db6c2284cabbdddedc30ff83d373",
+        "image_sha256": "76985e2cf32f0d68ed6ca5d479660a94bec899b8bb132f99b640fd78dd1ec6c8"
+      },
+      {
+        "frame": 15,
+        "source_jpeg": "00015.jpg",
+        "source_jpeg_sha256": "f781ad8d4a41fb8a2964849a4c8bf8304e5be2fcfe15b70aba48ac35b17090f7",
+        "image_sha256": "38775c3f0eba4582d63e96e2c4dfa13fb05e29466f4b748aa8c26dcfd2f1a897"
+      },
+      {
+        "frame": 16,
+        "source_jpeg": "00016.jpg",
+        "source_jpeg_sha256": "cc6601cde5b2d47c7fcec26ad68e00c4a7725a9f7ebe41da0c4d224387c1d067",
+        "image_sha256": "6c0982c3fef64efe9a5e65d42f4cf97080a8c0f7749a4a2750967d7f9ff6903a"
+      },
+      {
+        "frame": 17,
+        "source_jpeg": "00017.jpg",
+        "source_jpeg_sha256": "3a46fdb9baee1cc2281704770138caef4e93dcb8d6f0cf7ebe5d5d172d0d46a6",
+        "image_sha256": "f69d6a6271c50327c31b3edf96b238e331f383b4e431ec84239a25a7a00b95c0"
+      }
+    ]
+  },
+  "prediction_roots": {
+    "R0": "results/phase_c2/predictions/cows/R0/cows",
+    "R2": "results/phase_c2/predictions/cows/R2/cows"
+  }
+}

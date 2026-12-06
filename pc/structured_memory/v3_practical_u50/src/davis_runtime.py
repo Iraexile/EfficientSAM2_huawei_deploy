@@ -96,7 +96,7 @@ def run_video(
     predictor.non_overlap_masks = True
     frame_state = {"frame": -1, "obj_idx": None}
     events, diagnostics, shape_rows = [], [], []
-    consumed_probe, consumed, generated = {}, {}, {}
+    consumed_probe, consumed, generated, selection_probe = {}, {}, {}, {}
     handles = []
     active_frames = set(range(7, len(frame_names)))
     if config_id == "LEGACY-O1":
@@ -114,6 +114,7 @@ def run_video(
             consumed_sink=consumed_probe,
             diagnostic_frames=diagnostic_frames or set(),
             diagnostic_sink=diagnostics,
+            selection_sink=selection_probe if capture_dir is not None else None,
             projection_reuse=(config_id == "U50-S64-P1"),
         )
 
@@ -173,7 +174,13 @@ def run_video(
             scores = args[3] if len(args) > 3 else kwargs["object_score_logits"]
             np.save(target / "mask_logits.npy", masks.detach().float().cpu().numpy().copy())
             np.save(target / "object_score_logits.npy", scores.detach().float().cpu().numpy().copy())
-            return original_encode_new_memory(*args, **kwargs)
+            output = original_encode_new_memory(*args, **kwargs)
+            # Capture the actual FP32 return value before the caller rounds the
+            # stored causal memory to BF16. This is diagnostic-only and the
+            # original tuple is returned unchanged.
+            np.save(target / "memory_encoder_fp32.npy",
+                    output[0].detach().float().cpu().numpy().copy())
+            return output
 
         handles.append(predictor.image_encoder.register_forward_pre_hook(image_pre))
         predictor._encode_new_memory = capturing_encode_new_memory
@@ -213,6 +220,11 @@ def run_video(
         for (frame, layer), value in list(consumed_probe.items()):
             if frame == frame_idx:
                 consumed[(int(frame), int(obj_idx), int(layer))] = value.copy()
+        if capture_dir is not None:
+            for (frame, layer), value in list(selection_probe.items()):
+                if frame == frame_idx and int(obj_idx) == 0 and "block_scores" in value:
+                    np.save(capture_dir / f"F{frame:02d}/block_scores_l{layer}.npy",
+                            value["block_scores"])
         stack = self.mem_info.get("mem_masks_stack", {}).get(obj_idx, [])
         if stack:
             generated[(int(frame_idx), int(obj_idx))] = [
@@ -250,6 +262,9 @@ def run_video(
                     if current_output is None or current_output.get("maskmem_features") is None:
                         raise RuntimeError(f"Missing memory F{frame_idx} object {object_id}")
                     memory[frame_idx][obj_idx] = current_output["maskmem_features"].detach().float().cpu().numpy().copy()
+                    if capture_dir is not None and obj_idx == 0 and current_output.get("obj_ptr") is not None:
+                        np.save(capture_dir / f"F{frame_idx:02d}/obj_ptr.npy",
+                                current_output["obj_ptr"].detach().float().cpu().numpy().copy())
                     if frame_idx == 0:
                         condition_before[obj_idx] = _memory_bytes(current_output["maskmem_features"])
                         condition_hashes_before[obj_idx] = sha256_array(condition_before[obj_idx])

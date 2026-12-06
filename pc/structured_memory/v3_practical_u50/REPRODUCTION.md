@@ -353,3 +353,151 @@ pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/b1_app_ada
 ```
 
 `results/phase_c1/strict_validation.json` 分开记录原生数值门和证据完整性，`evidence_manifest.json` 覆盖 C0、冻结同输入及最终 C2 的报告、探针、样本与诊断二进制 SHA-256。根因报告为 `MVP05_PHASE_C1_NATIVE_CAUSAL_ROOT_CAUSE.md`。BF16 CSV 和 SMR JSON 保存逐帧差异、实际 ID 集合、Recall／Jaccard、Top204／205 间隔、同分数、排序相关性和替换 Mass。F7 SMR 在当帧 MA 后写 FIFO；片段没有 F8，不得虚构后续帧影响。正式性能图未改，不重复无关 ABBA；大型参考、模型、bundle、原始设备 Tensor 和预测图片不提交。
+
+
+## 11. Phase C.2：Cross-backend Numerical Robustness
+
+冻结协议为 `configs/phase_c2_protocol.json`，基准 Commit `eb322bd244ace6cf3d4553ab7a1dd42d8c6dcfe6`。主片段为 Train `dog-agility` F0–F17；只有主片段的全部结构与四个有方向质量门均通过，才依次执行预登记的 `blackswan`、`cows` 同长度片段。短片段评价不冒充 DAVIS 官方全量结果。
+
+### 11.1 四组独立参考、图导出与同输入数值门
+
+```bash
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/capture_phase_c2.py --sequence dog-agility
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/regression_phase_c1.py
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/export_phase_c2.py --sequence dog-agility
+wsl.exe -d Ubuntu -- bash -lc "bash /mnt/c/Users/hp/EfficientSAM2/pc/structured_memory/v3_practical_u50/src/convert_phase_c2_wsl.sh dog-agility"
+```
+
+R0/R2 各执行 18 帧独立 PyTorch 因果闭环。R2 只在 F7–F17 持续在线选择；所有后续 Mask、Memory、FIFO 和选择状态由本路径生成。图导出共 28 个：R0 F1–F17 十七个，R2 F7–F17 十一个。导出浮点门保持 `atol=rtol=1e-4`，整数 IDs 精确一致；因果跨后端差异只作诊断，不回写。
+
+### 11.2 Mate 80 原生 M0／M2 闭环
+
+```bash
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/app_adapter.py
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/b1_app_adapter.py
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/phase_c_video_app_adapter.py
+powershell.exe -NoProfile -Command "& 'C:\Users\hp\EfficientSAM2\experiments\build_diag_hap.bat'"
+"D:/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe" install -r entry/build/default/outputs/default/entry-default-signed.hap
+"D:/DevEco Studio/sdk/default/openharmony/toolchains/hdc.exe" rport tcp:8720 tcp:8720
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/phase_c_device_server.py
+```
+
+服务保持运行，在另一终端依次准备和执行；必须等 M0 全部回传后再准备 M2，避免覆盖单套队列：
+
+```bash
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/prepare_phase_c2.py --sequence dog-agility --run M0
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/run_phase_c2_device.py --suite video_c2_dogagility_m0 --run M0
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/prepare_phase_c2.py --sequence dog-agility --run M2
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/run_phase_c2_device.py --suite video_c2_dogagility_m2 --run M2
+```
+
+M0 全程 E0，M2 的 F1–F6 以 C0 建立原因果状态，F7–F17 每帧持续在线 C2。只允许首帧 GT 初始化。Bundle 中的逐帧 PyTorch Tensor 仅用于只读诊断对拍；最终路径禁止参考注入、写回、冻结 Block IDs 和后续 Memory。F0 mask-prompt 模型是共享首帧实现，obj_ptr 参考只用于诊断，实际 obj_ptr 仍由模型生成。
+
+原生完成行 `PHASE_C2_VIDEO_PASS frames=18` 表示结构执行完成且无参考注入，不表示跨后端逐位一致。`diagnostic_failures` 原样保留。非有限值、ID 数量／范围／唯一性／升序错误和 FIFO 帧号断言失败会终止执行。逐帧 wall time 是 bundle-ready 冷片段诊断，不是新的 ABBA 性能声明。
+
+### 11.3 质量、数值诊断与离线可视化
+
+```bash
+export ANALYSIS_DEPS="C:/Users/hp/AppData/Roaming/kimi-desktop/daimon-share/daimon/runtime/python/.venv/Lib/site-packages"
+PYTHONPATH="$ANALYSIS_DEPS" pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/evaluate_phase_c2.py --sequence dog-agility
+python -m pip install imageio-ffmpeg
+python pc/structured_memory/v3_practical_u50/src/visualize_phase_c2.py --sequence dog-agility
+PYTHONPATH="$ANALYSIS_DEPS" pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/write_phase_c2_reports.py --sequence dog-agility
+PYTHONPATH="$ANALYSIS_DEPS" pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/validate_phase_c2.py --sequence dog-agility --require-visualization
+```
+
+原生 1024×1024 Logits 以 `bilinear, align_corners=False` 恢复到 480×854，`>0` 二值化。J、Boundary F、J&F 使用未修改的 DAVIS 2017 语义，`void_pixels=None`。四个有方向配对为 R0/R2、R0/M0、R2/M2、M0/M2；均值、最差帧和连续退化规则完全按冻结协议执行。另输出 Logits Relative L2、BF16 Bank bit mismatch、FP32 Memory、SMR／Block IDs、Top-K 边界间隔及实际 FIFO producer/consumer 对照。
+
+全部 18 帧保存原图分辨率预测 Mask。离线生成六列对照、四组 FP/FN 与 M0/M2 差分、三条逐帧曲线和完整六列 Overlay H.264 视频。核心帧为 F0、F7、F12、F17 和冻结规则选出的最大绝对逐帧 ΔJ&F 帧。所有可视化在计时结束后生成。
+
+### 11.4 预登记泛化片段
+
+只有 dog-agility 的结构与四个质量门全部通过才授权本步骤；blackswan、cows 分别独立判定，不以聚合均值掩盖单个失败，也不扩展到全量 Val。两个序列的 R0／R2 采集、28 图导出与 ORT 对拍、MS 转换命令为：
+
+```bash
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/capture_phase_c2.py --sequence blackswan
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/export_phase_c2.py --sequence blackswan
+wsl.exe -d Ubuntu -- bash -lc "bash /mnt/c/Users/hp/EfficientSAM2/pc/structured_memory/v3_practical_u50/src/convert_phase_c2_wsl.sh blackswan"
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/capture_phase_c2.py --sequence cows
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/export_phase_c2.py --sequence cows
+wsl.exe -d Ubuntu -- bash -lc "bash /mnt/c/Users/hp/EfficientSAM2/pc/structured_memory/v3_practical_u50/src/convert_phase_c2_wsl.sh cows"
+```
+
+结果服务保持运行，对每个序列严格按 M0 完整回传、M2 准备与完整回传、离线评价、可视化和严格验收的顺序执行：
+
+```bash
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/prepare_phase_c2.py --sequence blackswan --run M0
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/run_phase_c2_device.py --suite video_c2_blackswan_m0 --run M0
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/prepare_phase_c2.py --sequence blackswan --run M2
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/run_phase_c2_device.py --suite video_c2_blackswan_m2 --run M2
+PYTHONPATH="$ANALYSIS_DEPS" pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/evaluate_phase_c2.py --sequence blackswan
+python pc/structured_memory/v3_practical_u50/src/visualize_phase_c2.py --sequence blackswan
+PYTHONPATH="$ANALYSIS_DEPS" pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/validate_phase_c2.py --sequence blackswan --require-visualization
+```
+
+cows 使用相同命令并将序列名及套件名中的 blackswan 替换为 cows。每个序列的采集清单和 M0／M2 Bundle 清单由严格验收发布到 `results/phase_c2/<sequence>/`，并纳入证据哈希；大型模型、Tensor、Bundle 和原始二进制不提交。即使一个泛化片段质量 FAIL，也保留负面结果并完成另一预登记片段，不调整冻结门。
+
+blackswan M0／M2 的原生计算完成后，HTTP 上传分别报 `Failed to receive data from the peer`。这些不是科学 FAIL，也未触发重跑。使用下列命令从同一 Bundle 内容寻址目录仅恢复必需结果文件，先验证完整 18 帧，再保留部分 HTTP 目录并原子替换；M0 的 203 个文件与 M2 的 291 个文件均逐项 SHA-256 复核：
+
+```bash
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/recover_phase_c2_device.py --suite video_c2_blackswan_m0 --run M0
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/recover_phase_c2_device.py --suite video_c2_blackswan_m2 --run M2
+```
+
+事故与恢复清单位于 `results/phase_c2/blackswan/m0_transfer_incident.json`、`m0_transfer_recovery.json`、`m2_transfer_incident.json` 和 `m2_transfer_recovery.json`。手机应用未重新启动，最终原生行分别为 `PHASE_C2_VIDEO_PASS frames=18 ... mode=C0 reference_injection=0` 和 `... mode=C2 reference_injection=0`。blackswan 的质量、结构和严格证据验收均 PASS，最差报告帧为 F13（R2/M2），四个配对均无持续退化；完整视频解码为 18 帧。
+
+cows M0 首次尝试在 Bundle 下载阶段报 `APP_ERROR code=13900025`，当时手机 `/data` 仅约 5 MB 可用，应用缓存约 37 GB；该尝试没有任何原生帧，不计为数值实验。仅在 dog-agility／blackswan 四套结果已完整回传并通过哈希验收后，删除其设备端 Phase C.2 缓存，保留 cows 的部分下载，空间恢复至约 18 GB。失败目录归档后执行：
+
+```bash
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/run_phase_c2_device.py --suite video_c2_cows_m0 --run M0 --retry
+```
+
+该基础设施事故记录于 `results/phase_c2/cows/m0_infrastructure_incident.json`。续跑使用同一冻结 Bundle，最终 M0 完整回传 203 个必需文件，原生 18 帧结构 PASS，无参考注入。
+
+### 11.5 入口恢复与历史结果
+
+```bash
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/phase_c_video_app_adapter.py --restore
+pc/.venv/Scripts/python.exe pc/structured_memory/v3_practical_u50/src/b1_app_adapter.py --restore
+```
+
+恢复顺序不能颠倒。正式 Phase C 性能图未修改，不重复无关 ABBA。Phase A FAIL、Phase C 严格 FAIL、Phase C.1 原生数值 FAIL，以及 Phase C 四层在线性能主判据 PASS／合并降低 11.594% 均保持不变。
+
+### 11.6 最终结果汇总
+
+以下数值由 `analysis.json`、`pair_summary.csv`、`pair_frame_metrics.csv` 和 `strict_validation.json` 直接生成。三个序列均为 Train F0–F17 短片段，不是 DAVIS 官方全量评价。
+
+| Sequence | 总体 | 质量 | 结构 | 严格证据 | 文件数 | 最差报告帧 | 持续退化 |
+|---|---|---|---|---|---:|---|---|
+| dog-agility | PASS | PASS | PASS | PASS | 626 | F13（M0/M2） | 无 |
+| blackswan | PASS | PASS | PASS | PASS | 630 | F13（R2/M2） | 无 |
+| cows | PASS | PASS | PASS | PASS | 627 | F11（M0/M2） | 无 |
+
+四个有方向配对均定义为第二路径减第一路径；`full` 为 F1–F17，`post-F7` 为 F7–F17。
+
+| Sequence | Pair | Full ΔJ | Full ΔJ&F | Post-F7 ΔJ | Post-F7 ΔJ&F |
+|---|---|---:|---:|---:|---:|
+| dog-agility | R0/R2 | -0.000011731 | +0.000057977 | -0.000018130 | +0.000089600 |
+| dog-agility | R0/M0 | -0.000077614 | -0.000060953 | -0.000055931 | -0.000048536 |
+| dog-agility | R2/M2 | -0.000057202 | -0.000070011 | -0.000024385 | -0.000062535 |
+| dog-agility | M0/M2 | +0.000008681 | +0.000048919 | +0.000013416 | +0.000075601 |
+| blackswan | R0/R2 | -0.000004462 | +0.000020410 | -0.000006896 | +0.000031542 |
+| blackswan | R0/M0 | +0.000005646 | -0.000019865 | -0.000014813 | -0.000042469 |
+| blackswan | R2/M2 | -0.000016209 | -0.000038335 | -0.000048589 | -0.000071014 |
+| blackswan | M0/M2 | -0.000026317 | +0.000001939 | -0.000040672 | +0.000002997 |
+| cows | R0/R2 | +0.000088270 | +0.000154537 | +0.000136417 | +0.000238830 |
+| cows | R0/M0 | -0.000111909 | -0.000496954 | -0.000126040 | -0.000569610 |
+| cows | R2/M2 | -0.000077813 | -0.000251367 | -0.000073346 | -0.000190066 |
+| cows | M0/M2 | +0.000122366 | +0.000400124 | +0.000189111 | +0.000618374 |
+
+冻结规则选出的最差报告样本为：
+
+- dog-agility F13（M0/M2）：ΔJ=+0.000492359，ΔF=+0.001337846，ΔJ&F=+0.000915102。
+- blackswan F13（R2/M2）：ΔJ=-0.000023926，ΔF=-0.000771376，ΔJ&F=-0.000397651。
+- cows F11（M0/M2）：ΔJ=+0.000136445，ΔF=+0.007940810，ΔJ&F=+0.004038627。
+
+所有 M2 均只在 F7–F17 持续在线 C2，首帧 GT 之外没有参考注入、参考写回、冻结 Block IDs 或后续 Memory。Logits、BF16 Bank、FP32 Memory、SMR／Block IDs、Top-K 边界和 FIFO 数值差异均保留为诊断，未以 M0/M2 接近替代部署正确性判断。
+
+入口恢复时，重复 apply 造成 video adapter 的共享文件状态与旧备份不匹配，首次 `--restore` 报 `backup identity mismatch cmake`。未强行覆盖共享文件；仅删除两个 video 专有入口后，使用已逐项核验的 B1 备份恢复 cmake／module／pages，三个 SHA-256 分别为 `150ebce1fec30000bcb08818a2b6555dc613875e86aeef315c890577d2733829`、`3986a3f098d686b3a8d60f7daf52f71fa9cabee865a4f92959b25aaea38c6bb3`、`c5ac481693c80217eb7a052c8b5a7f68c6d0167e2d0f5e24afc307a314531920`。Phase C／B1 页面和 Ability 均不存在，CPU 入口保留。详见 `results/phase_c2/entry_restore_incident.json`；该处理不重跑、不修改科学结果。
+
+主片段及两个预登记泛化片段均独立通过质量、结构和严格证据验收。按冻结停止规则，完成后暂停审核，不自动扩展到全量 Val。Phase A FAIL、Phase C 严格 FAIL、Phase C.1 原生数值 FAIL，以及 Phase C 四层在线性能主判据 PASS／合并降低 11.594% 均保持不变。

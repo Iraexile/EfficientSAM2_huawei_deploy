@@ -1,0 +1,189 @@
+{
+  "status": "PASS",
+  "quality_status": "PASS",
+  "structural_status": "PASS",
+  "sequence": "dog-agility",
+  "frames": "F0-F17",
+  "short_clip_not_official_full_davis": true,
+  "protocol_sha256": "c09c47abca51fe77d970a6b05d5794d3b79d4c5a5c036bb52b40c8bc227c349d",
+  "structure": {
+    "R0": {
+      "status": "PASS",
+      "frames": 18,
+      "nonfinite": 0,
+      "online_frames": [],
+      "reference_injection": false
+    },
+    "R2": {
+      "status": "PASS",
+      "frames": 18,
+      "nonfinite": 0,
+      "online_frames": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "reference_injection": false
+    },
+    "M0": {
+      "status": "PASS",
+      "checks": {
+        "final_structural_pass": true,
+        "18_samples": true,
+        "all_predictions_finite": true,
+        "all_memory_and_bank_finite": true,
+        "block_file_count": true,
+        "no_reference_injection": true
+      },
+      "frames": 18,
+      "suite": "video_c2_dogagility_m0",
+      "final_line": "PHASE_C2_VIDEO_PASS frames=18 diagnostic_failures=173 clip_wall_ms=239691 mode=C0 reference_injection=0",
+      "online_frames": [],
+      "reference_injection": false,
+      "clip_wall_ms": 239691.0
+    },
+    "M2": {
+      "status": "PASS",
+      "checks": {
+        "final_structural_pass": true,
+        "18_samples": true,
+        "all_predictions_finite": true,
+        "all_memory_and_bank_finite": true,
+        "block_file_count": true,
+        "no_reference_injection": true
+      },
+      "frames": 18,
+      "suite": "video_c2_dogagility_m2",
+      "final_line": "PHASE_C2_VIDEO_PASS frames=18 diagnostic_failures=199 clip_wall_ms=236066 mode=C2 reference_injection=0",
+      "online_frames": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "reference_injection": false,
+      "clip_wall_ms": 236066.0
+    }
+  },
+  "pair_decisions": {
+    "R0/R2": {
+      "status": "PASS",
+      "scopes": {
+        "full": {
+          "delta_J": -1.1731185994140144e-05,
+          "delta_F": 0.00012768426044902227,
+          "delta_J&F": 5.797653722743454e-05,
+          "mean_pass": true
+        },
+        "post_f7": {
+          "delta_J": -1.8130014718216586e-05,
+          "delta_F": 0.00019733022069394352,
+          "delta_J&F": 8.960010298785338e-05,
+          "mean_pass": true
+        }
+      },
+      "minimum_frame_delta_J": -0.0006848751052819235,
+      "minimum_frame_delta_J&F": -0.000726730898674699,
+      "worst_J_frame": 17,
+      "worst_J&F_frame": 16,
+      "worst_frame_pass": true,
+      "sustained_runs": [],
+      "sustained_pass": true
+    },
+    "R0/M0": {
+      "status": "PASS",
+      "scopes": {
+        "full": {
+          "delta_J": -7.761415780678761e-05,
+          "delta_F": -4.429192773419361e-05,
+          "delta_J&F": -6.09530427705004e-05,
+          "mean_pass": true
+        },
+        "post_f7": {
+          "delta_J": -5.5931270142836354e-05,
+          "delta_F": -4.114130811986002e-05,
+          "delta_J&F": -4.8536289131353236e-05,
+          "mean_pass": true
+        }
+      },
+      "minimum_frame_delta_J": -0.0003316440057148373,
+      "minimum_frame_delta_J&F": -0.0004387856800220913,
+      "worst_J_frame": 17,
+      "worst_J&F_frame": 14,
+      "worst_frame_pass": true,
+      "sustained_runs": [],
+      "sustained_pass": true
+    },
+    "R2/M2": {
+      "status": "PASS",
+      "scopes": {
+        "full": {
+          "delta_J": -5.720184655346477e-05,
+          "delta_F": -8.282010696008763e-05,
+          "delta_J&F": -7.001097675679253e-05,
+          "mean_pass": true
+        },
+        "post_f7": {
+          "delta_J": -2.4384970933155614e-05,
+          "delta_F": -0.00010068485783260532,
+          "delta_J&F": -6.253491438289561e-05,
+          "mean_pass": true
+        }
+      },
+      "minimum_frame_delta_J": -0.000330882278929745,
+      "minimum_frame_delta_J&F": -0.00035534987222762826,
+      "worst_J_frame": 3,
+      "worst_J&F_frame": 7,
+      "worst_frame_pass": true,
+      "sustained_runs": [],
+      "sustained_pass": true
+    },
+    "M0/M2": {
+      "status": "PASS",
+      "scopes": {
+        "full": {
+          "delta_J": 8.68112525918269e-06,
+          "delta_F": 8.915608122312826e-05,
+          "delta_J&F": 4.891860324114242e-05,
+          "mean_pass": true
+        },
+        "post_f7": {
+          "delta_J": 1.3416284491464157e-05,
+          "delta_F": 0.00013778667098119821,
+          "delta_J&F": 7.560147773631101e-05,
+          "mean_pass": true
+        }
+      },
+      "minimum_frame_delta_J": -0.000534735465015368,
+      "minimum_frame_delta_J&F": -0.0006757829664125747,
+      "worst_J_frame": 17,
+      "worst_J&F_frame": 9,
+      "worst_frame_pass": true,
+      "sustained_runs": [],
+      "sustained_pass": true
+    }
+  },
+  "worst_report_frame": 13,
+  "worst_report_pair": "M0/M2",
+  "generalization_authorized": true,
+  "native_numerical_diagnostics_not_injected": true,
+  "smr_rows": 128,
+  "block_rows": 44,
+  "fifo_rows": 440,
+  "fifo_mapping_assertions": "Native producer=N+1 to consumer=N assertions passed; host compares those exact frame-indexed files"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "RETRIED_AFTER_INFRASTRUCTURE_REPAIR",
+  "suite": "video_c2_cows_m0",
+  "scientific_result_changed": false,
+  "native_frames_before_retry": 0,
+  "error": "APP_ERROR code=13900025 during bundle download",
+  "root_cause": "Device /data had approximately 5 MB free; the app cache directory used 37 GB",
+  "failed_evidence_archive": "results/raw/phase_c/cpu/video_attempts/video_c2_cows_m0_20261206T042809Z",
+  "repair": "Removed only four completed dog-agility/blackswan Phase C.2 app cache directories after their host-side results and hashes were complete",
+  "device_free_after_repair": "18 GB",
+  "preserved_partial_download_cache_tag": "bed92a382307fc8e39ad50269caeaf6a958e6c65200e9e5367aea0d329c93d86",
+  "retry": "src/run_phase_c2_device.py --suite video_c2_cows_m0 --run M0 --retry",
+  "note": "The first attempt produced no native frames and is not a numerical experiment. The retry resumes the same frozen bundle after storage repair."
+}

@@ -29,7 +29,8 @@ static napi_value RunVideo(napi_env env, napi_callback_info info) {
     dup2(fileno(file), 1);
     int rc = 0;
     std::string result = sam2::RunPhaseCVideo(dir, threads);
-    if (result.rfind("PHASE_C_VIDEO_SMOKE_PASS", 0) != 0) rc = 1;
+    if (result.rfind("PHASE_C_VIDEO_SMOKE_PASS", 0) != 0 &&
+        result.rfind("PHASE_C2_VIDEO_PASS", 0) != 0) rc = 1;
     std::printf("%s\nMVP05_PHASE_C_VIDEO_EXIT=%d\n", result.c_str(), rc);
     fflush(stdout);
     dup2(old, 1);

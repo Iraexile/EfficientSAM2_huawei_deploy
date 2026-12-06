@@ -1,0 +1,107 @@
+{
+  "protocol_id": "V3-MVP05-C2-cross-backend-numerical-robustness-v1",
+  "base_commit": "eb322bd244ace6cf3d4553ab7a1dd42d8c6dcfe6",
+  "frozen_algorithm": {
+    "name": "U50-S64-P1",
+    "block_shape": [4, 4],
+    "condition_block_budget_per_layer": [128, 128, 128, 128],
+    "selector_query_count": 64,
+    "memory_bank_precision": "BF16 RNE storage; FP32 compute",
+    "smr": "original recent-frame attention-mass Top-204 with five-entry FIFO",
+    "online_start_frame": 7
+  },
+  "paths": {
+    "R0": "PyTorch E0",
+    "R2": "PyTorch U50-S64-P1 online from F7",
+    "M0": "Mate 80 MindSpore Lite CPU FP32 E0",
+    "M2": "Mate 80 MindSpore Lite CPU FP32 U50-S64-P1 online from F7"
+  },
+  "primary_sequence": {
+    "subset": "train",
+    "sequence": "dog-agility",
+    "available_frames": 25,
+    "evaluated_frames": "F0-F17",
+    "frame_count": 18,
+    "frame_names": "00000.jpg through 00017.jpg",
+    "objects": [1],
+    "original_height": 480,
+    "original_width": 854,
+    "selection_reason": "Preregistered C/C.1 sequence extended to F17; frames F18-F24 remain unused."
+  },
+  "generalization_sequences": [
+    {"subset": "train", "sequence": "blackswan", "available_frames": 50, "evaluated_frames": "F0-F17", "objects": [1]},
+    {"subset": "train", "sequence": "cows", "available_frames": 104, "evaluated_frames": "F0-F17", "objects": [1]}
+  ],
+  "generalization_rule": "Run blackswan and cows only if dog-agility passes every structural and quality gate. Apply the same gates separately to each video; never hide a failed video in an aggregate.",
+  "causal_contract": {
+    "first_frame_ground_truth_only": true,
+    "reference_injection": false,
+    "reference_writeback": false,
+    "frozen_block_ids": false,
+    "frozen_followup_memory": false,
+    "independent_state_per_path": true,
+    "m2_online_frames": [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  },
+  "evaluation": {
+    "short_clip_screening_not_official_davis_leaderboard": true,
+    "mask_threshold": "logits > 0 after bilinear resize to original 480x854, align_corners=false",
+    "boundary_and_iou_implementation": "Unmodified DAVIS 2017 db_eval_iou and db_eval_boundary semantics; void_pixels=None",
+    "object_aggregation": "Per-object temporal means followed by unweighted object macro mean",
+    "frame_scopes": {
+      "full": "F1-F17; F0 excluded because it is the GT-prompt frame",
+      "post_f7": "F7-F17"
+    },
+    "directed_pairs": ["R0/R2", "R0/M0", "R2/M2", "M0/M2"],
+    "delta_definition": "second path minus first path in each directed pair",
+    "mean_quality_gate": "For every directed pair and both scopes, delta J and delta J&F must each be >= -0.01.",
+    "worst_frame_gate": "For every directed pair over F1-F17, the minimum per-frame delta J and delta J&F must each be >= -0.05.",
+    "sustained_degradation_gate": "Fail a directed pair if any three consecutive frames within F7-F17 each have delta J < -0.01 AND delta J&F < -0.01.",
+    "quality_pass_rule": "All four directed pairs must pass mean, worst-frame and sustained-degradation gates; M0/M2 proximity alone is insufficient.",
+    "worst_report_frame": "Among all four directed pairs and F1-F17, choose the largest absolute delta J&F; ties use the earliest frame, then pair order R0/R2, R0/M0, R2/M2, M0/M2."
+  },
+  "numerical_and_structural_contract": {
+    "same_input_float_atol": 0.0001,
+    "same_input_float_rtol": 0.0001,
+    "same_input_integer_ids": "exact",
+    "causal_cross_backend_float_differences": "diagnostic, never injected or clamped",
+    "causal_cross_backend_id_agreement": "Recall/Jaccard diagnostic",
+    "index_contract": "Block IDs exactly 128 unique ascending integers in [0,255]; SMR IDs exactly 204 unique ascending integers in [0,4095]",
+    "structural_requirements": "18 finite predictions per path; correct FIFO cardinality/frame mapping; no backend error; no reference injection; exact online-frame set",
+    "nonfinite_allowed": false
+  },
+  "diagnostics": [
+    "original-resolution binary predictions and native 1024x1024 mask logits",
+    "logits Relative L2 against the corresponding causal PyTorch path",
+    "FP32 Memory Encoder error and BF16 Bank bit mismatch",
+    "Block and SMR ID Recall/Jaccard and replaced/inserted sets",
+    "Block Top128/129 and SMR Top204/205 boundary score gaps",
+    "FIFO producer/consumer frame mapping",
+    "per-frame native module and clip wall times, not a new formal performance claim"
+  ],
+  "visualization": {
+    "generated_offline_after_timed_execution": true,
+    "comparison_columns": ["Original", "GT", "PC E0", "PC V3", "Mate 80 E0", "Mate 80 V3"],
+    "difference_columns": ["R0 FP/FN", "R2 FP/FN", "M0 FP/FN", "M2 FP/FN", "M0 versus M2"],
+    "curves": ["J", "Boundary F", "J&F"],
+    "online_marker_frame": 7,
+    "core_frames": ["F0", "F7", "F12", "F17", "preregistered worst-report frame"],
+    "prediction_overlay_color": "cyan for every predicted path; yellow for GT; alpha 0.45",
+    "difference_colors": "FP red; FN blue; M0-only orange; M2-only magenta; agreement transparent",
+    "video": "Complete six-column overlay comparison, all F0-F17 frames, fixed panel geometry and metrics labels"
+  },
+  "preserved_results": {
+    "phase_a": "FAIL",
+    "phase_c_performance_primary": "PASS",
+    "phase_c_combined_latency_reduction_percent": 11.594,
+    "phase_c_strict_validation": "FAIL",
+    "phase_c1_native_causal_video_correctness": false,
+    "phase_c1_evidence_validation": "PASS"
+  },
+  "stop_rules": [
+    "No new algorithm, compression budget, selector coordinates or precision variant.",
+    "No midpoint clamp, reference write-back, single-element hardcode or post-hoc gate adjustment.",
+    "If dog-agility fails, report the negative result and do not run generalization videos.",
+    "Only a real unacceptable quality regression or reproducible implementation error can authorize a later controlled numerical-path repair.",
+    "Do not repeat Phase C ABBA unless the formal performance graph or critical path changes."
+  ]
+}

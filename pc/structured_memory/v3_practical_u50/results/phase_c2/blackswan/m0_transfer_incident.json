@@ -1,0 +1,14 @@
+{
+  "status": "RECOVERED",
+  "suite": "video_c2_blackswan_m0",
+  "scientific_result_changed": false,
+  "native_rerun": false,
+  "native_final_line": "PHASE_C2_VIDEO_PASS frames=18 diagnostic_failures=179 clip_wall_ms=243567 mode=C0 reference_injection=0",
+  "http_error": "SUITE_ERROR Failed to receive data from the peer",
+  "partial_http_file_count": 36,
+  "partial_http_archive": "results/raw/phase_c/cpu/video_attempts/video_c2_blackswan_m0_partial_http_20261206T040704Z",
+  "recovery": "src/recover_phase_c2_device.py --suite video_c2_blackswan_m0 --run M0",
+  "recovered_file_count": 203,
+  "recovered_at_utc": "2026-12-06T04:07:04.406799+00:00",
+  "note": "Only the completed native outputs were transferred through hdc. The app was not relaunched and no inference was repeated."
+}
