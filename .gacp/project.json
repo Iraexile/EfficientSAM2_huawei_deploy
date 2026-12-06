@@ -1,0 +1,28 @@
+{
+  "protocol": "gacp/v1",
+  "schema_version": "1.0.0",
+  "kind": "project",
+  "id": "urn:uuid:88c2efb0-3b6f-42f6-988b-b6e4c3ce3f32",
+  "project_id": "github:1470223827",
+  "created_at": "2026-12-06T10:50:32.891Z",
+  "source_agent": "kimi",
+  "actor": "github:user:259805972",
+  "links": [],
+  "repository": "https://github.com/Iraexile/EfficientSAM2_huawei_deploy",
+  "default_branch": "main",
+  "approvers": [
+    "github:user:259805972"
+  ],
+  "reviewers": [
+    "github:user:259805972"
+  ],
+  "execution_policy": {
+    "verification": "reviewer_required",
+    "allowed_operations": [
+      "read"
+    ],
+    "allowed_paths": [
+      ".gacp/**"
+    ]
+  }
+}
