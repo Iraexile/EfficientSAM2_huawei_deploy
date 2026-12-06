@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "real_history_cases": 20,
+  "unfiltered_dense_cases": 2,
+  "compared_feature_values": 785408,
+  "compared_position_values": 785408,
+  "feature_mismatch_bytes": 0,
+  "position_mismatch_bytes": 0,
+  "reference_find_comparisons_total": 16297560,
+  "direct_index_reads_per_history_case": 204,
+  "read_full_4096_token_scans": 0,
+  "sort_calls": 0,
+  "selection_metadata_bytes_per_table": 17200,
+  "selection_table_reset_and_fill_writes_per_build": 4708,
+  "selection_table_constructor_initialization_writes": 4300,
+  "selection_id_validation_reads_per_build": 204,
+  "invalid_contract_tests": [
+    {"case": "duplicate_id:REJECTED:", "detail": "token IDs must be strictly increasing and unique"},
+    {"case": "out_of_range_high:REJECTED:", "detail": "token ID outside [0, 4095]"},
+    {"case": "out_of_range_negative:REJECTED:", "detail": "token ID outside [0, 4095]"},
+    {"case": "unsorted_ids:REJECTED:", "detail": "token IDs must be strictly increasing and unique"},
+    {"case": "wrong_count:REJECTED:", "detail": "expected exactly 204 token IDs"}
+  ]
+}

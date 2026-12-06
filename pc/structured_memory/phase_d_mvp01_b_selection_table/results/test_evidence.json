@@ -1,0 +1,52 @@
+{
+  "schema": "phase-d-mvp01-b-pc-test-evidence/v1",
+  "baseline_commit": "f90cda717d4eafdda9bf111e836a4f9cdbd51a59",
+  "task_id": "urn:uuid:3f23c4ad-57f8-46c2-9c52-31698eec0178",
+  "definition_sha256": "a9a698d5e165ebbcdd49ca4b3481e911cc0c1e35f2a090a6ae2996b7c8569094",
+  "compiler": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "execution_environment": "WSL",
+  "optimization": "-O2; FP contraction disabled; no fast-math",
+  "comparison": "raw FP32 bytes via memcmp; no numerical tolerance",
+  "input_manifest_sha256": "3e8cc164f737af38f0a28d3fbc13dad17b6c3b956e4b34fcec9374ec1faf5c03",
+  "build_exit_code": 0,
+  "test_exit_code": 0,
+  "summary": {
+    "status": "PASS",
+    "real_history_cases": 20,
+    "unfiltered_dense_cases": 2,
+    "compared_feature_values": 785408,
+    "compared_position_values": 785408,
+    "feature_mismatch_bytes": 0,
+    "position_mismatch_bytes": 0,
+    "reference_find_comparisons_total": 16297560,
+    "direct_index_reads_per_history_case": 204,
+    "read_full_4096_token_scans": 0,
+    "sort_calls": 0,
+    "selection_metadata_bytes_per_table": 17200,
+    "selection_table_reset_and_fill_writes_per_build": 4708,
+    "selection_table_constructor_initialization_writes": 4300,
+    "selection_id_validation_reads_per_build": 204,
+    "invalid_contract_tests": [
+      {
+        "case": "duplicate_id:REJECTED:",
+        "detail": "token IDs must be strictly increasing and unique"
+      },
+      {
+        "case": "out_of_range_high:REJECTED:",
+        "detail": "token ID outside [0, 4095]"
+      },
+      {
+        "case": "out_of_range_negative:REJECTED:",
+        "detail": "token ID outside [0, 4095]"
+      },
+      {
+        "case": "unsorted_ids:REJECTED:",
+        "detail": "token IDs must be strictly increasing and unique"
+      },
+      {
+        "case": "wrong_count:REJECTED:",
+        "detail": "expected exactly 204 token IDs"
+      }
+    ]
+  }
+}
