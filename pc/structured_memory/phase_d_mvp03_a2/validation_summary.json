@@ -1,0 +1,29 @@
+{
+  "schema": "mvp03-a2-independent-summary/v1",
+  "status": "PASS",
+  "run_id": "MVP03A1_20261207T0900Z",
+  "capture_commit": "6ac9ad69c63f0455bc074363cfa157c6c3dff545",
+  "asset_count": 122,
+  "asset_bytes": 205870368,
+  "cases": 28,
+  "unique_frame_layer_cases": 28,
+  "b0_b2_feature_byte_exact": 28,
+  "b0_b2_position_byte_exact": 28,
+  "frozen_original_b0_feature_position_byte_exact": 28,
+  "device_b0_feature_position_byte_exact_for_this_run": 28,
+  "device_b2_feature_position_byte_exact_for_this_run": 28,
+  "compared_feature_bytes_per_pair": 97628160,
+  "compared_position_bytes_per_pair": 97628160,
+  "shape_order_finite_pass": 28,
+  "negative_cases_pass": 12,
+  "asan_ubsan_csv_identical_after_lf_normalization": true,
+  "historical_reference_diagnostic_failures_preserved": {
+    "float": 49,
+    "bank": 8,
+    "smr_id": 1,
+    "total": 58
+  },
+  "csv_sha256": "909ea92b604b6ed887e576dac8ceb8d7fa6b3e1afd8ae2ea7e283c5aade45f1d",
+  "negative_csv_sha256": "8c7da948f9dfcb35c65d3bc36716aa95618eae3bd9a3d185a52c86a17dc6f4c2",
+  "no_performance_measurement": true
+}

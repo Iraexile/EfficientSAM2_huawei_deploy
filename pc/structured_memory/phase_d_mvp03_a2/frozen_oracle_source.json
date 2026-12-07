@@ -1,0 +1,46 @@
+{
+  "schema": "mvp03-a2-frozen-oracle/v1",
+  "base_commit": "f90cda717d4eafdda9bf111e836a4f9cdbd51a59",
+  "source": [
+    {
+      "path": "pc/structured_memory/v3_practical_u50/native/phase_c_video.cpp",
+      "sha256": "71ba271a96f9697813cd06fbe3cca790f6d445cd2191dd41d57467e658b66ee7"
+    },
+    {
+      "path": "entry/src/main/cpp/mslite_runner.cpp",
+      "sha256": "1c57fa5c831962a4e7bbccf62f82c3874b33454145ff55d8ee675506185ba706"
+    }
+  ],
+  "extracted_symbols": [
+    {
+      "name": "FTensor",
+      "sha256": "337826cabc7fbdb5a4769d77f3fa61e9f5317a6aa4cec1e75cb8ad195b5b1e95"
+    },
+    {
+      "name": "BankEntry",
+      "sha256": "8668e91ad1ec497ebbcef801df43ae952bdaaf655b961a516d4f9c5fbbb75e0b"
+    },
+    {
+      "name": "Tok64",
+      "sha256": "a2d0f6fcb7e46810da54357af89625095f90ef528cdd11a5144d756d6019b998"
+    },
+    {
+      "name": "SinePE1D",
+      "sha256": "50321e8c646c479c275448fe1c3fac0beaebad7fa6724dcdd678d1bae7fbae64"
+    },
+    {
+      "name": "SmrEntry",
+      "sha256": "20b9f67a65f154866abbb2f5e3e69b35a5dcc3cb8b173cbf480303eaa897ac68"
+    },
+    {
+      "name": "AppendFeature",
+      "sha256": "5177672808f0a96d2faf1548e442f205e526d342958eda7ecb5b99fa617d4a8e"
+    },
+    {
+      "name": "BuildVideoMemory",
+      "sha256": "6b6b2ea85e8fd913d0308a97c0f6f3dd0b2444f33ca5331f8b93796e5c0fba7c"
+    }
+  ],
+  "generated_header_sha256": "7facb66a0de375641967c2674cb359374fadde45806b86d3521ef74b1557da43",
+  "generated_header_published": false
+}

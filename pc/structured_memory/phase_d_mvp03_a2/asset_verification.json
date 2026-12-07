@@ -1,0 +1,1806 @@
+{
+  "schema": "mvp03-a2-independent-asset-verification/v1",
+  "status": "PASS",
+  "run_id": "MVP03A1_20261207T0900Z",
+  "capture_commit": "6ac9ad69c63f0455bc074363cfa157c6c3dff545",
+  "run_context_match": true,
+  "asset_count": 122,
+  "total_bytes": 205870368,
+  "spatial_transpose_byte_equal": true,
+  "pointer_selection": [
+    {
+      "frame": 0,
+      "selected_source": "raw_obj_ptr",
+      "score_positive": true,
+      "effective_byte_equal": true
+    },
+    {
+      "frame": 1,
+      "selected_source": "raw_obj_ptr",
+      "score_positive": true,
+      "effective_byte_equal": true
+    },
+    {
+      "frame": 2,
+      "selected_source": "raw_obj_ptr",
+      "score_positive": true,
+      "effective_byte_equal": true
+    },
+    {
+      "frame": 3,
+      "selected_source": "raw_obj_ptr",
+      "score_positive": true,
+      "effective_byte_equal": true
+    },
+    {
+      "frame": 4,
+      "selected_source": "raw_obj_ptr",
+      "score_positive": true,
+      "effective_byte_equal": true
+    },
+    {
+      "frame": 5,
+      "selected_source": "raw_obj_ptr",
+      "score_positive": true,
+      "effective_byte_equal": true
+    },
+    {
+      "frame": 6,
+      "selected_source": "raw_obj_ptr",
+      "score_positive": true,
+      "effective_byte_equal": true
+    },
+    {
+      "frame": 7,
+      "selected_source": "raw_obj_ptr",
+      "score_positive": true,
+      "effective_byte_equal": true
+    }
+  ],
+  "historical_diagnostic_failures_preserved": 58,
+  "all_assets": [
+    {
+      "path": "raw_assets/diag_F00_memory_bank.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        64,
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 1048576,
+      "sha256": "b72235cb71304e26cb9f5020b16eb6640561ca459467f7c5ef7372ef484f8da9",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F00_raw_obj_ptr.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "float32",
+      "bytes": 1024,
+      "sha256": "1f4f6ab65e1471b59c6e80f6684f156d87b3cc9e34a0528037056b1b8879d6f6",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F00_object_score.bin",
+      "run_id_match": true,
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "bytes": 4,
+      "sha256": "80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F00_bank_entry_ptr.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "float32",
+      "bytes": 1024,
+      "sha256": "1f4f6ab65e1471b59c6e80f6684f156d87b3cc9e34a0528037056b1b8879d6f6",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F01_memory_bank.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        64,
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 1048576,
+      "sha256": "3dbda6bd7638ff273ca63b1032a3707bba055781a49a4d257254f83860536869",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F01_raw_obj_ptr.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "float32",
+      "bytes": 1024,
+      "sha256": "007290f2b7f701277f80094e2f4a277fe299e5b06b9a7d4247727b726819d0b1",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F01_object_score.bin",
+      "run_id_match": true,
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "bytes": 4,
+      "sha256": "750761f8f9f150a4f54f4753d9d099aaf5bd85e5f52c97294d778411b6b2dfc3",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F01_bank_entry_ptr.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "float32",
+      "bytes": 1024,
+      "sha256": "007290f2b7f701277f80094e2f4a277fe299e5b06b9a7d4247727b726819d0b1",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F02_memory_bank.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        64,
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 1048576,
+      "sha256": "c610b3b81c00e1624980a4e725829ba7ce85e2051badcca4bd533ed84fa60c5a",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F02_raw_obj_ptr.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "float32",
+      "bytes": 1024,
+      "sha256": "fd82d48a6984ef3f55fd62cc09bcbfabd4a3ba9ffb310a52a25f94911d841aea",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F02_object_score.bin",
+      "run_id_match": true,
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "bytes": 4,
+      "sha256": "1c2d4eb380dcb6606fcd708c37aeb9c0078e40c0dd1a6f139101582a339ccf87",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F02_bank_entry_ptr.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "float32",
+      "bytes": 1024,
+      "sha256": "fd82d48a6984ef3f55fd62cc09bcbfabd4a3ba9ffb310a52a25f94911d841aea",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F03_memory_bank.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        64,
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 1048576,
+      "sha256": "4b3e9d0d11adac851566924e85a784eb00f925071faf6783e0b7600fdad777ad",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F03_raw_obj_ptr.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "float32",
+      "bytes": 1024,
+      "sha256": "5f648c208003fd207a03c3025438cb3dad3d7b2cf0172df7a2c3df8518e9481d",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F03_object_score.bin",
+      "run_id_match": true,
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "bytes": 4,
+      "sha256": "c4c5f71c8c349f04a3cf53fce10b191d39125b830fe7b1275873f934ffa8f1d1",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F03_bank_entry_ptr.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "float32",
+      "bytes": 1024,
+      "sha256": "5f648c208003fd207a03c3025438cb3dad3d7b2cf0172df7a2c3df8518e9481d",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F04_memory_bank.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        64,
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 1048576,
+      "sha256": "da9a63f2e181001c92470dea3326d6d0da96ee679145630602aacc47e8b7f8dc",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F04_raw_obj_ptr.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "float32",
+      "bytes": 1024,
+      "sha256": "9ce9b95c44a64bc978e4854b30907206b792fde14cf4639e07521c442fa38015",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F04_object_score.bin",
+      "run_id_match": true,
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "bytes": 4,
+      "sha256": "99839160fef91ba662912e50a5d99794ac3ba2ac7ef759e608dea8e59ad8e46b",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F04_bank_entry_ptr.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "float32",
+      "bytes": 1024,
+      "sha256": "9ce9b95c44a64bc978e4854b30907206b792fde14cf4639e07521c442fa38015",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F05_memory_bank.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        64,
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 1048576,
+      "sha256": "88ae1465a260d51371845f2d8941244c9ad0a5daf03435f8ad9235bac3a25778",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F05_raw_obj_ptr.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "float32",
+      "bytes": 1024,
+      "sha256": "b70cb9a686d9a9440cc324078560eac30321b522dbff16eb597f3859d9a87716",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F05_object_score.bin",
+      "run_id_match": true,
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "bytes": 4,
+      "sha256": "8a291fb9f669a110c0070086852f14036342e3e0833d82b11185303a5d66b4e1",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F05_bank_entry_ptr.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "float32",
+      "bytes": 1024,
+      "sha256": "b70cb9a686d9a9440cc324078560eac30321b522dbff16eb597f3859d9a87716",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F06_memory_bank.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        64,
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 1048576,
+      "sha256": "b66ddef95d0bede2c6c10e0fa833def0b07d3bc2679048d18559c96d2672b099",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F06_raw_obj_ptr.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "float32",
+      "bytes": 1024,
+      "sha256": "b01846836fb3e3b73748c8cecb1104f9b859ed2494a48541f6dcc7b2f15b625e",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F06_object_score.bin",
+      "run_id_match": true,
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "bytes": 4,
+      "sha256": "82e545f4d744fac35fddd20cca39a556e41c57cf0c0abf5b4c7dd36ddcbd31c2",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F06_bank_entry_ptr.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "float32",
+      "bytes": 1024,
+      "sha256": "b01846836fb3e3b73748c8cecb1104f9b859ed2494a48541f6dcc7b2f15b625e",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_memory_bank.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        64,
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 1048576,
+      "sha256": "85409c3e033eced6e5a7b91badc04474f77132882cc10c592e8721162a1cf105",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_raw_obj_ptr.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "float32",
+      "bytes": 1024,
+      "sha256": "801a6d175ca0ee3cebbecb13f98d34eb44848c431c4192440b9530d0eeed225b",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_object_score.bin",
+      "run_id_match": true,
+      "shape": [
+        1
+      ],
+      "dtype": "float32",
+      "bytes": 4,
+      "sha256": "a793bce6afe91f10f929a133b3731f2625fccf5708902b7fdb142e8d107bbf33",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_bank_entry_ptr.bin",
+      "run_id_match": true,
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "float32",
+      "bytes": 1024,
+      "sha256": "801a6d175ca0ee3cebbecb13f98d34eb44848c431c4192440b9530d0eeed225b",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F02_smr_token_ids0.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "a8c51b0c3ab68e947b52eb58d99af12c556137cfd8da86fc2888593b99e8ce87",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F02_smr_token_ids1.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "e711c08a05a092be5a1212e05074e4a943e371d08fc08ba7c1431db5f3fcc614",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F02_smr_token_ids2.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "280ebd663b1d03f5f8a0f7eb5bb3c012f610ee0ddc9afe73afe9edb1e7521d8a",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F02_smr_token_ids3.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "75a24f26e10e514495302b1d95f4d086cd2a691fc74742e930ac249f8cc742e2",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F03_smr_token_ids0.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "21ce36d70ec04c73552827372aec8be85c87caef9fe4d2c1a1f43b5574bb5a1f",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F03_smr_token_ids1.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "558e2c35644d29002580733eb010bab9c38bcb2ce28b1a0ab49a16b5313d3809",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F03_smr_token_ids2.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "6012064620fb3d4797979668afa39af88af4c4f4bca4a85dfb56be06dc066848",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F03_smr_token_ids3.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "a613fdd06e678565a60f5091fe78187b7a25a06908c0272f7faa54f381f1d8c0",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F04_smr_token_ids0.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "2e4d84381c757db2eea7546c06f8ef37f11fc9a6b491c347bf84a0ab699c52e5",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F04_smr_token_ids1.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "ea00314aa263e0b5e098f74d62ec66b895780646948fbf81c93e0e2277a4f4a3",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F04_smr_token_ids2.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "8a6af3c3276776ffef6407d5f6c64378e1d1b37cc6098045eba8c7b5fdb6f4dd",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F04_smr_token_ids3.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "3ab1dd3642ff8b45a6c91e3fa4c7b3b2bb12eca11a6ef77644a5d9dfb9a3f55b",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F05_smr_token_ids0.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "55cd0fee82485452f510eefcf212378035446737cc48ce9e5a7105cea72b027d",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F05_smr_token_ids1.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "61c06b3e1704116f016e02497179b313613d74d4ba495535fad5d2f3bcc53486",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F05_smr_token_ids2.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "5f305081713878a91fe4da479b30d5bc62c1993f883779bb1ca9e161de2b3d9b",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F05_smr_token_ids3.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "6d28bbb707e1ffeb999fab14f9a3857c8a97ee8efff67776f171760986d02f72",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F06_smr_token_ids0.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "8de047ae30f7450096c6edb5b14be893b09ae6998c467a3d89b3def785253a51",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F06_smr_token_ids1.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "0b78b2d5014b2dd9cabfbf72cf7282ca98d7f6ce4d69360b1f47d49255421c34",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F06_smr_token_ids2.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "f80e2ded939241f0585d157e053a8eaa18d8fabb11a64edafb946bc387eefe34",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F06_smr_token_ids3.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "1703980e53230df2b5bc0a4e696876dfbabd1aaaf23beeccdb60c408c7e05004",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_smr_token_ids0.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "6b87a312cf713d872bac8cac9a2e086c07cc60f21020e8f817346880be7739e2",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_smr_token_ids1.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "a7af62651ca0f4fe1c68f3bc1efd265281a0a79708167c054162b1d6372ec1ee",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_smr_token_ids2.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "9d0951feff494f131f97e46a9a50f00ae102b33b8ea80593b34ba41c4071cc0e",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_smr_token_ids3.bin",
+      "run_id_match": true,
+      "shape": [
+        204
+      ],
+      "dtype": "int64",
+      "bytes": 1632,
+      "sha256": "f5b33ad3aeedd3ca7b671951a474f4fafda996d4bd4a1051cfc0f1596621d0a3",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_block_ids0.bin",
+      "run_id_match": true,
+      "shape": [
+        128
+      ],
+      "dtype": "int64",
+      "bytes": 1024,
+      "sha256": "87cdbe0805d11f8bace0bf19c58dd631022ec8568bbb5ba97bb97bad8ae08324",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_block_ids1.bin",
+      "run_id_match": true,
+      "shape": [
+        128
+      ],
+      "dtype": "int64",
+      "bytes": 1024,
+      "sha256": "bd7a06225a7bae1e9ff1422e856517192040a1d1fbe07c3ec3d78bba44ce17fd",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_block_ids2.bin",
+      "run_id_match": true,
+      "shape": [
+        128
+      ],
+      "dtype": "int64",
+      "bytes": 1024,
+      "sha256": "52eaa814211cf1b6c811d4f247d27bc0cb84ae116493bcb50538ff0729f0739d",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_block_ids3.bin",
+      "run_id_match": true,
+      "shape": [
+        128
+      ],
+      "dtype": "int64",
+      "bytes": 1024,
+      "sha256": "2bab916829b993f504070d6a0ae13621df984c46d1e8711a432430cecc3e2e2a",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F01_build_memory0.bin",
+      "run_id_match": true,
+      "shape": [
+        4100,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 1049600,
+      "sha256": "01fc79835ea7178a9dd6c57bb02f828d91285fe42cbafacf6b3d3ac885240058",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F01_build_memory_pos0.bin",
+      "run_id_match": true,
+      "shape": [
+        4100,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 1049600,
+      "sha256": "95c89ea2c2d76a59a0f95329a19778569a12a631b9c678543b26b5f6935f0da1",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F01_build_memory1.bin",
+      "run_id_match": true,
+      "shape": [
+        4100,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 1049600,
+      "sha256": "01fc79835ea7178a9dd6c57bb02f828d91285fe42cbafacf6b3d3ac885240058",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F01_build_memory_pos1.bin",
+      "run_id_match": true,
+      "shape": [
+        4100,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 1049600,
+      "sha256": "95c89ea2c2d76a59a0f95329a19778569a12a631b9c678543b26b5f6935f0da1",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F01_build_memory2.bin",
+      "run_id_match": true,
+      "shape": [
+        4100,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 1049600,
+      "sha256": "01fc79835ea7178a9dd6c57bb02f828d91285fe42cbafacf6b3d3ac885240058",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F01_build_memory_pos2.bin",
+      "run_id_match": true,
+      "shape": [
+        4100,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 1049600,
+      "sha256": "95c89ea2c2d76a59a0f95329a19778569a12a631b9c678543b26b5f6935f0da1",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F01_build_memory3.bin",
+      "run_id_match": true,
+      "shape": [
+        4100,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 1049600,
+      "sha256": "01fc79835ea7178a9dd6c57bb02f828d91285fe42cbafacf6b3d3ac885240058",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F01_build_memory_pos3.bin",
+      "run_id_match": true,
+      "shape": [
+        4100,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 1049600,
+      "sha256": "95c89ea2c2d76a59a0f95329a19778569a12a631b9c678543b26b5f6935f0da1",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F02_build_memory0.bin",
+      "run_id_match": true,
+      "shape": [
+        8200,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 2099200,
+      "sha256": "53e52d9e4a845e1823040a6762026ec0d126d4c2e0439230a3811ac4852a5843",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F02_build_memory_pos0.bin",
+      "run_id_match": true,
+      "shape": [
+        8200,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 2099200,
+      "sha256": "520f0522cedc831d52c58b16f088471ea10b58e7b85a1c77c7b5e481b3fa758e",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F02_build_memory1.bin",
+      "run_id_match": true,
+      "shape": [
+        8200,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 2099200,
+      "sha256": "53e52d9e4a845e1823040a6762026ec0d126d4c2e0439230a3811ac4852a5843",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F02_build_memory_pos1.bin",
+      "run_id_match": true,
+      "shape": [
+        8200,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 2099200,
+      "sha256": "520f0522cedc831d52c58b16f088471ea10b58e7b85a1c77c7b5e481b3fa758e",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F02_build_memory2.bin",
+      "run_id_match": true,
+      "shape": [
+        8200,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 2099200,
+      "sha256": "53e52d9e4a845e1823040a6762026ec0d126d4c2e0439230a3811ac4852a5843",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F02_build_memory_pos2.bin",
+      "run_id_match": true,
+      "shape": [
+        8200,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 2099200,
+      "sha256": "520f0522cedc831d52c58b16f088471ea10b58e7b85a1c77c7b5e481b3fa758e",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F02_build_memory3.bin",
+      "run_id_match": true,
+      "shape": [
+        8200,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 2099200,
+      "sha256": "53e52d9e4a845e1823040a6762026ec0d126d4c2e0439230a3811ac4852a5843",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F02_build_memory_pos3.bin",
+      "run_id_match": true,
+      "shape": [
+        8200,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 2099200,
+      "sha256": "520f0522cedc831d52c58b16f088471ea10b58e7b85a1c77c7b5e481b3fa758e",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F03_build_memory0.bin",
+      "run_id_match": true,
+      "shape": [
+        12300,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 3148800,
+      "sha256": "916bb7e014be4d664c109533cd46661a0f8587b36d0e40cc6d3ad7689c076a76",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F03_build_memory_pos0.bin",
+      "run_id_match": true,
+      "shape": [
+        12300,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 3148800,
+      "sha256": "397aecf7b1ed5a781f28b997fb4d44cc4d18f8504b6de76ae187caa7ad323a33",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F03_build_memory1.bin",
+      "run_id_match": true,
+      "shape": [
+        12300,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 3148800,
+      "sha256": "916bb7e014be4d664c109533cd46661a0f8587b36d0e40cc6d3ad7689c076a76",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F03_build_memory_pos1.bin",
+      "run_id_match": true,
+      "shape": [
+        12300,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 3148800,
+      "sha256": "397aecf7b1ed5a781f28b997fb4d44cc4d18f8504b6de76ae187caa7ad323a33",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F03_build_memory2.bin",
+      "run_id_match": true,
+      "shape": [
+        12300,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 3148800,
+      "sha256": "916bb7e014be4d664c109533cd46661a0f8587b36d0e40cc6d3ad7689c076a76",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F03_build_memory_pos2.bin",
+      "run_id_match": true,
+      "shape": [
+        12300,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 3148800,
+      "sha256": "397aecf7b1ed5a781f28b997fb4d44cc4d18f8504b6de76ae187caa7ad323a33",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F03_build_memory3.bin",
+      "run_id_match": true,
+      "shape": [
+        12300,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 3148800,
+      "sha256": "916bb7e014be4d664c109533cd46661a0f8587b36d0e40cc6d3ad7689c076a76",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F03_build_memory_pos3.bin",
+      "run_id_match": true,
+      "shape": [
+        12300,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 3148800,
+      "sha256": "397aecf7b1ed5a781f28b997fb4d44cc4d18f8504b6de76ae187caa7ad323a33",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F04_build_memory0.bin",
+      "run_id_match": true,
+      "shape": [
+        16400,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 4198400,
+      "sha256": "a4080e81c163000db2e6dbf611e1d74c39469e8f8a47fff0317023b6763b2456",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F04_build_memory_pos0.bin",
+      "run_id_match": true,
+      "shape": [
+        16400,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 4198400,
+      "sha256": "03c111c887fd2e7d70e5e5e7f43e9696324207c4055addb72262b3e9b2dbaa90",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F04_build_memory1.bin",
+      "run_id_match": true,
+      "shape": [
+        16400,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 4198400,
+      "sha256": "a4080e81c163000db2e6dbf611e1d74c39469e8f8a47fff0317023b6763b2456",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F04_build_memory_pos1.bin",
+      "run_id_match": true,
+      "shape": [
+        16400,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 4198400,
+      "sha256": "03c111c887fd2e7d70e5e5e7f43e9696324207c4055addb72262b3e9b2dbaa90",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F04_build_memory2.bin",
+      "run_id_match": true,
+      "shape": [
+        16400,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 4198400,
+      "sha256": "a4080e81c163000db2e6dbf611e1d74c39469e8f8a47fff0317023b6763b2456",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F04_build_memory_pos2.bin",
+      "run_id_match": true,
+      "shape": [
+        16400,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 4198400,
+      "sha256": "03c111c887fd2e7d70e5e5e7f43e9696324207c4055addb72262b3e9b2dbaa90",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F04_build_memory3.bin",
+      "run_id_match": true,
+      "shape": [
+        16400,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 4198400,
+      "sha256": "a4080e81c163000db2e6dbf611e1d74c39469e8f8a47fff0317023b6763b2456",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F04_build_memory_pos3.bin",
+      "run_id_match": true,
+      "shape": [
+        16400,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 4198400,
+      "sha256": "03c111c887fd2e7d70e5e5e7f43e9696324207c4055addb72262b3e9b2dbaa90",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F05_build_memory0.bin",
+      "run_id_match": true,
+      "shape": [
+        20500,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 5248000,
+      "sha256": "eb66f996a516f4cc85ac88f2a829468f7de77163ee0e4d877daf38dc2d405403",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F05_build_memory_pos0.bin",
+      "run_id_match": true,
+      "shape": [
+        20500,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 5248000,
+      "sha256": "511d54d9dffb83fa3185af9f75f4f748996e9d844c9e4c3382ad568de4e729bd",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F05_build_memory1.bin",
+      "run_id_match": true,
+      "shape": [
+        20500,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 5248000,
+      "sha256": "eb66f996a516f4cc85ac88f2a829468f7de77163ee0e4d877daf38dc2d405403",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F05_build_memory_pos1.bin",
+      "run_id_match": true,
+      "shape": [
+        20500,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 5248000,
+      "sha256": "511d54d9dffb83fa3185af9f75f4f748996e9d844c9e4c3382ad568de4e729bd",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F05_build_memory2.bin",
+      "run_id_match": true,
+      "shape": [
+        20500,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 5248000,
+      "sha256": "eb66f996a516f4cc85ac88f2a829468f7de77163ee0e4d877daf38dc2d405403",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F05_build_memory_pos2.bin",
+      "run_id_match": true,
+      "shape": [
+        20500,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 5248000,
+      "sha256": "511d54d9dffb83fa3185af9f75f4f748996e9d844c9e4c3382ad568de4e729bd",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F05_build_memory3.bin",
+      "run_id_match": true,
+      "shape": [
+        20500,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 5248000,
+      "sha256": "eb66f996a516f4cc85ac88f2a829468f7de77163ee0e4d877daf38dc2d405403",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F05_build_memory_pos3.bin",
+      "run_id_match": true,
+      "shape": [
+        20500,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 5248000,
+      "sha256": "511d54d9dffb83fa3185af9f75f4f748996e9d844c9e4c3382ad568de4e729bd",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F06_build_memory0.bin",
+      "run_id_match": true,
+      "shape": [
+        24600,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 6297600,
+      "sha256": "9a885a7ba33c1907b3f7cf0b9616a339ada3dcb9e9129e0aed741f6a5992413c",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F06_build_memory_pos0.bin",
+      "run_id_match": true,
+      "shape": [
+        24600,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 6297600,
+      "sha256": "15f4f86efb16246019819c7eb38f6d97ad2b0ea7fee9b5ec7933a2a633723119",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F06_build_memory1.bin",
+      "run_id_match": true,
+      "shape": [
+        24600,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 6297600,
+      "sha256": "9a885a7ba33c1907b3f7cf0b9616a339ada3dcb9e9129e0aed741f6a5992413c",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F06_build_memory_pos1.bin",
+      "run_id_match": true,
+      "shape": [
+        24600,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 6297600,
+      "sha256": "15f4f86efb16246019819c7eb38f6d97ad2b0ea7fee9b5ec7933a2a633723119",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F06_build_memory2.bin",
+      "run_id_match": true,
+      "shape": [
+        24600,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 6297600,
+      "sha256": "9a885a7ba33c1907b3f7cf0b9616a339ada3dcb9e9129e0aed741f6a5992413c",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F06_build_memory_pos2.bin",
+      "run_id_match": true,
+      "shape": [
+        24600,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 6297600,
+      "sha256": "15f4f86efb16246019819c7eb38f6d97ad2b0ea7fee9b5ec7933a2a633723119",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F06_build_memory3.bin",
+      "run_id_match": true,
+      "shape": [
+        24600,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 6297600,
+      "sha256": "9a885a7ba33c1907b3f7cf0b9616a339ada3dcb9e9129e0aed741f6a5992413c",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F06_build_memory_pos3.bin",
+      "run_id_match": true,
+      "shape": [
+        24600,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 6297600,
+      "sha256": "15f4f86efb16246019819c7eb38f6d97ad2b0ea7fee9b5ec7933a2a633723119",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_build_memory0.bin",
+      "run_id_match": true,
+      "shape": [
+        9240,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 2365440,
+      "sha256": "7aa50de7d2e5f226b0298e2df546e8d847259658880ad74cee8242ce1ce768f2",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_build_memory_pos0.bin",
+      "run_id_match": true,
+      "shape": [
+        9240,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 2365440,
+      "sha256": "86666e06e624b812871c52f1fc580c331fa2760c20ea31c8f330ae4527806585",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_build_memory1.bin",
+      "run_id_match": true,
+      "shape": [
+        9240,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 2365440,
+      "sha256": "4be8dbc8bfc8c7c44189988785c6a2ce3f087203876380d9aff8ec9be782e642",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_build_memory_pos1.bin",
+      "run_id_match": true,
+      "shape": [
+        9240,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 2365440,
+      "sha256": "85ccfbc8a138fd9ce9c63e7e93387137213392ee81133c9b2388e4f3c16e16a7",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_build_memory2.bin",
+      "run_id_match": true,
+      "shape": [
+        9240,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 2365440,
+      "sha256": "284612c10713f3f69a840dc6fe56ab10be62fd14322586ee78358b81aa218e43",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_build_memory_pos2.bin",
+      "run_id_match": true,
+      "shape": [
+        9240,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 2365440,
+      "sha256": "b7c5f9392e01c5dd489464c5bb43a3af62e657471bed81c5fa1bb43316fa6538",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_build_memory3.bin",
+      "run_id_match": true,
+      "shape": [
+        9240,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 2365440,
+      "sha256": "9237e20c04c72b8549de09dc4ff415a8a339204c93968c145024aebc8793d146",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_F07_build_memory_pos3.bin",
+      "run_id_match": true,
+      "shape": [
+        9240,
+        1,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 2365440,
+      "sha256": "9cf4b2ce54a92eaa496f21f96ee537bacb88a03db06a1ff01443fcebf1c20479",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_const_no_obj_ptr.bin",
+      "run_id_match": true,
+      "shape": [
+        256
+      ],
+      "dtype": "float32",
+      "bytes": 1024,
+      "sha256": "1f4f6ab65e1471b59c6e80f6684f156d87b3cc9e34a0528037056b1b8879d6f6",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_const_maskmem_tpos_enc.bin",
+      "run_id_match": true,
+      "shape": [
+        7,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 1792,
+      "sha256": "8a693877939b52b8c3c4cb7c8a6e902611db9757c2c8def4c7fdece3b1c10787",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_const_obj_ptr_tpos_proj_w.bin",
+      "run_id_match": true,
+      "shape": [
+        64,
+        256
+      ],
+      "dtype": "float32",
+      "bytes": 65536,
+      "sha256": "4ba1e558e984eab907a259bc05c9156769ab526f0019b9d18627caa8964159a8",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_const_obj_ptr_tpos_proj_b.bin",
+      "run_id_match": true,
+      "shape": [
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 256,
+      "sha256": "473ba3afe26f5f7a2680df800ad663da71f2aac524fdc2f03f37e2d287af7925",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_const_maskmem_pos_nchw.bin",
+      "run_id_match": true,
+      "shape": [
+        64,
+        4096
+      ],
+      "dtype": "float32",
+      "bytes": 1048576,
+      "sha256": "fa55fcdce808565aef907f8caff069ac3ca2837b6aa83bb1a9c470385adc6a90",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    },
+    {
+      "path": "raw_assets/diag_const_maskmem_pos_token.bin",
+      "run_id_match": true,
+      "shape": [
+        4096,
+        64
+      ],
+      "dtype": "float32",
+      "bytes": 1048576,
+      "sha256": "95b9e914c9a9cd4751654880af1c2be169ab4a1327f15584e21c3920ef4dd280",
+      "manifest_match": true,
+      "finite": true,
+      "id_contract": true
+    }
+  ],
+  "raw_tensor_payload_published": false
+}
