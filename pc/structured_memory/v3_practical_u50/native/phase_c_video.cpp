@@ -5,6 +5,7 @@
 #include <stdexcept>
 
 #include "mslite_runner.cpp"
+#include "phase_c_video_memory.hpp"
 
 namespace sam2 {
 namespace {
@@ -97,94 +98,13 @@ double NowMs() {
         std::chrono::steady_clock::now().time_since_epoch()).count();
 }
 
-struct SmrEntry {
-    int frame = -1;
-    std::array<std::vector<int64_t>, 4> ids;
-};
+using mvp03a::SmrEntry;
+constexpr bool kDirectSmrIdsCandidate = false;  // Offline candidate; production stays on std::find.
 
 std::string FrameName(int frame) {
     char value[8];
     snprintf(value, sizeof(value), "F%02d", frame);
     return value;
-}
-
-void AppendFeature(const BankEntry &entry, const std::vector<int64_t> *ids, int tpos,
-                   const std::vector<float> &maskmemPosTok,
-                   const std::vector<float> &tposEnc,
-                   std::vector<float> *memory, std::vector<float> *memoryPos) {
-    for (int64_t token = 0; token < 4096; token++) {
-        if (ids && std::find(ids->begin(), ids->end(), token) == ids->end()) continue;
-        const float *feature = entry.feat.data() + token * 64;
-        memory->insert(memory->end(), feature, feature + 64);
-        for (int c = 0; c < 64; c++) {
-            memoryPos->push_back(maskmemPosTok[token * 64 + c] + tposEnc[tpos * 64 + c]);
-        }
-    }
-}
-
-void BuildVideoMemory(
-    int frame, int layer, const std::vector<BankEntry> &bank,
-    const std::vector<SmrEntry> &fifo, const std::vector<float> &maskmemPosTok,
-    const std::vector<float> &tposEnc, const std::vector<float> &projW,
-    const std::vector<float> &projB, FTensor *memory, FTensor *memoryPos) {
-    for (size_t index = 0; index < bank.size(); index++) {
-        if (bank[index].frame != static_cast<int>(index) || bank[index].isCond != (index == 0)) {
-            throw std::runtime_error("Non-causal or reordered memory bank");
-        }
-    }
-    AppendFeature(bank[0], nullptr, 6, maskmemPosTok, tposEnc, &memory->data, &memoryPos->data);
-    // bank = [condition, non-condition 1, ..., non-condition N]. Append up to
-    // five oldest history entries first, then the latest entry as recent.
-    const size_t historyBegin = bank.size() > 7 ? bank.size() - 6 : 1;
-    for (size_t index = historyBegin; index + 1 < bank.size(); index++) {
-        const BankEntry &entry = bank[index];
-        const std::vector<int64_t> *ids = nullptr;
-        if (fifo.size() == 5) {
-            if (bank.size() < 7 || historyBegin < 1 || index < historyBegin ||
-                index >= historyBegin + 5 || historyBegin + 5 >= bank.size()) {
-                throw std::runtime_error("SMR FIFO/history cardinality mismatch");
-            }
-            const size_t fifoIndex = index - historyBegin;
-            // An SMR entry produced at frame N+1 masks history frame N.
-            if (fifo[fifoIndex].frame != entry.frame + 1) {
-                throw std::runtime_error("SMR FIFO producer/consumer frame mismatch");
-            }
-            ids = &fifo[fifoIndex].ids[layer];
-        }
-        AppendFeature(entry, ids, frame - entry.frame - 1, maskmemPosTok, tposEnc,
-                      &memory->data, &memoryPos->data);
-    }
-    if (bank.size() > 1) {
-        const BankEntry &recent = bank.back();
-        AppendFeature(recent, nullptr, frame - recent.frame - 1, maskmemPosTok, tposEnc,
-                      &memory->data, &memoryPos->data);
-    }
-    std::vector<std::pair<int, const std::vector<float> *>> pointers;
-    pointers.push_back({frame, &bank[0].ptr});
-    const size_t pointerBegin = bank.size() > 16 ? bank.size() - 15 : 1;
-    for (size_t index = bank.size(); index-- > pointerBegin;) {
-        pointers.push_back({frame - bank[index].frame, &bank[index].ptr});
-    }
-    std::vector<double> positions;
-    for (const auto &item : pointers) positions.push_back(item.first / 15.0);
-    std::vector<float> pe;
-    SinePE1D(positions, &pe);
-    for (size_t n = 0; n < pointers.size(); n++) {
-        for (int j = 0; j < 4; j++) {
-            const float *ptr = pointers[n].second->data() + j * 64;
-            memory->data.insert(memory->data.end(), ptr, ptr + 64);
-            for (int o = 0; o < 64; o++) {
-                double value = projB[o];
-                for (int k = 0; k < 256; k++) value += projW[o * 256 + k] * pe[n * 256 + k];
-                memoryPos->data.push_back(static_cast<float>(value));
-            }
-        }
-    }
-    if (memory->data.size() != memoryPos->data.size() || memory->data.size() % 64 != 0) {
-        throw std::runtime_error("Invalid assembled video memory");
-    }
-    memory->shape = {static_cast<int64_t>(memory->data.size() / 64), 1, 64};
-    memoryPos->shape = memory->shape;
 }
 
 void TokensFromNchw(const FTensor &source, FTensor *target) {
@@ -387,8 +307,9 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
                 };
                 std::vector<FTensor> memories(4), memoryPositions(4);
                 for (int layer = 0; layer < 4; layer++) {
-                    BuildVideoMemory(frame, layer, bank, fifo, maskmemPosTok, tposEnc, projW, projB,
-                                     &memories[layer], &memoryPositions[layer]);
+                    mvp03a::BuildVideoMemory(frame, layer, bank, fifo, maskmemPosTok, tposEnc, projW, projB,
+                                             &memories[layer], &memoryPositions[layer], SinePE1D,
+                                             kDirectSmrIdsCandidate);
                     checkFloat(memories[layer], root + "/models/" + fn + "/ref_memory" + std::to_string(layer) + ".bin",
                                fn + " memory" + std::to_string(layer), report);
                     checkFloat(memoryPositions[layer], root + "/models/" + fn + "/ref_memory_pos" + std::to_string(layer) + ".bin",
