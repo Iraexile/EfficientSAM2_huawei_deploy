@@ -1,0 +1,28 @@
+{
+  "sequence": "bike-packing",
+  "checks": [
+    {
+      "config": "E0",
+      "frames": 9,
+      "objects": [
+        1,
+        2
+      ],
+      "decoded_masks_equal": true,
+      "selector_events": 16,
+      "condition_memory_unmodified": true
+    },
+    {
+      "config": "U50-S64",
+      "frames": 9,
+      "objects": [
+        1,
+        2
+      ],
+      "decoded_masks_equal": true,
+      "selector_events": 16,
+      "condition_memory_unmodified": true
+    }
+  ],
+  "pass": true
+}

@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "coverage": {
+    "videos": 30,
+    "objects": 61,
+    "total_frames": 1999,
+    "frame_quality_rows": 11952,
+    "early_transitions": 305,
+    "video_n": 30
+  },
+  "primary": {
+    "definition": "F7+ video object-macro E0 minus U50 J&F; positive=sparsification loss",
+    "spearman_rho": -0.07986651835372637,
+    "bootstrap_valid": 10000,
+    "bootstrap_invalid": 0,
+    "bootstrap_ci95": [
+      -0.47813768696581194,
+      0.3355733884513207
+    ],
+    "bootstrap_seed": 20261207,
+    "bootstrap_resamples": 10000
+  },
+  "official_semi_supervised_object_macro_jf": {
+    "E0": 0.8754626599546808,
+    "U50-S64": 0.8761980514408284,
+    "U75-S64": 0.8758889247837328
+  },
+  "f7_object_macro_jf": {
+    "E0": 0.8715345125715628,
+    "U50-S64": 0.872335463740203,
+    "U75-S64": 0.8719970903161135
+  },
+  "video_macro_f7_jf": {
+    "E0": 0.9023472040192115,
+    "U50": 0.9028388537194119,
+    "U75": 0.9024605940164234
+  },
+  "positive_loss_videos": 14,
+  "loss_gt_1pp_videos": 0,
+  "u75_positive_recovery_videos": 15,
+  "u75_worse_than_e0_videos": 18,
+  "max_loss_video": {
+    "sequence": "drift-chicane",
+    "objects": 1,
+    "frames": 52,
+    "early_change": 0.4446258040702971,
+    "E0_f7_jf": 0.9472470385937937,
+    "U50_f7_jf": 0.9382493283984719,
+    "U75_f7_jf": 0.938009851190598,
+    "E0_minus_U50_f7_jf": 0.008997710195321806,
+    "U75_minus_U50_f7_jf": -0.00023947720787387272,
+    "E0_minus_U75_f7_jf": 0.009237187403195679,
+    "worst_frame_E0_minus_U50_jf": 0.18341140739772233,
+    "worst_frame_id": 29,
+    "max_consecutive_U50_regression_gt_1pp": 4
+  },
+  "max_worst_frame_video": {
+    "sequence": "drift-chicane",
+    "objects": 1,
+    "frames": 52,
+    "early_change": 0.4446258040702971,
+    "E0_f7_jf": 0.9472470385937937,
+    "U50_f7_jf": 0.9382493283984719,
+    "U75_f7_jf": 0.938009851190598,
+    "E0_minus_U50_f7_jf": 0.008997710195321806,
+    "U75_minus_U50_f7_jf": -0.00023947720787387272,
+    "E0_minus_U75_f7_jf": 0.009237187403195679,
+    "worst_frame_E0_minus_U50_jf": 0.18341140739772233,
+    "worst_frame_id": 29,
+    "max_consecutive_U50_regression_gt_1pp": 4
+  },
+  "source_csv_sha256": {
+    "E0": {
+      "frame_metrics.csv": "06478469ee2452ed92d42ac26ff5fa714e3a95798f68c86b50e15dbf02dc4b56",
+      "object_metrics.csv": "f9f0e8cc2c33099b27339aee48b1e5b0018e5fb92e4172a48c4dae8c6197d70c",
+      "video_metrics.csv": "968c4fc8b317d956dee641e49c055d7c5a38550d778cdc754e93e1a786bad7cb",
+      "official_global.csv": "855a2abc542335e6baa16a9fac206ebfa8f00bab1f83d185dbfd8f00c228f555"
+    },
+    "U50-S64": {
+      "frame_metrics.csv": "0f13223007cd3d6cb6dac5b5d06491d0b860d8a4db47ec1b3b5cefdf0230f3ae",
+      "object_metrics.csv": "6fd2e7db1be5e34c6d78c292722b5632a3dfb43783e5518b466eb99ae4bb1c85",
+      "video_metrics.csv": "ce448dae97fd35c1d827b4300b845e7f9909abd0834f78dedae97f8163c279f7",
+      "official_global.csv": "d5adae2213632c6d0570859641fd4c436ff5f54c1691d5fc0e5a4244cff815dc"
+    },
+    "U75-S64": {
+      "frame_metrics.csv": "cdc6092f7909da0d73c93d9f498a72e8e2e40d6a561be2145f50ef357db24e75",
+      "object_metrics.csv": "920c4a247f73a269800fc9d1f1c356a25b48a8134378c3faf8f4ce48b0661029",
+      "video_metrics.csv": "64043c36cfece603ed209654b381543a8f21ecdcf43c806523187b4f7dd384d4",
+      "official_global.csv": "3ff407010cbd3193fb4f022589d0a9c87abb2010d6f90437d06f56371c6b4757"
+    }
+  }
+}

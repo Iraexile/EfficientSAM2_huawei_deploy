@@ -1,0 +1,879 @@
+{
+  "source_commit": "0da23b3c",
+  "source_base": "f90cda717d4eafdda9bf111e836a4f9cdbd51a59",
+  "videos": 30,
+  "objects": 61,
+  "frames": 1999,
+  "all_checks_pass": true,
+  "source_sha256": {
+    "protocol": "fa8ecdb3042bad9e4961430ca3b79e0a842fb3351d1df28bffaaab7a179739ff",
+    "runner": "e47ab6163cf6f7264d733f497730f965f195f2486547d1a937fbddb3f6e18d45",
+    "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+    "historical_block_selection": "99fb6e2515d404e18b82c078e73225f546d324ed6cee7f8e92e0e289f4684ad1",
+    "historical_runtime": "e243a943173ada6dffe2aa87b541d47538478c64520eec374a611062dbc8469d",
+    "historical_closed_loop": "015c5c45b8a1cb3b2eb88125b8f8bb226071a094c34c5822d3ff64a7da24a4c7",
+    "historical_replay": "ec5f872ab1462a2ec9342aadfb7143259883e3119af43dfa0df425b0ff5761e7",
+    "adapter": "4bdfc529f0d723682c39331ea70cd039ed2e0ad80dab6ce290cc18fe66391b27",
+    "sampled_runtime": "ea33f146ba79ddd17bff6fb1b97545ca7ac599f7aff3c71fd80096b3198e038e"
+  },
+  "manifest_sha256": "2a12395fe00289f6ca536106eb054e421ad48e330ac80eb538b58206d1536d22",
+  "quality_row_counts": {
+    "E0": {
+      "frame_metrics.csv": 11403,
+      "object_metrics.csv": 183,
+      "video_metrics.csv": 90,
+      "official_per_sequence.csv": 61
+    },
+    "U50-S64": {
+      "frame_metrics.csv": 11403,
+      "object_metrics.csv": 183,
+      "video_metrics.csv": 90,
+      "official_per_sequence.csv": 61
+    }
+  },
+  "data_files_checked": 3998,
+  "data_byte_verified": true,
+  "data_failures": [],
+  "videos_detail": [
+    {
+      "sequence": "bike-packing",
+      "objects": 2,
+      "frames": 69,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 69,
+        "prediction_sha256": "b5bfdeec15baf05af31bfa8747a62d6effe5b160784f413f4fe0633b61584294"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 69,
+        "prediction_sha256": "2935b9ea953a01437d785f15364cc2653b6eb6b25315f8ff8ce4a7e847e1761c"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "blackswan",
+      "objects": 1,
+      "frames": 50,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 50,
+        "prediction_sha256": "d58bdd9b81337eb72c8e43dee863e99277bdfc2fa7ebfeb2c8a23534a35afe84"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 50,
+        "prediction_sha256": "f67fb7bff57406ef5fb008d8e75904b427b3a7d75424b328971110b78a38a95e"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "bmx-trees",
+      "objects": 2,
+      "frames": 80,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 80,
+        "prediction_sha256": "41a51fd0ece711a62fe8f3b370ab09d06a7f754aace99b18d2caae62ff3c0936"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 80,
+        "prediction_sha256": "da6076d1d5471f5b4982c8d9001a3c12fe96dc54f2d16f352d4ff8c4afb700e7"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "breakdance",
+      "objects": 1,
+      "frames": 84,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 84,
+        "prediction_sha256": "9bb1f9c60a42f5795fe9c45adfaacd6c3328fda48a70db98c07fd0a2baa326b9"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 84,
+        "prediction_sha256": "92262dea6bb4b81d40053f92047c435b626c4c8d3897bfc4d59df72a5349878d"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "camel",
+      "objects": 1,
+      "frames": 90,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 90,
+        "prediction_sha256": "2fb73a582ed46674d5545b8d7b936289b95e37d5709dea41391aaab2f23dc310"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 90,
+        "prediction_sha256": "eaddf3c44d7a2e1d8fb8c0aac3708c9f3373df9f84b56385992fcf29ea510aa0"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "car-roundabout",
+      "objects": 1,
+      "frames": 75,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 75,
+        "prediction_sha256": "e21b74bb59691e5ce50c6b3d5e50987e251dbc86e9adc2a7737b2fca69820515"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 75,
+        "prediction_sha256": "283d3ffc688f99d6215d69fc93e3b4ed07e0d0f0b4c8075de3a386590749fd79"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "car-shadow",
+      "objects": 1,
+      "frames": 40,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 40,
+        "prediction_sha256": "d27d36a126d677730bb8b12259b2c7d34b7fb6f7bc31509fe89a721b3e2ccc31"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 40,
+        "prediction_sha256": "6d5c9a4676c1387daba49d5fdc20f5c887320cbb9513ae2cb2d052b4d56bdfc3"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "cows",
+      "objects": 1,
+      "frames": 104,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 104,
+        "prediction_sha256": "87bd47334a2858ef33d0fd9014d26ff32d2fa51eb5fcf1ec06721d5574f661c2"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 104,
+        "prediction_sha256": "ebd4aa2e42ba5caa463dcc5cd62ec318e852f32f200a9e8b7eb040550ab19e14"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "dance-twirl",
+      "objects": 1,
+      "frames": 90,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 90,
+        "prediction_sha256": "e6e310f93794f38d11e7243e3a2da7bdfcf3bfc16535a92dfb796fe13504b513"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 90,
+        "prediction_sha256": "de31e37c57c68582f9506345813ffba9eaf80aad1c02549c8e89011de31e8884"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "dog",
+      "objects": 1,
+      "frames": 60,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 60,
+        "prediction_sha256": "6129c5bd6fa8a1a47701bf8d0894861e01444f2d35b96029ffd79f460f44f1a0"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 60,
+        "prediction_sha256": "d19bc8887970795280d848cfb2df4967b73d8505b2abdfa77ee14b48157651a5"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "dogs-jump",
+      "objects": 3,
+      "frames": 66,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 66,
+        "prediction_sha256": "850b304ba2a5473f0b680118dbac9c536ac6097f4b892511f9a1b55d42a246f6"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 66,
+        "prediction_sha256": "44f9633cc668a89983fc6da1e1798b5c87842812834bc1af4bf8f1399c896ec9"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "drift-chicane",
+      "objects": 1,
+      "frames": 52,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 52,
+        "prediction_sha256": "d71cda46b13dd4fb10eca979993b1be29d3c6934fc743c71e6aaaeee7a3c7cc7"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 52,
+        "prediction_sha256": "e3947fb15579bb983b6f2d744263a4c6a87579350d396b508a384a2af3a844c7"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "drift-straight",
+      "objects": 1,
+      "frames": 50,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 50,
+        "prediction_sha256": "284c2372bf0b8ebf883c3a00a43e995eb8fafb0e4a1e93ecb50b678c7f12bda8"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 50,
+        "prediction_sha256": "b8005a940b5464ed6cf3214862910deea56ba991d48ec21de92f2b629a2676a1"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "goat",
+      "objects": 1,
+      "frames": 90,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 90,
+        "prediction_sha256": "6156e261b319726b6fee22c029816e0aa313896380cc62293009b7aa7ab035e3"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 90,
+        "prediction_sha256": "8b60d19d2784874c1f2f5a99a2b6fe63deb2bf03bbfb8c4e8cae9e9d0003b625"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "gold-fish",
+      "objects": 5,
+      "frames": 78,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 78,
+        "prediction_sha256": "946e8f3a7f49bf36a24b568333305633bd6929d66c29e3a99c3adf6b3afd0782"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 78,
+        "prediction_sha256": "d2c437974a4e7602ae99fe53ef0aa82f8be2b240a1d53b6ec34332785affef2e"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "horsejump-high",
+      "objects": 2,
+      "frames": 50,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 50,
+        "prediction_sha256": "4b0d418158dbf88216668aefeecea07512ec967284bdcec1c4c2c537a5d9b058"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 50,
+        "prediction_sha256": "50566185ac69b139c28be47b4145d18aa8e4d6eb7865e2766378a85ca1d9e85e"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "india",
+      "objects": 3,
+      "frames": 81,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 81,
+        "prediction_sha256": "0e0c6deb53dde8d3785ed62b92691b321235eb0a58414226066ae39c71089076"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 81,
+        "prediction_sha256": "f306ffadd286158ac3dcab8d058a205a3abd99a3e2eed92c62049df1cebec591"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "judo",
+      "objects": 2,
+      "frames": 34,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 34,
+        "prediction_sha256": "c2ac729aea9c3abefc89d91135bc5180e880cfcc731e47a9f24dac1d1ca481ec"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 34,
+        "prediction_sha256": "bdd53df358e6e281485f0125f8bd87d4d879a0c1e68585361b5ed7b894282013"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "kite-surf",
+      "objects": 3,
+      "frames": 50,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 50,
+        "prediction_sha256": "a24f48e7be9adfeb78d6fd54f63cf07239eec95161247b93be56a598a5ad8d08"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 50,
+        "prediction_sha256": "d538e57ab3d396c43f081adfda15a506de7f76e1bc8632cbe2a62a9ab587986b"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "lab-coat",
+      "objects": 5,
+      "frames": 47,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 47,
+        "prediction_sha256": "1b0db3eaacd1716aa0db9e8eb6fb342320b518741ad06d6cb6a1f4763f434b3f"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 47,
+        "prediction_sha256": "b33fe088c4c282a402d0826a2e3a12721f88a2f46529570b93b70143012cb05a"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "libby",
+      "objects": 1,
+      "frames": 49,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 49,
+        "prediction_sha256": "052864633c400cc944444857fd849c1c8600dc6a0eaf916d3d2a11b89754fdb9"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 49,
+        "prediction_sha256": "dd9245a1807adad24e3b7bbbcaa263dbbda8d0d5c76d55405b81687e01e826d5"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "loading",
+      "objects": 3,
+      "frames": 50,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 50,
+        "prediction_sha256": "3acbebada32e8891ebebc09406d2a311f522329d307a6b84e54b34953e84ddd6"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 50,
+        "prediction_sha256": "9ca1980a3da3e5d467b47cff6760e52ca7f6cbd7cf54af458b507c50ae6f53bd"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "mbike-trick",
+      "objects": 2,
+      "frames": 79,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 79,
+        "prediction_sha256": "0e06fec5fa5ac377765a9c3bcb4c4c9e79939294eed7c5ca16f9ee8d06be8eca"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 79,
+        "prediction_sha256": "6896eff025296acb570a989f166d1571cbaeaaa2e9fa2120dd21bc3f36e43527"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "motocross-jump",
+      "objects": 2,
+      "frames": 40,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 40,
+        "prediction_sha256": "8ff27c7ce5f2627e750e65b4b351aabe9843f8bac13c808c04bbafe37504b480"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 40,
+        "prediction_sha256": "b08681fcfd4163335a9efcc0441416d0a85146b750bc50b7be35546f2c8cc5af"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "paragliding-launch",
+      "objects": 3,
+      "frames": 80,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 80,
+        "prediction_sha256": "a63efb16891d47b94a732971f38ad023bb2708e0afcf103511366184b1e97796"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 80,
+        "prediction_sha256": "6fe1f0131cc8624c7b16a744a18a97f0285ea5f94595ca404862328076a90bdf"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "parkour",
+      "objects": 1,
+      "frames": 100,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 100,
+        "prediction_sha256": "84f07d69f38d9fe02165edeb61f08a9e6f26e789576f48652caad5f2c570ead2"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 100,
+        "prediction_sha256": "24d9fb52f9edb8d0c19fda7f622ad2e359d173b6a2f6ebe14812af48d0b592a8"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "pigs",
+      "objects": 3,
+      "frames": 79,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 79,
+        "prediction_sha256": "6b8c627b6314f13cb019aabbcf3006e6697750ed6cc46a2c327c9f0f7cab10a1"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 79,
+        "prediction_sha256": "17d7ad7a3a63952801a3c1df1e50eb36e2333184ae5403d06fb8548bac9dfbb7"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "scooter-black",
+      "objects": 2,
+      "frames": 43,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 43,
+        "prediction_sha256": "8de8a118115989a3b9fc2bac34f0535bf5ddc2ecb3e54ae0f1a9524213c61ce9"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 43,
+        "prediction_sha256": "0359633fce48017289167f24dde6321f33fd679d5eaa3a6f48f413076a6e8cc5"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "shooting",
+      "objects": 3,
+      "frames": 40,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 40,
+        "prediction_sha256": "44149882d849606d6e347f592320da0477d8a4447d49c24e557c848f1fe37752"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 40,
+        "prediction_sha256": "ae6ba63e3d5b345b2dc54ae6d3056f25d473f2ca6c81956ee0215e9b77cc7352"
+      },
+      "f0_f6_masks_equal": true
+    },
+    {
+      "sequence": "soapbox",
+      "objects": 3,
+      "frames": 99,
+      "E0": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 99,
+        "prediction_sha256": "cfcde90758c9baffd551eb3fa0e67ab20847bc96ea2b46b11f940209b8e211b5"
+      },
+      "U50-S64": {
+        "status_pass": true,
+        "task_same": true,
+        "source_same": true,
+        "manifest_same": true,
+        "frames_same": true,
+        "objects_same": true,
+        "prediction_hash_same": true,
+        "prediction_files": 99,
+        "prediction_sha256": "80de45dba019aa01c0c032807ce9f7c35e1ded9f683ca7f7b4350219bb235c44"
+      },
+      "f0_f6_masks_equal": true
+    }
+  ]
+}

@@ -1,0 +1,1457 @@
+{
+  "status": "PASS",
+  "videos": 30,
+  "objects": 61,
+  "frames": 1999,
+  "events": 14228,
+  "checkpoint_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+  "dataset_manifest_sha256": "2a12395fe00289f6ca536106eb054e421ad48e330ac80eb538b58206d1536d22",
+  "runner_sha256": "46357be40edbe05beaa40f2ef5c11bc221b46fc29a18adde2871c8e7e13c095f",
+  "torch": "2.11.0+cu128",
+  "cuda": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "tf32_matmul": false,
+  "tf32_cudnn": false,
+  "results": [
+    {
+      "sequence": "bike-packing",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 69,
+      "object_ids": [
+        1,
+        2
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 69,
+        "bytes": 435522,
+        "sha256": "c3e1b7a823335b74ee0010f703e8ece63e6d534b08e851cbb0923815b1e0e223"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 496,
+      "wall_time_s_quality_only_not_profiling": 18.104263399989577,
+      "costs": {
+        "main_qk_flops": 8580606459904,
+        "main_pv_flops": 8580606459904,
+        "selector_qk_flops": 150714974208,
+        "selector_softmax_flops": 1471825920,
+        "selector_block_reduction_flops": 121896960,
+        "score_k_projection_flops": 602859896832,
+        "main_k_projection_flops": 536287903744,
+        "main_v_projection_flops": 536287903744
+      }
+    },
+    {
+      "sequence": "blackswan",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 50,
+      "object_ids": [
+        1
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 50,
+        "bytes": 141538,
+        "sha256": "4ad3da13c7ca40728c3ec016e3c5b6fd72219a2540d9f34bc00bd3d6fd4040a4"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 172,
+      "wall_time_s_quality_only_not_profiling": 7.516034400003264,
+      "costs": {
+        "main_qk_flops": 2975070158848,
+        "main_pv_flops": 2975070158848,
+        "selector_qk_flops": 52256833536,
+        "selector_softmax_flops": 510320640,
+        "selector_block_reduction_flops": 42270720,
+        "score_k_projection_flops": 209027334144,
+        "main_k_projection_flops": 185941884928,
+        "main_v_projection_flops": 185941884928
+      }
+    },
+    {
+      "sequence": "bmx-trees",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 80,
+      "object_ids": [
+        1,
+        2
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 80,
+        "bytes": 188707,
+        "sha256": "8157eb5edf6ca06d66e3e5b64ba5cc2e1045200249ec40b49d7a6c83c226a060"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 584,
+      "wall_time_s_quality_only_not_profiling": 16.4804451999953,
+      "costs": {
+        "main_qk_flops": 10103507910656,
+        "main_pv_flops": 10103507910656,
+        "selector_qk_flops": 177463099392,
+        "selector_softmax_flops": 1733038080,
+        "selector_block_reduction_flops": 143523840,
+        "score_k_projection_flops": 709852397568,
+        "main_k_projection_flops": 631469244416,
+        "main_v_projection_flops": 631469244416
+      }
+    },
+    {
+      "sequence": "breakdance",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 84,
+      "object_ids": [
+        1
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 84,
+        "bytes": 244372,
+        "sha256": "27154931dcf4037d649868b07d2864fb582a150a704b0bfe45f6757b05cb0e1c"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 308,
+      "wall_time_s_quality_only_not_profiling": 12.632330200023716,
+      "costs": {
+        "main_qk_flops": 5328645128192,
+        "main_pv_flops": 5328645128192,
+        "selector_qk_flops": 93594845184,
+        "selector_softmax_flops": 914012160,
+        "selector_block_reduction_flops": 75694080,
+        "score_k_projection_flops": 374379380736,
+        "main_k_projection_flops": 333040320512,
+        "main_v_projection_flops": 333040320512
+      }
+    },
+    {
+      "sequence": "camel",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 90,
+      "object_ids": [
+        1
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 90,
+        "bytes": 315729,
+        "sha256": "f9789c7da77d9cf822659a92c23d8992bf6588659524614cbb07a601cacc9437"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 332,
+      "wall_time_s_quality_only_not_profiling": 13.100356599985389,
+      "costs": {
+        "main_qk_flops": 5743981887488,
+        "main_pv_flops": 5743981887488,
+        "selector_qk_flops": 100889788416,
+        "selector_softmax_flops": 985251840,
+        "selector_block_reduction_flops": 81592320,
+        "score_k_projection_flops": 403559153664,
+        "main_k_projection_flops": 358998867968,
+        "main_v_projection_flops": 358998867968
+      }
+    },
+    {
+      "sequence": "car-roundabout",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 75,
+      "object_ids": [
+        1
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 75,
+        "bytes": 170658,
+        "sha256": "6dc36505691182187029e781bf3a59b00fe166e5134b06154659a333bf8a3e01"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 272,
+      "wall_time_s_quality_only_not_profiling": 10.56899080000585,
+      "costs": {
+        "main_qk_flops": 4705639989248,
+        "main_pv_flops": 4705639989248,
+        "selector_qk_flops": 82652430336,
+        "selector_softmax_flops": 807152640,
+        "selector_block_reduction_flops": 66846720,
+        "score_k_projection_flops": 330609721344,
+        "main_k_projection_flops": 294102499328,
+        "main_v_projection_flops": 294102499328
+      }
+    },
+    {
+      "sequence": "car-shadow",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 40,
+      "object_ids": [
+        1
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 40,
+        "bytes": 78425,
+        "sha256": "cd9fad7f86861ca79edf844ecbf682b7663716a3a0310d7de445f8bfe57c65c3"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 132,
+      "wall_time_s_quality_only_not_profiling": 5.768180699989898,
+      "costs": {
+        "main_qk_flops": 2282842226688,
+        "main_pv_flops": 2282842226688,
+        "selector_qk_flops": 40098594816,
+        "selector_softmax_flops": 391587840,
+        "selector_block_reduction_flops": 32440320,
+        "score_k_projection_flops": 160394379264,
+        "main_k_projection_flops": 142677639168,
+        "main_v_projection_flops": 142677639168
+      }
+    },
+    {
+      "sequence": "cows",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 104,
+      "object_ids": [
+        1
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 104,
+        "bytes": 328084,
+        "sha256": "2699068af0a89eae7d2432bface2fd6131353581d7ca3b59157d27edebd98685"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 388,
+      "wall_time_s_quality_only_not_profiling": 14.465887900005328,
+      "costs": {
+        "main_qk_flops": 6713100992512,
+        "main_pv_flops": 6713100992512,
+        "selector_qk_flops": 117911322624,
+        "selector_softmax_flops": 1151477760,
+        "selector_block_reduction_flops": 95354880,
+        "score_k_projection_flops": 471645290496,
+        "main_k_projection_flops": 419568812032,
+        "main_v_projection_flops": 419568812032
+      }
+    },
+    {
+      "sequence": "dance-twirl",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 90,
+      "object_ids": [
+        1
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 90,
+        "bytes": 268953,
+        "sha256": "1b6149a2a0676e1331c8510eda6b23b6cf5b13c182400d2f0efe4039895bb959"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 332,
+      "wall_time_s_quality_only_not_profiling": 12.379826100019272,
+      "costs": {
+        "main_qk_flops": 5743981887488,
+        "main_pv_flops": 5743981887488,
+        "selector_qk_flops": 100889788416,
+        "selector_softmax_flops": 985251840,
+        "selector_block_reduction_flops": 81592320,
+        "score_k_projection_flops": 403559153664,
+        "main_k_projection_flops": 358998867968,
+        "main_v_projection_flops": 358998867968
+      }
+    },
+    {
+      "sequence": "dog",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 60,
+      "object_ids": [
+        1
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 60,
+        "bytes": 171718,
+        "sha256": "5a485ef9ba7f2a13800146d5b434b82c675249bbabe9becef2e9b785b163d3ce"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 212,
+      "wall_time_s_quality_only_not_profiling": 8.349665700021433,
+      "costs": {
+        "main_qk_flops": 3667298091008,
+        "main_pv_flops": 3667298091008,
+        "selector_qk_flops": 64415072256,
+        "selector_softmax_flops": 629053440,
+        "selector_block_reduction_flops": 52101120,
+        "score_k_projection_flops": 257660289024,
+        "main_k_projection_flops": 229206130688,
+        "main_v_projection_flops": 229206130688
+      }
+    },
+    {
+      "sequence": "dogs-jump",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 66,
+      "object_ids": [
+        1,
+        2,
+        3
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 66,
+        "bytes": 195123,
+        "sha256": "651070a567d7598c9700f107633096d1397e88c49066d12ae75c13f155ca4a30"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 708,
+      "wall_time_s_quality_only_not_profiling": 16.29007059999276,
+      "costs": {
+        "main_qk_flops": 12247904550912,
+        "main_pv_flops": 12247904550912,
+        "selector_qk_flops": 215130046464,
+        "selector_softmax_flops": 2100879360,
+        "selector_block_reduction_flops": 173998080,
+        "score_k_projection_flops": 860520185856,
+        "main_k_projection_flops": 765494034432,
+        "main_v_projection_flops": 765494034432
+      }
+    },
+    {
+      "sequence": "drift-chicane",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 52,
+      "object_ids": [
+        1
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 52,
+        "bytes": 79835,
+        "sha256": "a7b4298d9525e8c08509ff25af387aac5e4a76e41d8dce48797cf8641596aaf9"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 180,
+      "wall_time_s_quality_only_not_profiling": 7.422867600020254,
+      "costs": {
+        "main_qk_flops": 3113515745280,
+        "main_pv_flops": 3113515745280,
+        "selector_qk_flops": 54688481280,
+        "selector_softmax_flops": 534067200,
+        "selector_block_reduction_flops": 44236800,
+        "score_k_projection_flops": 218753925120,
+        "main_k_projection_flops": 194594734080,
+        "main_v_projection_flops": 194594734080
+      }
+    },
+    {
+      "sequence": "drift-straight",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 50,
+      "object_ids": [
+        1
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 50,
+        "bytes": 102050,
+        "sha256": "b3726569a125e636847d04fd7624cda89fe7d1cf4a24bfcc5b58ba074a375999"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 172,
+      "wall_time_s_quality_only_not_profiling": 7.056389500008663,
+      "costs": {
+        "main_qk_flops": 2975070158848,
+        "main_pv_flops": 2975070158848,
+        "selector_qk_flops": 52256833536,
+        "selector_softmax_flops": 510320640,
+        "selector_block_reduction_flops": 42270720,
+        "score_k_projection_flops": 209027334144,
+        "main_k_projection_flops": 185941884928,
+        "main_v_projection_flops": 185941884928
+      }
+    },
+    {
+      "sequence": "goat",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 90,
+      "object_ids": [
+        1
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 90,
+        "bytes": 221059,
+        "sha256": "60f04eaf0c33e65c60b52893e1b9dbb28ee14465207813ad080ed4b6cb2555f0"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 332,
+      "wall_time_s_quality_only_not_profiling": 12.376106699986849,
+      "costs": {
+        "main_qk_flops": 5743981887488,
+        "main_pv_flops": 5743981887488,
+        "selector_qk_flops": 100889788416,
+        "selector_softmax_flops": 985251840,
+        "selector_block_reduction_flops": 81592320,
+        "score_k_projection_flops": 403559153664,
+        "main_k_projection_flops": 358998867968,
+        "main_v_projection_flops": 358998867968
+      }
+    },
+    {
+      "sequence": "gold-fish",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 78,
+      "object_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 78,
+        "bytes": 371664,
+        "sha256": "ea9e1f38d836709e74766fcf411c8784ce2eea11677fd7f035589a279918b1f9"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 1420,
+      "wall_time_s_quality_only_not_profiling": 27.44173079999746,
+      "costs": {
+        "main_qk_flops": 24566541844480,
+        "main_pv_flops": 24566541844480,
+        "selector_qk_flops": 431499509760,
+        "selector_softmax_flops": 4213862400,
+        "selector_block_reduction_flops": 348979200,
+        "score_k_projection_flops": 1725998039040,
+        "main_k_projection_flops": 1535408865280,
+        "main_v_projection_flops": 1535408865280
+      }
+    },
+    {
+      "sequence": "horsejump-high",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 50,
+      "object_ids": [
+        1,
+        2
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 50,
+        "bytes": 134228,
+        "sha256": "a23411c38cb95069ec71d6aece560fdbff7a0e358444108b762d4dbd37efcac4"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 344,
+      "wall_time_s_quality_only_not_profiling": 10.769204299984267,
+      "costs": {
+        "main_qk_flops": 5950140317696,
+        "main_pv_flops": 5950140317696,
+        "selector_qk_flops": 104513667072,
+        "selector_softmax_flops": 1020641280,
+        "selector_block_reduction_flops": 84541440,
+        "score_k_projection_flops": 418054668288,
+        "main_k_projection_flops": 371883769856,
+        "main_v_projection_flops": 371883769856
+      }
+    },
+    {
+      "sequence": "india",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 81,
+      "object_ids": [
+        1,
+        2,
+        3
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 81,
+        "bytes": 257820,
+        "sha256": "c3bb22922dd8f8c5411c6fe818b697ffe27c87d68e5fbd25c2ecf8215fd2a1c8"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 888,
+      "wall_time_s_quality_only_not_profiling": 19.977616399992257,
+      "costs": {
+        "main_qk_flops": 15362930245632,
+        "main_pv_flops": 15362930245632,
+        "selector_qk_flops": 269842120704,
+        "selector_softmax_flops": 2635176960,
+        "selector_block_reduction_flops": 218234880,
+        "score_k_projection_flops": 1079368482816,
+        "main_k_projection_flops": 960183140352,
+        "main_v_projection_flops": 960183140352
+      }
+    },
+    {
+      "sequence": "judo",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 34,
+      "object_ids": [
+        1,
+        2
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 34,
+        "bytes": 109691,
+        "sha256": "cdbbab280381152e26d0dedea3308150cf43b9d98739c795abb96304b8bcb81c"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 216,
+      "wall_time_s_quality_only_not_profiling": 7.236510500020813,
+      "costs": {
+        "main_qk_flops": 3735010934784,
+        "main_pv_flops": 3735010934784,
+        "selector_qk_flops": 65607303168,
+        "selector_softmax_flops": 640696320,
+        "selector_block_reduction_flops": 53084160,
+        "score_k_projection_flops": 262429212672,
+        "main_k_projection_flops": 233438183424,
+        "main_v_projection_flops": 233438183424
+      }
+    },
+    {
+      "sequence": "kite-surf",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 50,
+      "object_ids": [
+        1,
+        2,
+        3
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 50,
+        "bytes": 108731,
+        "sha256": "026062a9a0abd4fdd563c4f8d26aa8b934eba702301886ad793e03502daf4bc7"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 516,
+      "wall_time_s_quality_only_not_profiling": 12.914648799982388,
+      "costs": {
+        "main_qk_flops": 8925210476544,
+        "main_pv_flops": 8925210476544,
+        "selector_qk_flops": 156770500608,
+        "selector_softmax_flops": 1530961920,
+        "selector_block_reduction_flops": 126812160,
+        "score_k_projection_flops": 627082002432,
+        "main_k_projection_flops": 557825654784,
+        "main_v_projection_flops": 557825654784
+      }
+    },
+    {
+      "sequence": "lab-coat",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 47,
+      "object_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 47,
+        "bytes": 188125,
+        "sha256": "a9d6c5754341df26b216e161beae821683f6272886d833ff36976328e8c68c7b"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 800,
+      "wall_time_s_quality_only_not_profiling": 17.740628900006413,
+      "costs": {
+        "main_qk_flops": 13837008896000,
+        "main_pv_flops": 13837008896000,
+        "selector_qk_flops": 243046809600,
+        "selector_softmax_flops": 2373504000,
+        "selector_block_reduction_flops": 196608000,
+        "score_k_projection_flops": 972187238400,
+        "main_k_projection_flops": 864813056000,
+        "main_v_projection_flops": 864813056000
+      }
+    },
+    {
+      "sequence": "libby",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 49,
+      "object_ids": [
+        1
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 49,
+        "bytes": 108973,
+        "sha256": "742b41026082c3a073dc38ee8f362e081d4fc5f8a61ae5a4ebf2e4ef45ca22ff"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 168,
+      "wall_time_s_quality_only_not_profiling": 7.307223599986173,
+      "costs": {
+        "main_qk_flops": 2905847365632,
+        "main_pv_flops": 2905847365632,
+        "selector_qk_flops": 51041009664,
+        "selector_softmax_flops": 498447360,
+        "selector_block_reduction_flops": 41287680,
+        "score_k_projection_flops": 204164038656,
+        "main_k_projection_flops": 181615460352,
+        "main_v_projection_flops": 181615460352
+      }
+    },
+    {
+      "sequence": "loading",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 50,
+      "object_ids": [
+        1,
+        2,
+        3
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 50,
+        "bytes": 230047,
+        "sha256": "2ff2346e19307e0b405d7297d316a0c5cc2d8214f5e2054461b37b200ec40ed5"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 516,
+      "wall_time_s_quality_only_not_profiling": 13.492358200019225,
+      "costs": {
+        "main_qk_flops": 8925210476544,
+        "main_pv_flops": 8925210476544,
+        "selector_qk_flops": 156770500608,
+        "selector_softmax_flops": 1530961920,
+        "selector_block_reduction_flops": 126812160,
+        "score_k_projection_flops": 627082002432,
+        "main_k_projection_flops": 557825654784,
+        "main_v_projection_flops": 557825654784
+      }
+    },
+    {
+      "sequence": "mbike-trick",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 79,
+      "object_ids": [
+        1,
+        2
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 79,
+        "bytes": 207984,
+        "sha256": "bd01fefaf67946144089a68a31b16893e9d7fdec6ac30b09922d477ce23d524c"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 576,
+      "wall_time_s_quality_only_not_profiling": 16.2615141000133,
+      "costs": {
+        "main_qk_flops": 9965062324224,
+        "main_pv_flops": 9965062324224,
+        "selector_qk_flops": 175031451648,
+        "selector_softmax_flops": 1709291520,
+        "selector_block_reduction_flops": 141557760,
+        "score_k_projection_flops": 700125806592,
+        "main_k_projection_flops": 622816395264,
+        "main_v_projection_flops": 622816395264
+      }
+    },
+    {
+      "sequence": "motocross-jump",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 40,
+      "object_ids": [
+        1,
+        2
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 40,
+        "bytes": 177753,
+        "sha256": "8dd118c029dd095683c6734d6f402084550d9c660a6b966d06ecd5b136b30ce5"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 264,
+      "wall_time_s_quality_only_not_profiling": 8.394030099996598,
+      "costs": {
+        "main_qk_flops": 4565684453376,
+        "main_pv_flops": 4565684453376,
+        "selector_qk_flops": 80197189632,
+        "selector_softmax_flops": 783175680,
+        "selector_block_reduction_flops": 64880640,
+        "score_k_projection_flops": 320788758528,
+        "main_k_projection_flops": 285355278336,
+        "main_v_projection_flops": 285355278336
+      }
+    },
+    {
+      "sequence": "paragliding-launch",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 80,
+      "object_ids": [
+        1,
+        2,
+        3
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 80,
+        "bytes": 243414,
+        "sha256": "c1c41626c6fa7b79cc68e0677ab71b1531bdd2eb528c459b7f8791381ab8cf65"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 876,
+      "wall_time_s_quality_only_not_profiling": 20.88557369998307,
+      "costs": {
+        "main_qk_flops": 15155261865984,
+        "main_pv_flops": 15155261865984,
+        "selector_qk_flops": 266194649088,
+        "selector_softmax_flops": 2599557120,
+        "selector_block_reduction_flops": 215285760,
+        "score_k_projection_flops": 1064778596352,
+        "main_k_projection_flops": 947203866624,
+        "main_v_projection_flops": 947203866624
+      }
+    },
+    {
+      "sequence": "parkour",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 100,
+      "object_ids": [
+        1
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 100,
+        "bytes": 218113,
+        "sha256": "717c24bb0d03a18c3820b711c3149ec4fa52b4c63201e4e2426794b056a2c964"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 372,
+      "wall_time_s_quality_only_not_profiling": 14.699252399994293,
+      "costs": {
+        "main_qk_flops": 6436209819648,
+        "main_pv_flops": 6436209819648,
+        "selector_qk_flops": 113048027136,
+        "selector_softmax_flops": 1103984640,
+        "selector_block_reduction_flops": 91422720,
+        "score_k_projection_flops": 452192108544,
+        "main_k_projection_flops": 402263113728,
+        "main_v_projection_flops": 402263113728
+      }
+    },
+    {
+      "sequence": "pigs",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 79,
+      "object_ids": [
+        1,
+        2,
+        3
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 79,
+        "bytes": 382523,
+        "sha256": "5e3274992fc8d23e0ef7420617f4602cfac1d8a821d5c30a2e3623d4ae441345"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 864,
+      "wall_time_s_quality_only_not_profiling": 19.849127299996326,
+      "costs": {
+        "main_qk_flops": 14947593486336,
+        "main_pv_flops": 14947593486336,
+        "selector_qk_flops": 262547177472,
+        "selector_softmax_flops": 2563937280,
+        "selector_block_reduction_flops": 212336640,
+        "score_k_projection_flops": 1050188709888,
+        "main_k_projection_flops": 934224592896,
+        "main_v_projection_flops": 934224592896
+      }
+    },
+    {
+      "sequence": "scooter-black",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 43,
+      "object_ids": [
+        1,
+        2
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 43,
+        "bytes": 119870,
+        "sha256": "dfda489ba47137ea9775367ef5a37ad3bc3069c416ed67756cf03ebb2e7f1ad3"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 288,
+      "wall_time_s_quality_only_not_profiling": 8.353361699992092,
+      "costs": {
+        "main_qk_flops": 4981021212672,
+        "main_pv_flops": 4981021212672,
+        "selector_qk_flops": 87492132864,
+        "selector_softmax_flops": 854415360,
+        "selector_block_reduction_flops": 70778880,
+        "score_k_projection_flops": 349968531456,
+        "main_k_projection_flops": 311313825792,
+        "main_v_projection_flops": 311313825792
+      }
+    },
+    {
+      "sequence": "shooting",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 40,
+      "object_ids": [
+        1,
+        2,
+        3
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 40,
+        "bytes": 209415,
+        "sha256": "9701aa4c827bf8a78aaef826ce49aa09b792749e3bf8839ec28abdd010adb559"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 396,
+      "wall_time_s_quality_only_not_profiling": 10.363628500024788,
+      "costs": {
+        "main_qk_flops": 6848526680064,
+        "main_pv_flops": 6848526680064,
+        "selector_qk_flops": 120295784448,
+        "selector_softmax_flops": 1174763520,
+        "selector_block_reduction_flops": 97320960,
+        "score_k_projection_flops": 481183137792,
+        "main_k_projection_flops": 428032917504,
+        "main_v_projection_flops": 428032917504
+      }
+    },
+    {
+      "sequence": "soapbox",
+      "config_id": "U75-S64",
+      "status": "PASS",
+      "frames": 99,
+      "object_ids": [
+        1,
+        2,
+        3
+      ],
+      "checks": {
+        "frames": true,
+        "object_ids": true,
+        "f0_f6_equal_e0": true,
+        "condition_memory_unmodified": true,
+        "finite_logits": true,
+        "event_count": true,
+        "budget_192": true,
+        "s64_64_queries": true,
+        "no_score_v": true,
+        "p0_k_projection": true,
+        "prediction_hash_valid": true
+      },
+      "prediction": {
+        "valid": true,
+        "file_count": 99,
+        "bytes": 367034,
+        "sha256": "73df45d1d1ec28b4caaccf8db2b3aef835fb1e243ee79a8f03c455faf7a228d0"
+      },
+      "budgets": [
+        192,
+        192,
+        192,
+        192
+      ],
+      "projection": "P0",
+      "selector_events": 1104,
+      "wall_time_s_quality_only_not_profiling": 24.584317000000738,
+      "costs": {
+        "main_qk_flops": 19100961079296,
+        "main_pv_flops": 19100961079296,
+        "selector_qk_flops": 335496609792,
+        "selector_softmax_flops": 3276334080,
+        "selector_block_reduction_flops": 271319040,
+        "score_k_projection_flops": 1341986439168,
+        "main_k_projection_flops": 1193810067456,
+        "main_v_projection_flops": 1193810067456
+      }
+    }
+  ]
+}

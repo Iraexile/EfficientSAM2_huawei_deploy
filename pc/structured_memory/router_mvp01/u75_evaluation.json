@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "checks": {
+    "official_exit_zero": true,
+    "30_videos_61_objects": true,
+    "direct_official_per_object_matches_cli_rounding": true,
+    "direct_official_global_matches_cli_rounding": true,
+    "all_frame_metrics_finite": true,
+    "all_subset_videos_all_scopes": true,
+    "all_subset_objects_all_scopes": true
+  },
+  "pinned_evaluator_commit": "ac7c43fca936f9722837b7fbd337d284ba37004b",
+  "official_global": {
+    "J&F-Mean": 0.876,
+    "J-Mean": 0.849,
+    "J-Recall": 0.923,
+    "J-Decay": 0.034,
+    "F-Mean": 0.903,
+    "F-Recall": 0.949,
+    "F-Decay": 0.05
+  },
+  "detailed": {
+    "checks": {
+      "direct_official_per_object_matches_cli_rounding": true,
+      "direct_official_global_matches_cli_rounding": true,
+      "all_frame_metrics_finite": true,
+      "all_subset_videos_all_scopes": true,
+      "all_subset_objects_all_scopes": true
+    },
+    "max_official_per_object_difference_due_to_csv_rounding": 0.0004972587807406947,
+    "direct_official_global_unrounded": {
+      "J-Mean": 0.849015183365891,
+      "F-Mean": 0.9027626662015743,
+      "J&F-Mean": 0.8758889247837328
+    },
+    "official_global_difference_due_to_csv_rounding": {
+      "J-Mean": 1.5183365891013878e-05,
+      "F-Mean": 0.00023733379842572067,
+      "J&F-Mean": 0.00011107521626718686
+    },
+    "scope_object_macro": {
+      "official_semisupervised": {
+        "J-Mean": 0.849015183365891,
+        "F-Mean": 0.9027626662015743,
+        "J&F-Mean": 0.8758889247837328
+      },
+      "complete_video": {
+        "J-Mean": 0.850255546083727,
+        "F-Mean": 0.903868944043933,
+        "J&F-Mean": 0.8770622450638301
+      },
+      "f7_to_end": {
+        "J-Mean": 0.8465569157492555,
+        "F-Mean": 0.8974372648829716,
+        "J&F-Mean": 0.8719970903161135
+      }
+    },
+    "scope_video_macro": {
+      "official_semisupervised": {
+        "J&F-Mean": 0.9057056361582916
+      },
+      "complete_video": {
+        "J&F-Mean": 0.9067479828113011
+      },
+      "f7_to_end": {
+        "J&F-Mean": 0.9024605940164234
+      }
+    }
+  },
+  "command_relative": "official_cli_windows.py --task semi-supervised --set val --results_path <private/U75> --davis_path <local DAVIS>"
+}
