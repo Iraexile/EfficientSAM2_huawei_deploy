@@ -1,0 +1,32 @@
+{
+  "protocol": "gacp/v1",
+  "schema_version": "1.0.0",
+  "kind": "task",
+  "id": "urn:uuid:ce341dc8-6192-4c78-a995-b1c2a2e7c04d",
+  "project_id": "github:1470223827",
+  "created_at": "2026-12-07T06:58:00Z",
+  "source_agent": "chatgpt",
+  "actor": "github:user:259805972",
+  "title": "Phase D MVP-03-A | Codex | B2 Direct SMR IDs 最小集成与 PC 逐位验证",
+  "description": "仅 Codex 离线最小集成与正确性验证，不连接 Mate 80，不做性能实验。冻结科研基线 f90cda717d4eafdda9bf111e836a4f9cdbd51a59（U50-S64-P1），固定 B 原型 e153320130240282d46ab741c92f9b5805c1d35b，原 C 实验 f67d650cbd83ff48d3208addb0b8e7aeaacb131d，独立复核 09cb7732a00633123aad8fae1af8c62be5105871，C.1 修正 1f789ada975d6c6f1f8dc36535f374df3b7c0459 与复核 bd884da5c4302541848142ccc078c3f1ec9c9acb；Issue #9 B2 20 Case 微路径 PASS，非在线速度结论。A1/A2 冻结；C.2 A 组正确性补证与本任务无技术依赖，可并行，但不代表 A 已逐位验收。仅由用户另行明确授权实际实施和普通成果公开归档，不经 GACP 自动领取。独立 worktree/候选分支，记录实际 base SHA 及与冻结基线的源文件一致性，禁止覆盖或合并冻结基线。唯一语义改动：pc/structured_memory/v3_practical_u50/native/phase_c_video.cpp::AppendFeature 的历史 SMR 过滤分支，候选开关默认关闭；基线 std::find 路径保留。在候选路径只同步借用 FIFO 当前层已存在的 int64 IDs，直接逐个索引 Token-major [4096,64] Feature，按原 token 和 tpos 计算 Position；不复制输入 ID、不排序、不建表、不长期保存指针，不引入 shared_ptr 或新生命周期机制。真实入口 producer/consumer 帧对应、FIFO 满5、bank/history/recent 对应、严格升序/唯一/范围[0,4095]/204数量必须验证；仅合法候选使用直接索引，异常在任何输出写入前明确拒绝，原默认/旧模式语义保持，未验证模式不得启用。条件帧、未过滤历史、最近帧、pointer memory、原 SMR Top-204、Bank 写入、4×4 Block 128/256、S64、P1、BF16 RNE FP32 容器、权重、Attention 和模型图完全不变。PC C++17 测试必须调用真实候选与基线实现（允许最小可测试公共 helper 抽取，两条路径与生产调用共用；禁止复制两套伪实现冒充集成），使用原 M2 dog-agility F7 同源真实输入，五历史帧×四层，覆盖条件/最近/pointer 等完整 BuildVideoMemory 拼接（若真实完整资产缺失，明确 BLOCKED 并列缺项，不重生成、不用 synthetic 冒充）；同时验证 FIFO 未满与首次满/滑窗推进的因果配对，边界可用独立标识 synthetic 测试，不做新模型推理。以相同输入分别构建四层完整 Memory/Memory Position，逐字节 memcmp FP32 和逐元素/逐字节 int64 原始 ID 或可审计的顺序 trace、shape、容量/长度契约；记录字节数、首差位置、不一致数量；哈希只辅助，不替代逐字节验收；检查数值有限性和实际输出顺序、tpos、pointer 拼接不变。异常测试含重复、乱序、负值、4096越界、数量203/205、FIFO producer/consumer错配、缺失/错误层、未满 FIFO 合法不筛选；避免越界、部分写入和悬空借用，检查同步调用与 push_back/erase 时序；可用时运行 ASan/UBSan 或报告不可用。不改正式默认行为，不跑模型、GPU/NPU、F17 真机、ABBA、在线质量或性能，不启动 MVP-03-B。交付最小 diff、基线/候选共享实现与测试、编译命令及测试证据、输入来源 shape/dtype/原始 SHA-256、逐层对拍 JSON/CSV、负例、生命周期说明、未验证项和下一阶段建议。只公开脱敏小型源码/报告/统计测试证据，不上传 Tensor、权重、数据集、凭证、私有本机路径或原始设备日志。用户明确另行授权后在独立分支固定 commit 归档，以 ordinary-artifact/v1 关联本任务，报告路径及原始字节 SHA-256，回读核验后暂停。历史 policy/context 信任锚未验证；不创建正式 Approval、Claim、Result，不推进正式 GACP 状态。",
+  "priority": "P2",
+  "acceptance": [
+    "候选改动限定历史过滤分支，默认关闭，原路径及冻结算法不变；报告基线与候选 diff、真实入口调用关系及同步 ID 所有权证明。",
+    "真实 M2 F7 五历史帧×四层与完整 Memory/Position 拼接逐字节/顺序/shape 验收，无容差放宽；真实资产不足必须 BLOCKED，不以合成替代。",
+    "FIFO 与索引正负例均有实际测试证据；非法输入明确拒绝且无部分输出写入，合法未满 FIFO 与未过滤路径不变；记录所有失败及编译/工具限制。",
+    "独立分支固定 commit、源码与报告及必要测试证据公开归档（经用户直接授权），ordinary-artifact/v1 关联、原始字节哈希回读，禁止真机/模型性能及正式状态推进，结束暂停。"
+  ],
+  "related_files": [
+    "pc/structured_memory/v3_practical_u50/native/phase_c_video.cpp",
+    "pc/structured_memory/phase_d_mvp02_b_smr_runner/BENCHMARK_INTERFACE.md",
+    "pc/structured_memory/phase_d_mvp02_c_review/INDEPENDENT_REVIEW.md",
+    "pc/structured_memory/phase_d_mvp02_c1_review/INDEPENDENT_REVIEW.md"
+  ],
+  "dependencies": [],
+  "extensions": {},
+  "links": [],
+  "issue_url": "https://github.com/Iraexile/EfficientSAM2_huawei_deploy/issues/10",
+  "issue_node_id": "I_kwDOV6HV088AAAABl7fnIQ",
+  "operation_id": "urn:uuid:3e94bb6b-bc23-4188-a8fb-efb69ec1ada4",
+  "definition_sha256": "2d69a445bd7f08cf0a608de66ff5ba315921c56aab9415901b6714ccb3e48411"
+}
