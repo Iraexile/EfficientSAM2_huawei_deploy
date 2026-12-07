@@ -1,0 +1,15 @@
+{
+  "schema": "phase-d-mvp03-b-transport-recovery/v1",
+  "event": "HTTP peer receive failure after successful native B2 completion",
+  "http_error_code": 2300056,
+  "partial_directory_file_count_including_error": 222,
+  "native_b2_completed_before_transport_failure": true,
+  "native_diagnostic_failures_preserved": 199,
+  "recovered_expected_files": 463,
+  "recovered_actual_tensor_comparisons": 460,
+  "recovery_method": "Read-only HDC archive of the same completed device cache; no causal rerun",
+  "partial_evidence_retained_locally": true,
+  "archive_sha256": "864bd1b1bb5d4cb796cb2cc7a6299f8af042819e7c6a393025741bd5d47875ad",
+  "video_report_sha256": "6dbbc5a142c1d00cdc64d17c559c6beff7a7617e79d37962637b6ed3e11922c1",
+  "raw_tensor_or_device_log_published": false
+}

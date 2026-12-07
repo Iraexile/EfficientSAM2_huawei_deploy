@@ -1,0 +1,19 @@
+{
+  "schema": "phase-d-mvp03-b-startup-recovery/v1",
+  "event": "Initial profile launches failed before native execution because the device could not connect to the local server",
+  "observed_device_error": "SUITE_ERROR Failed to connect to the server",
+  "initial_manifest_bytes": 349998,
+  "initial_files_per_job": 529,
+  "native_runs_started_before_fix": 0,
+  "formal_samples_generated_before_fix": 0,
+  "connectivity_fix": "Re-establish HDC reverse port forwarding before restarting the same queue",
+  "manifest_improvement_not_established_as_root_cause": "Announce all 529 shared-cache input files only on the first job; retain all 12 job metadata records and execution order",
+  "compact_manifest_bytes": 32461,
+  "first_job_input_files": 529,
+  "later_job_input_files": 0,
+  "later_jobs_reuse_identical_shared_cache": true,
+  "native_source_or_binary_changed": false,
+  "algorithm_or_timing_changed": false,
+  "queue_order_changed": false,
+  "samples_removed_or_filtered": false
+}

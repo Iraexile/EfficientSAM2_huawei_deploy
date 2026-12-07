@@ -1,0 +1,32 @@
+{
+  "schema": "phase-d-mvp03-b-run-plan/v1",
+  "mode": "precheck",
+  "source_manifest_sha256": "a2dd8a7a68903e0b97ad7104f9dc356f307ce7bf7703691d16bfe2bc1bafe7b0",
+  "cache_tag": "d34ff205cd6bdee76855c384ccd9834aa2eca35a99776b346dfd61d973370c3c",
+  "sequence": "dog-agility",
+  "frames": "F0-F17",
+  "online_frames": "F7-F17",
+  "threads": 4,
+  "backend": "MindSpore Lite CPU FP32",
+  "jobs": [
+    {
+      "suite": "precheck_b0",
+      "variant": "B0",
+      "round": 0,
+      "repetition": 1,
+      "b2_enabled": false
+    },
+    {
+      "suite": "precheck_b2",
+      "variant": "B2",
+      "round": 0,
+      "repetition": 1,
+      "b2_enabled": true
+    }
+  ],
+  "write_diagnostics": true,
+  "reference_checks": true,
+  "shared_input_cache": true,
+  "independent_native_call_per_job": true,
+  "causal_state_reset_per_job": true
+}

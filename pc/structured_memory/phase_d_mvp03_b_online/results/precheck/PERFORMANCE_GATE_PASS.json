@@ -1,0 +1,30 @@
+{
+  "schema": "phase-d-mvp03-b-precheck/v1",
+  "frames": "F0-F17",
+  "sequence": "dog-agility",
+  "comparison_count": 460,
+  "comparison_failures": 0,
+  "all_b0_b2_actual_outputs_byte_equal": true,
+  "f8_f17_sliding_comparisons": 180,
+  "f8_f17_all_byte_equal": true,
+  "pointer_semantics_pass": true,
+  "integer_id_contract_pass": true,
+  "run_metadata": {
+    "B0": {
+      "diagnostic_failures_preserved": 199,
+      "native_structural_pass": true,
+      "reference_injection": false,
+      "b2_enabled": false,
+      "f8_f17_fifo_contract_pass": true
+    },
+    "B2": {
+      "diagnostic_failures_preserved": 199,
+      "native_structural_pass": true,
+      "reference_injection": false,
+      "b2_enabled": true,
+      "f8_f17_fifo_contract_pass": true
+    }
+  },
+  "historical_reference_diagnostic_failures_used_as_equivalence_gate": false,
+  "performance_authorized": true
+}
