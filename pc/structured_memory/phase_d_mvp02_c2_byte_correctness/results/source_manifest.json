@@ -1,0 +1,128 @@
+{
+  "schema": "phase-d-mvp02-c2-source-manifest/v1",
+  "base_commit": "1f789ada975d6c6f1f8dc36535f374df3b7c0459",
+  "codex_review_commit": "bd884da5c4302541848142ccc078c3f1ec9c9acb",
+  "codex_review_report_sha256": "08e2d4bc381fa4d998e72822e873a1225970ac0b23420156e26846108826ea4c",
+  "a_commit": "a3f741cf1b903a383fb35b832ddfdb3e5c8abd80",
+  "original_c_report_sha256": "b9ed7306ae588a3895c24b32cb803ac781f4bdde76b2a140a6b915be8627f11a",
+  "c1_report_sha256": "51a531045b793590f3fef3284dd29fe84830812cb31fbdf9e3ba59d8fc07ed87",
+  "fixed_files_unchanged": true,
+  "fixed_files": [
+    {
+      "path": "pc/structured_memory/v3_practical_u50/mvp02_a_cpp/block_memory.h",
+      "bytes": 2266,
+      "sha256": "f8af3eb9fb266c49e0f72fcd636ff403397a07298522f4343b94f6bd91ba0f45"
+    },
+    {
+      "path": "pc/structured_memory/v3_practical_u50/mvp02_a_cpp/block_memory.cpp",
+      "bytes": 5549,
+      "sha256": "b0bb1ae994959081abf0874ffa63bf55c50df2706a8b61b3d9894a903898851d"
+    },
+    {
+      "path": "pc/structured_memory/v3_practical_u50/mvp02_a_cpp/test_block_memory.cpp",
+      "bytes": 7277,
+      "sha256": "483c0579ef51feef73e824fd8addb812416d1a8fa6a5110cb99b3f6326c520f7"
+    },
+    {
+      "path": "pc/structured_memory/v3_practical_u50/mvp02_a_cpp/run_pc_validation.py",
+      "bytes": 3613,
+      "sha256": "7cf1f6d8005e044b9aacae576060f66a253541537775b8e2b43755b500f1dde1"
+    },
+    {
+      "path": "pc/structured_memory/v3_practical_u50/mvp02_a_cpp/README.md",
+      "bytes": 1364,
+      "sha256": "3660ea96ef7f72fa5471dddc7ce50126c48ccb4e63b93780ec62de45aa1b4ba1"
+    },
+    {
+      "path": "pc/structured_memory/v3_practical_u50/mvp02_a_cpp/REPORT.md",
+      "bytes": 4977,
+      "sha256": "7520161ab362939e3f5687a031c390b24d86c50f48248db0c2c5f8e496ff5001"
+    },
+    {
+      "path": "pc/structured_memory/v3_practical_u50/mvp02_a_cpp/validation.json",
+      "bytes": 1196,
+      "sha256": "a60371a00c920c1aeaaf2a4b8908a6e79414de85fb6ade923c4053862e68d000"
+    }
+  ],
+  "integration_files": [
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c2_byte_correctness/.gitignore",
+      "bytes": 38,
+      "sha256": "df2b1c906d8a0f35e702ad9fc03bc1fca08d230b38749ec868bc0e4c5afb3c56"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c2_byte_correctness/app_adapter.py",
+      "bytes": 4375,
+      "sha256": "19cf28e3411e4d980454e8f3b950c6047461272de1963719e7eac0228cc4514f"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c2_byte_correctness/build_device.ps1",
+      "bytes": 736,
+      "sha256": "e1ceec89c1085b02d5247bf07f215a0ab429cdab959525685114014c9b3b9a08"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c2_byte_correctness/device_server.py",
+      "bytes": 2834,
+      "sha256": "5f65945da0fc99983b840490f3df6209bbcc94b45894a6b5ac41e3d8e7a97d67"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c2_byte_correctness/finalize_evidence.py",
+      "bytes": 12350,
+      "sha256": "4ce10d2b7355e5887ef90d7c6caf6e1956c000fd1c08827561725659ee030b34"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c2_byte_correctness/MVP02_C2_BYTE_CORRECTNESS_REPORT.md",
+      "bytes": 4549,
+      "sha256": "8469e8c7e7efcdf50224df03503f700cc06b058a1ad42de23d4b1ac9364f0160"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c2_byte_correctness/mvp02c2_correctness.cpp",
+      "bytes": 17510,
+      "sha256": "8e7b3b398e611b30bc3c151947ad82554670c88bf94ec95dc500f87af53f9484"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c2_byte_correctness/native/Index.ets",
+      "bytes": 169,
+      "sha256": "d85d3d01515761a7dd0b3dd876595b65a347b01d0ab2ce04143bd23bf59d5198"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c2_byte_correctness/native/mvp02c2_correctness_bridge.cpp",
+      "bytes": 2580,
+      "sha256": "878608832249375d0e058897303ec5813752133b5b669bef202ec4b15ebda7cd"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c2_byte_correctness/native/Mvp02C2Correctness.ets",
+      "bytes": 4246,
+      "sha256": "306fe4143eac0ee989e9c3029499c83d316d607f436458d2734d4def532d7488"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c2_byte_correctness/native/Mvp02C2CorrectnessAbility.ets",
+      "bytes": 359,
+      "sha256": "797279fbebdd47d340650e0aafa46dc68078b56fdb5f301e13acfb1a589250d5"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c2_byte_correctness/prepare_assets.py",
+      "bytes": 4372,
+      "sha256": "9d40925c1704e1aa5e4fe7c6545ed40af98175040cdeee28fe92e23ce39cf543"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c2_byte_correctness/PROTOCOL.md",
+      "bytes": 2292,
+      "sha256": "3a401759d540d372b8320f1264f555eaf574bcfc3f8511ea0806569914d67910"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c2_byte_correctness/REPRODUCTION.md",
+      "bytes": 3299,
+      "sha256": "77c1e44ffe5f5e054eb1b216754b0d087cff3ca80fae438d1c8d1f3a3f4097a5"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c2_byte_correctness/run_pc_check.py",
+      "bytes": 5180,
+      "sha256": "a5fde77d123a1a95eee91d866300c19f83084b5ccf45f6ced83ddda19c6217c9"
+    }
+  ],
+  "original_results_overwritten": false,
+  "algorithm_modified": false,
+  "performance_path_in_c2_runner": false,
+  "b_source_or_algorithm_modified": false
+}

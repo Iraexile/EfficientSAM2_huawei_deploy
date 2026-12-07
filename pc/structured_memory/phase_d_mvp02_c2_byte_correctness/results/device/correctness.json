@@ -1,0 +1,39 @@
+{
+  "schema": "phase-d-mvp02-c2-byte-correctness/v1",
+  "status": "PASS",
+  "task_id": "urn:uuid:9d07a23e-e70a-45e9-8493-c1d7e2d85bd5",
+  "definition_sha256": "fb401c40251582e8624a24c2b022840bebbe02da661076e009a8cca09ef31cd9",
+  "base_commit": "1f789ada975d6c6f1f8dc36535f374df3b7c0459",
+  "codex_review_commit": "bd884da5c4302541848142ccc078c3f1ec9c9acb",
+  "comparison_primitive": "std::memcmp",
+  "mismatch_unit": "byte",
+  "first_mismatch_position_unit": "zero-based byte offset",
+  "pass_rule": "all memcmp comparisons equal and all mismatch counts zero; auxiliary hashes also equal",
+  "a_layers": 4,
+  "feature_bytes_per_layer": 524288,
+  "original_id_bytes_per_layer": 8192,
+  "a_strict_bitwise": true,
+  "a1_layerwise_diagnostic_equals_fixed_read": true,
+  "bank_writes": {"token_major_vs_stored_r2":{"bytes":1048576,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"block_major_vs_stored_r2":{"bytes":1048576,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true}},
+  "layers": [
+    {"layer":0,"a0_a1_strict":{"features":{"bytes":524288,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"original_ids":{"bytes":8192,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"auxiliary_hashes":{"a0":"822eebdbb703838a","a1":"822eebdbb703838a","equal":true}},"a1_gather_plus_strict_vs_fixed_read_a1":{"features":{"bytes":524288,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"original_ids":{"bytes":8192,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"auxiliary_hashes":{"fixed_read_a1":"822eebdbb703838a","gather_plus_strict":"822eebdbb703838a","equal":true}},"a2_block_order_original_ids":{"bytes":8192,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"a2_aligned_vs_a0":{"features":{"bytes":524288,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"original_ids":{"bytes":8192,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true}}},
+    {"layer":1,"a0_a1_strict":{"features":{"bytes":524288,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"original_ids":{"bytes":8192,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"auxiliary_hashes":{"a0":"bdc3a7c2ba20adc3","a1":"bdc3a7c2ba20adc3","equal":true}},"a1_gather_plus_strict_vs_fixed_read_a1":{"features":{"bytes":524288,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"original_ids":{"bytes":8192,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"auxiliary_hashes":{"fixed_read_a1":"bdc3a7c2ba20adc3","gather_plus_strict":"bdc3a7c2ba20adc3","equal":true}},"a2_block_order_original_ids":{"bytes":8192,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"a2_aligned_vs_a0":{"features":{"bytes":524288,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"original_ids":{"bytes":8192,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true}}},
+    {"layer":2,"a0_a1_strict":{"features":{"bytes":524288,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"original_ids":{"bytes":8192,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"auxiliary_hashes":{"a0":"529da80cd52cc8e8","a1":"529da80cd52cc8e8","equal":true}},"a1_gather_plus_strict_vs_fixed_read_a1":{"features":{"bytes":524288,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"original_ids":{"bytes":8192,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"auxiliary_hashes":{"fixed_read_a1":"529da80cd52cc8e8","gather_plus_strict":"529da80cd52cc8e8","equal":true}},"a2_block_order_original_ids":{"bytes":8192,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"a2_aligned_vs_a0":{"features":{"bytes":524288,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"original_ids":{"bytes":8192,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true}}},
+    {"layer":3,"a0_a1_strict":{"features":{"bytes":524288,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"original_ids":{"bytes":8192,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"auxiliary_hashes":{"a0":"724ece90f1dde938","a1":"724ece90f1dde938","equal":true}},"a1_gather_plus_strict_vs_fixed_read_a1":{"features":{"bytes":524288,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"original_ids":{"bytes":8192,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"auxiliary_hashes":{"fixed_read_a1":"724ece90f1dde938","gather_plus_strict":"724ece90f1dde938","equal":true}},"a2_block_order_original_ids":{"bytes":8192,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"a2_aligned_vs_a0":{"features":{"bytes":524288,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true},"original_ids":{"bytes":8192,"mismatch_count":0,"first_mismatch_byte":null,"memcmp_equal":true}}}
+  ],
+  "primary_comparison_totals": {
+    "a0_a1_strict_feature_bytes": 2097152,
+    "a0_a1_strict_original_id_bytes": 32768,
+    "diagnostic_feature_bytes": 2097152,
+    "diagnostic_original_id_bytes": 32768,
+    "combined_feature_bytes": 4194304,
+    "combined_original_id_bytes": 65536,
+    "mismatch_count": 0
+  },
+  "hash_mechanism_retained_as_auxiliary": true,
+  "performance_executed": false,
+  "abba_executed": false,
+  "b_executed": false,
+  "formal_result": false,
+  "task_state_changed": false
+}

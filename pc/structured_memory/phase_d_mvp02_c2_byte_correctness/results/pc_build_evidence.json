@@ -1,0 +1,36 @@
+{
+  "schema": "phase-d-mvp02-c2-pc-build/v1",
+  "status": "PASS",
+  "compiler": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "actual_compile_driver": "wsl.exe -e g++",
+  "flags": [
+    "-std=c++17",
+    "-O2",
+    "-ffp-contract=off",
+    "-Wall",
+    "-Wextra",
+    "-pedantic"
+  ],
+  "fast_math": false,
+  "lto_requested": false,
+  "comparison_primitive": "std::memcmp",
+  "performance_ranking": false,
+  "abba_executed": false,
+  "sources": [
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c2_byte_correctness/mvp02c2_correctness.cpp",
+      "bytes": 17510,
+      "sha256": "8e7b3b398e611b30bc3c151947ad82554670c88bf94ec95dc500f87af53f9484"
+    },
+    {
+      "path": "pc/structured_memory/v3_practical_u50/mvp02_a_cpp/block_memory.cpp",
+      "bytes": 5549,
+      "sha256": "b0bb1ae994959081abf0874ffa63bf55c50df2706a8b61b3d9894a903898851d"
+    }
+  ],
+  "executable_sha256": "913f314b95e51197041343297da481aa5a80f145be8d284a4385655a9d91d282",
+  "correctness_sha256": "7a338232d33799df9187cc26826eeb72c59e5ae96ea022ddebce88cafd910c7e",
+  "build_exit_code": 0,
+  "run_exit_code": 0,
+  "b_compiled_or_executed": false
+}

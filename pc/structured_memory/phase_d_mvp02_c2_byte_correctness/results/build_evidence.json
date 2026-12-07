@@ -1,0 +1,40 @@
+{
+  "schema": "phase-d-mvp02-c2-build/v1",
+  "compiler": "OHOS (BiSheng Mobile CPU STD 205.1.0.1.B001) clang version 15.0.4 (llvm-project 6746a8535a6f)",
+  "target": "aarch64-linux-ohos",
+  "language": "C++17; actual DevEco command uses -std=gnu++17",
+  "actual_compile_units": 2,
+  "actual_target_flags_by_unit": [
+    "-fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -fno-addrsig -Wa,--noexecstack -Wformat -Werror=format-security   -D__MUSL__ -O0 -g -fno-limit-debug-info  -std=gnu++17 -fPIC -O2 -ffp-contract=off -Wall -Wextra -pedantic",
+    "-fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -fno-addrsig -Wa,--noexecstack -Wformat -Werror=format-security   -D__MUSL__ -O0 -g -fno-limit-debug-info  -std=gnu++17 -fPIC -O2 -ffp-contract=off -Wall -Wextra -pedantic"
+  ],
+  "actual_compile_commands_private_copy": "results/local/arm64_compile_commands.json",
+  "effective_optimization": "target-specific -O2 appears after host default -O0",
+  "fast_math": false,
+  "lto": false,
+  "single_thread_native": true,
+  "comparison_primitive": "std::memcmp",
+  "performance_or_clock_path": false,
+  "observability": "C.1 compiler memory barrier and FNV-1a hashes retained; no timing region",
+  "pc_flags": [
+    "-std=c++17",
+    "-O2",
+    "-ffp-contract=off",
+    "-Wall",
+    "-Wextra",
+    "-pedantic"
+  ],
+  "signed_hap": {
+    "bytes": 39019435,
+    "sha256": "5d45beab340bd0c891071cde109881b383250070fd7e05f56fba357d90aa4162"
+  },
+  "arm64_probe": {
+    "bytes": 643480,
+    "sha256": "aec1567790cca18fb1a6d07861747d62f984398db0f8bdb19950a75c96035d0f"
+  },
+  "combined_build_sha256": "d8444b9323cd6f19463f1f3b89b9db494cc4f55b7aa34b992a8f6009c63222dc",
+  "combined_hash_scope": "actual compiler/version/flags, ordered source hashes, ARM64 probe hash",
+  "signing_material_published": false,
+  "binary_published": false,
+  "raw_build_log_published": false
+}
