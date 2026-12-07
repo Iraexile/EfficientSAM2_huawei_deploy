@@ -1,0 +1,633 @@
+diff --git a/phase_d_mvp02_c_serial/mvp02c_runner.cpp b/phase_d_mvp02_c1_method_fix/mvp02c_runner.cpp
+index c7ec7f87..bd99bf93 100644
+--- a/phase_d_mvp02_c_serial/mvp02c_runner.cpp
++++ b/phase_d_mvp02_c1_method_fix/mvp02c_runner.cpp
+@@ -1,7 +1,6 @@
+ #include <algorithm>
+ #include <array>
+ #include <chrono>
+-#include <cmath>
+ #include <cstddef>
+ #include <cstdint>
+ #include <cstring>
+@@ -9,29 +8,18 @@
+ #include <fstream>
+ #include <iomanip>
+ #include <iostream>
+-#include <map>
+ #include <memory>
+ #include <numeric>
+ #include <sstream>
+ #include <stdexcept>
+ #include <string>
+-#include <type_traits>
+ #include <vector>
+ 
+ #include "../v3_practical_u50/mvp02_a_cpp/block_memory.h"
+-#include "../phase_d_mvp02_b_smr_runner/benchmark_runner.hpp"
+ 
+ namespace fs = std::filesystem;
+ namespace bm = phase_d::mvp02_a;
+-namespace br = phase_d_mvp02::runner;
+ using Clock = std::chrono::steady_clock;
+-using phase_d_mvp02::FloatBuffer;
+-using br::InputSuite;
+-using phase_d_mvp02::IVariant;
+-using br::OutputSnapshot;
+-using phase_d_mvp02::OutputWorkspace;
+-using phase_d_mvp02::PrepareInput;
+-using phase_d_mvp02::PrepareStats;
+ 
+ namespace {
+ 
+@@ -77,15 +65,33 @@ std::int64_t Elapsed(Clock::time_point begin, Clock::time_point end) {
+     return std::chrono::duration_cast<std::chrono::nanoseconds>(end - begin).count();
+ }
+ 
+-bool FloatsEqual(const std::vector<float>& a, const std::vector<float>& b) {
+-    return a.size() == b.size() &&
+-           (a.empty() || std::memcmp(a.data(), b.data(), a.size() * sizeof(float)) == 0);
+-}
+-
+ bool FloatsEqual(const float* a, const float* b, std::size_t count) {
+     return std::memcmp(a, b, count * sizeof(float)) == 0;
+ }
+ 
++// A volatile compiler memory barrier makes every preceding Bank/Plan/Workspace
++// write observable without hashing inside the timed region. Applying it after
++// every layer and every batch iteration prevents dead-store and repeat elision.
++void ObserveMemory(const void* address, std::size_t bytes) {
++#if defined(__GNUC__) || defined(__clang__)
++    asm volatile("" : : "r"(address), "r"(bytes) : "memory");
++#else
++#error "C.1 observability requires the frozen GCC/Clang-compatible toolchain"
++#endif
++}
++
++void ObserveBank(const std::vector<float>& bank) {
++    ObserveMemory(bank.data(), bank.size() * sizeof(float));
++}
++
++void ObservePlan(const bm::Plan& plan) {
++    ObserveMemory(&plan, sizeof(plan));
++}
++
++void ObserveWorkspace(const bm::Workspace& workspace) {
++    ObserveMemory(&workspace, sizeof(workspace));
++}
++
+ struct AInput {
+     std::vector<float> source;
+     std::vector<float> stored;
+@@ -98,8 +104,8 @@ AInput LoadA(const fs::path& root) {
+             LoadPod<std::int32_t>(root / "a/blocks.bin", 4 * bm::kSelectedBlocks)};
+ }
+ 
+-// Integration-only diagnostics. Their concatenation is checked bitwise against
+-// the fixed ReadA1, but full-path timing always invokes the original ReadA1.
++// Integration-only diagnostics. Each layer owns its scratch; their outputs are
++// checked bitwise against fixed ReadA1, but full timing always invokes ReadA1.
+ void GatherA1Only(const float* blocks, const bm::Plan& plan, bm::Workspace* output) {
+     for (std::size_t i = 0; i < bm::kSelectedBlocks; ++i) {
+         std::memcpy(output->scratch.data() + i * bm::kTokensPerBlock * bm::kChannels,
+@@ -134,8 +140,8 @@ void AWrite(const std::string& name, const AInput& input, std::vector<float>* ba
+     else bm::WriteBlockMajor(input.source.data(), input.source.size(), bank->data(), bank->size());
+ }
+ 
+-std::uint64_t AChecksum(const bm::Workspace& output, std::uint64_t hash =
+-                        UINT64_C(1469598103934665603)) {
++std::uint64_t ALayerChecksum(const bm::Workspace& output,
++                             std::uint64_t hash = UINT64_C(1469598103934665603)) {
+     hash = HashBytes(output.features.data(), output.features.size() * sizeof(float), hash);
+     return HashBytes(output.original_ids.data(), output.original_ids.size() * sizeof(std::int32_t),
+                      hash);
+@@ -143,15 +149,18 @@ std::uint64_t AChecksum(const bm::Workspace& output, std::uint64_t hash =
+ 
+ std::size_t PrecheckA(const AInput& input) {
+     std::vector<float> token(bm::kBankFloats), block(bm::kBankFloats);
++    // Exactly one real NCHW -> Bank write per layout, checked against stored R2.
+     AWrite("A0", input, &token);
+     AWrite("A1", input, &block);
++    ObserveBank(token);
++    ObserveBank(block);
+     for (std::int32_t id = 0; id < static_cast<std::int32_t>(bm::kTokens); ++id) {
+         const auto slot = bm::LogicalToSlot(id);
+         for (std::size_t c = 0; c < bm::kChannels; ++c) {
+             const float expected = input.stored[c * bm::kTokens + id];
+             Require(FloatsEqual(&token[id * bm::kChannels + c], &expected, 1) &&
+                     FloatsEqual(&block[slot * bm::kChannels + c], &expected, 1),
+-                    "A bank differs from stored R2 bank");
++                    "single A bank write differs from stored R2 bank");
+         }
+     }
+     for (std::size_t layer = 0; layer < 4; ++layer) {
+@@ -166,8 +175,9 @@ std::size_t PrecheckA(const AInput& input) {
+         bm::ReadA2(block.data(), block.size(), plan, a2.get());
+         GatherA1Only(block.data(), plan, diagnostic.get());
+         StrictA1Only(plan, diagnostic.get());
+-        Require(AChecksum(*a0) == AChecksum(*a1), "A0/A1 Strict mismatch");
+-        Require(AChecksum(*a1) == AChecksum(*diagnostic), "A1 diagnostic/full mismatch");
++        Require(ALayerChecksum(*a0) == ALayerChecksum(*a1), "A0/A1 Strict mismatch");
++        Require(ALayerChecksum(*a1) == ALayerChecksum(*diagnostic),
++                "A1 layerwise diagnostic/full mismatch");
+         for (std::size_t i = 0; i < bm::kSelectedTokens; ++i) {
+             const auto id = a2->original_ids[i];
+             Require(id == plan.block_order_ids[i], "A2 original ID mismatch");
+@@ -185,52 +195,78 @@ struct AContext {
+     std::string name;
+     std::vector<float> bank = std::vector<float>(bm::kBankFloats);
+     std::array<bm::Plan, 4> plans{};
+-    std::unique_ptr<bm::Workspace> workspace = std::make_unique<bm::Workspace>();
++    std::array<std::unique_ptr<bm::Workspace>, 4> workspaces{};
+ };
+ 
+ AContext MakeAContext(const std::string& name, const AInput& input) {
+     AContext context;
+     context.name = name;
+     AWrite(name, input, &context.bank);
++    ObserveBank(context.bank);
+     for (std::size_t layer = 0; layer < 4; ++layer) {
++        context.workspaces[layer] = std::make_unique<bm::Workspace>();
+         bm::Prepare(input.ids.data() + layer * bm::kSelectedBlocks, bm::kSelectedBlocks,
+                     &context.plans[layer]);
+-        ARead(name, context.bank, context.plans[layer], context.workspace.get());
++        ARead(name, context.bank, context.plans[layer], context.workspaces[layer].get());
++        ObserveWorkspace(*context.workspaces[layer]);
+     }
+     return context;
+ }
+ 
+ enum class APhase { kWrite, kPrepare, kGather, kStrict, kFull };
+ 
++void PrepareStrictScratch(AContext& context) {
++    Require(context.name == "A1", "Strict scratch preparation only applies to A1");
++    // Outside timing: layer L scratch is gathered with layer L IDs and bank.
++    // Strict reads but never modifies scratch, so batch repeats retain semantics.
++    for (std::size_t layer = 0; layer < 4; ++layer) {
++        GatherA1Only(context.bank.data(), context.plans[layer], context.workspaces[layer].get());
++        ObserveWorkspace(*context.workspaces[layer]);
++    }
++}
++
+ void AOperation(AContext& context, const AInput& input, APhase phase) {
+     switch (phase) {
+         case APhase::kWrite:
+-            for (std::size_t layer = 0; layer < 4; ++layer) AWrite(context.name, input, &context.bank);
++            // C1-Fix-01: one real conditional-frame write per iteration, not four.
++            AWrite(context.name, input, &context.bank);
++            ObserveBank(context.bank);
+             break;
+         case APhase::kPrepare:
+             for (std::size_t layer = 0; layer < 4; ++layer) {
+                 bm::Prepare(input.ids.data() + layer * bm::kSelectedBlocks, bm::kSelectedBlocks,
+                             &context.plans[layer]);
++                ObservePlan(context.plans[layer]);
+             }
+             break;
+         case APhase::kGather:
+             for (std::size_t layer = 0; layer < 4; ++layer) {
+-                if (context.name == "A1") GatherA1Only(context.bank.data(), context.plans[layer],
+-                                                       context.workspace.get());
+-                else ARead(context.name, context.bank, context.plans[layer], context.workspace.get());
++                if (context.name == "A1") {
++                    GatherA1Only(context.bank.data(), context.plans[layer],
++                                 context.workspaces[layer].get());
++                } else {
++                    ARead(context.name, context.bank, context.plans[layer],
++                          context.workspaces[layer].get());
++                }
++                ObserveWorkspace(*context.workspaces[layer]);
+             }
+             break;
+         case APhase::kStrict:
+             Require(context.name == "A1", "Strict phase only applies to A1");
++            // C1-Fix-02: PrepareStrictScratch has populated each layer's own input.
+             for (std::size_t layer = 0; layer < 4; ++layer) {
+-                StrictA1Only(context.plans[layer], context.workspace.get());
++                StrictA1Only(context.plans[layer], context.workspaces[layer].get());
++                ObserveWorkspace(*context.workspaces[layer]);
+             }
+             break;
+         case APhase::kFull:
+             for (std::size_t layer = 0; layer < 4; ++layer) {
+                 bm::Prepare(input.ids.data() + layer * bm::kSelectedBlocks, bm::kSelectedBlocks,
+                             &context.plans[layer]);
+-                ARead(context.name, context.bank, context.plans[layer], context.workspace.get());
++                ARead(context.name, context.bank, context.plans[layer],
++                      context.workspaces[layer].get());
++                // C1-Fix-03: same per-layer/per-repeat observation for A0/A1/A2.
++                ObserveWorkspace(*context.workspaces[layer]);
+             }
+             break;
+     }
+@@ -247,24 +283,43 @@ const char* APhaseName(APhase phase) {
+     return "unknown";
+ }
+ 
++struct AChecksumSet {
++    std::array<std::uint64_t, 4> layers{};
++    std::uint64_t combined = UINT64_C(1469598103934665603);
++};
++
++AChecksumSet AChecksums(const AContext& context) {
++    AChecksumSet result;
++    for (std::size_t layer = 0; layer < 4; ++layer) {
++        result.layers[layer] = ALayerChecksum(*context.workspaces[layer]);
++        result.combined = ALayerChecksum(*context.workspaces[layer], result.combined);
++    }
++    return result;
++}
++
+ struct TimingHeader {
+     std::ofstream stream;
+     explicit TimingHeader(const fs::path& path) : stream(path, std::ios::trunc) {
+         stream << "suite,pair,round,segment,order_position,sample_kind,sample_index,variant,phase,"
+-                  "batch,elapsed_ns,ns_per_iteration,output_checksum,status\n";
++                  "batch,elapsed_ns,ns_per_iteration,output_checksum,layer0_checksum,"
++                  "layer1_checksum,layer2_checksum,layer3_checksum,status\n";
+         Require(static_cast<bool>(stream), "cannot create timing CSV");
+     }
+ };
+ 
+-void TimingRow(TimingHeader* csv, const std::string& suite, const std::string& pair, int round,
+-               int segment, int position, const std::string& kind, int sample,
+-               const std::string& variant, const std::string& phase, int batch,
+-               std::int64_t elapsed, std::uint64_t checksum = 0) {
+-    csv->stream << suite << ',' << pair << ',' << round << ',' << segment << ',' << position << ','
++void TimingRow(TimingHeader* csv, const std::string& pair, int round, int segment, int position,
++               const std::string& kind, int sample, const std::string& variant,
++               const std::string& phase, int batch, std::int64_t elapsed,
++               const AChecksumSet* checksum = nullptr) {
++    csv->stream << "A_R2," << pair << ',' << round << ',' << segment << ',' << position << ','
+                 << kind << ',' << sample << ',' << variant << ',' << phase << ',' << batch << ','
+                 << elapsed << ',' << std::setprecision(17)
+                 << static_cast<double>(elapsed) / static_cast<double>(batch) << ','
+-                << (checksum ? Hex(checksum) : "") << ",PASS\n";
++                << (checksum ? Hex(checksum->combined) : "");
++    for (std::size_t layer = 0; layer < 4; ++layer) {
++        csv->stream << ',' << (checksum ? Hex(checksum->layers[layer]) : "");
++    }
++    csv->stream << ",PASS\n";
+ }
+ 
+ template <typename Operation>
+@@ -276,150 +331,38 @@ std::int64_t Measure(int batch, Operation operation) {
+ 
+ volatile std::uint64_t g_sink = 0;
+ 
+-struct BContextCase {
+-    std::unique_ptr<IVariant> variant;
+-    FloatBuffer bank;
+-    OutputWorkspace workspace;
+-    PrepareStats initialization_stats;
+-};
+-
+-struct BContext {
+-    std::string name;
+-    std::vector<BContextCase> cases;
+-};
+-
+-BContext MakeBContext(const std::string& name, const InputSuite& suite) {
+-    BContext context;
+-    context.name = name;
+-    for (std::size_t i = 0; i < 20; ++i) {
+-        BContextCase item;
+-        item.variant = br::MakeVariant(name);
+-        item.variant->Write(suite.cases[i].source_bank.View(), &item.bank);
+-        const auto input = br::MakePrepareInput(suite.cases[i], item.bank, suite);
+-        item.initialization_stats = item.variant->Prepare(input);
+-        const auto result = item.variant->Read(&item.workspace);
+-        (void)result;
+-        context.cases.push_back(std::move(item));
+-    }
+-    return context;
+-}
+-
+-std::size_t PrecheckB(const InputSuite& suite) {
+-    std::size_t checks = 0;
+-    for (const auto& item : suite.cases) {
+-        std::map<std::string, OutputSnapshot> outputs;
+-        std::map<std::string, FloatBuffer> banks;
+-        for (const std::string& name : {std::string("B0"), std::string("B1"), std::string("B2")}) {
+-            auto variant = br::MakeVariant(name);
+-            FloatBuffer bank;
+-            variant->Write(item.source_bank.View(), &bank);
+-            const auto input = br::MakePrepareInput(item, bank, suite);
+-            const PrepareStats stats = variant->Prepare(input);
+-            OutputWorkspace workspace;
+-            const auto snapshot = br::Snapshot(variant->Read(&workspace));
+-            if (name == "B2" && item.smr_ids) {
+-                Require(stats.ids_data == item.smr_ids->data() && stats.id_values_copied == 0 &&
+-                        stats.index_metadata_bytes == 0, "B2 zero-copy ID contract mismatch");
+-            }
+-            if (name != "B0") {
+-                Require(FloatsEqual(banks.at("B0").values, bank.values), "B Write mismatch");
+-                Require(br::OutputsEqual(outputs.at("B0"), snapshot) &&
+-                        br::CapacitiesEqual(outputs.at("B0"), snapshot),
+-                        "B output or capacity mismatch");
+-                checks += 2;
+-            }
+-            outputs.emplace(name, std::move(snapshot));
+-            banks.emplace(name, std::move(bank));
+-        }
+-    }
+-    return checks;
+-}
+-
+-enum class BPhase { kWrite, kPrepare, kGather, kFull };
+-
+-void BOperation(BContext& context, const InputSuite& suite, BPhase phase) {
+-    for (std::size_t i = 0; i < context.cases.size(); ++i) {
+-        auto& item = context.cases[i];
+-        switch (phase) {
+-            case BPhase::kWrite:
+-                item.variant->Write(suite.cases[i].source_bank.View(), &item.bank);
+-                break;
+-            case BPhase::kPrepare: {
+-                const auto input = br::MakePrepareInput(suite.cases[i], item.bank, suite);
+-                item.variant->Prepare(input);
+-                break;
+-            }
+-            case BPhase::kGather:
+-                item.variant->Read(&item.workspace);
+-                break;
+-            case BPhase::kFull: {
+-                const auto input = br::MakePrepareInput(suite.cases[i], item.bank, suite);
+-                item.variant->Prepare(input);
+-                item.variant->Read(&item.workspace);
+-                break;
+-            }
+-        }
+-    }
+-}
+-
+-const char* BPhaseName(BPhase phase) {
+-    switch (phase) {
+-        case BPhase::kWrite: return "write";
+-        case BPhase::kPrepare: return "prepare";
+-        case BPhase::kGather: return "gather_position";
+-        case BPhase::kFull: return "full_read";
+-    }
+-    return "unknown";
+-}
+-
+-std::uint64_t BChecksum(const BContext& context) {
+-    std::uint64_t hash = UINT64_C(1469598103934665603);
+-    for (const auto& item : context.cases) {
+-        hash = HashBytes(item.workspace.feature.data(),
+-                         item.workspace.feature.size() * sizeof(float), hash);
+-        hash = HashBytes(item.workspace.position.data(),
+-                         item.workspace.position.size() * sizeof(float), hash);
+-        hash = HashBytes(item.workspace.ids64.data(),
+-                         item.workspace.ids64.size() * sizeof(std::int64_t), hash);
+-    }
+-    return hash;
++void RecordChecksum(const AChecksumSet& checksum) {
++    g_sink = g_sink ^ checksum.combined;
+ }
+ 
+ struct PairRun {
+     std::string pair;
+     std::string baseline;
+     std::string candidate;
+-    std::string suite;
+     int batch = 0;
+     std::int64_t formal_rows = 0;
+     std::int64_t warmup_rows = 0;
+ };
+ 
+-template <typename Context, typename Input>
+-int PilotPair(Context& baseline, Context& candidate, const Input& input, const PairRun& run,
+-              bool is_a, const fs::path& output) {
++int PilotPair(AContext& baseline, AContext& candidate, const AInput& input, const PairRun& run,
++              const fs::path& output) {
+     TimingHeader csv(output / (run.pair + "_pilot.csv"));
+     for (int batch : kBatches) {
+         std::array<double, 2> means{};
+         for (int arm = 0; arm < 2; ++arm) {
+-            Context* context = arm == 0 ? &baseline : &candidate;
++            AContext* context = arm == 0 ? &baseline : &candidate;
+             const std::string name = arm == 0 ? run.baseline : run.candidate;
+             std::vector<std::int64_t> values;
+             for (int sample = 0; sample < 10; ++sample) {
+                 const bool warmup = sample < 5;
+-                std::int64_t elapsed = 0;
+-                std::uint64_t checksum = 0;
+-                if constexpr (std::is_same_v<Context, AContext>) {
+-                    elapsed = Measure(batch, [&] { AOperation(*context, input, APhase::kFull); });
+-                    checksum = AChecksum(*context->workspace);
+-                } else {
+-                    elapsed = Measure(batch, [&] { BOperation(*context, input, BPhase::kFull); });
+-                    checksum = BChecksum(*context);
+-                }
+-                g_sink = g_sink ^ checksum;
+-                TimingRow(&csv, run.suite, run.pair, 0, batch - 1, arm,
+-                          warmup ? "warmup" : "pilot", warmup ? sample : sample - 5,
+-                          name, "full_read", batch, elapsed, checksum);
++                const std::int64_t elapsed = Measure(batch, [&] {
++                    AOperation(*context, input, APhase::kFull);
++                });
++                const auto checksum = AChecksums(*context);
++                RecordChecksum(checksum);
++                TimingRow(&csv, run.pair, 0, batch - 1, arm, warmup ? "warmup" : "pilot",
++                          warmup ? sample : sample - 5, name, "full_read", batch, elapsed,
++                          &checksum);
+                 if (!warmup) values.push_back(elapsed);
+             }
+             means[arm] = static_cast<double>(std::accumulate(values.begin(), values.end(),
+@@ -431,48 +374,42 @@ int PilotPair(Context& baseline, Context& candidate, const Input& input, const P
+     return kBatches.back();
+ }
+ 
+-template <typename Context, typename Input>
+-void FormalPair(Context& baseline, Context& candidate, const Input& input, PairRun* run,
+-                bool is_a, const fs::path& output) {
++void FormalPair(AContext& baseline, AContext& candidate, const AInput& input, PairRun* run,
++                const fs::path& output) {
+     TimingHeader csv(output / (run->pair + "_raw.csv"));
+     for (int round = 1; round <= 3; ++round) {
+         const std::array<int, 4> arms = {0, 1, 1, 0};
+         for (std::size_t position = 0; position < arms.size(); ++position) {
+             const int arm = arms[position];
+-            Context* context = arm == 0 ? &baseline : &candidate;
++            AContext* context = arm == 0 ? &baseline : &candidate;
+             const std::string name = arm == 0 ? run->baseline : run->candidate;
+             const int segment = (round - 1) * 4 + static_cast<int>(position) + 1;
+             for (int sample = 0; sample < 15; ++sample) {
+                 const bool warmup = sample < 5;
+                 const std::string kind = warmup ? "warmup" : "formal";
+                 const int sample_index = warmup ? sample : sample - 5;
+-                const int phase_count = is_a && name == "A1" ? 5 : 4;
++                const int phase_count = name == "A1" ? 5 : 4;
+                 for (int phase_index = 0; phase_index < phase_count; ++phase_index) {
+-                    std::int64_t elapsed = 0;
+-                    std::uint64_t checksum = 0;
+-                    std::string phase_name;
+-                    if constexpr (std::is_same_v<Context, AContext>) {
+-                        const APhase phase = name == "A1"
+-                            ? std::array<APhase, 5>{APhase::kWrite, APhase::kPrepare,
+-                                                   APhase::kGather, APhase::kStrict,
+-                                                   APhase::kFull}[phase_index]
+-                            : std::array<APhase, 4>{APhase::kWrite, APhase::kPrepare,
+-                                                   APhase::kGather, APhase::kFull}[phase_index];
+-                        phase_name = APhaseName(phase);
+-                        elapsed = Measure(run->batch, [&] { AOperation(*context, input, phase); });
+-                        if (phase == APhase::kFull) checksum = AChecksum(*context->workspace);
+-                    } else {
+-                        const BPhase phase = std::array<BPhase, 4>{BPhase::kWrite, BPhase::kPrepare,
+-                                                                  BPhase::kGather,
+-                                                                  BPhase::kFull}[phase_index];
+-                        phase_name = BPhaseName(phase);
+-                        elapsed = Measure(run->batch, [&] { BOperation(*context, input, phase); });
+-                        if (phase == BPhase::kFull) checksum = BChecksum(*context);
++                    const auto a1_phases = std::array<APhase, 5>{
++                        APhase::kWrite, APhase::kPrepare, APhase::kGather, APhase::kStrict,
++                        APhase::kFull};
++                    const auto other_phases = std::array<APhase, 4>{
++                        APhase::kWrite, APhase::kPrepare, APhase::kGather, APhase::kFull};
++                    const APhase phase = name == "A1" ? a1_phases[phase_index]
++                                                       : other_phases[phase_index];
++                    if (phase == APhase::kStrict) PrepareStrictScratch(*context);
++                    const std::int64_t elapsed = Measure(run->batch, [&] {
++                        AOperation(*context, input, phase);
++                    });
++                    AChecksumSet checksum;
++                    const bool observe_full = phase == APhase::kFull;
++                    if (observe_full) {
++                        checksum = AChecksums(*context);
++                        RecordChecksum(checksum);
+                     }
+-                    g_sink = g_sink ^ checksum;
+-                    TimingRow(&csv, run->suite, run->pair, round, segment,
+-                              static_cast<int>(position), kind, sample_index, name, phase_name,
+-                              run->batch, elapsed, checksum);
++                    TimingRow(&csv, run->pair, round, segment, static_cast<int>(position), kind,
++                              sample_index, name, APhaseName(phase), run->batch, elapsed,
++                              observe_full ? &checksum : nullptr);
+                     if (warmup) ++run->warmup_rows;
+                     else ++run->formal_rows;
+                 }
+@@ -490,69 +427,65 @@ void WriteJson(const fs::path& path, const std::string& text) {
+ int Run(const fs::path& root, const fs::path& output, bool auto_run) {
+     fs::create_directories(output);
+     const AInput a_input = LoadA(root);
+-    const InputSuite b_input = br::LoadInputs(root / "b/raw", root / "b/models");
+     const std::size_t a_checks = PrecheckA(a_input);
+-    const std::size_t b_checks = PrecheckB(b_input);
+     WriteJson(output / "correctness.json",
+-              std::string("{\n  \"schema\": \"phase-d-mvp02-c-correctness/v1\",\n") +
++              std::string("{\n  \"schema\": \"phase-d-mvp02-c1-correctness/v1\",\n") +
+               "  \"status\": \"PASS\",\n  \"task_id\": \"" + kTask + "\",\n" +
+               "  \"definition_sha256\": \"" + kDefinition + "\",\n" +
+               "  \"a_layers\": " + std::to_string(a_checks) + ",\n" +
++              "  \"a_single_bank_write_bitwise\": true,\n" +
++              "  \"a_write_count_per_iteration\": 1,\n" +
+               "  \"a_strict_bitwise\": true,\n  \"a2_aligned_bitwise\": true,\n" +
+-              "  \"a1_diagnostic_equals_fixed_read\": true,\n" +
+-              "  \"b_cases\": 22,\n  \"b_checks\": " + std::to_string(b_checks) + ",\n" +
+-              "  \"b_feature_position_bitwise\": true,\n  \"b_ids_equal\": true,\n" +
+-              "  \"b_capacities_equal\": true,\n  \"b2_id_zero_copy_verified\": true\n}\n");
++              "  \"a1_layerwise_diagnostic_equals_fixed_read\": true,\n" +
++              "  \"a_strict_layer_scratch_preprepared_outside_timing\": true,\n" +
++              "  \"a_four_layer_independent_checksums\": true,\n" +
++              "  \"a_full_hash_inside_timing\": false,\n" +
++              "  \"a_compiler_observation\": \"volatile asm memory barrier after each layer and write iteration\",\n" +
++              "  \"a_batch_repeat_elision_blocked\": true,\n" +
++              "  \"a0_a1_a2_same_observation\": true,\n" +
++              "  \"b_executed\": false\n}\n");
+     if (!auto_run) {
+-        std::cout << "MVP02C_CORRECTNESS_PASS A_layers=4 B_cases=22\n";
++        std::cout << "MVP02C1_CORRECTNESS_PASS A_layers=4 single_write=1 observability=4 B=NOT_RUN\n";
+         return 0;
+     }
+ 
+-    const std::array<PairRun, 4> specifications = {
+-        PairRun{"A0_A1", "A0", "A1", "A_R2"},
+-        PairRun{"A0_A2", "A0", "A2", "A_R2"},
+-        PairRun{"B0_B1", "B0", "B1", "B_M2"},
+-        PairRun{"B0_B2", "B0", "B2", "B_M2"}};
+-    std::vector<PairRun> completed;
++    const std::array<PairRun, 2> specifications = {
++        PairRun{"A0_A1", "A0", "A1"}, PairRun{"A0_A2", "A0", "A2"}};
+     for (const auto& spec : specifications) {
+         PairRun run = spec;
+-        if (run.suite == "A_R2") {
+-            AContext baseline = MakeAContext(run.baseline, a_input);
+-            AContext candidate = MakeAContext(run.candidate, a_input);
+-            run.batch = PilotPair(baseline, candidate, a_input, run, true, output);
+-            FormalPair(baseline, candidate, a_input, &run, true, output);
+-        } else {
+-            BContext baseline = MakeBContext(run.baseline, b_input);
+-            BContext candidate = MakeBContext(run.candidate, b_input);
+-            run.batch = PilotPair(baseline, candidate, b_input, run, false, output);
+-            FormalPair(baseline, candidate, b_input, &run, false, output);
+-        }
+-        completed.push_back(run);
++        AContext baseline = MakeAContext(run.baseline, a_input);
++        AContext candidate = MakeAContext(run.candidate, a_input);
++        run.batch = PilotPair(baseline, candidate, a_input, run, output);
++        FormalPair(baseline, candidate, a_input, &run, output);
+         WriteJson(output / (run.pair + "_run.json"),
+-                  std::string("{\n  \"status\": \"PASS\",\n  \"suite\": \"") + run.suite +
+-                  "\",\n  \"pair\": \"" + run.pair + "\",\n  \"batch\": " +
+-                  std::to_string(run.batch) + ",\n  \"pilot_target_ns\": 200000,\n" +
+-                  "  \"rounds\": 3,\n  \"segments\": 12,\n  \"warmup_per_segment\": 5,\n" +
+-                  "  \"formal_per_segment\": 10,\n  \"formal_csv_rows_including_phases\": " +
+-                  std::to_string(run.formal_rows) + ",\n" +
+-                  "  \"warmup_csv_rows_including_phases\": " + std::to_string(run.warmup_rows) +
++                  std::string("{\n  \"schema\": \"phase-d-mvp02-c1-pair-run/v1\",\n") +
++                  "  \"status\": \"PASS\",\n  \"suite\": \"A_R2\",\n  \"pair\": \"" + run.pair +
++                  "\",\n  \"batch\": " + std::to_string(run.batch) + ",\n" +
++                  "  \"pilot_target_ns\": 200000,\n  \"rounds\": 3,\n  \"segments\": 12,\n" +
++                  "  \"warmup_per_segment\": 5,\n  \"formal_per_segment\": 10,\n" +
++                  "  \"formal_csv_rows_including_phases\": " + std::to_string(run.formal_rows) +
++                  ",\n  \"warmup_csv_rows_including_phases\": " + std::to_string(run.warmup_rows) +
+                   ",\n  \"clock\": \"std::chrono::steady_clock\",\n" +
+                   "  \"full_read_measured_contiguously\": true,\n" +
+                   "  \"independent_phase_sum_used\": false,\n" +
+-                  "  \"single_thread_native\": true\n}\n");
+-        std::cout << "MVP02C_PAIR_COMPLETE " << run.pair << " batch=" << run.batch << '\n';
++                  "  \"single_thread_native\": true,\n" +
++                  "  \"write_scope\": \"one NCHW-to-Bank write per iteration\",\n" +
++                  "  \"full_read_scope\": \"four serial Prepare+Read layers per iteration\",\n" +
++                  "  \"per_layer_observability\": 4,\n" +
++                  "  \"full_hash_inside_timing\": false\n}\n");
++        std::cout << "MVP02C1_PAIR_COMPLETE " << run.pair << " batch=" << run.batch << '\n';
+     }
+     WriteJson(output / "run_summary.json",
+-              std::string("{\n  \"schema\": \"phase-d-mvp02-c-device-run/v1\",\n") +
++              std::string("{\n  \"schema\": \"phase-d-mvp02-c1-device-run/v1\",\n") +
+               "  \"status\": \"PASS\",\n  \"task_id\": \"" + kTask + "\",\n" +
+-              "  \"pairs_completed\": 4,\n  \"execution_order\": " +
+-              "\"A0_A1,A0_A2,B0_B1,B0_B2\",\n" +
++              "  \"pairs_completed\": 2,\n  \"execution_order\": \"A0_A1,A0_A2\",\n" +
++              "  \"formal_full_read_samples_total\": 240,\n" +
+               "  \"correctness_precheck\": \"PASS\",\n" +
+-              "  \"a_sample_scope\": \"four serial layers\",\n" +
+-              "  \"b_sample_scope\": \"20 history cases only\",\n" +
+-              "  \"formal_result\": false,\n  \"task_state_changed\": false,\n" +
+-              "  \"model_inference\": false,\n  \"gpu_npu\": false\n}\n");
+-    std::cout << "MVP02C_RUN_PASS pairs=4 sink=" << g_sink << '\n';
++              "  \"a_sample_scope\": \"one write or four serial reads per iteration by phase\",\n" +
++              "  \"b_retested\": false,\n  \"formal_result\": false,\n" +
++              "  \"task_state_changed\": false,\n  \"model_inference\": false,\n" +
++              "  \"gpu_npu\": false\n}\n");
++    std::cout << "MVP02C1_RUN_PASS pairs=2 formal_full_read_samples=240 sink=" << g_sink << '\n';
+     return 0;
+ }
+ 
+@@ -561,12 +494,12 @@ int Run(const fs::path& root, const fs::path& output, bool auto_run) {
+ int main(int argc, char** argv) {
+     try {
+         if (argc != 4 || (std::string(argv[3]) != "check" && std::string(argv[3]) != "auto")) {
+-            std::cerr << "usage: mvp02c_runner <fixture-root> <output-dir> <check|auto>\n";
++            std::cerr << "usage: mvp02c1_runner <fixture-root> <output-dir> <check|auto>\n";
+             return 2;
+         }
+         return Run(argv[1], argv[2], std::string(argv[3]) == "auto");
+     } catch (const std::exception& error) {
+-        std::cerr << "MVP02C_RUN_FAIL " << error.what() << '\n';
++        std::cerr << "MVP02C1_RUN_FAIL " << error.what() << '\n';
+         return 1;
+     }
+ }

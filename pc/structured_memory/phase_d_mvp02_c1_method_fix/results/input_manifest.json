@@ -1,0 +1,47 @@
+{
+  "schema": "phase-d-mvp02-c1-input-manifest/v1",
+  "task_id": "urn:uuid:9d07a23e-e70a-45e9-8493-c1d7e2d85bd5",
+  "definition_sha256": "fb401c40251582e8624a24c2b022840bebbe02da661076e009a8cca09ef31cd9",
+  "original_experiment_commit": "f67d650cbd83ff48d3208addb0b8e7aeaacb131d",
+  "a_commit": "a3f741cf1b903a383fb35b832ddfdb3e5c8abd80",
+  "a_source": "unchanged R2 dog-agility F0/F7",
+  "b_assets_used": false,
+  "tensor_payload_published": false,
+  "files": [
+    {
+      "suite": "A_R2",
+      "path": "F00/memory_encoder_fp32.npy",
+      "bytes": 1048704,
+      "sha256": "68040fa861377d2add7e7997cd6621b264a212d476d76d11aff33132314d60c2"
+    },
+    {
+      "suite": "A_R2",
+      "path": "F00_memory_encoder_o0.npy",
+      "bytes": 1048704,
+      "sha256": "1a307e99ca5106ac2f81030760b0c6c0c4f2c58b45d26a5cb9c861f8219b23a3"
+    },
+    {
+      "suite": "A_R2",
+      "path": "events.json",
+      "bytes": 144948,
+      "sha256": "11eafe252c5a1e376ccc76f8d8914392495ae5e4d175a0fb733564db2fabf7bd"
+    }
+  ],
+  "generated_private_fixtures": [
+    {
+      "name": "a/blocks.bin",
+      "bytes": 2048,
+      "sha256": "8cdfd675951bb37327ee26fa39d1daf0ff7a64c736f7334724ed57a280ca946b"
+    },
+    {
+      "name": "a/source.bin",
+      "bytes": 1048576,
+      "sha256": "02759f82fd2f9416439abdde4576ab97778e96c4d9fb4d4e379759e5540f1933"
+    },
+    {
+      "name": "a/stored.bin",
+      "bytes": 1048576,
+      "sha256": "f10679a751071c540d91a1762967f90afb1c654b3fdf7df337d6065734ed8142"
+    }
+  ]
+}

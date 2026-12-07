@@ -1,0 +1,22 @@
+{
+  "schema": "phase-d-mvp02-c1-pair-run/v1",
+  "status": "PASS",
+  "suite": "A_R2",
+  "pair": "A0_A2",
+  "batch": 2,
+  "pilot_target_ns": 200000,
+  "rounds": 3,
+  "segments": 12,
+  "warmup_per_segment": 5,
+  "formal_per_segment": 10,
+  "formal_csv_rows_including_phases": 480,
+  "warmup_csv_rows_including_phases": 240,
+  "clock": "std::chrono::steady_clock",
+  "full_read_measured_contiguously": true,
+  "independent_phase_sum_used": false,
+  "single_thread_native": true,
+  "write_scope": "one NCHW-to-Bank write per iteration",
+  "full_read_scope": "four serial Prepare+Read layers per iteration",
+  "per_layer_observability": 4,
+  "full_hash_inside_timing": false
+}

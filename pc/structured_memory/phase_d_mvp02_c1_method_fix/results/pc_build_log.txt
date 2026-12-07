@@ -1,0 +1,6 @@
+$ wsl.exe -e g++ -std=c++17 -O2 -ffp-contract=off -Wall -Wextra -pedantic <two-cpp-sources> -o mvp02c1_pc_runner
+wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+build_exit_code=0
+wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+MVP02C1_CORRECTNESS_PASS A_layers=4 single_write=1 observability=4 B=NOT_RUN
+run_exit_code=0

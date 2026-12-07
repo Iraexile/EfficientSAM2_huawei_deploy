@@ -1,0 +1,35 @@
+{
+  "schema": "phase-d-mvp02-c1-pc-build/v1",
+  "status": "PASS",
+  "compiler": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "actual_compile_driver": "wsl.exe -e g++",
+  "flags": [
+    "-std=c++17",
+    "-O2",
+    "-ffp-contract=off",
+    "-Wall",
+    "-Wextra",
+    "-pedantic"
+  ],
+  "fast_math": false,
+  "lto_requested": false,
+  "observability": "volatile asm memory barrier after every layer/write iteration; four hashes outside timing",
+  "performance_ranking": false,
+  "sources": [
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c1_method_fix/mvp02c_runner.cpp",
+      "bytes": 23077,
+      "sha256": "8ba739811935580d6ca48d0e26b6f799bf39952fb71da1588aa0930374e4b17e"
+    },
+    {
+      "path": "pc/structured_memory/v3_practical_u50/mvp02_a_cpp/block_memory.cpp",
+      "bytes": 5549,
+      "sha256": "b0bb1ae994959081abf0874ffa63bf55c50df2706a8b61b3d9894a903898851d"
+    }
+  ],
+  "executable_sha256": "6fcf866c7af69a384043cf41b56182aa8623f4d6f8aff26bbdd19be6d4567c43",
+  "correctness_sha256": "eb2cbe0e2dccc88eac7f7bc7c3156ed21c3126b46db86d6170dbeebf02997978",
+  "build_exit_code": 0,
+  "run_exit_code": 0,
+  "b_compiled_or_executed": false
+}

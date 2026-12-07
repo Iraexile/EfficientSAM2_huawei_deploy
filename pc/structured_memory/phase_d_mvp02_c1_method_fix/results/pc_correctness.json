@@ -1,0 +1,19 @@
+{
+  "schema": "phase-d-mvp02-c1-correctness/v1",
+  "status": "PASS",
+  "task_id": "urn:uuid:9d07a23e-e70a-45e9-8493-c1d7e2d85bd5",
+  "definition_sha256": "fb401c40251582e8624a24c2b022840bebbe02da661076e009a8cca09ef31cd9",
+  "a_layers": 4,
+  "a_single_bank_write_bitwise": true,
+  "a_write_count_per_iteration": 1,
+  "a_strict_bitwise": true,
+  "a2_aligned_bitwise": true,
+  "a1_layerwise_diagnostic_equals_fixed_read": true,
+  "a_strict_layer_scratch_preprepared_outside_timing": true,
+  "a_four_layer_independent_checksums": true,
+  "a_full_hash_inside_timing": false,
+  "a_compiler_observation": "volatile asm memory barrier after each layer and write iteration",
+  "a_batch_repeat_elision_blocked": true,
+  "a0_a1_a2_same_observation": true,
+  "b_executed": false
+}

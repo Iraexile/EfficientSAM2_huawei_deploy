@@ -1,0 +1,25 @@
+{
+  "schema": "phase-d-mvp02-c1-device-environment/v1",
+  "requested_device": "HUAWEI Mate 80",
+  "public_model": "VYG-AL00",
+  "os": "OpenHarmony-7.0.0.111",
+  "architecture": "aarch64",
+  "hdc_target_count_at_final_check": 1,
+  "device_serial_published": false,
+  "execution": "signed Mvp02CSerialAbility; native single thread; same application task per pair",
+  "execution_order": [
+    "A0_A1",
+    "A0_A2"
+  ],
+  "temperature": "NOT AVAILABLE: Permission denied",
+  "cpu_frequency": "NOT AVAILABLE: Permission denied",
+  "frequency_locked": false,
+  "standalone_tmp_execution": "NOT AVAILABLE: Permission denied; signed application route used",
+  "raw_device_log_published": false,
+  "native_log_sha256": "8becbb26fe08cbaf5d080485e8701a996f1592b2bccdbb8ec3d0ebdc436cd76d",
+  "logical_capacity_not_rss": true,
+  "b_retested": false,
+  "model_inference": false,
+  "gpu_npu": false,
+  "app_adapter_restored": true
+}
