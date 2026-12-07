@@ -1,0 +1,102 @@
+diff --git a/../v3_practical_u50/native/phase_c_video.cpp b/native/phase_c_video_capture.cpp
+index 707e7660..d0812874 100644
+--- a/../v3_practical_u50/native/phase_c_video.cpp
++++ b/native/phase_c_video_capture.cpp
+@@ -295,10 +295,16 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
+                                  mode.back() == ' ' || mode.back() == '\t')) mode.pop_back();
+         if (mode != "C0" && mode != "C2") return "ERR native_mode.txt must contain C0 or C2";
+         const bool onlineMode = mode == "C2";
+-        const bool phaseC2 = FileExists(models + "phase_c2.txt");
++        const bool captureA1 = FileExists(models + "mvp03_a1_capture.txt");
++        const bool phaseC2 = FileExists(models + "phase_c2.txt") || captureA1;
+         const int frameCount = phaseC2 ? LoadInteger(models + "native_frames.txt", 18) : 8;
+         const int onlineStart = phaseC2 ? LoadInteger(models + "native_online_start.txt", 7) : 7;
+-        if (phaseC2 && (frameCount != 18 || onlineStart != 7)) return "ERR invalid Phase C.2 frame contract";
++        if (captureA1 && (!onlineMode || frameCount != 8 || onlineStart != 7)) {
++            return "ERR invalid MVP-03-A.1 capture contract";
++        }
++        if (phaseC2 && !captureA1 && (frameCount != 18 || onlineStart != 7)) {
++            return "ERR invalid Phase C.2 frame contract";
++        }
+         bool referenceInjection = false;
+         const std::vector<std::pair<ModelGuard *, std::string>> shared = {
+             {&encoder, "image_encoder.ms"}, {&maskPrompt, "mask_prompt.ms"},
+@@ -328,6 +334,18 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
+             return "ERR video constants";
+         }
+         Tok64(maskmemPos, &maskmemPosTok);
++        if (captureA1) {
++            auto writeVector = [&](const std::string &name, const std::vector<float> &value) {
++                std::ofstream out(root + "/" + name, std::ios::binary | std::ios::trunc);
++                out.write(reinterpret_cast<const char *>(value.data()), value.size() * sizeof(float));
++            };
++            writeVector("diag_const_no_obj_ptr.bin", noObjPtr);
++            writeVector("diag_const_maskmem_tpos_enc.bin", tposEnc);
++            writeVector("diag_const_obj_ptr_tpos_proj_w.bin", projW);
++            writeVector("diag_const_obj_ptr_tpos_proj_b.bin", projB);
++            writeVector("diag_const_maskmem_pos_nchw.bin", maskmemPos);
++            writeVector("diag_const_maskmem_pos_token.bin", maskmemPosTok);
++        }
+         std::vector<BankEntry> bank;
+         std::vector<SmrEntry> fifo;
+         for (int frame = 0; frame < frameCount; frame++) {
+@@ -389,6 +407,11 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
+                 for (int layer = 0; layer < 4; layer++) {
+                     BuildVideoMemory(frame, layer, bank, fifo, maskmemPosTok, tposEnc, projW, projB,
+                                      &memories[layer], &memoryPositions[layer]);
++                    if (captureA1) {
++                        const std::string suffix = std::to_string(layer) + ".bin";
++                        WriteF32(root + "/diag_" + fn + "_build_memory" + suffix, memories[layer]);
++                        WriteF32(root + "/diag_" + fn + "_build_memory_pos" + suffix, memoryPositions[layer]);
++                    }
+                     checkFloat(memories[layer], root + "/models/" + fn + "/ref_memory" + std::to_string(layer) + ".bin",
+                                fn + " memory" + std::to_string(layer), report);
+                     checkFloat(memoryPositions[layer], root + "/models/" + fn + "/ref_memory_pos" + std::to_string(layer) + ".bin",
+@@ -488,6 +511,12 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
+                 checkFloat(maskHr, root + "/inputs/" + fn + "/mask_logits.bin", fn + " mask_logits", report);
+                 checkFloat(score, root + "/inputs/" + fn + "/object_score_logits.bin", fn + " object_score", report);
+             }
++            if (captureA1) {
++                if (objPtr.data.size() != 256 || score.data.empty() || !AllFinite(objPtr)) {
++                    return fn + " ERR invalid raw object pointer";
++                }
++                WriteF32(root + "/diag_" + fn + "_raw_obj_ptr.bin", objPtr);
++            }
+             if (phaseC2) {
+                 if (!AllFinite(maskHr) || !AllFinite(score) || !AllFinite(fpn2)) {
+                     return fn + " ERR nonfinite prediction or encoder feature";
+@@ -561,6 +590,20 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
+             Tok64(rounded.data, &entry.feat);
+             entry.ptr = objPtr.data;
+             if (score.data[0] <= 0) entry.ptr = noObjPtr;
++            if (captureA1) {
++                const std::vector<float> &expectedPtr = score.data[0] <= 0 ? noObjPtr : objPtr.data;
++                if (entry.ptr.size() != 256 || expectedPtr.size() != 256 ||
++                    memcmp(entry.ptr.data(), expectedPtr.data(), 256 * sizeof(float)) != 0) {
++                    return fn + " ERR effective bank pointer mismatch";
++                }
++                FTensor effectivePtr;
++                effectivePtr.shape = objPtr.shape;
++                effectivePtr.data = entry.ptr;
++                WriteF32(root + "/diag_" + fn + "_bank_entry_ptr.bin", effectivePtr);
++                report << "POINTER " << fn << " source="
++                       << (score.data[0] <= 0 ? "no_obj_ptr" : "raw_obj_ptr")
++                       << " elements=256 exact=1\n";
++            }
+             bank.push_back(std::move(entry));
+             double frameWall = NowMs() - frameStart;
+             csv << frame << ',' << encoderMs << ',' << maOrPromptMs << ',' << trackMs << ','
+@@ -575,9 +618,11 @@ std::string RunPhaseCVideo(const std::string &root, int threads) {
+             report << "PHASE_C2_VIDEO_" << (structuralPass ? "PASS" : "FAIL")
+                    << " frames=" << frameCount << " diagnostic_failures=" << violations
+                    << " clip_wall_ms=" << total << " mode=" << mode
+-                   << " reference_injection=" << (referenceInjection ? 1 : 0) << "\n";
++                   << " reference_injection=" << (referenceInjection ? 1 : 0)
++                   << " capture_a1=" << (captureA1 ? 1 : 0) << " b2_enabled=0\n";
+             csv.close();
+-            return structuralPass ? "PHASE_C2_VIDEO_PASS frames=18" : "PHASE_C2_VIDEO_FAIL";
++            return structuralPass ? "PHASE_C2_VIDEO_PASS frames=" + std::to_string(frameCount)
++                                  : "PHASE_C2_VIDEO_FAIL";
+         }
+         const bool accepted = violations == 0 && !referenceInjection;
+         report << "PHASE_C_VIDEO_SMOKE_" << (accepted ? "PASS" : "FAIL")

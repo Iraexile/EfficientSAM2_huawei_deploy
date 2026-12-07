@@ -1,0 +1,72 @@
+{
+  "schema": "phase-d-mvp03-a1-validation/v1",
+  "status": "PASS",
+  "run_id": "MVP03A1_20261207T0900Z",
+  "native_structural_pass": true,
+  "native_exit": 0,
+  "diagnostic_failures_preserved": 58,
+  "diagnostic_failures_not_used_as_pass": true,
+  "f7_bank": 7,
+  "f7_fifo": 5,
+  "f00_raw_pointer_golden_bit_mismatches": 0,
+  "f00_raw_pointer_golden_max_abs": 0.0,
+  "bank_diagnostic_comparisons": [
+    {
+      "frame": 0,
+      "bit_mismatch_count": 2437,
+      "max_abs": 0.015625,
+      "reference_role": "old M2 diagnostic golden only; not imported as a new-run asset"
+    },
+    {
+      "frame": 1,
+      "bit_mismatch_count": 2892,
+      "max_abs": 0.015625,
+      "reference_role": "old M2 diagnostic golden only; not imported as a new-run asset"
+    },
+    {
+      "frame": 2,
+      "bit_mismatch_count": 2759,
+      "max_abs": 0.015625,
+      "reference_role": "old M2 diagnostic golden only; not imported as a new-run asset"
+    },
+    {
+      "frame": 3,
+      "bit_mismatch_count": 2549,
+      "max_abs": 0.015625,
+      "reference_role": "old M2 diagnostic golden only; not imported as a new-run asset"
+    },
+    {
+      "frame": 4,
+      "bit_mismatch_count": 2682,
+      "max_abs": 0.0078125,
+      "reference_role": "old M2 diagnostic golden only; not imported as a new-run asset"
+    },
+    {
+      "frame": 5,
+      "bit_mismatch_count": 2647,
+      "max_abs": 0.015625,
+      "reference_role": "old M2 diagnostic golden only; not imported as a new-run asset"
+    },
+    {
+      "frame": 6,
+      "bit_mismatch_count": 2483,
+      "max_abs": 0.015625,
+      "reference_role": "old M2 diagnostic golden only; not imported as a new-run asset"
+    },
+    {
+      "frame": 7,
+      "bit_mismatch_count": 2667,
+      "max_abs": 0.015625,
+      "reference_role": "old M2 diagnostic golden only; not imported as a new-run asset"
+    }
+  ],
+  "pointer_semantics_pass": true,
+  "smr_id_contract_pass": true,
+  "block_id_contract_pass": true,
+  "producer_consumer_pairs": 20,
+  "finite_assets_pass": true,
+  "asset_count": 122,
+  "build_memory_asset_count": 56,
+  "abba_executed": false,
+  "performance_conclusion": false
+}

@@ -1,0 +1,110 @@
+{
+  "schema": "phase-d-mvp03-a1-public-source-manifest/v1",
+  "base_commit": "f90cda717d4eafdda9bf111e836a4f9cdbd51a59",
+  "run_id": "MVP03A1_20261207T0900Z",
+  "file_count": 20,
+  "raw_tensor_files_published": 0,
+  "absolute_local_paths_published": false,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 51,
+      "sha256": "97ad4775fc81c7098573d43630d25d4f33e2124e1d1acface1034a8443066e1a"
+    },
+    {
+      "path": "app_adapter.py",
+      "bytes": 4062,
+      "sha256": "2615f058835bcd4966beca07426aee11c5fa738f0e1fa3306b6ea7556e505b06"
+    },
+    {
+      "path": "device_server.py",
+      "bytes": 2836,
+      "sha256": "e50338d5140a8056025be87dab662bf9290d48c5d96ced283a74edbe9bb54b7e"
+    },
+    {
+      "path": "finalize_evidence.py",
+      "bytes": 5253,
+      "sha256": "25fd59459ecd79324394bd6c6e8cb6d93adedd9dd5f543ca9ef35d606c9e12ec"
+    },
+    {
+      "path": "MVP03_A1_CAPTURE_REPORT.md",
+      "bytes": 6468,
+      "sha256": "84cf1a42fd1d5c1f784e37c437cfff56732003b47b3398d65488d8df626160b8"
+    },
+    {
+      "path": "native/mvp03_a1_capture_bridge.cpp",
+      "bytes": 1947,
+      "sha256": "7dd04713610d5f9fb261e0312b295142845fa9f919ae787f52d1dd3d63e01d86"
+    },
+    {
+      "path": "native/Mvp03A1Capture.ets",
+      "bytes": 5678,
+      "sha256": "2eb985ce5189e9fa389270b8584c177b548a62ec26e46ab511d37344ab11f6a5"
+    },
+    {
+      "path": "native/Mvp03A1CaptureAbility.ets",
+      "bytes": 352,
+      "sha256": "7a4a2f79d6cd91015ae85a7c23542a2f12246cae32464799db8313cf2bb1276e"
+    },
+    {
+      "path": "native/phase_c_video_capture.cpp",
+      "bytes": 34799,
+      "sha256": "2cd6cb50fa8e6e5efccb38b11582921d7112cd3e8256b4be7141380c3f42bddf"
+    },
+    {
+      "path": "prepare_assets.py",
+      "bytes": 5935,
+      "sha256": "ac9f2d70a68d02962d056e303a7b8bc01635e150400507442d9b2ceb06de4aa5"
+    },
+    {
+      "path": "REPRODUCTION.md",
+      "bytes": 4075,
+      "sha256": "98f71560fbe57375a24a87a330b6223894b56be4b499e9f7a3d7fdda54cbef5b"
+    },
+    {
+      "path": "results/asset_manifest.json",
+      "bytes": 59167,
+      "sha256": "ccaf7ee4c77e34fff0c7c5e153137590d39dacd21fdf694768e38857c574db7b"
+    },
+    {
+      "path": "results/build_environment.json",
+      "bytes": 682,
+      "sha256": "80bc5a1931d048bc787cb8c0687f933b42768f33f6d314b63e93079b46a2ea34"
+    },
+    {
+      "path": "results/diagnostic_checks.txt",
+      "bytes": 15560,
+      "sha256": "5b49b8c0d0a87fe19be3a1f67032f457841db4b83b18866f2273787804461861"
+    },
+    {
+      "path": "results/diagnostic_source.diff",
+      "bytes": 6780,
+      "sha256": "6d1978c721e5a9ec5e73566190925be7afb0dd60ddfa6d5fae875ffc5982daef"
+    },
+    {
+      "path": "results/f7_producer_consumer.csv",
+      "bytes": 1774,
+      "sha256": "eb663ae2ac09f5584a33b4a925d9fc6d6fab3feb42c3cf5b03276198b2a717a6"
+    },
+    {
+      "path": "results/historical_m2_comparison.json",
+      "bytes": 6078,
+      "sha256": "bf85bb4581847bcf4734f87ec4ba19005abc34f9b01ea2636fd63dd8ce9bfadd"
+    },
+    {
+      "path": "results/input_provenance.json",
+      "bytes": 1181,
+      "sha256": "4e94dc2c3c6edec59df1d9e459413d3e6d0dcf7c9a46eeb3d818a1b6b9398c3c"
+    },
+    {
+      "path": "results/validation.json",
+      "bytes": 2135,
+      "sha256": "c1a491412a09fb670c7ba074f89201a7803fafbce24b2ae9e2725f2e7d37cf4e"
+    },
+    {
+      "path": "validate_capture.py",
+      "bytes": 11787,
+      "sha256": "853fd0056fc4d1532b490042c09b602155a4774e2f8affd403cc21db153465c0"
+    }
+  ]
+}

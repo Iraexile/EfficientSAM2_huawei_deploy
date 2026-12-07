@@ -1,0 +1,22 @@
+{
+  "schema": "phase-d-mvp03-a1-build-environment/v1",
+  "device_model": "VYG-AL00",
+  "os": "OpenHarmony-7.0.0.111",
+  "architecture": "aarch64",
+  "backend": "MindSpore Lite CPU FP32",
+  "threads": 4,
+  "compiler": "OHOS clang 15.0.4",
+  "build_status": "BUILD SUCCESSFUL",
+  "signed_hap": {
+    "bytes": 137180854,
+    "sha256": "2a9ed41dd95411a77c6cc0e601eccf9662299c53e4ba8fccfddbb49d662f50c4"
+  },
+  "arm64_probe": {
+    "bytes": 2203600,
+    "sha256": "64115f336d4eb7ca67e7fb93d9e9be36ee36778da73171ff7f27cae0ef7c96d1"
+  },
+  "binary_published": false,
+  "signing_material_published": false,
+  "raw_build_log_published": false,
+  "adapter_restored_and_hash_verified": true
+}
