@@ -1,0 +1,16 @@
+{
+  "schema": "phase-d-mvp02-c-correctness/v1",
+  "status": "PASS",
+  "task_id": "urn:uuid:9d07a23e-e70a-45e9-8493-c1d7e2d85bd5",
+  "definition_sha256": "fb401c40251582e8624a24c2b022840bebbe02da661076e009a8cca09ef31cd9",
+  "a_layers": 4,
+  "a_strict_bitwise": true,
+  "a2_aligned_bitwise": true,
+  "a1_diagnostic_equals_fixed_read": true,
+  "b_cases": 22,
+  "b_checks": 88,
+  "b_feature_position_bitwise": true,
+  "b_ids_equal": true,
+  "b_capacities_equal": true,
+  "b2_id_zero_copy_verified": true
+}

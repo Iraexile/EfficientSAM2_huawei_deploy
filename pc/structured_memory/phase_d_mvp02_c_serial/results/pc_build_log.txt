@@ -1,0 +1,20 @@
+$ wsl.exe -e g++ -std=c++17 -O2 -ffp-contract=off -Wall -Wextra -pedantic <five-cpp-sources> -o mvp02c_pc_runner
+wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+/mnt/c/Users/hp/EfficientSAM2/.phase_d_mvp02_c/pc/structured_memory/phase_d_mvp02_c_serial/mvp02c_runner.cpp: In instantiation of ‘int {anonymous}::PilotPair(Context&, Context&, const Input&, const PairRun&, bool, const std::filesystem::__cxx11::path&) [with Context = AContext; Input = AInput]’:
+/mnt/c/Users/hp/EfficientSAM2/.phase_d_mvp02_c/pc/structured_memory/phase_d_mvp02_c_serial/mvp02c_runner.cpp:522:34:   required from here
+  522 |             run.batch = PilotPair(baseline, candidate, a_input, run, true, output);
+      |                         ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/c/Users/hp/EfficientSAM2/.phase_d_mvp02_c/pc/structured_memory/phase_d_mvp02_c_serial/mvp02c_runner.cpp:400:20: warning: unused parameter ‘is_a’ [-Wunused-parameter]
+  400 |               bool is_a, const fs::path& output) {
+      |               ~~~~~^~~~
+/mnt/c/Users/hp/EfficientSAM2/.phase_d_mvp02_c/pc/structured_memory/phase_d_mvp02_c_serial/mvp02c_runner.cpp: In instantiation of ‘int {anonymous}::PilotPair(Context&, Context&, const Input&, const PairRun&, bool, const std::filesystem::__cxx11::path&) [with Context = BContext; Input = phase_d_mvp02::runner::InputSuite]’:
+/mnt/c/Users/hp/EfficientSAM2/.phase_d_mvp02_c/pc/structured_memory/phase_d_mvp02_c_serial/mvp02c_runner.cpp:527:34:   required from here
+  527 |             run.batch = PilotPair(baseline, candidate, b_input, run, false, output);
+      |                         ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/mnt/c/Users/hp/EfficientSAM2/.phase_d_mvp02_c/pc/structured_memory/phase_d_mvp02_c_serial/mvp02c_runner.cpp:400:20: warning: unused parameter ‘is_a’ [-Wunused-parameter]
+  400 |               bool is_a, const fs::path& output) {
+      |               ~~~~~^~~~
+build_exit_code=0
+wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+MVP02C_CORRECTNESS_PASS A_layers=4 B_cases=22
+run_exit_code=0

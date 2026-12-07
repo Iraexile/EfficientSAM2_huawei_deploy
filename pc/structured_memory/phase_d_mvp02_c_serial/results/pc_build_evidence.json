@@ -1,0 +1,45 @@
+{
+  "schema": "phase-d-mvp02-c-pc-build/v1",
+  "status": "PASS",
+  "compiler": "wsl: \u68c0\u6d4b\u5230 localhost \u4ee3\u7406\u914d\u7f6e\uff0c\u4f46\u672a\u955c\u50cf\u5230 WSL\u3002NAT \u6a21\u5f0f\u4e0b\u7684 WSL \u4e0d\u652f\u6301 localhost \u4ee3\u7406\u3002",
+  "flags": [
+    "-std=c++17",
+    "-O2",
+    "-ffp-contract=off",
+    "-Wall",
+    "-Wextra",
+    "-pedantic"
+  ],
+  "fast_math": false,
+  "performance_ranking": false,
+  "sources": [
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c_serial/mvp02c_runner.cpp",
+      "bytes": 25690,
+      "sha256": "34516c3e75edb33f6e3c76b2a256a5b92508df9882ad5b6a5e864f26e7d50458"
+    },
+    {
+      "path": "pc/structured_memory/v3_practical_u50/mvp02_a_cpp/block_memory.cpp",
+      "bytes": 5549,
+      "sha256": "b0bb1ae994959081abf0874ffa63bf55c50df2706a8b61b3d9894a903898851d"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_b_smr_runner/benchmark_runner.cpp",
+      "bytes": 8202,
+      "sha256": "00ef218b9ec51894c1e95f21e3a055453fa23382bb366e61d84eae6fa2ba247a"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_b_smr_runner/smr_variants.cpp",
+      "bytes": 8277,
+      "sha256": "6f3055ca6a7b938d9bfbf5a6cf3db3b983dcdcec555e97ef968b0a84e48f961e"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp01_b_selection_table/selection_table.cpp",
+      "bytes": 2926,
+      "sha256": "355be9fec03ade7baefa0a569a0f54934fc9df3c8f59178bda14f61cd2c52be9"
+    }
+  ],
+  "executable_sha256": "3a99a6ad326dc0fe7c07683875441437a6561a514e2d289d588c05a3b9875fb6",
+  "build_exit_code": 0,
+  "run_exit_code": 0
+}

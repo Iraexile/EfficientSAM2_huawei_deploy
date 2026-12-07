@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "scope": "PC-only F0 storage and existing R2 F7 selections",
+  "baseline_commit": "f90cda717d4eafdda9bf111e836a4f9cdbd51a59",
+  "mvp01_reference_commit": "7fe3fccdd50cd5f504d3cc366c280a61313df01b",
+  "reference_sha256": {
+    "F00/memory_encoder_fp32.npy": "68040fa861377d2add7e7997cd6621b264a212d476d76d11aff33132314d60c2",
+    "F00_memory_encoder_o0.npy": "1a307e99ca5106ac2f81030760b0c6c0c4f2c58b45d26a5cb9c861f8219b23a3",
+    "events.json": "11eafe252c5a1e376ccc76f8d8914392495ae5e4d175a0fb733564db2fabf7bd"
+  },
+  "source_shape": [
+    1,
+    64,
+    64,
+    64
+  ],
+  "source_dtype": "float32",
+  "selection_shape": [
+    4,
+    128
+  ],
+  "synthetic": {
+    "status": "PASS",
+    "mapping_tokens": 4096,
+    "layers": 0,
+    "selected_blocks_per_layer": 128,
+    "selected_tokens_per_layer": 2048,
+    "a0_a1_bitwise": null,
+    "a2_aligned_bitwise": null
+  },
+  "real_f7": {
+    "status": "PASS",
+    "mapping_tokens": 4096,
+    "layers": 4,
+    "selected_blocks_per_layer": 128,
+    "selected_tokens_per_layer": 2048,
+    "a0_a1_bitwise": true,
+    "a2_aligned_bitwise": true
+  },
+  "device_run": false,
+  "model_inference": false,
+  "performance_claim": false
+}

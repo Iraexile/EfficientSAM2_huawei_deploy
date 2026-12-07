@@ -1,0 +1,190 @@
+{
+  "schema": "phase-d-mvp02-c-source-manifest/v1",
+  "a_commit": "a3f741cf1b903a383fb35b832ddfdb3e5c8abd80",
+  "b_commit": "e153320130240282d46ab741c92f9b5805c1d35b",
+  "fixed_files_unchanged": true,
+  "fixed_files": [
+    {
+      "path": "pc/structured_memory/v3_practical_u50/mvp02_a_cpp/block_memory.h",
+      "bytes": 2266,
+      "sha256": "f8af3eb9fb266c49e0f72fcd636ff403397a07298522f4343b94f6bd91ba0f45"
+    },
+    {
+      "path": "pc/structured_memory/v3_practical_u50/mvp02_a_cpp/block_memory.cpp",
+      "bytes": 5549,
+      "sha256": "b0bb1ae994959081abf0874ffa63bf55c50df2706a8b61b3d9894a903898851d"
+    },
+    {
+      "path": "pc/structured_memory/v3_practical_u50/mvp02_a_cpp/test_block_memory.cpp",
+      "bytes": 7277,
+      "sha256": "483c0579ef51feef73e824fd8addb812416d1a8fa6a5110cb99b3f6326c520f7"
+    },
+    {
+      "path": "pc/structured_memory/v3_practical_u50/mvp02_a_cpp/run_pc_validation.py",
+      "bytes": 3613,
+      "sha256": "7cf1f6d8005e044b9aacae576060f66a253541537775b8e2b43755b500f1dde1"
+    },
+    {
+      "path": "pc/structured_memory/v3_practical_u50/mvp02_a_cpp/README.md",
+      "bytes": 1364,
+      "sha256": "3660ea96ef7f72fa5471dddc7ce50126c48ccb4e63b93780ec62de45aa1b4ba1"
+    },
+    {
+      "path": "pc/structured_memory/v3_practical_u50/mvp02_a_cpp/REPORT.md",
+      "bytes": 4977,
+      "sha256": "7520161ab362939e3f5687a031c390b24d86c50f48248db0c2c5f8e496ff5001"
+    },
+    {
+      "path": "pc/structured_memory/v3_practical_u50/mvp02_a_cpp/validation.json",
+      "bytes": 1196,
+      "sha256": "a60371a00c920c1aeaaf2a4b8908a6e79414de85fb6ade923c4053862e68d000"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_b_smr_runner/benchmark_variant.hpp",
+      "bytes": 3597,
+      "sha256": "1dad839610f81224e0e4bfa2fe40fd41bdbc22fbc7b72c1cce1f804ce0d68cdc"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_b_smr_runner/benchmark_runner.hpp",
+      "bytes": 1771,
+      "sha256": "c9c60a3e3bfaa288c42c0b8d4a04e6a0617fb4e8bfce4b5305db70d8b4953b75"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_b_smr_runner/benchmark_runner.cpp",
+      "bytes": 8202,
+      "sha256": "00ef218b9ec51894c1e95f21e3a055453fa23382bb366e61d84eae6fa2ba247a"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_b_smr_runner/smr_variants.hpp",
+      "bytes": 1897,
+      "sha256": "a148db35b0af738e9dccd6b4ce4ed790f2c72b3c0601ae4b9780b5bcc3b6b494"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_b_smr_runner/smr_variants.cpp",
+      "bytes": 8277,
+      "sha256": "6f3055ca6a7b938d9bfbf5a6cf3db3b983dcdcec555e97ef968b0a84e48f961e"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_b_smr_runner/runner_main.cpp",
+      "bytes": 12041,
+      "sha256": "f6e8ec0caf48a578729254dabc8d9632d404d534e5c2458b769dbd07b8c0e2c3"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_b_smr_runner/test_smr_variants.cpp",
+      "bytes": 12192,
+      "sha256": "d3bc24c431927c40b13a8236cf6f4ff99bd32ae2bfb5a35fab4995135ad4cc66"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_b_smr_runner/run_pc_smoke.py",
+      "bytes": 10379,
+      "sha256": "4a4bc8463d66ed78b79ddf50d3a5bdbc33018435f30f418716e837056a3a4bdc"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_b_smr_runner/MVP02_B_OFFLINE_REPORT.md",
+      "bytes": 7230,
+      "sha256": "9cdb662af0bd60723d1a8af0e1e866e7a8db089b7c642feb83f9241f1799733f"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_b_smr_runner/BENCHMARK_INTERFACE.md",
+      "bytes": 4969,
+      "sha256": "098eb235280866147a3568868c5dfcaaf9aae36499f8ea8139008cec57f839b0"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp01_b_selection_table/selection_table.hpp",
+      "bytes": 2005,
+      "sha256": "b77351e00702537e340cbf8b10a7827b585b885f658b7b9d383c9f65fc1c5c86"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp01_b_selection_table/selection_table.cpp",
+      "bytes": 2926,
+      "sha256": "355be9fec03ade7baefa0a569a0f54934fc9df3c8f59178bda14f61cd2c52be9"
+    }
+  ],
+  "integration_files": [
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c_serial/.gitignore",
+      "bytes": 38,
+      "sha256": "df2b1c906d8a0f35e702ad9fc03bc1fca08d230b38749ec868bc0e4c5afb3c56"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c_serial/analyze_results.py",
+      "bytes": 10880,
+      "sha256": "e23f1ba12247e496ca7e0295f139a4b0688ccf73bab1e0914ac2025fed4e2be2"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c_serial/app_adapter.py",
+      "bytes": 4543,
+      "sha256": "333bd9b94fad5c7a7b76f239d39314e67a953d0a77aea3a0e281a636454ffed1"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c_serial/build_device.ps1",
+      "bytes": 735,
+      "sha256": "1529f4db0c34b818889a91526cb1023d21f80050416d0aa8d4b77a7aec8ce869"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c_serial/device_server.py",
+      "bytes": 2832,
+      "sha256": "3f6414ccd456ed998f6a42acb2f07590ba69ba87a5f2d7c385c31e31f134f1a0"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c_serial/finalize_evidence.py",
+      "bytes": 7179,
+      "sha256": "902b67996befb7cf1dacf189335b1a87f73aeeba595b19045524fc0e6f52fbbc"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c_serial/MVP02_C_SERIAL_REPORT.md",
+      "bytes": 9737,
+      "sha256": "b9ed7306ae588a3895c24b32cb803ac781f4bdde76b2a140a6b915be8627f11a"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c_serial/mvp02c_runner.cpp",
+      "bytes": 25690,
+      "sha256": "34516c3e75edb33f6e3c76b2a256a5b92508df9882ad5b6a5e864f26e7d50458"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c_serial/native/Index.ets",
+      "bytes": 168,
+      "sha256": "18045bcf2076d531d0532f8c0f7caef68bed91adefbd331f1506834b0c2d89c1"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c_serial/native/mvp02c_serial_bridge.cpp",
+      "bytes": 2547,
+      "sha256": "ad03c9ac39335cb691d21b24fe074302cff801474708d7971dda9fb4cbec9087"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c_serial/native/Mvp02CSerial.ets",
+      "bytes": 4571,
+      "sha256": "3ec536f9d38150890b236bbe2cff722691b38d097ffc6f2a3289cdc42bb25f23"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c_serial/native/Mvp02CSerialAbility.ets",
+      "bytes": 347,
+      "sha256": "e963c557e915f565c174ea608a98b9d2b4c07d085a53d2e561331654869bccce"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c_serial/prepare_assets.py",
+      "bytes": 4841,
+      "sha256": "29fac3e99aac6278385f7f486fbc1a1e71d98207fd2c147c6b7f149ed1c992f2"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c_serial/PROTOCOL.md",
+      "bytes": 4521,
+      "sha256": "445ab166046651329a71058d5432da59441356b2a930df094cf7e61325b14ef6"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c_serial/REPRODUCTION.md",
+      "bytes": 4856,
+      "sha256": "20cc58b9e2b3195d0bac9604617beae28d4d9674ec9fba46616fc7718206b280"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c_serial/run_pc_check.py",
+      "bytes": 3441,
+      "sha256": "810f16e131d76e19075b2cdb47a68d33c760885f8ab8e1e678c248ed0a630d42"
+    },
+    {
+      "path": "pc/structured_memory/phase_d_mvp02_c_serial/write_report.py",
+      "bytes": 12613,
+      "sha256": "313ba28e5c09e47aee6abb6bb4ceebb41bc478f0a0ae8c3fcff75af51a74b1f2"
+    }
+  ]
+}

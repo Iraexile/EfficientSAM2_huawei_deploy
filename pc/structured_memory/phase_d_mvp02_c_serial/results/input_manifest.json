@@ -1,0 +1,204 @@
+{
+  "schema": "phase-d-mvp02-c-input-manifest/v1",
+  "task_id": "urn:uuid:9d07a23e-e70a-45e9-8493-c1d7e2d85bd5",
+  "a_commit": "a3f741cf1b903a383fb35b832ddfdb3e5c8abd80",
+  "b_commit": "e153320130240282d46ab741c92f9b5805c1d35b",
+  "a_source": "existing R2 dog-agility F0/F7",
+  "b_source": "existing M2 dog-agility history assets",
+  "cross_suite_speedup_forbidden": true,
+  "tensor_payload_published": false,
+  "files": [
+    {
+      "suite": "A_R2",
+      "path": "F00/memory_encoder_fp32.npy",
+      "bytes": 1048704,
+      "sha256": "68040fa861377d2add7e7997cd6621b264a212d476d76d11aff33132314d60c2"
+    },
+    {
+      "suite": "A_R2",
+      "path": "F00_memory_encoder_o0.npy",
+      "bytes": 1048704,
+      "sha256": "1a307e99ca5106ac2f81030760b0c6c0c4f2c58b45d26a5cb9c861f8219b23a3"
+    },
+    {
+      "suite": "A_R2",
+      "path": "events.json",
+      "bytes": 144948,
+      "sha256": "11eafe252c5a1e376ccc76f8d8914392495ae5e4d175a0fb733564db2fabf7bd"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F00_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "b72235cb71304e26cb9f5020b16eb6640561ca459467f7c5ef7372ef484f8da9"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F01_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "3dbda6bd7638ff273ca63b1032a3707bba055781a49a4d257254f83860536869"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F02_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "c610b3b81c00e1624980a4e725829ba7ce85e2051badcca4bd533ed84fa60c5a"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F03_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "4b3e9d0d11adac851566924e85a784eb00f925071faf6783e0b7600fdad777ad"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F04_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "da9a63f2e181001c92470dea3326d6d0da96ee679145630602aacc47e8b7f8dc"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F05_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "88ae1465a260d51371845f2d8941244c9ad0a5daf03435f8ad9235bac3a25778"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F06_memory_bank.bin",
+      "bytes": 1048576,
+      "sha256": "b66ddef95d0bede2c6c10e0fa833def0b07d3bc2679048d18559c96d2672b099"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F02_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "a8c51b0c3ab68e947b52eb58d99af12c556137cfd8da86fc2888593b99e8ce87"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F02_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "e711c08a05a092be5a1212e05074e4a943e371d08fc08ba7c1431db5f3fcc614"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F02_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "280ebd663b1d03f5f8a0f7eb5bb3c012f610ee0ddc9afe73afe9edb1e7521d8a"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F02_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "75a24f26e10e514495302b1d95f4d086cd2a691fc74742e930ac249f8cc742e2"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F03_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "21ce36d70ec04c73552827372aec8be85c87caef9fe4d2c1a1f43b5574bb5a1f"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F03_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "558e2c35644d29002580733eb010bab9c38bcb2ce28b1a0ab49a16b5313d3809"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F03_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "6012064620fb3d4797979668afa39af88af4c4f4bca4a85dfb56be06dc066848"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F03_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "a613fdd06e678565a60f5091fe78187b7a25a06908c0272f7faa54f381f1d8c0"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F04_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "2e4d84381c757db2eea7546c06f8ef37f11fc9a6b491c347bf84a0ab699c52e5"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F04_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "ea00314aa263e0b5e098f74d62ec66b895780646948fbf81c93e0e2277a4f4a3"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F04_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "8a6af3c3276776ffef6407d5f6c64378e1d1b37cc6098045eba8c7b5fdb6f4dd"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F04_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "3ab1dd3642ff8b45a6c91e3fa4c7b3b2bb12eca11a6ef77644a5d9dfb9a3f55b"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F05_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "55cd0fee82485452f510eefcf212378035446737cc48ce9e5a7105cea72b027d"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F05_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "61c06b3e1704116f016e02497179b313613d74d4ba495535fad5d2f3bcc53486"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F05_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "5f305081713878a91fe4da479b30d5bc62c1993f883779bb1ca9e161de2b3d9b"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F05_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "6d28bbb707e1ffeb999fab14f9a3857c8a97ee8efff67776f171760986d02f72"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F06_smr_token_ids0.bin",
+      "bytes": 1632,
+      "sha256": "8de047ae30f7450096c6edb5b14be893b09ae6998c467a3d89b3def785253a51"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F06_smr_token_ids1.bin",
+      "bytes": 1632,
+      "sha256": "0b78b2d5014b2dd9cabfbf72cf7282ca98d7f6ce4d69360b1f47d49255421c34"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F06_smr_token_ids2.bin",
+      "bytes": 1632,
+      "sha256": "f80e2ded939241f0585d157e053a8eaa18d8fabb11a64edafb946bc387eefe34"
+    },
+    {
+      "suite": "B_M2",
+      "path": "raw/diag_F06_smr_token_ids3.bin",
+      "bytes": 1632,
+      "sha256": "1703980e53230df2b5bc0a4e696876dfbabd1aaaf23beeccdb60c408c7e05004"
+    },
+    {
+      "suite": "B_M2",
+      "path": "models/maskmem_pos_enc.bin",
+      "bytes": 1048576,
+      "sha256": "fa55fcdce808565aef907f8caff069ac3ca2837b6aa83bb1a9c470385adc6a90"
+    },
+    {
+      "suite": "B_M2",
+      "path": "models/const_maskmem_tpos_enc.bin",
+      "bytes": 1792,
+      "sha256": "8a693877939b52b8c3c4cb7c8a6e902611db9757c2c8def4c7fdece3b1c10787"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "suite": "B_M2",
+  "pair": "B0_B1",
+  "batch": 1,
+  "pilot_target_ns": 200000,
+  "rounds": 3,
+  "segments": 12,
+  "warmup_per_segment": 5,
+  "formal_per_segment": 10,
+  "formal_csv_rows_including_phases": 480,
+  "warmup_csv_rows_including_phases": 240,
+  "clock": "std::chrono::steady_clock",
+  "full_read_measured_contiguously": true,
+  "independent_phase_sum_used": false,
+  "single_thread_native": true
+}

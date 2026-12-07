@@ -1,0 +1,39 @@
+{
+  "schema": "phase-d-mvp02-c-build/v1",
+  "compiler": "OHOS (dev) clang version 15.0.4 (llvm-project 00dcd9ccdb860908f60ff11b32239084b0908a08)",
+  "target": "aarch64-linux-ohos",
+  "language": "C++17; DevEco CMake emits -std=gnu++17",
+  "effective_target_flags_tail": [
+    "-std=gnu++17",
+    "-fPIC",
+    "-O2",
+    "-ffp-contract=off",
+    "-Wall",
+    "-Wextra",
+    "-pedantic"
+  ],
+  "effective_optimization": "target-specific -O2 appears after host default -O0",
+  "fast_math": false,
+  "single_thread_native": true,
+  "clock": "std::chrono::steady_clock",
+  "pc_flags": [
+    "-std=c++17",
+    "-O2",
+    "-ffp-contract=off",
+    "-Wall",
+    "-Wextra",
+    "-pedantic"
+  ],
+  "signed_hap": {
+    "bytes": 39156530,
+    "sha256": "5a927eb5311861f94a48a24aa5a02e47a2a5cd5b1b32ccddb4f1193549f8faac"
+  },
+  "arm64_probe": {
+    "bytes": 1696560,
+    "sha256": "e57ab015df66709709510ad6f88dcec6e37393a8e83cdeca5a84cf2ac0cc7e31"
+  },
+  "combined_build_sha256": "8ac38f6fb9fdb401c6367f25a63d54f25a542a23f0b4b8cb9fff0e8a8a023e9f",
+  "combined_hash_scope": "compiler, effective language/optimization, ordered source hashes, ARM64 probe hash",
+  "signing_material_published": false,
+  "binary_published": false
+}
