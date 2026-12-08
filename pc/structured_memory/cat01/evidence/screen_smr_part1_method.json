@@ -1,0 +1,22 @@
+{
+  "cases": [
+    "dog_f00034_o1_l1",
+    "drift-straight_f00029_o1_l1",
+    "goat_f00049_o1_l1"
+  ],
+  "affinity": {
+    "status": "pinned",
+    "logical_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "original_mask": 16777215
+  },
+  "keep": 204,
+  "rule": "torch.softmax(recent_scores, dim=-1).mean(0); Top-204",
+  "calculation": "128-row chunks, float64 accumulation of float32 softmax; outside timing",
+  "source": "vendor sam2_base_mem_filter.py get_topk_mask and update queue",
+  "source_limit": "Ranking diagnostic, not an online next-frame feedback replay"
+}

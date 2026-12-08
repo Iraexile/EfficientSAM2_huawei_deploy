@@ -1,0 +1,23 @@
+{
+  "cases": [
+    "dog_f00022_o1_l0",
+    "drift-straight_f00019_o1_l0",
+    "goat_f00029_o1_l0"
+  ],
+  "affinity": {
+    "status": "pinned",
+    "logical_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "original_mask": 16777215
+  },
+  "conditional_tokens": 2048,
+  "boundary": "isolated condition-frame Attention only; no other Memory, recent feedback or output projection",
+  "purpose": "mechanism diagnostic; not formal online output or full-path latency",
+  "warmup": 2,
+  "formal_rounds": 6,
+  "pair_order": "D,C,C,D"
+}

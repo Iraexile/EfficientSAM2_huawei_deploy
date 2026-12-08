@@ -1,0 +1,23 @@
+{
+  "torch": "2.11.0+cu128",
+  "mkl": true,
+  "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "logical_cpu_count": 24,
+  "affinity": {
+    "status": "query_failed"
+  },
+  "stage": "smoke",
+  "strategies": [
+    "Q",
+    "KV",
+    "H"
+  ],
+  "case_ids": [
+    "dog_f00022_o1_l0",
+    "drift-straight_f00029_o1_l2",
+    "soapbox_f00075_o1_l3"
+  ],
+  "warmup": 2,
+  "formal_rounds": 6,
+  "pair_order": "D,C,C,D"
+}

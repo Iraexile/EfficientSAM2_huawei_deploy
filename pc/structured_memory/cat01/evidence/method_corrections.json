@@ -1,0 +1,23 @@
+{
+  "formal_dataset": "screen_part0..3_* merged into screen_*",
+  "excluded_runs": [
+    {
+      "name": "screen_pre_fix",
+      "cases_with_complete_ABBA": 11,
+      "issue": "Split-Q used explicit local max/exp/sum instead of Dense backend softmax; process was not pinned because 64-bit Windows affinity signature was incorrect; final process exited with access violation under host memory pressure",
+      "retained": "raw timings, diagnostics, environment and log"
+    },
+    {
+      "name": "screen_pre_barrier",
+      "completed_shards": 2,
+      "issue": "ThreadPoolExecutor sometimes used only 3 distinct worker threads for four tasks, violating the intended 4x1 lane contract",
+      "retained": "raw timings, diagnostics and environment; incomplete third shard environment record"
+    }
+  ],
+  "corrections": [
+    "Split-Q uses same torch.softmax operator as Dense",
+    "Windows process affinity now pins logical CPUs 0,1,2,3",
+    "Four-worker barrier guarantees four distinct task threads for each candidate invocation",
+    "Formal final screen is isolated in four three-case processes"
+  ]
+}

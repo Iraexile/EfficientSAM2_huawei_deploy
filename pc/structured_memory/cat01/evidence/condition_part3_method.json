@@ -1,0 +1,23 @@
+{
+  "cases": [
+    "bike-packing_f00038_o1_l3",
+    "kite-surf_f00029_o1_l3",
+    "soapbox_f00053_o1_l3"
+  ],
+  "affinity": {
+    "status": "pinned",
+    "logical_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "original_mask": 16777215
+  },
+  "conditional_tokens": 2048,
+  "boundary": "isolated condition-frame Attention only; no other Memory, recent feedback or output projection",
+  "purpose": "mechanism diagnostic; not formal online output or full-path latency",
+  "warmup": 2,
+  "formal_rounds": 6,
+  "pair_order": "D,C,C,D"
+}

@@ -1,0 +1,32 @@
+{
+  "torch": "2.11.0+cu128",
+  "mkl": true,
+  "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "logical_cpu_count": 24,
+  "affinity": {
+    "status": "query_failed"
+  },
+  "stage": "screen",
+  "strategies": [
+    "Q",
+    "KV",
+    "H"
+  ],
+  "case_ids": [
+    "dog_f00022_o1_l0",
+    "dog_f00034_o1_l1",
+    "bike-packing_f00024_o1_l2",
+    "bike-packing_f00038_o1_l3",
+    "drift-straight_f00019_o1_l0",
+    "drift-straight_f00029_o1_l1",
+    "kite-surf_f00019_o1_l2",
+    "kite-surf_f00029_o1_l3",
+    "goat_f00029_o1_l0",
+    "goat_f00049_o1_l1",
+    "soapbox_f00032_o1_l2",
+    "soapbox_f00053_o1_l3"
+  ],
+  "warmup": 2,
+  "formal_rounds": 6,
+  "pair_order": "D,C,C,D"
+}

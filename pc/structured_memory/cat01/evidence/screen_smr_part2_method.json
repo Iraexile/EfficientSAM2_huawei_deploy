@@ -1,0 +1,22 @@
+{
+  "cases": [
+    "bike-packing_f00024_o1_l2",
+    "kite-surf_f00019_o1_l2",
+    "soapbox_f00032_o1_l2"
+  ],
+  "affinity": {
+    "status": "pinned",
+    "logical_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "original_mask": 16777215
+  },
+  "keep": 204,
+  "rule": "torch.softmax(recent_scores, dim=-1).mean(0); Top-204",
+  "calculation": "128-row chunks, float64 accumulation of float32 softmax; outside timing",
+  "source": "vendor sam2_base_mem_filter.py get_topk_mask and update queue",
+  "source_limit": "Ranking diagnostic, not an online next-frame feedback replay"
+}

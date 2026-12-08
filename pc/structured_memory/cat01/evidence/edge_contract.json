@@ -1,0 +1,50 @@
+{
+  "cases": [
+    {
+      "input_scale": 1.0,
+      "nq": 7,
+      "nk": 13,
+      "kv_segment_lengths": [
+        4,
+        3,
+        3,
+        3,
+        0
+      ],
+      "q_tile_lengths": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "split_kv_max_abs": 5.960464477539062e-07,
+      "split_q_max_abs": 5.960464477539062e-07,
+      "all_finite": true,
+      "pass_gate": true
+    },
+    {
+      "input_scale": 100.0,
+      "nq": 7,
+      "nk": 13,
+      "kv_segment_lengths": [
+        4,
+        3,
+        3,
+        3,
+        0
+      ],
+      "q_tile_lengths": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "split_kv_max_abs": 0.0,
+      "split_q_max_abs": 0.0,
+      "all_finite": true,
+      "pass_gate": true
+    }
+  ],
+  "all_pass": true,
+  "note": "Synthetic task-level check; fixed real-case Q=4096 and condition=2048 have no query tile tail."
+}

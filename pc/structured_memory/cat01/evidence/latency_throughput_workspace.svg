@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480">
+<rect width="1200" height="480" fill="white"/>
+<text x="28" y="32" font-family="Arial" font-size="20" fill="#111827">CAT-01 PC parallelism: formal timing and separate workspace diagnostic</text>
+<text x="25" y="68" font-family="Arial" font-size="15" fill="#111827">Full attention latency</text>
+<text x="25" y="88" font-family="Arial" font-size="12" fill="#475569">(ms)</text>
+<text x="25" y="140" font-family="Arial" font-size="14">D</text>
+<rect x="60" y="123" width="127.5" height="26" fill="#334155"/>
+<text x="194.5" y="142" font-family="Arial" font-size="12">140.7</text>
+<text x="25" y="210" font-family="Arial" font-size="14">Q</text>
+<rect x="60" y="193" width="160.3" height="26" fill="#2563eb"/>
+<text x="227.3" y="212" font-family="Arial" font-size="12">176.9</text>
+<text x="25" y="280" font-family="Arial" font-size="14">KV</text>
+<rect x="60" y="263" width="248.9" height="26" fill="#c2410c"/>
+<text x="315.9" y="282" font-family="Arial" font-size="12">274.6</text>
+<text x="25" y="350" font-family="Arial" font-size="14">H</text>
+<rect x="60" y="333" width="229.8" height="26" fill="#15803d"/>
+<text x="296.8" y="352" font-family="Arial" font-size="12">253.6</text>
+<text x="415" y="68" font-family="Arial" font-size="15" fill="#111827">Effective QK/PV throughput</text>
+<text x="415" y="88" font-family="Arial" font-size="12" fill="#475569">(GFLOP/s)</text>
+<text x="415" y="140" font-family="Arial" font-size="14">D</text>
+<rect x="450" y="123" width="182.4" height="26" fill="#334155"/>
+<text x="639.4" y="142" font-family="Arial" font-size="12">220.2</text>
+<text x="415" y="210" font-family="Arial" font-size="14">Q</text>
+<rect x="450" y="193" width="143.8" height="26" fill="#2563eb"/>
+<text x="600.8" y="212" font-family="Arial" font-size="12">173.6</text>
+<text x="415" y="280" font-family="Arial" font-size="14">KV</text>
+<rect x="450" y="263" width="92.9" height="26" fill="#c2410c"/>
+<text x="549.9" y="282" font-family="Arial" font-size="12">112.2</text>
+<text x="415" y="350" font-family="Arial" font-size="14">H</text>
+<rect x="450" y="333" width="99.7" height="26" fill="#15803d"/>
+<text x="556.7" y="352" font-family="Arial" font-size="12">120.3</text>
+<text x="805" y="68" font-family="Arial" font-size="15" fill="#111827">Sampled process peak private commit</text>
+<text x="805" y="88" font-family="Arial" font-size="12" fill="#475569">(MiB)</text>
+<text x="805" y="140" font-family="Arial" font-size="14">D</text>
+<rect x="840" y="123" width="173.5" height="26" fill="#334155"/>
+<text x="1020.5" y="142" font-family="Arial" font-size="12">2094.4</text>
+<text x="805" y="210" font-family="Arial" font-size="14">Q</text>
+<rect x="840" y="193" width="242.8" height="26" fill="#2563eb"/>
+<text x="1089.8" y="212" font-family="Arial" font-size="12">2930.8</text>
+<text x="805" y="280" font-family="Arial" font-size="14">KV</text>
+<rect x="840" y="263" width="205.3" height="26" fill="#c2410c"/>
+<text x="1052.3" y="282" font-family="Arial" font-size="12">2477.7</text>
+<text x="805" y="350" font-family="Arial" font-size="14">H</text>
+<rect x="840" y="333" width="239.9" height="26" fill="#15803d"/>
+<text x="1086.9" y="352" font-family="Arial" font-size="12">2895.3</text>
+<text x="805" y="425" font-family="Arial" font-size="11" fill="#64748b">3 smoke cases; not exact operator workspace</text>
+<text x="25" y="465" font-family="Arial" font-size="11" fill="#64748b">Latency and throughput: 12 cases, ABBA. Workspace: separate process sampler; no latency ranking from it.</text>
+</svg>

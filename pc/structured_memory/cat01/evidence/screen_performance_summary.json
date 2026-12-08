@@ -1,0 +1,64 @@
+{
+  "full_attention_boundary": "preprojected Q/K/V through QK, softmax, PV, recent reconstruction and output projection",
+  "logical_flops_per_case": 30316429312.0,
+  "effective_gflops_note": "Logical QK+PV FLOPs / measured total wall time; excludes exp/reduction/output-projection FLOPs from numerator",
+  "workspace_note": "Separate warmup then 1 ms sampled Windows process private commit peak, three smoke cases. Allocator/history and sampling make this a diagnostic, not exact operator workspace.",
+  "series": {
+    "D": {
+      "formal_rows": 432,
+      "mean_total_ms": 140.65797916666668,
+      "mean_kernel_ms": 132.10406875,
+      "mean_effective_qkpv_gflops_per_s": 220.18578876906966,
+      "mean_kernel_qkpv_gflops_per_s": 234.42714154685817,
+      "mean_sampled_peak_private_mib": 2094.4361979166665,
+      "mean_sampled_private_delta_mib": 334.2278645833333,
+      "workspace_cases": [
+        "dog_f00022_o1_l0",
+        "drift-straight_f00029_o1_l2",
+        "soapbox_f00075_o1_l3"
+      ]
+    },
+    "Q": {
+      "formal_rows": 144,
+      "mean_total_ms": 176.89426805555556,
+      "mean_kernel_ms": 158.35970069444446,
+      "mean_effective_qkpv_gflops_per_s": 173.6081846589035,
+      "mean_kernel_qkpv_gflops_per_s": 194.47941704665442,
+      "mean_sampled_peak_private_mib": 2930.7630208333335,
+      "mean_sampled_private_delta_mib": 211.88151041666666,
+      "workspace_cases": [
+        "dog_f00022_o1_l0",
+        "drift-straight_f00029_o1_l2",
+        "soapbox_f00075_o1_l3"
+      ]
+    },
+    "KV": {
+      "formal_rows": 144,
+      "mean_total_ms": 274.6428520833333,
+      "mean_kernel_ms": 179.65412916666668,
+      "mean_effective_qkpv_gflops_per_s": 112.15894694580514,
+      "mean_kernel_qkpv_gflops_per_s": 171.17344395052362,
+      "mean_sampled_peak_private_mib": 2477.7421875,
+      "mean_sampled_private_delta_mib": 309.234375,
+      "workspace_cases": [
+        "dog_f00022_o1_l0",
+        "drift-straight_f00029_o1_l2",
+        "soapbox_f00075_o1_l3"
+      ]
+    },
+    "H": {
+      "formal_rows": 144,
+      "mean_total_ms": 253.62539444444445,
+      "mean_kernel_ms": 157.6402527777778,
+      "mean_effective_qkpv_gflops_per_s": 120.32576699927668,
+      "mean_kernel_qkpv_gflops_per_s": 194.96758167723235,
+      "mean_sampled_peak_private_mib": 2895.30078125,
+      "mean_sampled_private_delta_mib": 215.55078125,
+      "workspace_cases": [
+        "dog_f00022_o1_l0",
+        "drift-straight_f00029_o1_l2",
+        "soapbox_f00075_o1_l3"
+      ]
+    }
+  }
+}

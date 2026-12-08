@@ -1,0 +1,9 @@
+{
+  "sequence": "goat",
+  "case": "goat_f00029_o1_l1",
+  "phase": "np.savez_compressed",
+  "exception_type": "MemoryError",
+  "contributing_condition": "Concurrent CPU replay check during GPU causal capture increased host memory pressure",
+  "disposition": "Capture process stopped; goat and soapbox rerun sequentially; all 72 files later passed SHA-256/size/shape/identity verification",
+  "performance_effect": "No CPU formal timings were taken during this interrupted capture"
+}

@@ -1,0 +1,31 @@
+{
+  "torch": "2.11.0+cu128",
+  "mkl": true,
+  "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "logical_cpu_count": 24,
+  "affinity": {
+    "status": "pinned",
+    "logical_cpus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "original_mask": 16777215
+  },
+  "stage": "screen",
+  "strategies": [
+    "Q",
+    "KV",
+    "H"
+  ],
+  "case_ids": [
+    "bike-packing_f00038_o1_l3",
+    "kite-surf_f00029_o1_l3",
+    "soapbox_f00053_o1_l3"
+  ],
+  "shard": "3/4",
+  "warmup": 2,
+  "formal_rounds": 6,
+  "pair_order": "D,C,C,D"
+}
