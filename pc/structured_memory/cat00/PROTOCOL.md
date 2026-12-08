@@ -1,0 +1,11 @@
+# CAT-00 frozen analysis and selection protocol
+
+Issue #12; frozen research source f90cda717d4eafdda9bf111e836a4f9cdbd51a59. Input is only the 30 Val U50-S64 Phase B P0 selection_events.json files. No performance measurements, future GT or reference-state injection enter selection.
+
+Each selected Block ID is in [0,255], spatially mapped to (row=id//16, col=id%16). Require 128 distinct ascending IDs at each F7+ object/layer event; verify task/summary identity, source hashes, recorded ID SHA-256 and 30/61 coverage. Four-neighbor and eight-neighbor connected components use fixed grid adjacency. Row-runs are maximal horizontal runs. Gaps are unselected cells strictly between two runs in one row. Bounding-box fill is component size divided by its smallest axis-aligned rectangle area. Report distributions as JSON histograms and summary statistics. Adjacent-frame/layer Jaccard is computed only for same video/object/layer or video/object/frame, respectively; unavailable boundaries are null.
+
+Select exactly six videos using topology only. Rank videos by median four-neighbor largest-component share (ascending, ties by video name), split into three 10-video strata. Within each stratum choose one single-object and one multi-object video. For low stratum choose highest median row-run length within each object-count class; for mid choose closest to stratum median row-run length; for high choose lowest median row-run length. Break all ties by video name. If a class is absent, choose the next eligible video in the same stratum by the same rule and report the class shortfall; no such fallback is expected. This rule is frozen before any Replay performance result.
+
+For each chosen video select object ID 1. Eligible steady frames are F10 through penultimate frame with all four layer events. Choose the nearest available frames to 25%, 50%, 75% positions of that interval, ties to lower frame, without replacement. If fewer than three eligible, use the earliest three complete F7+ frames and record fallback. Four layers per frame produce 6×3×4=72 fixed cases. Store exact IDs and source event hash per case. These are selection-only records, not complete Q/K/V Replay inputs.
+
+CAT-00 does not run CAT-01–05 performance matrices, new inference, or phone work. Only topology/provenance analysis and Replay contract audit are authorized.
