@@ -1,0 +1,18 @@
+{
+  "schema": "kvr01-analysis-summary/v1",
+  "numerical_status": "PASS",
+  "performance_status": "PASS",
+  "causal_closed_loop_quality_claim": false,
+  "mobile_or_cat_performance_claim": false,
+  "raw_tensors_models_dataset_predictions_published": false,
+  "files": [
+    "numerical_aggregate.json",
+    "numerical_worst_by_metric.csv",
+    "performance_run_summary.csv",
+    "performance_paired_rounds.csv",
+    "performance_cumulative_by_n.csv",
+    "theoretical_condition_projection_by_n.csv",
+    "cache_behavior_summary.json",
+    "cat_synergy_analysis.json"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schema": "kvr01-cache-behavior/v1",
+  "sequences": {
+    "bike-packing": {
+      "variants": {
+        "R0": {
+          "online_condition_k_projection_tokens_all_layers": 180224,
+          "expected_online_condition_k_projection_tokens": 180224,
+          "full_condition_k_repeated_online": true
+        },
+        "R1": {
+          "online_condition_k_projection_tokens_all_layers": 0,
+          "expected_online_condition_k_projection_tokens": 0,
+          "full_condition_k_repeated_online": false
+        },
+        "R2": {
+          "online_condition_k_projection_tokens_all_layers": 180224,
+          "expected_online_condition_k_projection_tokens": 180224,
+          "full_condition_k_repeated_online": true
+        },
+        "R3": {
+          "online_condition_k_projection_tokens_all_layers": 0,
+          "expected_online_condition_k_projection_tokens": 0,
+          "full_condition_k_repeated_online": false
+        },
+        "R4": {
+          "online_condition_k_projection_tokens_all_layers": 0,
+          "expected_online_condition_k_projection_tokens": 0,
+          "full_condition_k_repeated_online": false,
+          "v_miss_tokens_after_first": 1472,
+          "post_first_selected_v_cache_hit_rate": 0.98203125,
+          "cumulative_union_tokens_by_layer_N11": {
+            "0": 2464,
+            "1": 2752,
+            "2": 2240,
+            "3": 2208
+          },
+          "cumulative_union_tokens_all_layers_N11": 9664
+        }
+      },
+      "invalidation_status": "PASS",
+      "invalidation_checks": 11
+    },
+    "drift-straight": {
+      "variants": {
+        "R0": {
+          "online_condition_k_projection_tokens_all_layers": 180224,
+          "expected_online_condition_k_projection_tokens": 180224,
+          "full_condition_k_repeated_online": true
+        },
+        "R1": {
+          "online_condition_k_projection_tokens_all_layers": 0,
+          "expected_online_condition_k_projection_tokens": 0,
+          "full_condition_k_repeated_online": false
+        },
+        "R2": {
+          "online_condition_k_projection_tokens_all_layers": 180224,
+          "expected_online_condition_k_projection_tokens": 180224,
+          "full_condition_k_repeated_online": true
+        },
+        "R3": {
+          "online_condition_k_projection_tokens_all_layers": 0,
+          "expected_online_condition_k_projection_tokens": 0,
+          "full_condition_k_repeated_online": false
+        },
+        "R4": {
+          "online_condition_k_projection_tokens_all_layers": 0,
+          "expected_online_condition_k_projection_tokens": 0,
+          "full_condition_k_repeated_online": false,
+          "v_miss_tokens_after_first": 3120,
+          "post_first_selected_v_cache_hit_rate": 0.9619140625,
+          "cumulative_union_tokens_by_layer_N11": {
+            "0": 3376,
+            "1": 3392,
+            "2": 2304,
+            "3": 2240
+          },
+          "cumulative_union_tokens_all_layers_N11": 11312
+        }
+      },
+      "invalidation_status": "PASS",
+      "invalidation_checks": 11
+    }
+  },
+  "scope": "Actual dynamic-selector Replay cache events; initialization counters are enforced by the single initialize call per run"
+}

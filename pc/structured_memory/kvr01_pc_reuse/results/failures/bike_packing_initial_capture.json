@@ -1,0 +1,14 @@
+{
+  "schema": "kvr01-capture-failure/v1",
+  "status": "FAIL",
+  "sequence": "bike-packing",
+  "config_id": "U50-S64-P1",
+  "progress": "F0-F11 completed; failed while writing F12 layer recent scores",
+  "error": "OSError: 16777216 requested and 0 written while saving reference_recent_scores",
+  "observed_disk_available_GiB_after_failure": 3.1,
+  "partial_private_artifact_size_GiB": 1.7,
+  "run_usable": false,
+  "mixed_with_later_run": false,
+  "corrective_action": "Delete only this partial private capture; retain recent score/value hashes instead of large raw GPU tensors. Same-backend R0-R4 recent numerical checks remain in Replay.",
+  "performance_results_affected": false
+}

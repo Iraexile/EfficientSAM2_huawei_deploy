@@ -1,0 +1,17 @@
+{
+  "schema": "kvr01-deliverable-validation/v1",
+  "status": "PASS",
+  "numerical_metric_checks": 3832,
+  "numerical_violations": 0,
+  "nonfinite": 0,
+  "performance_raw_rows": 330,
+  "paired_rounds_per_variant_per_sequence": 3,
+  "videos": [
+    "bike-packing",
+    "drift-straight"
+  ],
+  "private_tensor_model_dataset_or_credential_files": [],
+  "absolute_local_path_or_token_patterns": [],
+  "causal_closed_loop_quality_claim": false,
+  "mobile_or_cat_performance_claim": false
+}

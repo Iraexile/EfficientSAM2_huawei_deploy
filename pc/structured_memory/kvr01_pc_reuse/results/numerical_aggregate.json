@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "sequences": {
+    "bike-packing": {
+      "status": "PASS",
+      "metric_checks": 1916,
+      "metric_violations": 0,
+      "nonfinite": 0,
+      "byte_equal_checks": 1712,
+      "max_absolute_error": 1.1444091796875e-05,
+      "max_relative_l2": 8.13379457919891e-07,
+      "variant_id_comparisons": 176,
+      "variant_id_exact": 176,
+      "variant_id_min_recall": 1.0,
+      "variant_id_min_jaccard": 1.0,
+      "captured_p1_cpu_r0_id_exact": 44,
+      "captured_p1_cpu_r0_id_comparisons": 44,
+      "captured_p1_cpu_r0_metrics_within_tolerance": true
+    },
+    "drift-straight": {
+      "status": "PASS",
+      "metric_checks": 1916,
+      "metric_violations": 0,
+      "nonfinite": 0,
+      "byte_equal_checks": 1770,
+      "max_absolute_error": 8.58306884765625e-06,
+      "max_relative_l2": 6.191017302291696e-07,
+      "variant_id_comparisons": 176,
+      "variant_id_exact": 176,
+      "variant_id_min_recall": 1.0,
+      "variant_id_min_jaccard": 1.0,
+      "captured_p1_cpu_r0_id_exact": 44,
+      "captured_p1_cpu_r0_id_comparisons": 44,
+      "captured_p1_cpu_r0_metrics_within_tolerance": true
+    }
+  },
+  "atol": 0.0001,
+  "rtol": 0.0001
+}

@@ -1,0 +1,97 @@
+{
+  "scope": "P0 topology-only screening across six CAT-00 videos; not actual SCMA online IDs and not CAT acceleration evidence",
+  "videos": [
+    {
+      "sequence": "dog",
+      "object_id": 1,
+      "mean_union_ratio_N11": 0.6484375,
+      "min_layer_union_ratio_N11": 0.51953125,
+      "max_layer_union_ratio_N11": 0.859375,
+      "mean_new_blocks_after_first_per_event": 3.8,
+      "mean_cache_hit_rate_after_first": 0.9703125,
+      "mean_largest4_share_N11": 0.830078125,
+      "mean_row_runs_N11": 36.25,
+      "mean_full_sequence_union_ratio": 0.77734375,
+      "r4_total_N11_GFLOPs": 0.8849981440000001,
+      "r0_total_N11_GFLOPs": 8.858370048000001
+    },
+    {
+      "sequence": "bike-packing",
+      "object_id": 1,
+      "mean_union_ratio_N11": 0.58984375,
+      "min_layer_union_ratio_N11": 0.5390625,
+      "max_layer_union_ratio_N11": 0.671875,
+      "mean_new_blocks_after_first_per_event": 2.3,
+      "mean_cache_hit_rate_after_first": 0.98203125,
+      "mean_largest4_share_N11": 0.763671875,
+      "mean_row_runs_N11": 41,
+      "mean_full_sequence_union_ratio": 0.78125,
+      "r4_total_N11_GFLOPs": 0.853540864,
+      "r0_total_N11_GFLOPs": 8.858370048000001
+    },
+    {
+      "sequence": "drift-straight",
+      "object_id": 1,
+      "mean_union_ratio_N11": 0.6904296875,
+      "min_layer_union_ratio_N11": 0.546875,
+      "max_layer_union_ratio_N11": 0.828125,
+      "mean_new_blocks_after_first_per_event": 4.875,
+      "mean_cache_hit_rate_after_first": 0.9619140625,
+      "mean_largest4_share_N11": 0.767578125,
+      "mean_row_runs_N11": 41.25,
+      "mean_full_sequence_union_ratio": 0.79296875,
+      "r4_total_N11_GFLOPs": 0.907542528,
+      "r0_total_N11_GFLOPs": 8.858370048000001
+    },
+    {
+      "sequence": "kite-surf",
+      "object_id": 1,
+      "mean_union_ratio_N11": 0.6318359375,
+      "min_layer_union_ratio_N11": 0.52734375,
+      "max_layer_union_ratio_N11": 0.7734375,
+      "mean_new_blocks_after_first_per_event": 3.375,
+      "mean_cache_hit_rate_after_first": 0.9736328125,
+      "mean_largest4_share_N11": 0.798828125,
+      "mean_row_runs_N11": 41.75,
+      "mean_full_sequence_union_ratio": 0.708984375,
+      "r4_total_N11_GFLOPs": 0.8760852480000001,
+      "r0_total_N11_GFLOPs": 8.858370048000001
+    },
+    {
+      "sequence": "goat",
+      "object_id": 1,
+      "mean_union_ratio_N11": 0.669921875,
+      "min_layer_union_ratio_N11": 0.5390625,
+      "max_layer_union_ratio_N11": 0.86328125,
+      "mean_new_blocks_after_first_per_event": 4.35,
+      "mean_cache_hit_rate_after_first": 0.966015625,
+      "mean_largest4_share_N11": 0.80859375,
+      "mean_row_runs_N11": 40,
+      "mean_full_sequence_union_ratio": 0.810546875,
+      "r4_total_N11_GFLOPs": 0.8965324800000001,
+      "r0_total_N11_GFLOPs": 8.858370048000001
+    },
+    {
+      "sequence": "soapbox",
+      "object_id": 1,
+      "mean_union_ratio_N11": 0.6337890625,
+      "min_layer_union_ratio_N11": 0.53125,
+      "max_layer_union_ratio_N11": 0.7578125,
+      "mean_new_blocks_after_first_per_event": 3.425,
+      "mean_cache_hit_rate_after_first": 0.9732421875,
+      "mean_largest4_share_N11": 0.76953125,
+      "mean_row_runs_N11": 43,
+      "mean_full_sequence_union_ratio": 0.7744140625,
+      "r4_total_N11_GFLOPs": 0.8771338240000001,
+      "r0_total_N11_GFLOPs": 8.858370048000001
+    }
+  ],
+  "selected_sequences": [
+    "bike-packing",
+    "drift-straight"
+  ],
+  "selected_by_frozen_pre_performance_rule": true,
+  "mean_selected_row_runs_N11": 40.541666666666664,
+  "mean_selected_largest4_share_N11": 0.7897135416666666,
+  "interpretation": "A token-major full Post-RoPE K / Projected V bank can serve both temporal reuse and CAT Gather. Shared allocation and validity metadata are potentially reusable; zero-copy, block-contiguity, CAT speedup, and mobile benefit remain unverified."
+}

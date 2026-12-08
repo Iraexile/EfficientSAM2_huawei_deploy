@@ -1,0 +1,247 @@
+{
+  "schema": "kvr01-public-evidence-manifest/v1",
+  "file_count": 48,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 30,
+      "sha256": "51c91ef3167129c06f8136c90379166622261cac922b5d8f4e5f2ea5e80759ed"
+    },
+    {
+      "path": "CACHE_INTERFACE.md",
+      "bytes": 3394,
+      "sha256": "dd54a118498498c961554e34be8a83b4cea856f2aba7c09d01a0ab979df790ca"
+    },
+    {
+      "path": "KVR01_REPORT.md",
+      "bytes": 15696,
+      "sha256": "597f1256b08741f9eb6905340a69dfebe99c450f86c6e2daff6ef9a3c501779a"
+    },
+    {
+      "path": "REPRODUCTION.md",
+      "bytes": 5583,
+      "sha256": "09876063e4018f80fec6dd2c52ab60a528d7639ca273b5e4c2b85dd88da05520"
+    },
+    {
+      "path": "results/analysis_summary.json",
+      "bytes": 570,
+      "sha256": "c17081b1ee43c893c8bcb4171de17854c9d659e1f819abb69f950f6c12882d7a"
+    },
+    {
+      "path": "results/bike-packing.cache_events.csv",
+      "bytes": 18270,
+      "sha256": "ac2119b33d365d57a5963f1b2b09a2bcdee10ace6f502debc47215b790401257"
+    },
+    {
+      "path": "results/bike-packing.capture_vs_cpu_r0.csv",
+      "bytes": 10509,
+      "sha256": "42ba2a8c48aba9b071757f43673f4ed4aa2fced31ff550f94385099f440cd659"
+    },
+    {
+      "path": "results/bike-packing.id_diagnostics.csv",
+      "bytes": 13236,
+      "sha256": "663ed534fb39b7fe2f3731f6acefbbb639386d7e672b98145d57c6355416323b"
+    },
+    {
+      "path": "results/bike-packing.numerical_metrics.csv",
+      "bytes": 183440,
+      "sha256": "9cab4ce3a035f725541a2e352d3eafd9edbb33653d87843043feff36069b5cc4"
+    },
+    {
+      "path": "results/bike-packing.numerical_summary.json",
+      "bytes": 568,
+      "sha256": "ae91a01161e8d259628d5f47f5523acbee131525d07c71de2d424ef16b12b58f"
+    },
+    {
+      "path": "results/bike-packing_capture_validation.json",
+      "bytes": 690,
+      "sha256": "9afc5a8f47be6820665056b5c0c1fef159c91d1dc4409f0629ab003ce13b89cc"
+    },
+    {
+      "path": "results/bike-packing_invalidation_tests.json",
+      "bytes": 1167,
+      "sha256": "6b72ec3cc38c7b51d990a0479739384a5a5c03ca8c8b15bc04104809f8fe5f53"
+    },
+    {
+      "path": "results/bike-packing_performance_environment.json",
+      "bytes": 377,
+      "sha256": "317b704509ed5f73725063f698f1d43759fe112f77ce34b97b9b0021cb0b6e2e"
+    },
+    {
+      "path": "results/bike-packing_performance_raw.csv",
+      "bytes": 62294,
+      "sha256": "916c7f2cc18481ea5e58151c2b645eec446880dd57e68b8e6ee56a0e034208b5"
+    },
+    {
+      "path": "results/cache_behavior_summary.json",
+      "bytes": 3182,
+      "sha256": "4e4640a7eeb7e65329b6695f69885340d97a665cb423df168411444195c80cfe"
+    },
+    {
+      "path": "results/cat_synergy_analysis.json",
+      "bytes": 3832,
+      "sha256": "31d77a7e1b41a0323d6dbacee5b08c21fad371d9932b9d2d8bd61d3da36d74ad"
+    },
+    {
+      "path": "results/deliverable_validation.json",
+      "bytes": 484,
+      "sha256": "fe722a0c70cfb014ee2a6a3b52987555c8593823970ea963439cd1aabf0c13f6"
+    },
+    {
+      "path": "results/drift-straight.cache_events.csv",
+      "bytes": 18631,
+      "sha256": "371bb4d4e29873f6c78658c97b05c78db2019d885c7b24b6f9a5fc1165017efe"
+    },
+    {
+      "path": "results/drift-straight.capture_vs_cpu_r0.csv",
+      "bytes": 10695,
+      "sha256": "0f2b9ad8237e7b7d452c4002e034c8351827fd0097cab52f7877f314e83661d6"
+    },
+    {
+      "path": "results/drift-straight.id_diagnostics.csv",
+      "bytes": 13679,
+      "sha256": "a23e4994de5ec8c18cc63ed6630552dd25f437445c2f1afc4e0a96c2aeee1a1b"
+    },
+    {
+      "path": "results/drift-straight.numerical_metrics.csv",
+      "bytes": 185139,
+      "sha256": "f0f7cb3abcfd405b3fda77e0cdb00fe22f33d6af083c8abdb73b2843d4e4ddfa"
+    },
+    {
+      "path": "results/drift-straight.numerical_summary.json",
+      "bytes": 570,
+      "sha256": "91f87ae188940e0f766383d94a0c9c524789559b964ab09f89d8e4203662bd7d"
+    },
+    {
+      "path": "results/drift-straight_capture_validation.json",
+      "bytes": 692,
+      "sha256": "dd7be6e8ebe52a91b6cb112c63722e10802a2868b1f1b6963c6aa219df3a44bb"
+    },
+    {
+      "path": "results/drift-straight_invalidation_tests.json",
+      "bytes": 1169,
+      "sha256": "f0e969be9050ec981260a48eca35a944e2a7b87345ceca60ebf11ae6215c0233"
+    },
+    {
+      "path": "results/drift-straight_performance_environment.json",
+      "bytes": 377,
+      "sha256": "317b704509ed5f73725063f698f1d43759fe112f77ce34b97b9b0021cb0b6e2e"
+    },
+    {
+      "path": "results/drift-straight_performance_raw.csv",
+      "bytes": 62665,
+      "sha256": "df7dbcf875c22e3bf0e7acee097eaf40f78b0dfec63e4830e11a365ffa699859"
+    },
+    {
+      "path": "results/failures/bike_packing_initial_capture.json",
+      "bytes": 684,
+      "sha256": "b1400c21a0581e53f42c012837d020f35095f6bab8b8fce1aa619e852931e259"
+    },
+    {
+      "path": "results/kvr01_amortization.png",
+      "bytes": 250978,
+      "sha256": "6ac30b4eecf5e135c58e46b71a97df2c8d29183786f5726ee5e3ffdca60c3376"
+    },
+    {
+      "path": "results/kvr01_theoretical_projection.png",
+      "bytes": 125079,
+      "sha256": "ed4629a37cd42bb4627aecf55c17bc69a1dc22148f00e405e1dbb2a6523d36b0"
+    },
+    {
+      "path": "results/numerical_aggregate.json",
+      "bytes": 1184,
+      "sha256": "d37b460640fa94ec0b1a40e22d841c9d21d8723bcd3147768a4a7b04053090ae"
+    },
+    {
+      "path": "results/numerical_worst_by_metric.csv",
+      "bytes": 11320,
+      "sha256": "f01b709799c3c59b2e955a6cc17cdd650b2b4130473c18dfc68889a359eb0c65"
+    },
+    {
+      "path": "results/p0_cumulative_union_by_frame.csv",
+      "bytes": 22662,
+      "sha256": "9921d51ca165aca10bf3d87ebb7408787a39f84eb1837eb87d960ed17cbd5e0a"
+    },
+    {
+      "path": "results/p0_video_union_summary.csv",
+      "bytes": 1006,
+      "sha256": "4d2f924b1f7b6a4ee745d3a0022730f60d73a025ad67afe64aa1519301ef0cab"
+    },
+    {
+      "path": "results/performance_aggregate.json",
+      "bytes": 41242,
+      "sha256": "302cc3a4f3d8d694ecc9d045929a82aa6f4e9c2edfb79d893544e9a97d94651b"
+    },
+    {
+      "path": "results/performance_cumulative_by_n.csv",
+      "bytes": 11617,
+      "sha256": "6776b286041a2e29b5af3d9c97d48b7d604e78e203ae7ea044e98c25ce6573a2"
+    },
+    {
+      "path": "results/performance_failure_history.json",
+      "bytes": 738,
+      "sha256": "c8a384f258132c3990e851566b0e39b3ce9f058e80a6ed78aa6823c214f80f11"
+    },
+    {
+      "path": "results/performance_paired_rounds.csv",
+      "bytes": 4883,
+      "sha256": "609a350581ef001df8b03a018cb298787ba2702d14e122361fedce9053f8f381"
+    },
+    {
+      "path": "results/performance_preflight.json",
+      "bytes": 404,
+      "sha256": "630abe69c358fd08da33d065c9a9b0dc01cba59b2a0605785ebc4873a0edffec"
+    },
+    {
+      "path": "results/performance_run_summary.csv",
+      "bytes": 4948,
+      "sha256": "f23b883a67b0db77cc58b298612502b1a6fa3008636b84fd0279cbf23e2b45b7"
+    },
+    {
+      "path": "results/sample_selection.json",
+      "bytes": 7857,
+      "sha256": "af00a9606b307fb68a9f94d80dd7d6b788cc506ee6c30a3ec2b4ab0f07ec0bab"
+    },
+    {
+      "path": "results/theoretical_condition_projection_by_n.csv",
+      "bytes": 14364,
+      "sha256": "5f59e8dbb75c6aa4845399d1f64d9664d72f8c7328b9c9754ccf63bae69461a7"
+    },
+    {
+      "path": "src/analyze_results.py",
+      "bytes": 18875,
+      "sha256": "39186a03b73218420130d9177ad252bd268908ac6ead99ac2bb8314dabfd7da6"
+    },
+    {
+      "path": "src/analyze_union.py",
+      "bytes": 7844,
+      "sha256": "209b0b897128cc93ba9b8f5a0b740d8bb3e53e961e11d97ec7051a1222af49c3"
+    },
+    {
+      "path": "src/build_manifest.py",
+      "bytes": 1128,
+      "sha256": "e4164b4b29c03bf2875b1a16ecfe4efb5bb7699f47e55d4e86954cf9ce01fb11"
+    },
+    {
+      "path": "src/capture_val.py",
+      "bytes": 10353,
+      "sha256": "09702cbce9a4026b8834275a1739b296176fd1669d4431cec1a641623500e22d"
+    },
+    {
+      "path": "src/plot_results.py",
+      "bytes": 4049,
+      "sha256": "0f1ae2dab3de2e0630c89521b69929d932ce1ac61f3471b9457e21b7a74186cd"
+    },
+    {
+      "path": "src/run_replay.py",
+      "bytes": 36578,
+      "sha256": "f9422fc011e17447bc02fb03b6115ed5a7d0fee4eafad56f657300d9f525a4d5"
+    },
+    {
+      "path": "src/validate_results.py",
+      "bytes": 5087,
+      "sha256": "8b4850768ca4c571210f35f064f8d9317b656a5b51b5a2c2f36fe91e9fe7c9a7"
+    }
+  ],
+  "raw_tensors_models_dataset_predictions_or_credentials_included": false
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "kvr01-performance-failure-history/v1",
+  "failed_attempt": {
+    "stage": "first formal frame before the first timing row was appended",
+    "error": "RuntimeError: GetProcessMemoryInfo failed",
+    "cause": "Windows ctypes handle and function signatures were not declared",
+    "usable_formal_samples": 0,
+    "numerical_results_changed": false
+  },
+  "correction": {
+    "GetCurrentProcess_restype": "ctypes.c_void_p",
+    "GetProcessMemoryInfo_argtypes": "[ctypes.c_void_p, ctypes.c_void_p, ctypes.c_ulong]",
+    "GetProcessMemoryInfo_restype": "ctypes.c_int",
+    "standalone_smoke_status": "PASS",
+    "action": "rerun the complete three-round protocol; no partial failed timing rows retained as formal samples"
+  }
+}
