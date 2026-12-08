@@ -1,0 +1,35 @@
+{
+  "python": "3.12.16 (main, Dec  1 2026, 16:01:46) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.11.0+cu128",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "torch_threads": 4,
+  "interop_threads": 1,
+  "float32_matmul_precision": "highest",
+  "mkldnn": true,
+  "cuda_used_for_replay_or_performance": false,
+  "mkl_available": true,
+  "mkldnn_available": true,
+  "system_before_sequence": {
+    "unix_time": 1796721213.520252,
+    "cpu_temperature": "UNKNOWN",
+    "memory_load_percent": 67,
+    "virtual_memory_bytes": 33736347648,
+    "virtual_memory_available_bytes": 10880962560,
+    "cpu_percent": 13,
+    "cpu_frequency_mhz": 2700,
+    "logical_cpu_count": 24
+  },
+  "system_after_sequence": {
+    "unix_time": 1796721354.269029,
+    "cpu_temperature": "UNKNOWN",
+    "memory_load_percent": 65,
+    "virtual_memory_bytes": 33736347648,
+    "virtual_memory_available_bytes": 11578372096,
+    "cpu_percent": 9,
+    "cpu_frequency_mhz": 2700,
+    "logical_cpu_count": 24
+  },
+  "physical_memory_or_cache_traffic": "UNKNOWN",
+  "timing_coordination": "Preflight rejects concurrent Python experiments; no Mate 80 use"
+}

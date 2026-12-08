@@ -1,0 +1,181 @@
+{
+  "schema": "kvr01-sample-selection/v1",
+  "status": "PASS",
+  "frozen_before_performance": true,
+  "rule": "Object 1, F7-F17, four layers. Rank six CAT-00 videos by mean cumulative union ratio at N=11; choose minimum and maximum. Ties: mean post-first-frame hit rate, then video name. Topology is reported, not used for performance-based selection.",
+  "selected": [
+    {
+      "sequence": "bike-packing",
+      "object_id": 1,
+      "mean_union_ratio_N11": 0.58984375,
+      "min_layer_union_ratio_N11": 0.5390625,
+      "max_layer_union_ratio_N11": 0.671875,
+      "mean_new_blocks_after_first_per_event": 2.3,
+      "mean_cache_hit_rate_after_first": 0.98203125,
+      "mean_largest4_share_N11": 0.763671875,
+      "mean_row_runs_N11": 41,
+      "mean_full_sequence_union_ratio": 0.78125,
+      "r4_total_N11_GFLOPs": 0.853540864,
+      "r0_total_N11_GFLOPs": 8.858370048000001
+    },
+    {
+      "sequence": "drift-straight",
+      "object_id": 1,
+      "mean_union_ratio_N11": 0.6904296875,
+      "min_layer_union_ratio_N11": 0.546875,
+      "max_layer_union_ratio_N11": 0.828125,
+      "mean_new_blocks_after_first_per_event": 4.875,
+      "mean_cache_hit_rate_after_first": 0.9619140625,
+      "mean_largest4_share_N11": 0.767578125,
+      "mean_row_runs_N11": 41.25,
+      "mean_full_sequence_union_ratio": 0.79296875,
+      "r4_total_N11_GFLOPs": 0.907542528,
+      "r0_total_N11_GFLOPs": 8.858370048000001
+    }
+  ],
+  "all_videos": [
+    {
+      "sequence": "dog",
+      "object_id": 1,
+      "mean_union_ratio_N11": 0.6484375,
+      "min_layer_union_ratio_N11": 0.51953125,
+      "max_layer_union_ratio_N11": 0.859375,
+      "mean_new_blocks_after_first_per_event": 3.8,
+      "mean_cache_hit_rate_after_first": 0.9703125,
+      "mean_largest4_share_N11": 0.830078125,
+      "mean_row_runs_N11": 36.25,
+      "mean_full_sequence_union_ratio": 0.77734375,
+      "r4_total_N11_GFLOPs": 0.8849981440000001,
+      "r0_total_N11_GFLOPs": 8.858370048000001
+    },
+    {
+      "sequence": "bike-packing",
+      "object_id": 1,
+      "mean_union_ratio_N11": 0.58984375,
+      "min_layer_union_ratio_N11": 0.5390625,
+      "max_layer_union_ratio_N11": 0.671875,
+      "mean_new_blocks_after_first_per_event": 2.3,
+      "mean_cache_hit_rate_after_first": 0.98203125,
+      "mean_largest4_share_N11": 0.763671875,
+      "mean_row_runs_N11": 41,
+      "mean_full_sequence_union_ratio": 0.78125,
+      "r4_total_N11_GFLOPs": 0.853540864,
+      "r0_total_N11_GFLOPs": 8.858370048000001
+    },
+    {
+      "sequence": "drift-straight",
+      "object_id": 1,
+      "mean_union_ratio_N11": 0.6904296875,
+      "min_layer_union_ratio_N11": 0.546875,
+      "max_layer_union_ratio_N11": 0.828125,
+      "mean_new_blocks_after_first_per_event": 4.875,
+      "mean_cache_hit_rate_after_first": 0.9619140625,
+      "mean_largest4_share_N11": 0.767578125,
+      "mean_row_runs_N11": 41.25,
+      "mean_full_sequence_union_ratio": 0.79296875,
+      "r4_total_N11_GFLOPs": 0.907542528,
+      "r0_total_N11_GFLOPs": 8.858370048000001
+    },
+    {
+      "sequence": "kite-surf",
+      "object_id": 1,
+      "mean_union_ratio_N11": 0.6318359375,
+      "min_layer_union_ratio_N11": 0.52734375,
+      "max_layer_union_ratio_N11": 0.7734375,
+      "mean_new_blocks_after_first_per_event": 3.375,
+      "mean_cache_hit_rate_after_first": 0.9736328125,
+      "mean_largest4_share_N11": 0.798828125,
+      "mean_row_runs_N11": 41.75,
+      "mean_full_sequence_union_ratio": 0.708984375,
+      "r4_total_N11_GFLOPs": 0.8760852480000001,
+      "r0_total_N11_GFLOPs": 8.858370048000001
+    },
+    {
+      "sequence": "goat",
+      "object_id": 1,
+      "mean_union_ratio_N11": 0.669921875,
+      "min_layer_union_ratio_N11": 0.5390625,
+      "max_layer_union_ratio_N11": 0.86328125,
+      "mean_new_blocks_after_first_per_event": 4.35,
+      "mean_cache_hit_rate_after_first": 0.966015625,
+      "mean_largest4_share_N11": 0.80859375,
+      "mean_row_runs_N11": 40,
+      "mean_full_sequence_union_ratio": 0.810546875,
+      "r4_total_N11_GFLOPs": 0.8965324800000001,
+      "r0_total_N11_GFLOPs": 8.858370048000001
+    },
+    {
+      "sequence": "soapbox",
+      "object_id": 1,
+      "mean_union_ratio_N11": 0.6337890625,
+      "min_layer_union_ratio_N11": 0.53125,
+      "max_layer_union_ratio_N11": 0.7578125,
+      "mean_new_blocks_after_first_per_event": 3.425,
+      "mean_cache_hit_rate_after_first": 0.9732421875,
+      "mean_largest4_share_N11": 0.76953125,
+      "mean_row_runs_N11": 43,
+      "mean_full_sequence_union_ratio": 0.7744140625,
+      "r4_total_N11_GFLOPs": 0.8771338240000001,
+      "r0_total_N11_GFLOPs": 8.858370048000001
+    }
+  ],
+  "provenance": [
+    {
+      "sequence": "dog",
+      "source_config": "Phase-B PC PyTorch U50-S64 P0; repeated compact K projection; not complete SCMA P1+B2 evidence",
+      "source_commit": "0da23b3c886de4014e0b6e1ada7734b9c429d5b4",
+      "cat00_commit": "ef3b0755dd73475fe58a8f9646f7cbaa2aaedf7a",
+      "selection_events_sha256": "6b60dbae5f2377c2c00de946ed9428afa11d11bff69d701282ca61ea4ccaa274",
+      "task_sha256": "574bc2647b08cf920b8f9fdad3201fbde8b98b3af567cd2b55a6e406d8309e27",
+      "frame_count": 60
+    },
+    {
+      "sequence": "bike-packing",
+      "source_config": "Phase-B PC PyTorch U50-S64 P0; repeated compact K projection; not complete SCMA P1+B2 evidence",
+      "source_commit": "0da23b3c886de4014e0b6e1ada7734b9c429d5b4",
+      "cat00_commit": "ef3b0755dd73475fe58a8f9646f7cbaa2aaedf7a",
+      "selection_events_sha256": "c5c004868de7f7fdc468709f5b85f72dcb5b636dd2e7dfd22b793f56347cf1ea",
+      "task_sha256": "538d65d9ffd8b3713c62a43c80d6ae3b86199ec59bc3166ac0000f5fc42964de",
+      "frame_count": 69
+    },
+    {
+      "sequence": "drift-straight",
+      "source_config": "Phase-B PC PyTorch U50-S64 P0; repeated compact K projection; not complete SCMA P1+B2 evidence",
+      "source_commit": "0da23b3c886de4014e0b6e1ada7734b9c429d5b4",
+      "cat00_commit": "ef3b0755dd73475fe58a8f9646f7cbaa2aaedf7a",
+      "selection_events_sha256": "e17904aa18d3f97cc8bd8fc8ae83215ab0d0d2762196243e40f69d872ecac161",
+      "task_sha256": "146c680a0a2d30d9c54e037da5635651bd3fed1614ef81bbe01a3ac3a4685915",
+      "frame_count": 50
+    },
+    {
+      "sequence": "kite-surf",
+      "source_config": "Phase-B PC PyTorch U50-S64 P0; repeated compact K projection; not complete SCMA P1+B2 evidence",
+      "source_commit": "0da23b3c886de4014e0b6e1ada7734b9c429d5b4",
+      "cat00_commit": "ef3b0755dd73475fe58a8f9646f7cbaa2aaedf7a",
+      "selection_events_sha256": "8dcb869e01c546cb4e50bc9d1aded13845c8d7a6a995f634dd5979dc7f014ae6",
+      "task_sha256": "8c34a0351a70762116733c49591eb59f6639a0dfe6b787007b447f68ded66439",
+      "frame_count": 50
+    },
+    {
+      "sequence": "goat",
+      "source_config": "Phase-B PC PyTorch U50-S64 P0; repeated compact K projection; not complete SCMA P1+B2 evidence",
+      "source_commit": "0da23b3c886de4014e0b6e1ada7734b9c429d5b4",
+      "cat00_commit": "ef3b0755dd73475fe58a8f9646f7cbaa2aaedf7a",
+      "selection_events_sha256": "f0e4d02a4d475d115e27701a9ca83ff1f5ec4dfac1f544c71066fe14d50cbd92",
+      "task_sha256": "789f736efda1742e24a18e75fe62cf7652a80a7d7405c8cf938099fd95223bb8",
+      "frame_count": 90
+    },
+    {
+      "sequence": "soapbox",
+      "source_config": "Phase-B PC PyTorch U50-S64 P0; repeated compact K projection; not complete SCMA P1+B2 evidence",
+      "source_commit": "0da23b3c886de4014e0b6e1ada7734b9c429d5b4",
+      "cat00_commit": "ef3b0755dd73475fe58a8f9646f7cbaa2aaedf7a",
+      "selection_events_sha256": "ce13b4e10cc05346c51b6569150ed102db3909134ab8dfd75a610e9eaf49f728",
+      "task_sha256": "562df8a5654d737982b5225cfb137535a6a03860258ea2d648a168fbe9773ac3",
+      "frame_count": 99
+    }
+  ],
+  "p0_not_actual_scma_online_ids": true,
+  "performance_results_used_for_selection": false,
+  "future_ground_truth_used": false
+}

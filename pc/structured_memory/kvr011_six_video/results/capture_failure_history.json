@@ -1,0 +1,18 @@
+{
+  "schema": "kvr011-capture-failure-history/v1",
+  "failures": [
+    {
+      "run_id": "dog-failed-hook-args-shadowing",
+      "sequence": "dog",
+      "stage": "F7 first cross-attention post-hook",
+      "error": "AttributeError: tuple object has no attribute sequence",
+      "cause": "The hook argument named args shadowed the parsed command-line namespace used by the new SMR diagnostic row.",
+      "formal_performance_samples_produced": 0,
+      "accepted_capture_manifest_produced": false,
+      "disposition": "Partial private assets retained under artifacts/_failed/dog_hook_args_shadowing; no tensor or event reused in the replacement Run.",
+      "correction": "Rename the hook parameter to hook_args and execute a fresh independent causal capture."
+    }
+  ],
+  "negative_results_preserved": true,
+  "failed_and_accepted_runs_mixed": false
+}

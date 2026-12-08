@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "sequence": "drift-straight",
+  "effective_replay_frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "condition_version": "de558d3226dec82d94a0e35e768420b0fb34c0b4265be2478dfecc877826cac5",
+  "condition_inputs_byte_equal_across_frames": true,
+  "f00_raw_ma_input_available": false,
+  "condition_source": "F7 effective F0-derived condition region; original causal capture reports condition bank unmodified",
+  "original_capture_manifest_sha256": "5fa654da6103054bc4af1f3d6b4c7393db25c1a4f98e785c604c583e9c6704fd",
+  "original_manifest_frames_list_includes_empty_f00_directory": true,
+  "raw_assets_published": false
+}

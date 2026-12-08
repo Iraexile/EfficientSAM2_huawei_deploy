@@ -1,0 +1,28 @@
+{
+  "schema": "kvr011-analysis-summary/v1",
+  "videos": [
+    "dog",
+    "bike-packing",
+    "drift-straight",
+    "kite-surf",
+    "goat",
+    "soapbox"
+  ],
+  "old_videos_preserved": [
+    "bike-packing",
+    "drift-straight"
+  ],
+  "new_videos": [
+    "dog",
+    "kite-surf",
+    "goat",
+    "soapbox"
+  ],
+  "numerical_status": "PASS",
+  "smr_status": "PASS",
+  "performance_status": "PASS",
+  "performance_raw_rows": 990,
+  "causal_closed_loop_quality_claim": false,
+  "mobile_or_cat_performance_claim": false,
+  "raw_tensors_models_dataset_predictions_published": false
+}

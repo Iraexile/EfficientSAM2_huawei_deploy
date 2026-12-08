@@ -1,0 +1,64 @@
+{
+  "schema": "kvr01-cache-invalidation/v1",
+  "sequence": "goat",
+  "status": "PASS",
+  "tests": [
+    {
+      "field": "object",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "field": "layer",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "field": "condition_version",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "field": "k_weight",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "field": "v_weight",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "field": "rope",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "field": "dtype",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "field": "layout",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "field": "generation",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "field": "dynamic_tail_only_update",
+      "rejected": false,
+      "pass": true
+    },
+    {
+      "field": "explicit_invalid_state",
+      "rejected": true,
+      "pass": true
+    }
+  ],
+  "condition_key_includes_both_k_and_v_weights": true,
+  "dynamic_tail_does_not_change_condition_version": true
+}

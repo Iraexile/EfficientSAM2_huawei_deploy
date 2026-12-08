@@ -1,0 +1,28 @@
+{
+  "schema": "kvr01-numerical-summary/v1",
+  "sequence": "kite-surf",
+  "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "status": "PASS",
+  "variant_metric_checks": 1916,
+  "all_variant_metrics_within_existing_tolerance": true,
+  "all_variant_ids_exact": true,
+  "captured_p1_cpu_r0_metrics_within_tolerance": true,
+  "captured_p1_cpu_r0_ids_exact": 44,
+  "captured_p1_id_comparisons": 44,
+  "atol": 0.0001,
+  "rtol": 0.0001,
+  "raw_tensors_published": false,
+  "causal_quality_or_closed_loop_claim": false
+}

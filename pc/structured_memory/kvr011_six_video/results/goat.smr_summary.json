@@ -1,0 +1,30 @@
+{
+  "schema": "kvr011-recent-smr-summary/v1",
+  "sequence": "goat",
+  "status": "PASS",
+  "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "same_backend_comparisons": 176,
+  "same_backend_exact_order": 176,
+  "same_backend_exact_set": 176,
+  "same_backend_mass_violations": 0,
+  "cross_backend_comparisons": 44,
+  "cross_backend_exact_order": 43,
+  "cross_backend_exact_set": 44,
+  "cross_backend_is_not_same_backend_gate": true,
+  "minimum_boundary_gap_same_backend": 5.2386894822120667e-08,
+  "raw_recent_scores_saved": false,
+  "atol": 0.0001,
+  "rtol": 0.0001
+}

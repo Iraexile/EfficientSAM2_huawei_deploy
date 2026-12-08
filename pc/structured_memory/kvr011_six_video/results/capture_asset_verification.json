@@ -1,0 +1,74 @@
+{
+  "schema": "kvr011-capture-readback/v1",
+  "status": "PASS",
+  "sequences": {
+    "dog": {
+      "status": "PASS",
+      "object_id": 1,
+      "actual_first_frame_object_ids": [
+        1
+      ],
+      "npy_files_sha256_verified": 319,
+      "npy_bytes_sha256_verified": 489265280,
+      "selection_events": 44,
+      "p0_p1_exact": 44,
+      "recent_smr_fifo_set_exact": 44,
+      "recent_scores_and_v_hashes": 88,
+      "large_recent_tensors_saved": false,
+      "capture_manifest_sha256": "bc69bfa97358342dd517e165b215a5bb8638a811dce3821369b01e83df97c6a5",
+      "raw_assets_published": false
+    },
+    "kite-surf": {
+      "status": "PASS",
+      "object_id": 1,
+      "actual_first_frame_object_ids": [
+        1,
+        2,
+        3
+      ],
+      "npy_files_sha256_verified": 319,
+      "npy_bytes_sha256_verified": 489265280,
+      "selection_events": 44,
+      "p0_p1_exact": 44,
+      "recent_smr_fifo_set_exact": 44,
+      "recent_scores_and_v_hashes": 88,
+      "large_recent_tensors_saved": false,
+      "capture_manifest_sha256": "eb212c1da05764b987c272d1bb606541baae0e951e422663b151e08ac4b4ab42",
+      "raw_assets_published": false
+    },
+    "goat": {
+      "status": "PASS",
+      "object_id": 1,
+      "actual_first_frame_object_ids": [
+        1
+      ],
+      "npy_files_sha256_verified": 319,
+      "npy_bytes_sha256_verified": 489265280,
+      "selection_events": 44,
+      "p0_p1_exact": 44,
+      "recent_smr_fifo_set_exact": 44,
+      "recent_scores_and_v_hashes": 88,
+      "large_recent_tensors_saved": false,
+      "capture_manifest_sha256": "555ad20b7329f5c8cca8542212a63b1e4c8e547ad459cf8305e2bc38f62454f3",
+      "raw_assets_published": false
+    },
+    "soapbox": {
+      "status": "PASS",
+      "object_id": 1,
+      "actual_first_frame_object_ids": [
+        1,
+        2,
+        3
+      ],
+      "npy_files_sha256_verified": 319,
+      "npy_bytes_sha256_verified": 489265280,
+      "selection_events": 44,
+      "p0_p1_exact": 44,
+      "recent_smr_fifo_set_exact": 44,
+      "recent_scores_and_v_hashes": 88,
+      "large_recent_tensors_saved": false,
+      "capture_manifest_sha256": "fe757214f30de03decd2b3a291daf1d0effa6530b2531b7f0a584991143c1f28",
+      "raw_assets_published": false
+    }
+  }
+}

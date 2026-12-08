@@ -1,0 +1,31 @@
+{
+  "schema": "kvr011-fixed-inputs/v1",
+  "issue": 18,
+  "kvr01": {
+    "remote_commit": "300ff1a922b0216fd6fe70779713bac856a8e6c7",
+    "parent_commit": "30c52f836c8e7267fca55d06081ff9773716f0f2",
+    "tree": "7098c1e46fa862c2db4cceb96c9901291139eb8e",
+    "report_path": "pc/structured_memory/kvr01_pc_reuse/KVR01_REPORT.md",
+    "report_sha256": "597f1256b08741f9eb6905340a69dfebe99c450f86c6e2daff6ef9a3c501779a",
+    "remote_identity_and_report_bytes_independently_read_back": true,
+    "local_equivalent_commit": "123bd8b10d121303ab0394c3cf5d0c85f3b9eb97",
+    "local_parent_and_tree_equal_to_remote": true,
+    "local_and_remote_commit_sha_are_not_claimed_identical": true
+  },
+  "cat00_commit": "ef3b0755dd73475fe58a8f9646f7cbaa2aaedf7a",
+  "videos": ["dog", "bike-packing", "drift-straight", "kite-surf", "goat", "soapbox"],
+  "object_id": 1,
+  "frames": [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+  "old_batch": ["bike-packing", "drift-straight"],
+  "new_batch": ["dog", "kite-surf", "goat", "soapbox"],
+  "new_capture_requirements": {
+    "independent_causal_run_per_video": true,
+    "first_frame_ground_truth_only": true,
+    "events_per_video": 44,
+    "p0_p1_exact_block_id_comparisons_per_video": 44,
+    "recent_smr_fifo_set_comparisons_per_video": 44,
+    "large_recent_tensors_saved": false,
+    "mixed_runs": false
+  },
+  "algorithm": "U50-S64-P1 Replay; R0-R4 only; no B2/CAT/native/mobile/E2E claim"
+}

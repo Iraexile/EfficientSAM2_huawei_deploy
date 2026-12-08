@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "sequence": "kite-surf",
+  "effective_replay_frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "condition_version": "7d31f0ccbb1adaae0ecfacb173c7854856df0f6233e2f0ac02effdadc077c914",
+  "condition_inputs_byte_equal_across_frames": true,
+  "f00_raw_ma_input_available": false,
+  "condition_source": "F7 effective F0-derived condition region; original causal capture reports condition bank unmodified",
+  "original_capture_manifest_sha256": "eb212c1da05764b987c272d1bb606541baae0e951e422663b151e08ac4b4ab42",
+  "original_manifest_frames_list_includes_empty_f00_directory": true,
+  "raw_assets_published": false
+}

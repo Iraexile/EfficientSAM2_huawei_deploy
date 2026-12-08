@@ -1,0 +1,26 @@
+{
+  "schema": "kvr011-deliverable-validation/v1",
+  "status": "PASS",
+  "numerical_metric_checks": 11496,
+  "numerical_violations": 0,
+  "nonfinite": 0,
+  "dynamic_block_id_comparisons": 1056,
+  "captured_p1_block_id_comparisons": 264,
+  "new_same_backend_smr_comparisons": 704,
+  "old_smr_status": "MISSING",
+  "performance_raw_rows": 990,
+  "paired_rounds_per_variant_per_sequence": 3,
+  "videos": [
+    "dog",
+    "bike-packing",
+    "drift-straight",
+    "kite-surf",
+    "goat",
+    "soapbox"
+  ],
+  "old_result_copies_byte_equal": true,
+  "private_tensor_model_dataset_or_credential_files": [],
+  "absolute_local_path_or_token_patterns": [],
+  "causal_closed_loop_quality_claim": false,
+  "mobile_or_cat_performance_claim": false
+}
