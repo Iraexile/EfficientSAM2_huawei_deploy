@@ -1,0 +1,41 @@
+{
+  "repo_id": 1470223827,
+  "protocol_commit": "7cb657f255f51423e608fca3f0fa49d08f4b9202",
+  "bootstrap": "verified",
+  "recover": "partial",
+  "recover_error": "FORBIDDEN: /repos/Iraexile/EfficientSAM2_huawei_deploy/issues/9/comments",
+  "executable": false,
+  "formal_result": false,
+  "sources": [
+    {
+      "commit": "983d0b77084267391f333430d119769f19ee452a",
+      "path": "pc/structured_memory/cat02a/CAT02A_RESEARCH_REPORT.md",
+      "sha256": "dc0d39c0e2a3c1d813f657988bafd26e83da230e00a066c060ce3db096206d1d",
+      "source": "fixed local Git blob; CAT02A report additionally fetched through GitHub connector"
+    },
+    {
+      "commit": "983d0b77084267391f333430d119769f19ee452a",
+      "path": "pc/structured_memory/cat02a/CAT02B_EXPERIMENT_PROPOSAL.md",
+      "sha256": "94e9c024c934edf3c382df34b6a5183fcae3ad5dc62623aba68369d4e941688a",
+      "source": "fixed local Git blob; CAT02A report additionally fetched through GitHub connector"
+    },
+    {
+      "commit": "7c21e3f48254ace07c2ecd93421335247fc52bbd",
+      "path": "pc/structured_memory/cat01/CAT01_REPORT.md",
+      "sha256": "37420eee83e589377de34a58330eacbf34f3cc02a0d49ea51f517de4c1510fed",
+      "source": "fixed local Git blob; CAT02A report additionally fetched through GitHub connector"
+    },
+    {
+      "commit": "ef3b0755dd73475fe58a8f9646f7cbaa2aaedf7a",
+      "path": "pc/structured_memory/cat00/CAT00_REPORT.md",
+      "sha256": "aa29072792e88a2c1651fc8f76b70639970819abc9483f019c0521da866dede2",
+      "source": "fixed local Git blob; CAT02A report additionally fetched through GitHub connector"
+    }
+  ],
+  "additional_remote_read": {
+    "commit": "019639c7a761c401744405da93b1cbc85a312905",
+    "path": "pc/structured_memory/kvr011_six_video/KVR011_REPORT.md",
+    "expected_sha256": "aa46a902e2f28c9e69c3537f08954440f0e9cadf39eeb3ee5f50b58211f3fb40",
+    "status": "content read through GitHub connector; raw hash not independently recalculated in this run"
+  }
+}

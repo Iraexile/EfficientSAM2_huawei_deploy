@@ -1,0 +1,88 @@
+{
+  "status": "PARTIAL",
+  "base_commit": "983d0b77084267391f333430d119769f19ee452a",
+  "runs": [
+    {
+      "name": "phase1",
+      "planner": "plans.py",
+      "kernel": "attention",
+      "bq": 16,
+      "warps": 4,
+      "cap": 32,
+      "cases": 1,
+      "rows": 64
+    },
+    {
+      "name": "phase2_probe",
+      "planner": "calibration/planner_before_prefix.cpp",
+      "kernel": "attention_chunkd",
+      "bq": 16,
+      "warps": 4,
+      "cap": 32,
+      "cases": 1,
+      "rows": 64
+    },
+    {
+      "name": "phase2",
+      "planner": "calibration/planner_before_prefix.cpp",
+      "kernel": "attention_chunkd",
+      "bq": 16,
+      "warps": 4,
+      "cap": 32,
+      "cases": 6,
+      "rows": 384
+    },
+    {
+      "name": "calibration",
+      "planner": "calibration/planner_before_prefix.cpp",
+      "kernel": "attention_chunkd",
+      "cases": 1,
+      "configurations": 15,
+      "note": "Single-wave proxy is not hardware utilization; empirical training choice."
+    },
+    {
+      "name": "phase3",
+      "planner": "calibration/planner_before_prefix.cpp (old DLL)",
+      "kernel": "attention_chunkd",
+      "cases": 6,
+      "rows": 384,
+      "note": "Prefix compilation failed; old DLL ran. NOT evidence of prefix planner cost."
+    },
+    {
+      "name": "phase3_prefix",
+      "planner": "snapshots/planner_prefix.cpp",
+      "kernel": "attention_chunkd",
+      "cases": 6,
+      "rows": 384
+    },
+    {
+      "name": "topology_controls",
+      "planner": "snapshots/planner_prefix.cpp",
+      "kernel": "attention_chunkd",
+      "cases": 1,
+      "rows": 512,
+      "note": "Blocked topology/layout order, followed by interleaved correction."
+    },
+    {
+      "name": "interleaved",
+      "planner": "planner.cpp",
+      "kernel": "attention_chunkd",
+      "cases": 1,
+      "rows": 240,
+      "rounds": 12,
+      "note": "20 combinations interleaved each round. Equivalent geometry plans checked on 74 sets."
+    }
+  ],
+  "failures": [
+    "--target Triton install was outside sysconfig platlib; explicit CC/CUDA_PATH fixed detection.",
+    "139520 B shared memory exceeded 101376 B; pipeline stages reduced to one.",
+    "Literal backslash-n in prefix source failed compile; old DLL used in phase3; fixed with compile-exit guard."
+  ],
+  "limitations": [
+    "Not every historical runner revision was committed at run time. Current flags reproduce algorithmic paths; exact timing instrumentation differs across batches as described in report.",
+    "No external independent reviewer, measured cache/DRAM/occupancy counters, or device experiments."
+  ],
+  "formal_result": false,
+  "formal_state": "unchanged",
+  "executable": false
+}

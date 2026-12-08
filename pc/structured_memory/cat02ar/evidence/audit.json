@@ -1,0 +1,192 @@
+{
+  "oracle": [
+    {
+      "case": "dog_f00022_o1_l0",
+      "splits": 2,
+      "alpha": 1.0,
+      "beta": 0.0,
+      "oracle": 3624.0,
+      "greedy": 3624.0,
+      "padding_tokens": 4
+    },
+    {
+      "case": "dog_f00022_o1_l0",
+      "splits": 8,
+      "alpha": 1.0,
+      "beta": 0.0,
+      "oracle": 920.0,
+      "greedy": 920.0,
+      "padding_tokens": 132
+    },
+    {
+      "case": "dog_f00022_o1_l0",
+      "splits": 16,
+      "alpha": 1.0,
+      "beta": 0.0,
+      "oracle": 472.0,
+      "greedy": 472.0,
+      "padding_tokens": 260
+    },
+    {
+      "case": "dog_f00022_o1_l0",
+      "splits": 2,
+      "alpha": 1.0,
+      "beta": 64.0,
+      "oracle": 8296.0,
+      "greedy": 8296.0,
+      "padding_tokens": 4
+    },
+    {
+      "case": "dog_f00022_o1_l0",
+      "splits": 8,
+      "alpha": 1.0,
+      "beta": 64.0,
+      "oracle": 2136.0,
+      "greedy": 2136.0,
+      "padding_tokens": 132
+    },
+    {
+      "case": "dog_f00022_o1_l0",
+      "splits": 16,
+      "alpha": 1.0,
+      "beta": 64.0,
+      "oracle": 1112.0,
+      "greedy": 1112.0,
+      "padding_tokens": 196
+    },
+    {
+      "case": "drift-straight_f00038_o1_l3",
+      "splits": 2,
+      "alpha": 1.0,
+      "beta": 0.0,
+      "oracle": 3624.0,
+      "greedy": 3624.0,
+      "padding_tokens": 4
+    },
+    {
+      "case": "drift-straight_f00038_o1_l3",
+      "splits": 8,
+      "alpha": 1.0,
+      "beta": 0.0,
+      "oracle": 920.0,
+      "greedy": 920.0,
+      "padding_tokens": 132
+    },
+    {
+      "case": "drift-straight_f00038_o1_l3",
+      "splits": 16,
+      "alpha": 1.0,
+      "beta": 0.0,
+      "oracle": 472.0,
+      "greedy": 472.0,
+      "padding_tokens": 260
+    },
+    {
+      "case": "drift-straight_f00038_o1_l3",
+      "splits": 2,
+      "alpha": 1.0,
+      "beta": 64.0,
+      "oracle": 8296.0,
+      "greedy": 8296.0,
+      "padding_tokens": 4
+    },
+    {
+      "case": "drift-straight_f00038_o1_l3",
+      "splits": 8,
+      "alpha": 1.0,
+      "beta": 64.0,
+      "oracle": 2136.0,
+      "greedy": 2136.0,
+      "padding_tokens": 132
+    },
+    {
+      "case": "drift-straight_f00038_o1_l3",
+      "splits": 16,
+      "alpha": 1.0,
+      "beta": 64.0,
+      "oracle": 1112.0,
+      "greedy": 1112.0,
+      "padding_tokens": 228
+    },
+    {
+      "case": "soapbox_f00075_o1_l3",
+      "splits": 2,
+      "alpha": 1.0,
+      "beta": 0.0,
+      "oracle": 3624.0,
+      "greedy": 3624.0,
+      "padding_tokens": 4
+    },
+    {
+      "case": "soapbox_f00075_o1_l3",
+      "splits": 8,
+      "alpha": 1.0,
+      "beta": 0.0,
+      "oracle": 920.0,
+      "greedy": 920.0,
+      "padding_tokens": 132
+    },
+    {
+      "case": "soapbox_f00075_o1_l3",
+      "splits": 16,
+      "alpha": 1.0,
+      "beta": 0.0,
+      "oracle": 472.0,
+      "greedy": 472.0,
+      "padding_tokens": 260
+    },
+    {
+      "case": "soapbox_f00075_o1_l3",
+      "splits": 2,
+      "alpha": 1.0,
+      "beta": 64.0,
+      "oracle": 8296.0,
+      "greedy": 8296.0,
+      "padding_tokens": 4
+    },
+    {
+      "case": "soapbox_f00075_o1_l3",
+      "splits": 8,
+      "alpha": 1.0,
+      "beta": 64.0,
+      "oracle": 2120.0,
+      "greedy": 2120.0,
+      "padding_tokens": 4
+    },
+    {
+      "case": "soapbox_f00075_o1_l3",
+      "splits": 16,
+      "alpha": 1.0,
+      "beta": 64.0,
+      "oracle": 1112.0,
+      "greedy": 1112.0,
+      "padding_tokens": 228
+    }
+  ],
+  "numerical_comparisons": 276,
+  "numerical_max": {
+    "abs": 2.6673078536987305e-06,
+    "normalized": 1.653903093031624e-06,
+    "raw_abs": 3.0517578125e-05,
+    "rank_diff": 0,
+    "set_diff": 0
+  },
+  "raw_timing_rows": {
+    "interleaved": 240,
+    "phase1": 64,
+    "phase2": 384,
+    "phase2_probe": 64,
+    "phase3": 384,
+    "phase3_prefix": 384,
+    "topology_controls": 512
+  },
+  "total_timing_rows": 2032,
+  "model_predicted_to_measured_ratio": [
+    0.6239299500164199,
+    1.7745030520468403
+  ],
+  "effective_qk_pv_flops": 30316429312,
+  "recent_bytes": 67108864,
+  "partial_bytes_per_split": 4210688,
+  "required_original_v2_report_sha256": "dc0d39c0e2a3c1d813f657988bafd26e83da230e00a066c060ce3db096206d1d"
+}

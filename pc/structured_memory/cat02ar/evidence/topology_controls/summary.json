@@ -1,0 +1,1874 @@
+{
+  "kite-surf_f00019_o1_l1_rectangle_spatial": {
+    "flat": {
+      "total_ms": 5.81815,
+      "plan_ms": 0.1661,
+      "gpu_ms": 5.510751962661743,
+      "attention_ms": 5.319311857223511,
+      "merge_projection_ms": 0.19755200296640396,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -1.7410500000000002,
+        "min": -2.5604,
+        "max": -1.5103,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.027000000000000135,
+        "min": -0.16300000000000026,
+        "max": 0.3799999999999999,
+        "positive": 3,
+        "n": 8
+      }
+    },
+    "dense": {
+      "total_ms": 4.052,
+      "plan_ms": 0.18105,
+      "gpu_ms": 3.671615958213806,
+      "attention_ms": 3.6070719957351685,
+      "merge_projection_ms": 0.06348799914121628,
+      "parts": 2.0,
+      "flat_minus_mode_paired": {
+        "median": 1.7410500000000002,
+        "min": 1.5103,
+        "max": 2.5604,
+        "positive": 8,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 2.02295,
+        "min": 1.4472000000000005,
+        "max": 2.53,
+        "positive": 8,
+        "n": 8
+      }
+    },
+    "uniform": {
+      "total_ms": 5.95005,
+      "plan_ms": 0.2136,
+      "gpu_ms": 5.55734395980835,
+      "attention_ms": 5.424736022949219,
+      "merge_projection_ms": 0.13199999928474426,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": 0.027000000000000135,
+        "min": -0.3799999999999999,
+        "max": 0.16300000000000026,
+        "positive": 5,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.02295,
+        "min": -2.53,
+        "max": -1.4472000000000005,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      }
+    },
+    "direct": {
+      "total_ms": 5.9186,
+      "plan_ms": 0.19255,
+      "gpu_ms": 5.516384124755859,
+      "attention_ms": 5.322960138320923,
+      "merge_projection_ms": 0.18007999658584595,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": 0.02385000000000037,
+        "min": -0.37929999999999975,
+        "max": 0.24680000000000035,
+        "positive": 5,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -1.9033999999999998,
+        "min": -2.4450000000000003,
+        "max": -1.4716000000000005,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.005700000000000038,
+        "min": -0.16779999999999973,
+        "max": 0.2384000000000004,
+        "positive": 5,
+        "n": 8
+      }
+    },
+    "frontier": {
+      "total_ms": 6.03425,
+      "plan_ms": 0.20725,
+      "gpu_ms": 5.604624032974243,
+      "attention_ms": 5.476016044616699,
+      "merge_projection_ms": 0.1340319961309433,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.053300000000000125,
+        "min": -0.4344999999999999,
+        "max": 0.06679999999999975,
+        "positive": 3,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.1163499999999997,
+        "min": -2.5908,
+        "max": -1.4435000000000002,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.07900000000000018,
+        "min": -0.3213999999999997,
+        "max": 0.13229999999999986,
+        "positive": 2,
+        "n": 8
+      }
+    },
+    "single": {
+      "total_ms": 6.2456499999999995,
+      "plan_ms": 0.1886,
+      "gpu_ms": 5.891664028167725,
+      "attention_ms": 5.800863981246948,
+      "merge_projection_ms": 0.09123200178146362,
+      "parts": 2.0,
+      "flat_minus_mode_paired": {
+        "median": -0.40969999999999995,
+        "min": -0.5564,
+        "max": -0.12849999999999984,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.2515,
+        "min": -2.7220999999999997,
+        "max": -1.8845999999999998,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.3390000000000004,
+        "min": -0.4687000000000001,
+        "max": -0.11960000000000015,
+        "positive": 0,
+        "n": 8
+      }
+    },
+    "geometry": {
+      "total_ms": 5.938549999999999,
+      "plan_ms": 0.20379999999999998,
+      "gpu_ms": 5.521999835968018,
+      "attention_ms": 5.3430399894714355,
+      "merge_projection_ms": 0.1964159980416298,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": -0.0713499999999998,
+        "min": -0.3128000000000002,
+        "max": 0.2461000000000002,
+        "positive": 2,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -1.894,
+        "min": -2.6228000000000002,
+        "max": -1.5343,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.044399999999999995,
+        "min": -0.3758999999999997,
+        "max": 0.21799999999999997,
+        "positive": 5,
+        "n": 8
+      }
+    },
+    "locality": {
+      "total_ms": 5.87255,
+      "plan_ms": 0.2098,
+      "gpu_ms": 5.568496227264404,
+      "attention_ms": 5.432384014129639,
+      "merge_projection_ms": 0.14020799845457077,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.10044999999999993,
+        "min": -0.3420999999999994,
+        "max": 0.21970000000000045,
+        "positive": 1,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -1.92245,
+        "min": -2.6596999999999995,
+        "max": -1.6401000000000003,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.11165000000000003,
+        "min": -0.2817999999999996,
+        "max": 0.27839999999999954,
+        "positive": 3,
+        "n": 8
+      }
+    }
+  },
+  "kite-surf_f00019_o1_l1_rectangle_canonical": {
+    "flat": {
+      "total_ms": 7.93915,
+      "plan_ms": 0.2155,
+      "gpu_ms": 7.591535806655884,
+      "attention_ms": 7.354096174240112,
+      "merge_projection_ms": 0.23744000494480133,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.90855,
+        "min": -3.551400000000001,
+        "max": -2.0452000000000004,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.2195499999999999,
+        "min": -0.22130000000000027,
+        "max": 0.8406000000000002,
+        "positive": 5,
+        "n": 8
+      }
+    },
+    "dense": {
+      "total_ms": 4.82455,
+      "plan_ms": 0.18664999999999998,
+      "gpu_ms": 4.52124810218811,
+      "attention_ms": 4.436272144317627,
+      "merge_projection_ms": 0.08497599884867668,
+      "parts": 2.0,
+      "flat_minus_mode_paired": {
+        "median": 2.90855,
+        "min": 2.0452000000000004,
+        "max": 3.551400000000001,
+        "positive": 8,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 3.18035,
+        "min": 2.2972999999999995,
+        "max": 3.6719,
+        "positive": 8,
+        "n": 8
+      }
+    },
+    "uniform": {
+      "total_ms": 8.04095,
+      "plan_ms": 0.2323,
+      "gpu_ms": 7.650320053100586,
+      "attention_ms": 7.484575986862183,
+      "merge_projection_ms": 0.16574399918317795,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.2195499999999999,
+        "min": -0.8406000000000002,
+        "max": 0.22130000000000027,
+        "positive": 3,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -3.18035,
+        "min": -3.6719,
+        "max": -2.2972999999999995,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      }
+    },
+    "direct": {
+      "total_ms": 8.113949999999999,
+      "plan_ms": 0.22975,
+      "gpu_ms": 7.6635520458221436,
+      "attention_ms": 7.426176071166992,
+      "merge_projection_ms": 0.23737600445747375,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": -0.04579999999999984,
+        "min": -0.4478,
+        "max": 0.3443000000000005,
+        "positive": 3,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -3.1985499999999996,
+        "min": -3.6199000000000012,
+        "max": -2.1413999999999995,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.15375000000000005,
+        "min": -0.20230000000000103,
+        "max": 0.39509999999999934,
+        "positive": 6,
+        "n": 8
+      }
+    },
+    "frontier": {
+      "total_ms": 8.1486,
+      "plan_ms": 0.2318,
+      "gpu_ms": 7.800368070602417,
+      "attention_ms": 7.631631851196289,
+      "merge_projection_ms": 0.168783999979496,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.15104999999999924,
+        "min": -1.3289999999999997,
+        "max": 0.15559999999999974,
+        "positive": 2,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -3.3822500000000004,
+        "min": -4.2231,
+        "max": -2.2007,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.03770000000000007,
+        "min": -1.0437000000000003,
+        "max": 0.22630000000000017,
+        "positive": 5,
+        "n": 8
+      }
+    },
+    "single": {
+      "total_ms": 8.65955,
+      "plan_ms": 0.21365,
+      "gpu_ms": 8.283520221710205,
+      "attention_ms": 8.167359828948975,
+      "merge_projection_ms": 0.11616000160574913,
+      "parts": 2.0,
+      "flat_minus_mode_paired": {
+        "median": -0.5869,
+        "min": -1.2601999999999993,
+        "max": -0.39919999999999867,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -3.8009999999999997,
+        "min": -4.1560999999999995,
+        "max": -2.511,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.5416999999999996,
+        "min": -1.2033999999999994,
+        "max": 0.37480000000000047,
+        "positive": 1,
+        "n": 8
+      }
+    },
+    "geometry": {
+      "total_ms": 8.1206,
+      "plan_ms": 0.22999999999999998,
+      "gpu_ms": 7.690240144729614,
+      "attention_ms": 7.447808027267456,
+      "merge_projection_ms": 0.24243200570344925,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": -0.19229999999999992,
+        "min": -0.5660000000000007,
+        "max": 0.19000000000000128,
+        "positive": 2,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -3.2337499999999997,
+        "min": -3.9667000000000003,
+        "max": -2.2449000000000003,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.06185000000000063,
+        "min": -0.787300000000001,
+        "max": 0.6409000000000002,
+        "positive": 5,
+        "n": 8
+      }
+    },
+    "locality": {
+      "total_ms": 8.234950000000001,
+      "plan_ms": 0.26039999999999996,
+      "gpu_ms": 7.897696018218994,
+      "attention_ms": 7.721887826919556,
+      "merge_projection_ms": 0.16871999949216843,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.34114999999999984,
+        "min": -0.5743,
+        "max": 0.026799999999999713,
+        "positive": 2,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -3.2666500000000003,
+        "min": -3.889000000000001,
+        "max": -2.5598,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.18690000000000095,
+        "min": -0.47140000000000093,
+        "max": 0.3260000000000005,
+        "positive": 2,
+        "n": 8
+      }
+    }
+  },
+  "kite-surf_f00019_o1_l1_checker_spatial": {
+    "flat": {
+      "total_ms": 5.565049999999999,
+      "plan_ms": 0.1628,
+      "gpu_ms": 5.199280023574829,
+      "attention_ms": 5.032400131225586,
+      "merge_projection_ms": 0.16787200421094894,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -1.7957999999999998,
+        "min": -2.2758000000000003,
+        "max": -1.4943,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.11565000000000003,
+        "min": -0.48609999999999953,
+        "max": 0.7088999999999999,
+        "positive": 5,
+        "n": 8
+      }
+    },
+    "dense": {
+      "total_ms": 3.713,
+      "plan_ms": 0.18395,
+      "gpu_ms": 3.3269760608673096,
+      "attention_ms": 3.266592025756836,
+      "merge_projection_ms": 0.06139199994504452,
+      "parts": 2.0,
+      "flat_minus_mode_paired": {
+        "median": 1.7957999999999998,
+        "min": 1.4943,
+        "max": 2.2758000000000003,
+        "positive": 8,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 2.0011,
+        "min": 1.4190999999999998,
+        "max": 2.459,
+        "positive": 8,
+        "n": 8
+      }
+    },
+    "uniform": {
+      "total_ms": 5.68095,
+      "plan_ms": 0.18330000000000002,
+      "gpu_ms": 5.287680149078369,
+      "attention_ms": 5.16595196723938,
+      "merge_projection_ms": 0.11875200271606445,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.11565000000000003,
+        "min": -0.7088999999999999,
+        "max": 0.48609999999999953,
+        "positive": 3,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.0011,
+        "min": -2.459,
+        "max": -1.4190999999999998,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      }
+    },
+    "direct": {
+      "total_ms": 5.50025,
+      "plan_ms": 0.19740000000000002,
+      "gpu_ms": 5.158063888549805,
+      "attention_ms": 4.99019193649292,
+      "merge_projection_ms": 0.16787200421094894,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": 0.027399999999999647,
+        "min": -0.6364000000000001,
+        "max": 0.5412999999999997,
+        "positive": 4,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -1.9587500000000004,
+        "min": -2.1307,
+        "max": -1.3715000000000002,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.14304999999999968,
+        "min": -0.5906000000000002,
+        "max": 0.36099999999999977,
+        "positive": 7,
+        "n": 8
+      }
+    },
+    "frontier": {
+      "total_ms": 5.517,
+      "plan_ms": 0.18330000000000002,
+      "gpu_ms": 5.20527982711792,
+      "attention_ms": 5.085551977157593,
+      "merge_projection_ms": 0.11972800269722939,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": 0.04994999999999994,
+        "min": -0.6395,
+        "max": 0.6801000000000004,
+        "positive": 5,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -1.7913000000000003,
+        "min": -2.2479000000000005,
+        "max": -1.4304999999999999,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.0924999999999998,
+        "min": -0.8212000000000002,
+        "max": 0.6436999999999999,
+        "positive": 5,
+        "n": 8
+      }
+    },
+    "single": {
+      "total_ms": 6.013199999999999,
+      "plan_ms": 0.1865,
+      "gpu_ms": 5.688816070556641,
+      "attention_ms": 5.603856086730957,
+      "merge_projection_ms": 0.0859999991953373,
+      "parts": 2.0,
+      "flat_minus_mode_paired": {
+        "median": -0.4145500000000002,
+        "min": -0.8590999999999998,
+        "max": 0.02859999999999996,
+        "positive": 1,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.2912500000000007,
+        "min": -2.8351,
+        "max": -1.6765999999999996,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.31679999999999975,
+        "min": -0.9149000000000003,
+        "max": 0.1509999999999998,
+        "positive": 2,
+        "n": 8
+      }
+    },
+    "geometry": {
+      "total_ms": 22.4649,
+      "plan_ms": 16.9548,
+      "gpu_ms": 5.384112119674683,
+      "attention_ms": 5.211296081542969,
+      "merge_projection_ms": 0.17286400496959686,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": -17.08005,
+        "min": -17.7419,
+        "max": -16.0094,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -18.7934,
+        "min": -19.653000000000002,
+        "max": -17.9222,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -16.78995,
+        "min": -17.4565,
+        "max": -16.3761,
+        "positive": 0,
+        "n": 8
+      }
+    },
+    "locality": {
+      "total_ms": 5.57695,
+      "plan_ms": 0.20515,
+      "gpu_ms": 5.211344003677368,
+      "attention_ms": 5.087471961975098,
+      "merge_projection_ms": 0.12179199978709221,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.007849999999999913,
+        "min": -0.47500000000000053,
+        "max": 0.4889999999999999,
+        "positive": 4,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -1.8167999999999995,
+        "min": -2.2000000000000006,
+        "max": -1.4238,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.0799000000000003,
+        "min": -0.4211999999999998,
+        "max": 0.4975000000000005,
+        "positive": 6,
+        "n": 8
+      }
+    }
+  },
+  "kite-surf_f00019_o1_l1_checker_canonical": {
+    "flat": {
+      "total_ms": 5.81565,
+      "plan_ms": 0.20845,
+      "gpu_ms": 5.409327983856201,
+      "attention_ms": 5.234287977218628,
+      "merge_projection_ms": 0.17742399871349335,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.1477,
+        "min": -2.3812999999999995,
+        "max": -1.2447,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.015050000000000008,
+        "min": -1.0834000000000001,
+        "max": 0.7281000000000004,
+        "positive": 4,
+        "n": 8
+      }
+    },
+    "dense": {
+      "total_ms": 3.80755,
+      "plan_ms": 0.1888,
+      "gpu_ms": 3.431135892868042,
+      "attention_ms": 3.368623971939087,
+      "merge_projection_ms": 0.06251199916005135,
+      "parts": 2.0,
+      "flat_minus_mode_paired": {
+        "median": 2.1477,
+        "min": 1.2447,
+        "max": 2.3812999999999995,
+        "positive": 8,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 1.7597499999999995,
+        "min": 1.2321,
+        "max": 2.4721,
+        "positive": 8,
+        "n": 8
+      }
+    },
+    "uniform": {
+      "total_ms": 5.69065,
+      "plan_ms": 0.2288,
+      "gpu_ms": 5.3182079792022705,
+      "attention_ms": 5.197472095489502,
+      "merge_projection_ms": 0.12281600013375282,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.015050000000000008,
+        "min": -0.7281000000000004,
+        "max": 1.0834000000000001,
+        "positive": 4,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -1.7597499999999995,
+        "min": -2.4721,
+        "max": -1.2321,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      }
+    },
+    "direct": {
+      "total_ms": 5.5342,
+      "plan_ms": 0.2248,
+      "gpu_ms": 5.170959949493408,
+      "attention_ms": 5.000016212463379,
+      "merge_projection_ms": 0.1709440052509308,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": 0.05604999999999993,
+        "min": -0.6815000000000007,
+        "max": 1.1296,
+        "positive": 6,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -1.6357499999999998,
+        "min": -2.5877999999999997,
+        "max": -1.1018,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.020950000000000024,
+        "min": -0.6619999999999999,
+        "max": 0.7433000000000005,
+        "positive": 6,
+        "n": 8
+      }
+    },
+    "frontier": {
+      "total_ms": 5.7707999999999995,
+      "plan_ms": 0.21484999999999999,
+      "gpu_ms": 5.349488019943237,
+      "attention_ms": 5.227807998657227,
+      "merge_projection_ms": 0.12167999893426895,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.10640000000000027,
+        "min": -0.9863999999999997,
+        "max": 1.04,
+        "positive": 3,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -1.8070499999999998,
+        "min": -3.1174999999999997,
+        "max": -1.2755,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.00890000000000013,
+        "min": -0.8224,
+        "max": 0.6158000000000001,
+        "positive": 4,
+        "n": 8
+      }
+    },
+    "single": {
+      "total_ms": 6.19265,
+      "plan_ms": 0.19925,
+      "gpu_ms": 5.84771203994751,
+      "attention_ms": 5.7587199211120605,
+      "merge_projection_ms": 0.08915200084447861,
+      "parts": 2.0,
+      "flat_minus_mode_paired": {
+        "median": -0.6480500000000005,
+        "min": -1.3762999999999996,
+        "max": 0.5536999999999992,
+        "positive": 1,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.43155,
+        "min": -3.5073999999999996,
+        "max": -1.8276000000000003,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.7127000000000003,
+        "min": -1.9722999999999997,
+        "max": 0.2756999999999996,
+        "positive": 1,
+        "n": 8
+      }
+    },
+    "geometry": {
+      "total_ms": 22.879800000000003,
+      "plan_ms": 16.922,
+      "gpu_ms": 5.581439971923828,
+      "attention_ms": 5.404432058334351,
+      "merge_projection_ms": 0.16884800046682358,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": -17.33325,
+        "min": -17.9463,
+        "max": -16.1837,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -18.998400000000004,
+        "min": -19.9521,
+        "max": -18.499200000000002,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -17.14155,
+        "min": -18.0622,
+        "max": -16.656499999999998,
+        "positive": 0,
+        "n": 8
+      }
+    },
+    "locality": {
+      "total_ms": 5.75265,
+      "plan_ms": 0.23135,
+      "gpu_ms": 5.36896014213562,
+      "attention_ms": 5.244143962860107,
+      "merge_projection_ms": 0.12481600046157837,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": 0.09454999999999991,
+        "min": -1.4609999999999994,
+        "max": 0.867,
+        "positive": 5,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -1.9856500000000001,
+        "min": -2.7056999999999993,
+        "max": -1.3643999999999998,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.1165500000000006,
+        "min": -1.0396,
+        "max": 0.9355000000000002,
+        "positive": 4,
+        "n": 8
+      }
+    }
+  },
+  "kite-surf_f00019_o1_l1_stripes_spatial": {
+    "flat": {
+      "total_ms": 6.1699,
+      "plan_ms": 0.15589999999999998,
+      "gpu_ms": 5.91159987449646,
+      "attention_ms": 5.711071968078613,
+      "merge_projection_ms": 0.1881759986281395,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.3091,
+        "min": -2.3882000000000003,
+        "max": -1.8441000000000005,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.3030999999999997,
+        "min": 0.029300000000000104,
+        "max": 1.0655000000000001,
+        "positive": 8,
+        "n": 8
+      }
+    },
+    "dense": {
+      "total_ms": 3.9166,
+      "plan_ms": 0.17704999999999999,
+      "gpu_ms": 3.5563520193099976,
+      "attention_ms": 3.488767981529236,
+      "merge_projection_ms": 0.06656000018119812,
+      "parts": 2.0,
+      "flat_minus_mode_paired": {
+        "median": 2.3091,
+        "min": 1.8441000000000005,
+        "max": 2.3882000000000003,
+        "positive": 8,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 2.38975,
+        "min": 2.1430000000000002,
+        "max": 3.39,
+        "positive": 8,
+        "n": 8
+      }
+    },
+    "uniform": {
+      "total_ms": 6.384449999999999,
+      "plan_ms": 0.2134,
+      "gpu_ms": 6.005919933319092,
+      "attention_ms": 5.872992038726807,
+      "merge_projection_ms": 0.1329599991440773,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.3030999999999997,
+        "min": -1.0655000000000001,
+        "max": -0.029300000000000104,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.38975,
+        "min": -3.39,
+        "max": -2.1430000000000002,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      }
+    },
+    "direct": {
+      "total_ms": 6.43225,
+      "plan_ms": 0.19624999999999998,
+      "gpu_ms": 6.011967897415161,
+      "attention_ms": 5.817584037780762,
+      "merge_projection_ms": 0.19337599724531174,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": -0.16049999999999942,
+        "min": -0.8292999999999999,
+        "max": -0.06689999999999952,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.41735,
+        "min": -3.1538,
+        "max": -1.98,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.042449999999999655,
+        "min": -0.1164000000000005,
+        "max": 0.2362000000000002,
+        "positive": 5,
+        "n": 8
+      }
+    },
+    "frontier": {
+      "total_ms": 6.4964,
+      "plan_ms": 0.25775,
+      "gpu_ms": 5.984463930130005,
+      "attention_ms": 5.852495908737183,
+      "merge_projection_ms": 0.1340320035815239,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.3967500000000004,
+        "min": -1.1766000000000005,
+        "max": 0.15120000000000022,
+        "positive": 1,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.4898,
+        "min": -3.5011000000000005,
+        "max": -2.1924,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.11685000000000034,
+        "min": -0.33140000000000036,
+        "max": 0.4651999999999994,
+        "positive": 1,
+        "n": 8
+      }
+    },
+    "single": {
+      "total_ms": 6.50795,
+      "plan_ms": 0.1885,
+      "gpu_ms": 6.234112024307251,
+      "attention_ms": 6.140544176101685,
+      "merge_projection_ms": 0.09358400106430054,
+      "parts": 2.0,
+      "flat_minus_mode_paired": {
+        "median": -0.5925499999999992,
+        "min": -0.8780999999999999,
+        "max": -0.10359999999999925,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.6693,
+        "min": -3.1718,
+        "max": -2.4471999999999996,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.31184999999999974,
+        "min": -0.7471000000000005,
+        "max": 0.7294,
+        "positive": 2,
+        "n": 8
+      }
+    },
+    "geometry": {
+      "total_ms": 6.2846,
+      "plan_ms": 0.2043,
+      "gpu_ms": 5.962255954742432,
+      "attention_ms": 5.770895957946777,
+      "merge_projection_ms": 0.1913599967956543,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": -0.15310000000000024,
+        "min": -0.8493000000000004,
+        "max": 0.03500000000000014,
+        "positive": 2,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.3183000000000002,
+        "min": -3.1738000000000004,
+        "max": -2.0425,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.13009999999999966,
+        "min": -0.11120000000000019,
+        "max": 0.3108999999999993,
+        "positive": 6,
+        "n": 8
+      }
+    },
+    "locality": {
+      "total_ms": 6.2173,
+      "plan_ms": 0.1899,
+      "gpu_ms": 5.9025280475616455,
+      "attention_ms": 5.766463994979858,
+      "merge_projection_ms": 0.13609600067138672,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.14765000000000006,
+        "min": -1.1081000000000003,
+        "max": 0.42270000000000074,
+        "positive": 2,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.2891000000000004,
+        "min": -3.4326000000000003,
+        "max": -1.9208999999999996,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.12910000000000021,
+        "min": -0.24479999999999968,
+        "max": 0.7366999999999999,
+        "positive": 5,
+        "n": 8
+      }
+    }
+  },
+  "kite-surf_f00019_o1_l1_stripes_canonical": {
+    "flat": {
+      "total_ms": 6.3717500000000005,
+      "plan_ms": 0.18059999999999998,
+      "gpu_ms": 6.072080135345459,
+      "attention_ms": 5.884912014007568,
+      "merge_projection_ms": 0.1913600042462349,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.3829,
+        "min": -2.7258999999999998,
+        "max": -2.2144000000000004,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.14215,
+        "min": -0.2389000000000001,
+        "max": 0.3254999999999999,
+        "positive": 6,
+        "n": 8
+      }
+    },
+    "dense": {
+      "total_ms": 3.95,
+      "plan_ms": 0.19445,
+      "gpu_ms": 3.6340160369873047,
+      "attention_ms": 3.5653440952301025,
+      "merge_projection_ms": 0.06860800087451935,
+      "parts": 2.0,
+      "flat_minus_mode_paired": {
+        "median": 2.3829,
+        "min": 2.2144000000000004,
+        "max": 2.7258999999999998,
+        "positive": 8,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 2.48765,
+        "min": 2.1814999999999998,
+        "max": 2.8719,
+        "positive": 8,
+        "n": 8
+      }
+    },
+    "uniform": {
+      "total_ms": 6.468500000000001,
+      "plan_ms": 0.2256,
+      "gpu_ms": 6.102768182754517,
+      "attention_ms": 5.96777606010437,
+      "merge_projection_ms": 0.13604799658060074,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.14215,
+        "min": -0.3254999999999999,
+        "max": 0.2389000000000001,
+        "positive": 2,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.48765,
+        "min": -2.8719,
+        "max": -2.1814999999999998,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      }
+    },
+    "direct": {
+      "total_ms": 6.3857,
+      "plan_ms": 0.21585,
+      "gpu_ms": 6.04145622253418,
+      "attention_ms": 5.848016023635864,
+      "merge_projection_ms": 0.19139200448989868,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": -0.04789999999999983,
+        "min": -0.3541999999999996,
+        "max": 0.11109999999999953,
+        "positive": 3,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.3768,
+        "min": -2.8108999999999997,
+        "max": -2.2310999999999996,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.0806,
+        "min": -0.22389999999999954,
+        "max": 0.2160000000000002,
+        "positive": 5,
+        "n": 8
+      }
+    },
+    "frontier": {
+      "total_ms": 6.4355,
+      "plan_ms": 0.21425,
+      "gpu_ms": 6.063663959503174,
+      "attention_ms": 5.92958402633667,
+      "merge_projection_ms": 0.13408000022172928,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.07699999999999996,
+        "min": -0.36739999999999995,
+        "max": 0.18269999999999964,
+        "positive": 3,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.47775,
+        "min": -2.6094,
+        "max": -2.2377000000000002,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.015500000000000291,
+        "min": -0.1863999999999999,
+        "max": 0.5010000000000003,
+        "positive": 4,
+        "n": 8
+      }
+    },
+    "single": {
+      "total_ms": 6.8978,
+      "plan_ms": 0.18395,
+      "gpu_ms": 6.555263996124268,
+      "attention_ms": 6.458144187927246,
+      "merge_projection_ms": 0.09678400307893753,
+      "parts": 2.0,
+      "flat_minus_mode_paired": {
+        "median": -0.4238999999999997,
+        "min": -0.8990999999999998,
+        "max": -0.3199000000000005,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.87935,
+        "min": -3.1508999999999996,
+        "max": -2.6754999999999995,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.42890000000000006,
+        "min": -0.6299999999999999,
+        "max": -0.07960000000000012,
+        "positive": 0,
+        "n": 8
+      }
+    },
+    "geometry": {
+      "total_ms": 6.3082,
+      "plan_ms": 0.2099,
+      "gpu_ms": 5.95747184753418,
+      "attention_ms": 5.767136096954346,
+      "merge_projection_ms": 0.1913279965519905,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": -0.09565000000000001,
+        "min": -0.3335000000000008,
+        "max": 0.44540000000000024,
+        "positive": 3,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.45325,
+        "min": -2.7149,
+        "max": -2.101,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.014150000000000329,
+        "min": -0.29190000000000005,
+        "max": 0.7709000000000001,
+        "positive": 2,
+        "n": 8
+      }
+    },
+    "locality": {
+      "total_ms": 6.42795,
+      "plan_ms": 0.19565,
+      "gpu_ms": 6.100016117095947,
+      "attention_ms": 5.958784103393555,
+      "merge_projection_ms": 0.13711999356746674,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.05620000000000003,
+        "min": -0.25039999999999996,
+        "max": 0.1910999999999996,
+        "positive": 2,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.4339,
+        "min": -2.6195999999999997,
+        "max": -2.2857000000000003,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.006099999999999994,
+        "min": -0.28000000000000025,
+        "max": 0.5165999999999995,
+        "positive": 4,
+        "n": 8
+      }
+    }
+  },
+  "kite-surf_f00019_o1_l1_random_spatial": {
+    "flat": {
+      "total_ms": 6.22395,
+      "plan_ms": 0.19290000000000002,
+      "gpu_ms": 5.898080110549927,
+      "attention_ms": 5.7076640129089355,
+      "merge_projection_ms": 0.1884479969739914,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.2872000000000003,
+        "min": -2.8351,
+        "max": -2.0031999999999996,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.1413500000000001,
+        "min": 0.0030000000000001137,
+        "max": 0.4687000000000001,
+        "positive": 8,
+        "n": 8
+      }
+    },
+    "dense": {
+      "total_ms": 3.8527,
+      "plan_ms": 0.1708,
+      "gpu_ms": 3.584704041481018,
+      "attention_ms": 3.5181440114974976,
+      "merge_projection_ms": 0.06756800040602684,
+      "parts": 2.0,
+      "flat_minus_mode_paired": {
+        "median": 2.2872000000000003,
+        "min": 2.0031999999999996,
+        "max": 2.8351,
+        "positive": 8,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 2.46105,
+        "min": 2.151,
+        "max": 2.9597,
+        "positive": 8,
+        "n": 8
+      }
+    },
+    "uniform": {
+      "total_ms": 6.40195,
+      "plan_ms": 0.21534999999999999,
+      "gpu_ms": 6.025295972824097,
+      "attention_ms": 5.892303943634033,
+      "merge_projection_ms": 0.13300800323486328,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.1413500000000001,
+        "min": -0.4687000000000001,
+        "max": -0.0030000000000001137,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.46105,
+        "min": -2.9597,
+        "max": -2.151,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      }
+    },
+    "direct": {
+      "total_ms": 6.242100000000001,
+      "plan_ms": 0.19215,
+      "gpu_ms": 5.92243218421936,
+      "attention_ms": 5.734272003173828,
+      "merge_projection_ms": 0.1881599947810173,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": 0.0026000000000001577,
+        "min": -0.10550000000000015,
+        "max": 0.09980000000000011,
+        "positive": 4,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.29005,
+        "min": -2.9213,
+        "max": -2.0185000000000004,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.13430000000000009,
+        "min": 0.03840000000000021,
+        "max": 0.36319999999999997,
+        "positive": 8,
+        "n": 8
+      }
+    },
+    "frontier": {
+      "total_ms": 6.2663,
+      "plan_ms": 0.18814999999999998,
+      "gpu_ms": 5.967824220657349,
+      "attention_ms": 5.834751844406128,
+      "merge_projection_ms": 0.13307199627161026,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.05520000000000014,
+        "min": -0.35989999999999966,
+        "max": 0.3169000000000004,
+        "positive": 3,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.3560499999999998,
+        "min": -3.1687,
+        "max": -2.0029000000000003,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.10355000000000025,
+        "min": -0.20899999999999963,
+        "max": 0.3424000000000005,
+        "positive": 6,
+        "n": 8
+      }
+    },
+    "single": {
+      "total_ms": 6.6690000000000005,
+      "plan_ms": 0.17595,
+      "gpu_ms": 6.343551874160767,
+      "attention_ms": 6.246896028518677,
+      "merge_projection_ms": 0.09672000259160995,
+      "parts": 2.0,
+      "flat_minus_mode_paired": {
+        "median": -0.4962,
+        "min": -0.5407000000000002,
+        "max": -0.24460000000000015,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.6678000000000006,
+        "min": -3.0981,
+        "max": -2.4818,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.2277499999999999,
+        "min": -0.5377000000000001,
+        "max": -0.047900000000000276,
+        "positive": 0,
+        "n": 8
+      }
+    },
+    "geometry": {
+      "total_ms": 6.5144,
+      "plan_ms": 0.38339999999999996,
+      "gpu_ms": 5.980623960494995,
+      "attention_ms": 5.784208059310913,
+      "merge_projection_ms": 0.1995680034160614,
+      "parts": 16.0,
+      "flat_minus_mode_paired": {
+        "median": -0.34224999999999994,
+        "min": -0.5269000000000004,
+        "max": 0.1175000000000006,
+        "positive": 1,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.54775,
+        "min": -3.2126999999999994,
+        "max": -2.1985,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.0966499999999999,
+        "min": -0.5239000000000003,
+        "max": 0.14300000000000068,
+        "positive": 2,
+        "n": 8
+      }
+    },
+    "locality": {
+      "total_ms": 6.27975,
+      "plan_ms": 0.19845000000000002,
+      "gpu_ms": 5.926896095275879,
+      "attention_ms": 5.792720079421997,
+      "merge_projection_ms": 0.13417600095272064,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.08609999999999962,
+        "min": -0.6239999999999997,
+        "max": 0.07180000000000053,
+        "positive": 1,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.44855,
+        "min": -2.9393,
+        "max": -2.0632,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.0580500000000006,
+        "min": -0.5243000000000002,
+        "max": 0.4190000000000005,
+        "positive": 5,
+        "n": 8
+      }
+    }
+  },
+  "kite-surf_f00019_o1_l1_random_canonical": {
+    "flat": {
+      "total_ms": 6.41905,
+      "plan_ms": 0.2564,
+      "gpu_ms": 5.969376087188721,
+      "attention_ms": 5.7811360359191895,
+      "merge_projection_ms": 0.18828800320625305,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.44325,
+        "min": -2.6498000000000004,
+        "max": -2.0168999999999997,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.03175000000000061,
+        "min": -0.08920000000000083,
+        "max": 0.4228999999999994,
+        "positive": 5,
+        "n": 8
+      }
+    },
+    "dense": {
+      "total_ms": 3.99555,
+      "plan_ms": 0.2497,
+      "gpu_ms": 3.609279990196228,
+      "attention_ms": 3.5407038927078247,
+      "merge_projection_ms": 0.06859200075268745,
+      "parts": 2.0,
+      "flat_minus_mode_paired": {
+        "median": 2.44325,
+        "min": 2.0168999999999997,
+        "max": 2.6498000000000004,
+        "positive": 8,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 2.57515,
+        "min": 2.1118000000000006,
+        "max": 2.6646000000000005,
+        "positive": 8,
+        "n": 8
+      }
+    },
+    "uniform": {
+      "total_ms": 6.51085,
+      "plan_ms": 0.25134999999999996,
+      "gpu_ms": 6.075711965560913,
+      "attention_ms": 5.941632032394409,
+      "merge_projection_ms": 0.1340159997344017,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.03175000000000061,
+        "min": -0.4228999999999994,
+        "max": 0.08920000000000083,
+        "positive": 3,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.57515,
+        "min": -2.6646000000000005,
+        "max": -2.1118000000000006,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "positive": 0,
+        "n": 8
+      }
+    },
+    "direct": {
+      "total_ms": 6.39235,
+      "plan_ms": 0.2766,
+      "gpu_ms": 5.954432010650635,
+      "attention_ms": 5.766207933425903,
+      "merge_projection_ms": 0.18822400271892548,
+      "parts": 15.0,
+      "flat_minus_mode_paired": {
+        "median": 0.10490000000000022,
+        "min": -0.22499999999999964,
+        "max": 0.17569999999999997,
+        "positive": 5,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.4208,
+        "min": -2.4741000000000004,
+        "max": -2.2409,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.12359999999999971,
+        "min": -0.12909999999999933,
+        "max": 0.36460000000000026,
+        "positive": 6,
+        "n": 8
+      }
+    },
+    "frontier": {
+      "total_ms": 6.39115,
+      "plan_ms": 0.25885,
+      "gpu_ms": 6.02783989906311,
+      "attention_ms": 5.893856048583984,
+      "merge_projection_ms": 0.1340320035815239,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.019299999999999873,
+        "min": -0.4216999999999995,
+        "max": 0.39670000000000005,
+        "positive": 3,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.35055,
+        "min": -2.6282999999999994,
+        "max": -2.2531000000000003,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.05354999999999954,
+        "min": -0.22330000000000005,
+        "max": 0.3998000000000008,
+        "positive": 5,
+        "n": 8
+      }
+    },
+    "single": {
+      "total_ms": 6.7478,
+      "plan_ms": 0.23425,
+      "gpu_ms": 6.373392105102539,
+      "attention_ms": 6.278287887573242,
+      "merge_projection_ms": 0.09564800187945366,
+      "parts": 2.0,
+      "flat_minus_mode_paired": {
+        "median": -0.3402999999999996,
+        "min": -0.6642000000000001,
+        "max": -0.18710000000000004,
+        "positive": 0,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.7701,
+        "min": -3.0206,
+        "max": -2.5233999999999996,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.33705000000000007,
+        "min": -0.5251999999999999,
+        "max": 0.0884999999999998,
+        "positive": 1,
+        "n": 8
+      }
+    },
+    "geometry": {
+      "total_ms": 6.6045,
+      "plan_ms": 0.45485,
+      "gpu_ms": 5.98961615562439,
+      "attention_ms": 5.787887811660767,
+      "merge_projection_ms": 0.20049600303173065,
+      "parts": 16.0,
+      "flat_minus_mode_paired": {
+        "median": -0.2732000000000001,
+        "min": -0.4430000000000005,
+        "max": 0.04980000000000029,
+        "positive": 1,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.61365,
+        "min": -3.0216,
+        "max": -2.2896,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": -0.1128499999999999,
+        "min": -0.4767999999999999,
+        "max": 0.08059999999999956,
+        "positive": 1,
+        "n": 8
+      }
+    },
+    "locality": {
+      "total_ms": 6.40615,
+      "plan_ms": 0.24125000000000002,
+      "gpu_ms": 6.045936107635498,
+      "attention_ms": 5.912031888961792,
+      "merge_projection_ms": 0.13412799686193466,
+      "parts": 8.0,
+      "flat_minus_mode_paired": {
+        "median": -0.0189499999999998,
+        "min": -0.2647000000000004,
+        "max": 0.15419999999999945,
+        "positive": 4,
+        "n": 8
+      },
+      "dense_minus_mode_paired": {
+        "median": -2.3889500000000004,
+        "min": -2.7577999999999996,
+        "max": -2.2142,
+        "positive": 0,
+        "n": 8
+      },
+      "uniform_minus_mode_paired": {
+        "median": 0.0019499999999994522,
+        "min": -0.2068999999999992,
+        "max": 0.3595999999999995,
+        "positive": 4,
+        "n": 8
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "torch": "2.11.0+cu128",
+  "triton": "3.6.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "gpu": "_CudaDeviceProperties(name='NVIDIA GeForce RTX 5070 Ti Laptop GPU', major=12, minor=0, total_memory=12199MB, multi_processor_count=46, uuid=3b232c9b-f38b-1389-3e7d-ceec59e46a1a, pci_bus_id=2, pci_device_id=0, pci_domain_id=0, L2_cache_size=36MB)",
+  "tf32_dense": false,
+  "triton_dot": "tf32x3",
+  "input_output": "FP32",
+  "timing": "synchronized wall includes Python planning/metadata H2D/allocation/full attention/recent/merge/projection; CUDA events separately",
+  "boundary": "post-projection resident GPU inputs to projected output and recent logits; excludes selection, input H2D, projection/RoPE, SMR update",
+  "modes": [
+    "dense",
+    "single",
+    "flat",
+    "geometry",
+    "direct",
+    "morton",
+    "component",
+    "shuffle"
+  ],
+  "repeats": 8,
+  "prewarm": 2,
+  "hardware_counters": "UNKNOWN"
+}

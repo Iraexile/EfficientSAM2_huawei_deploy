@@ -1,0 +1,669 @@
+{
+  "rule": "standardized topology/address maximin, distinct videos; start nearest global centroid; no timing used",
+  "feature_keys": [
+    "components",
+    "largest",
+    "runs",
+    "pages4k",
+    "regions64k",
+    "extent"
+  ],
+  "cases": [
+    {
+      "case_id": "dog_f00022_o1_l0",
+      "components": 10,
+      "largest": 90,
+      "runs": 39,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "dog_f00022_o1_l1",
+      "components": 18,
+      "largest": 96,
+      "runs": 48,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4092
+    },
+    {
+      "case_id": "dog_f00022_o1_l2",
+      "components": 9,
+      "largest": 114,
+      "runs": 25,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "dog_f00022_o1_l3",
+      "components": 6,
+      "largest": 113,
+      "runs": 37,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "dog_f00034_o1_l0",
+      "components": 15,
+      "largest": 93,
+      "runs": 40,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "dog_f00034_o1_l1",
+      "components": 17,
+      "largest": 86,
+      "runs": 55,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "dog_f00034_o1_l2",
+      "components": 7,
+      "largest": 115,
+      "runs": 24,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "dog_f00034_o1_l3",
+      "components": 4,
+      "largest": 103,
+      "runs": 35,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "dog_f00046_o1_l0",
+      "components": 7,
+      "largest": 110,
+      "runs": 33,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "dog_f00046_o1_l1",
+      "components": 11,
+      "largest": 90,
+      "runs": 41,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4092
+    },
+    {
+      "case_id": "dog_f00046_o1_l2",
+      "components": 8,
+      "largest": 119,
+      "runs": 27,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "dog_f00046_o1_l3",
+      "components": 4,
+      "largest": 110,
+      "runs": 38,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "bike-packing_f00024_o1_l0",
+      "components": 17,
+      "largest": 90,
+      "runs": 50,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4064
+    },
+    {
+      "case_id": "bike-packing_f00024_o1_l1",
+      "components": 20,
+      "largest": 85,
+      "runs": 55,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "bike-packing_f00024_o1_l2",
+      "components": 9,
+      "largest": 107,
+      "runs": 36,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4052
+    },
+    {
+      "case_id": "bike-packing_f00024_o1_l3",
+      "components": 7,
+      "largest": 101,
+      "runs": 37,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4068
+    },
+    {
+      "case_id": "bike-packing_f00038_o1_l0",
+      "components": 14,
+      "largest": 85,
+      "runs": 55,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4064
+    },
+    {
+      "case_id": "bike-packing_f00038_o1_l1",
+      "components": 13,
+      "largest": 102,
+      "runs": 44,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "bike-packing_f00038_o1_l2",
+      "components": 9,
+      "largest": 115,
+      "runs": 35,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4052
+    },
+    {
+      "case_id": "bike-packing_f00038_o1_l3",
+      "components": 6,
+      "largest": 104,
+      "runs": 32,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4068
+    },
+    {
+      "case_id": "bike-packing_f00053_o1_l0",
+      "components": 19,
+      "largest": 93,
+      "runs": 47,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4064
+    },
+    {
+      "case_id": "bike-packing_f00053_o1_l1",
+      "components": 18,
+      "largest": 77,
+      "runs": 58,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4092
+    },
+    {
+      "case_id": "bike-packing_f00053_o1_l2",
+      "components": 9,
+      "largest": 116,
+      "runs": 39,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4048
+    },
+    {
+      "case_id": "bike-packing_f00053_o1_l3",
+      "components": 5,
+      "largest": 102,
+      "runs": 36,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "drift-straight_f00019_o1_l0",
+      "components": 14,
+      "largest": 101,
+      "runs": 44,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "drift-straight_f00019_o1_l1",
+      "components": 7,
+      "largest": 98,
+      "runs": 46,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "drift-straight_f00019_o1_l2",
+      "components": 10,
+      "largest": 104,
+      "runs": 35,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4084
+    },
+    {
+      "case_id": "drift-straight_f00019_o1_l3",
+      "components": 5,
+      "largest": 124,
+      "runs": 31,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "drift-straight_f00029_o1_l0",
+      "components": 9,
+      "largest": 109,
+      "runs": 47,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "drift-straight_f00029_o1_l1",
+      "components": 12,
+      "largest": 47,
+      "runs": 49,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "drift-straight_f00029_o1_l2",
+      "components": 13,
+      "largest": 108,
+      "runs": 37,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "drift-straight_f00029_o1_l3",
+      "components": 5,
+      "largest": 122,
+      "runs": 38,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "drift-straight_f00038_o1_l0",
+      "components": 10,
+      "largest": 64,
+      "runs": 46,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "drift-straight_f00038_o1_l1",
+      "components": 8,
+      "largest": 117,
+      "runs": 38,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "drift-straight_f00038_o1_l2",
+      "components": 5,
+      "largest": 119,
+      "runs": 28,
+      "pages4k": 512,
+      "regions64k": 52,
+      "extent": 4068
+    },
+    {
+      "case_id": "drift-straight_f00038_o1_l3",
+      "components": 6,
+      "largest": 120,
+      "runs": 44,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "kite-surf_f00019_o1_l0",
+      "components": 12,
+      "largest": 54,
+      "runs": 55,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "kite-surf_f00019_o1_l1",
+      "components": 10,
+      "largest": 94,
+      "runs": 41,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "kite-surf_f00019_o1_l2",
+      "components": 7,
+      "largest": 110,
+      "runs": 37,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "kite-surf_f00019_o1_l3",
+      "components": 1,
+      "largest": 128,
+      "runs": 41,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "kite-surf_f00029_o1_l0",
+      "components": 11,
+      "largest": 41,
+      "runs": 56,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "kite-surf_f00029_o1_l1",
+      "components": 14,
+      "largest": 97,
+      "runs": 50,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "kite-surf_f00029_o1_l2",
+      "components": 9,
+      "largest": 104,
+      "runs": 36,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "kite-surf_f00029_o1_l3",
+      "components": 1,
+      "largest": 128,
+      "runs": 39,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "kite-surf_f00038_o1_l0",
+      "components": 9,
+      "largest": 69,
+      "runs": 45,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "kite-surf_f00038_o1_l1",
+      "components": 9,
+      "largest": 111,
+      "runs": 42,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "kite-surf_f00038_o1_l2",
+      "components": 6,
+      "largest": 116,
+      "runs": 34,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "kite-surf_f00038_o1_l3",
+      "components": 2,
+      "largest": 113,
+      "runs": 40,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "goat_f00029_o1_l0",
+      "components": 12,
+      "largest": 89,
+      "runs": 45,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4056
+    },
+    {
+      "case_id": "goat_f00029_o1_l1",
+      "components": 18,
+      "largest": 92,
+      "runs": 56,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4084
+    },
+    {
+      "case_id": "goat_f00029_o1_l2",
+      "components": 9,
+      "largest": 117,
+      "runs": 33,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4080
+    },
+    {
+      "case_id": "goat_f00029_o1_l3",
+      "components": 6,
+      "largest": 119,
+      "runs": 35,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4056
+    },
+    {
+      "case_id": "goat_f00049_o1_l0",
+      "components": 11,
+      "largest": 84,
+      "runs": 43,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4088
+    },
+    {
+      "case_id": "goat_f00049_o1_l1",
+      "components": 16,
+      "largest": 91,
+      "runs": 55,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "goat_f00049_o1_l2",
+      "components": 10,
+      "largest": 110,
+      "runs": 36,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4080
+    },
+    {
+      "case_id": "goat_f00049_o1_l3",
+      "components": 7,
+      "largest": 118,
+      "runs": 36,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4056
+    },
+    {
+      "case_id": "goat_f00068_o1_l0",
+      "components": 9,
+      "largest": 119,
+      "runs": 43,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4080
+    },
+    {
+      "case_id": "goat_f00068_o1_l1",
+      "components": 13,
+      "largest": 91,
+      "runs": 46,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4068
+    },
+    {
+      "case_id": "goat_f00068_o1_l2",
+      "components": 9,
+      "largest": 114,
+      "runs": 35,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4084
+    },
+    {
+      "case_id": "goat_f00068_o1_l3",
+      "components": 9,
+      "largest": 118,
+      "runs": 41,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "soapbox_f00032_o1_l0",
+      "components": 10,
+      "largest": 60,
+      "runs": 52,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "soapbox_f00032_o1_l1",
+      "components": 2,
+      "largest": 124,
+      "runs": 38,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4092
+    },
+    {
+      "case_id": "soapbox_f00032_o1_l2",
+      "components": 6,
+      "largest": 108,
+      "runs": 30,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4084
+    },
+    {
+      "case_id": "soapbox_f00032_o1_l3",
+      "components": 4,
+      "largest": 114,
+      "runs": 46,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "soapbox_f00053_o1_l0",
+      "components": 10,
+      "largest": 80,
+      "runs": 49,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "soapbox_f00053_o1_l1",
+      "components": 11,
+      "largest": 93,
+      "runs": 38,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "soapbox_f00053_o1_l2",
+      "components": 7,
+      "largest": 115,
+      "runs": 30,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4080
+    },
+    {
+      "case_id": "soapbox_f00053_o1_l3",
+      "components": 5,
+      "largest": 110,
+      "runs": 41,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "soapbox_f00075_o1_l0",
+      "components": 6,
+      "largest": 110,
+      "runs": 42,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4080
+    },
+    {
+      "case_id": "soapbox_f00075_o1_l1",
+      "components": 9,
+      "largest": 92,
+      "runs": 44,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    },
+    {
+      "case_id": "soapbox_f00075_o1_l2",
+      "components": 6,
+      "largest": 116,
+      "runs": 28,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4080
+    },
+    {
+      "case_id": "soapbox_f00075_o1_l3",
+      "components": 6,
+      "largest": 119,
+      "runs": 39,
+      "pages4k": 512,
+      "regions64k": 64,
+      "extent": 4096
+    }
+  ],
+  "chosen": [
+    "kite-surf_f00019_o1_l1",
+    "drift-straight_f00038_o1_l2",
+    "bike-packing_f00053_o1_l2",
+    "goat_f00029_o1_l1",
+    "dog_f00034_o1_l2",
+    "soapbox_f00032_o1_l0"
+  ]
+}
