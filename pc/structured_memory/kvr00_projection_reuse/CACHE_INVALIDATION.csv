@@ -1,0 +1,18 @@
+event_or_change,full_condition_K,full_condition_V,compact_KV_and_attention,required_action_and_reason
+New video or new object,Invalidate or select another object key,Invalidate or select another object key,Rebuild,Object identity and F0 source differ
+F0 Feature or effective BF16 Bank bytes change,Invalidate,Invalidate,Rebuild,Both projections consume the effective stored Feature
+Condition frame set or conditioning role changes,Invalidate,Invalidate,Rebuild,Condition membership and t_pos semantics differ
+Condition t_pos slot or num_maskmem changes,Invalidate,Not mathematically required for V,Rebuild,Safe shared-generation implementation should invalidate the K/V bundle
+Spatial position changes,Invalidate,Not mathematically required for V,Rebuild,K input changes; shared bundle may invalidate both
+RoPE table frequency or original-ID contract changes,Invalidate,Not mathematically required for V,Rebuild,Cached K is already rotated and cannot be patched by re-rotation
+K weight or bias changes,Invalidate corresponding layer,No change if V identity is unchanged,Rebuild corresponding layer,K projection dependency changed
+V weight or bias changes,No change if K identity is unchanged,Invalidate corresponding layer,Rebuild corresponding layer,V projection dependency changed
+Layer mapping or model identity changes,Invalidate affected layers,Invalidate affected layers,Rebuild affected layers,Projection weights are layer-specific
+Dtype layout or shape contract changes,Invalidate representation,Invalidate representation,Rebuild,Byte layout and numerical conversion contract changed
+Current Query or current upstream activation changes,Keep,Keep,Recompute scores selection and attention,Current Query is not a condition Bank dependency
+Top-128 Block IDs change,Keep,Keep,Regather compact K/V,Full Bank remains valid; compact selection is per-frame
+SMR recent scores or history IDs change,Keep,Keep,Recompute selection and dynamic tail,Condition Bank is independent of non-condition SMR state
+Non-condition FIFO or recent Feature changes,Keep,Keep,Rebuild non-condition K/V and full attention,Different lifetime from F0 condition Bank
+Object Pointer window or projection changes,Keep,Keep,Rebuild pointer tail and attention,Pointer tail is outside condition Bank
+Cache generation retired or video ends,Release or invalidate,Release or invalidate,Stop consumers,Prevent stale pointer or cross-video reuse
+Any source hash or validation mismatch,Reject cache,Reject cache,Stop corresponding replay,Fail closed; do not silently reuse uncertain state

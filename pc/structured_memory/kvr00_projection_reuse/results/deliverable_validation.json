@@ -1,0 +1,19 @@
+{
+  "schema": "kvr00-deliverable-validation/v1",
+  "status": "PASS",
+  "native_checks_passed": 58,
+  "pc_checks_passed_within_tolerance": 16,
+  "pc_byte_equal_checks": 8,
+  "pc_non_byte_equal_numpy_checks": 8,
+  "csv_row_counts": {
+    "CACHE_INVALIDATION.csv": 17,
+    "SOURCE_GRAPH_DEPENDENCIES.csv": 20,
+    "THEORETICAL_COSTS.csv": 10,
+    "graph_projection_initializers.csv": 24,
+    "native_condition_invariance.csv": 58,
+    "pc_projection_reuse_checks.csv": 16
+  },
+  "public_boundary_files_scanned": 20,
+  "private_absolute_path_or_token_patterns_found": 0,
+  "device_or_video_executed": false
+}

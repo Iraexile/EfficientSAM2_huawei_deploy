@@ -1,0 +1,42 @@
+{
+  "schema": "kvr00-offline-real-asset-checks/v1",
+  "native_frame_coverage": "F1-F7",
+  "native_layer_coverage": 4,
+  "native_checks": 58,
+  "native_all_byte_equal": true,
+  "condition_feature_sha256": "464b53ceaccacfc81202da02be185f75349868d391fab85e7fa6aff9ae9896ec",
+  "condition_position_sha256": "401e06db639b797062f024dd514217fab87ca12eac2ccf3ca7f53e49ff4aef2e",
+  "pc_case": "development_dogagility_f07_o0",
+  "pc_checks": 16,
+  "pc_all_within_existing_tolerance": true,
+  "pc_all_byte_equal": false,
+  "pc_model_sha256": "81254a1d4d752b830c150030af8230a7d2fa59ba87c3c9ab7a0c099aab60015b",
+  "rope_tables": [
+    {
+      "role": "cos",
+      "value_name": "/Constant_87_output_0",
+      "shape": [
+        28672,
+        128
+      ],
+      "sha256": "a3603dd19d6bce14542187534ea45a836ab5bbd8889766028c47131559316c34"
+    },
+    {
+      "role": "sin",
+      "value_name": "/Constant_88_output_0",
+      "shape": [
+        28672,
+        128
+      ],
+      "sha256": "e571508b18b8b36cb72327654d4ed042ed0a536b3e1d6bb393f3446137fec1df"
+    }
+  ],
+  "tolerance": {
+    "atol": 0.0001,
+    "rtol": 0.0001
+  },
+  "status": "PASS",
+  "new_video_or_device_execution": false,
+  "raw_tensors_published": false,
+  "note": "Byte equality and tolerance are reported separately; PC numerical equality is not claimed to be bitwise."
+}

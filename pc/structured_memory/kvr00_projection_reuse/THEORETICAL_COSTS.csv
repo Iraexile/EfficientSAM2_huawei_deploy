@@ -1,0 +1,11 @@
+variant,cache_representation,logical_cache_MiB_per_object,eager_four_layer_projection_FLOPs,steady_online_frame_projection_FLOPs,cumulative_projection_savings_formula,scope_and_limit
+No cross-frame cache,None,0,0,805306368,N*805306368 baseline,Full condition K plus selected condition V per online frame
+K-only,Full four-layer Post-RoPE K,16,536870912,268435456,(N-1)*536870912,V remains selected 2048 tokens per layer per frame; excludes runtime costs
+V-only eager,Full four-layer Projected V,16,536870912,536870912,(N-2)*268435456,K remains full per frame; N=1 pays extra unselected V projection
+K+V eager,Full four-layer Post-RoPE K plus Projected V,32,1073741824,0,(N-1)*536870912+(N-2)*268435456,N=1 net -268435456; N=2 net +536870912 projection FLOPs only
+K plus on-demand V,Full K plus union of first-seen selected V,16+sum_l(U_l)*1KiB/1048576,536870912 plus first-seen V,New selected V tokens only,(N-1)*536870912+sum_l((N*2048-U_l)*32768),U_l is per-layer selected-token union over N frames; dynamic management excluded
+Pre-projection source only,Per-layer Feature plus Position source,8,0,805306368,No dense projection reduction,May save repeated assembly or addition only; physical cross-layer dedup not assumed
+Per-token projection unit,None,0,0,32768,2*64*256,One K or V dense projection for one token; bias and RoPE excluded
+N11 K-only example,Full four-layer Post-RoPE K,16,536870912,268435456,5368709120,F7-F17 N=11 theoretical projection savings only
+N11 V-only eager example,Full four-layer Projected V,16,536870912,536870912,2415919104,F7-F17 N=11 theoretical projection savings only
+N11 K+V eager example,Full four-layer Post-RoPE K plus Projected V,32,1073741824,0,7784628224,F7-F17 N=11 theoretical projection savings only
