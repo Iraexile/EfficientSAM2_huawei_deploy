@@ -1,0 +1,114 @@
+{
+  "global_layer_frequency_maps": [
+    "figures/summary/global_layer_0_frequency.png",
+    "figures/summary/global_layer_1_frequency.png",
+    "figures/summary/global_layer_2_frequency.png",
+    "figures/summary/global_layer_3_frequency.png"
+  ],
+  "layer_stats": [
+    {
+      "components4_mean": 11.271577171773966,
+      "events": 3557,
+      "largest4_share_mean": 0.6843833462187237,
+      "layer": 0,
+      "layer_jaccard_mean": null,
+      "row_runs_mean": 46.037109924093336,
+      "temporal_jaccard_mean": 0.8348652885279735
+    },
+    {
+      "components4_mean": 11.366038796738826,
+      "events": 3557,
+      "largest4_share_mean": 0.7598573235872926,
+      "layer": 1,
+      "layer_jaccard_mean": 0.6075999598143166,
+      "row_runs_mean": 46.83047511948271,
+      "temporal_jaccard_mean": 0.7442592293526163
+    },
+    {
+      "components4_mean": 6.4349170649423675,
+      "events": 3557,
+      "largest4_share_mean": 0.8833572005903851,
+      "layer": 2,
+      "layer_jaccard_mean": 0.5419747365506618,
+      "row_runs_mean": 31.43491706494237,
+      "temporal_jaccard_mean": 0.9668517901911824
+    },
+    {
+      "components4_mean": 4.881922968793927,
+      "events": 3557,
+      "largest4_share_mean": 0.8498229723081249,
+      "layer": 3,
+      "layer_jaccard_mean": 0.686177468773351,
+      "row_runs_mean": 40.32808546527973,
+      "temporal_jaccard_mean": 0.966708367037039
+    }
+  ],
+  "tier_stats": [
+    {
+      "components4_mean": 9.849056603773585,
+      "events": 212,
+      "largest4_share_mean": 0.8077093160377359,
+      "object_class": "single",
+      "row_runs_mean": 36.68396226415094,
+      "tier": "low",
+      "videos": [
+        "dog"
+      ]
+    },
+    {
+      "components4_mean": 11.48991935483871,
+      "events": 496,
+      "largest4_share_mean": 0.7533707157258065,
+      "object_class": "multi",
+      "row_runs_mean": 43.51411290322581,
+      "tier": "low",
+      "videos": [
+        "bike-packing"
+      ]
+    },
+    {
+      "components4_mean": 8.825581395348838,
+      "events": 172,
+      "largest4_share_mean": 0.8311682412790697,
+      "object_class": "single",
+      "row_runs_mean": 40.97093023255814,
+      "tier": "mid",
+      "videos": [
+        "drift-straight"
+      ]
+    },
+    {
+      "components4_mean": 6.792635658914729,
+      "events": 516,
+      "largest4_share_mean": 0.7795088420542635,
+      "object_class": "multi",
+      "row_runs_mean": 43.51744186046512,
+      "tier": "mid",
+      "videos": [
+        "kite-surf"
+      ]
+    },
+    {
+      "components4_mean": 10.352409638554217,
+      "events": 332,
+      "largest4_share_mean": 0.8391848644578314,
+      "object_class": "single",
+      "row_runs_mean": 40.25301204819277,
+      "tier": "high",
+      "videos": [
+        "goat"
+      ]
+    },
+    {
+      "components4_mean": 6.922101449275362,
+      "events": 1104,
+      "largest4_share_mean": 0.801955955615942,
+      "object_class": "multi",
+      "row_runs_mean": 42.69202898550725,
+      "tier": "high",
+      "videos": [
+        "soapbox"
+      ]
+    }
+  ]
+}

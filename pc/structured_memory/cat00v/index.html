@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>CAT-00V 离线浏览</title>
+<style>body{font:15px system-ui;background:#111820;color:#edf5f7;margin:24px}select,a,button{font:inherit}select{background:#263442;color:#edf5f7;padding:6px}a{color:#48d7c6}img{max-width:100%;margin-top:16px;border:1px solid #334455}.note{color:#9fb2bd}.links>*{margin-right:18px}</style>
+<h1>CAT-00V · Val30 Block 选择分布</h1><p class="note">Phase-B P0 / FP32；14,228 条事件；仅选择 ID 可视化，不表示注意力权重、分割质量或性能。</p>
+<label>视频 <select id="v"></select></label> <label>对象 <select id="o"></select></label> <label>分页 <select id="p"></select></label>
+<p class="links"><a id="anim" target="_blank">四层时间动画</a><a id="over" target="_blank">视频代表帧总览</a><span id="heat"></span></p>
+<div id="range" class="note"></div><img id="page"><p><a href="CAT00V_REPORT.md">研究报告</a> · <a href="evidence/event_index.csv">全事件索引</a> · <a href="evidence/source_audit.json">覆盖与像素验证</a></p>
+<script src="data.js"></script><script>
+const D=window.CAT00V,v=document.querySelector('#v'),o=document.querySelector('#o'),p=document.querySelector('#p'),img=document.querySelector('#page');
+function fill(sel,vals){sel.innerHTML='';vals.forEach(x=>sel.add(new Option(x,x)))}fill(v,Object.keys(D.pages).sort());
+function objects(){fill(o,Object.keys(D.pages[v.value]).sort((a,b)=>a-b));pages()}function pages(){fill(p,D.pages[v.value][o.value].map(x=>x.page));show()}
+function show(){let q=D.pages[v.value][o.value][p.selectedIndex];if(!q)return;img.src=q.path;document.querySelector('#range').textContent='真实观测帧：'+q.frames.join(', ')+'；每页四行对应 Layer 0–3。';document.querySelector('#anim').href=D.animations[v.value+'|'+o.value].path;document.querySelector('#over').href=D.overviews[v.value];document.querySelector('#heat').innerHTML=[0,1,2,3].map(l=>'<a target="_blank" href="'+D.heatmaps[v.value+'|'+o.value+'|'+l].path+'">L'+l+' 频率热力图</a>').join(' · ')}
+v.onchange=objects;o.onchange=pages;p.onchange=show;objects();
+</script></html>

@@ -1,0 +1,62 @@
+[
+  {
+    "block_ids_sha256": "c8606cf37813c3f78eb254e1dd2e1fd9e761a13371c94beada171ef4e6e005ae",
+    "category": "compact",
+    "components4": 1,
+    "frame": 92,
+    "largest4_share": 1.0,
+    "layer": 0,
+    "mean_run": 3.282051282051282,
+    "object_id": 1,
+    "path": "figures/summary/representative/compact.png",
+    "row_runs": 39,
+    "selection_rule": "Preselected: maximum largest4_share; tie: fewer components.",
+    "sequence": "soapbox",
+    "temporal_jaccard_prev": 0.7902097902097902
+  },
+  {
+    "block_ids_sha256": "68a31cd3a6857ce7511183078b12ed8907620641aafa2a9ebb47e3b25aff0382",
+    "category": "fragmented",
+    "components4": 16,
+    "frame": 23,
+    "largest4_share": 0.203125,
+    "layer": 0,
+    "mean_run": 1.9104477611940298,
+    "object_id": 2,
+    "path": "figures/summary/representative/fragmented.png",
+    "row_runs": 67,
+    "selection_rule": "Preselected: minimum largest4_share; tie: more components.",
+    "sequence": "soapbox",
+    "temporal_jaccard_prev": 0.8028169014084507
+  },
+  {
+    "block_ids_sha256": "2e23e0a8484b1bf5bd190d125107f99fba48c8ea0d37a9ff0208d50c6d21985d",
+    "category": "row_run",
+    "components4": 1,
+    "frame": 77,
+    "largest4_share": 1.0,
+    "layer": 2,
+    "mean_run": 9.142857142857142,
+    "object_id": 3,
+    "path": "figures/summary/representative/row_run.png",
+    "row_runs": 14,
+    "selection_rule": "Preselected: maximum mean_run; tie: fewer row_runs.",
+    "sequence": "pigs",
+    "temporal_jaccard_prev": 0.9692307692307692
+  },
+  {
+    "block_ids_sha256": "f70da9a2c038a3299c202035c6fff2051ed3e9e12124b29176ca4b2d5279ddab",
+    "category": "temporal_change",
+    "components4": 11,
+    "frame": 9,
+    "largest4_share": 0.8828125,
+    "layer": 1,
+    "mean_run": 2.6666666666666665,
+    "object_id": 2,
+    "path": "figures/summary/representative/temporal_change.png",
+    "row_runs": 48,
+    "selection_rule": "Preselected: minimum previous-frame Jaccard.",
+    "sequence": "bmx-trees",
+    "temporal_jaccard_prev": 0.45454545454545453
+  }
+]
