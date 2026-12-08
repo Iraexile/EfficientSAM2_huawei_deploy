@@ -1,0 +1,250 @@
+{
+  "dog_f00034_o1_l2": {
+    "medians": {
+      "dense": {
+        "plan_ms": 0.058499999999999996,
+        "pack_ms": 1.0724,
+        "scores_recent_softmax_ms": 60.62595,
+        "pv_ms": 41.53665,
+        "remainder_ms": 1.9911999999999999,
+        "total_ms": 105.44035
+      },
+      "split_mkl": {
+        "plan_ms": 0.05695,
+        "pack_ms": 0.9823,
+        "scores_recent_softmax_ms": 60.7539,
+        "pv_ms": 12.14995,
+        "remainder_ms": 32.29745,
+        "total_ms": 106.4726
+      },
+      "q4_run": {
+        "plan_ms": 0.05695,
+        "pack_ms": 0.6147,
+        "scores_recent_softmax_ms": 60.690200000000004,
+        "pv_ms": 13.911750000000001,
+        "remainder_ms": 32.435649999999995,
+        "total_ms": 108.28075
+      },
+      "q1_tile": {
+        "plan_ms": 0.0572,
+        "pack_ms": 0.60155,
+        "scores_recent_softmax_ms": 61.3463,
+        "pv_ms": 37.8137,
+        "remainder_ms": 32.323100000000004,
+        "total_ms": 133.21515
+      },
+      "q1_run": {
+        "plan_ms": 0.05425,
+        "pack_ms": 0.6128,
+        "scores_recent_softmax_ms": 60.461600000000004,
+        "pv_ms": 36.24505,
+        "remainder_ms": 32.04035,
+        "total_ms": 129.338
+      },
+      "q4_tile": {
+        "plan_ms": 0.0571,
+        "pack_ms": 0.63215,
+        "scores_recent_softmax_ms": 62.1809,
+        "pv_ms": 14.789,
+        "remainder_ms": 32.70685,
+        "total_ms": 110.15475
+      }
+    },
+    "paired_ms": {
+      "pv_ms": {
+        "H2_tile": {
+          "median": 22.531000000000002,
+          "minimum": 19.779199999999996,
+          "maximum": 28.181400000000004,
+          "positive": 6
+        },
+        "H2_run": {
+          "median": 22.9144,
+          "minimum": 19.596900000000005,
+          "maximum": 24.2071,
+          "positive": 6
+        },
+        "H3_at_q1": {
+          "median": 1.200999999999997,
+          "minimum": -0.4777000000000058,
+          "maximum": 3.988500000000002,
+          "positive": 5
+        },
+        "H3_at_q4": {
+          "median": 0.16194999999999915,
+          "minimum": -1.380799999999999,
+          "maximum": 2.949,
+          "positive": 4
+        },
+        "interaction_H3_q4_minus_q1": {
+          "median": -0.99545,
+          "minimum": -3.974300000000003,
+          "maximum": 2.8754000000000044,
+          "positive": 2
+        }
+      },
+      "total_ms": {
+        "H2_tile": {
+          "median": 23.412200000000006,
+          "minimum": 11.7102,
+          "maximum": 26.849799999999988,
+          "positive": 6
+        },
+        "H2_run": {
+          "median": 19.850750000000005,
+          "minimum": 13.063000000000017,
+          "maximum": 27.031599999999997,
+          "positive": 6
+        },
+        "H3_at_q1": {
+          "median": 2.7326500000000067,
+          "minimum": -4.477099999999993,
+          "maximum": 9.81450000000001,
+          "positive": 5
+        },
+        "H3_at_q4": {
+          "median": 2.852800000000002,
+          "minimum": -9.607799999999997,
+          "maximum": 9.0659,
+          "positive": 4
+        },
+        "interaction_H3_q4_minus_q1": {
+          "median": -2.745200000000004,
+          "minimum": -10.730599999999981,
+          "maximum": 13.542999999999992,
+          "positive": 2
+        },
+        "dense_minus_joint": {
+          "median": -1.3355999999999995,
+          "minimum": -13.701399999999992,
+          "maximum": 3.8577000000000083,
+          "positive": 2
+        }
+      }
+    }
+  },
+  "bike-packing_f00053_o1_l1": {
+    "medians": {
+      "q4_tile": {
+        "plan_ms": 0.054650000000000004,
+        "pack_ms": 0.7094,
+        "scores_recent_softmax_ms": 58.69485,
+        "pv_ms": 16.786450000000002,
+        "remainder_ms": 30.67965,
+        "total_ms": 108.5115
+      },
+      "q1_run": {
+        "plan_ms": 0.0536,
+        "pack_ms": 0.6147,
+        "scores_recent_softmax_ms": 57.73565,
+        "pv_ms": 48.05695,
+        "remainder_ms": 30.770650000000003,
+        "total_ms": 138.4231
+      },
+      "q1_tile": {
+        "plan_ms": 0.055099999999999996,
+        "pack_ms": 0.6729,
+        "scores_recent_softmax_ms": 57.92385,
+        "pv_ms": 49.36345,
+        "remainder_ms": 31.14665,
+        "total_ms": 138.332
+      },
+      "q4_run": {
+        "plan_ms": 0.05425,
+        "pack_ms": 0.6241000000000001,
+        "scores_recent_softmax_ms": 58.4535,
+        "pv_ms": 17.6908,
+        "remainder_ms": 31.16805,
+        "total_ms": 108.24844999999999
+      },
+      "split_mkl": {
+        "plan_ms": 0.0543,
+        "pack_ms": 1.0094500000000002,
+        "scores_recent_softmax_ms": 58.56115,
+        "pv_ms": 11.35975,
+        "remainder_ms": 30.3372,
+        "total_ms": 101.3125
+      },
+      "dense": {
+        "plan_ms": 0.0597,
+        "pack_ms": 1.0723,
+        "scores_recent_softmax_ms": 58.692099999999996,
+        "pv_ms": 39.81815,
+        "remainder_ms": 2.0154,
+        "total_ms": 101.91715
+      }
+    },
+    "paired_ms": {
+      "pv_ms": {
+        "H2_tile": {
+          "median": 32.50150000000001,
+          "minimum": 30.906800000000004,
+          "maximum": 33.1427,
+          "positive": 6
+        },
+        "H2_run": {
+          "median": 30.352249999999998,
+          "minimum": 29.4016,
+          "maximum": 33.2294,
+          "positive": 6
+        },
+        "H3_at_q1": {
+          "median": 1.8454499999999996,
+          "minimum": -3.2346999999999966,
+          "maximum": 2.7524999999999977,
+          "positive": 4
+        },
+        "H3_at_q4": {
+          "median": -1.0606000000000009,
+          "minimum": -2.2489999999999988,
+          "maximum": 0.6010999999999989,
+          "positive": 2
+        },
+        "interaction_H3_q4_minus_q1": {
+          "median": -2.0090499999999984,
+          "minimum": -3.6571,
+          "maximum": 2.3225999999999942,
+          "positive": 1
+        }
+      },
+      "total_ms": {
+        "H2_tile": {
+          "median": 30.64975000000001,
+          "minimum": 23.661500000000004,
+          "maximum": 33.093699999999984,
+          "positive": 6
+        },
+        "H2_run": {
+          "median": 31.419000000000004,
+          "minimum": 26.314400000000006,
+          "maximum": 34.439200000000014,
+          "positive": 6
+        },
+        "H3_at_q1": {
+          "median": -1.0569500000000005,
+          "minimum": -5.002499999999998,
+          "maximum": 5.890600000000006,
+          "positive": 3
+        },
+        "H3_at_q4": {
+          "median": 0.15124999999999744,
+          "minimum": -2.454899999999995,
+          "maximum": 9.349000000000004,
+          "positive": 3
+        },
+        "interaction_H3_q4_minus_q1": {
+          "median": 1.291150000000009,
+          "minimum": -5.913200000000003,
+          "maximum": 5.9011,
+          "positive": 4
+        },
+        "dense_minus_joint": {
+          "median": -6.021349999999998,
+          "minimum": -7.513499999999993,
+          "maximum": 10.864000000000004,
+          "positive": 1
+        }
+      }
+    }
+  }
+}

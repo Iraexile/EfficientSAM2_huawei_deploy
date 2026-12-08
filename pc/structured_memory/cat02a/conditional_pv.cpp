@@ -23,7 +23,7 @@ extern "C" __declspec(dllexport) int plan(const int* blocks, bool join,
     return count;
 }
 
-template<int Rows>
+template<int Rows, bool FixedFour = false>
 int conditional_pv(const float* prob, int stride, const float* values,
                    const int* spans, int count, float* output) {
     int team = 0;
@@ -38,7 +38,8 @@ int conditional_pv(const float* prob, int stride, const float* values,
                 for (int r = 0; r < Rows; ++r) low[r] = high[r] = _mm256_setzero_ps();
                 for (int segment = 0; segment < count; ++segment) {
                     const int* span = spans + 3 * segment;
-                    for (int k = 0; k < span[2]; ++k) {
+                    const int length = FixedFour ? 4 : span[2];
+                    for (int k = 0; k < length; ++k) {
                         const float* v = values + (span[0] + k) * 256 + channel;
                         const __m256 a = _mm256_loadu_ps(v), b = _mm256_loadu_ps(v + 8);
                         for (int r = 0; r < Rows; ++r) {
@@ -57,6 +58,11 @@ int conditional_pv(const float* prob, int stride, const float* values,
         }
     }
     return team;
+}
+
+extern "C" __declspec(dllexport) int pv_fixed4(const float* p, int stride, const float* v,
+                                               const int* spans, int count, float* out) {
+    return conditional_pv<4, true>(p, stride, v, spans, count, out);
 }
 
 extern "C" __declspec(dllexport) int pv(int rows, const float* p, int stride,
