@@ -1,0 +1,95 @@
+{
+  "scope": "isolated P1 snapshots, not contiguous F7-F17 replay or full B2",
+  "cases": 72,
+  "missing": [],
+  "controls": [
+    {
+      "case": "init",
+      "added": 128,
+      "removed": 0,
+      "written": 128,
+      "full": true,
+      "metadata_ms": 0.0757,
+      "payload_ms": 1.8846,
+      "reason": "stale"
+    },
+    {
+      "case": "same",
+      "added": 0,
+      "removed": 0,
+      "written": 0,
+      "full": false,
+      "metadata_ms": 0.0598,
+      "payload_ms": 0.0005,
+      "reason": "delta"
+    },
+    {
+      "case": "one_add_one_delete",
+      "added": 1,
+      "removed": 1,
+      "written": 1,
+      "full": false,
+      "metadata_ms": 0.0511,
+      "payload_ms": 0.0858,
+      "reason": "delta"
+    },
+    {
+      "case": "high_churn_rebuild",
+      "added": 127,
+      "removed": 127,
+      "written": 128,
+      "full": true,
+      "metadata_ms": 0.0593,
+      "payload_ms": 0.2492,
+      "reason": "threshold"
+    },
+    {
+      "case": "version_invalidation",
+      "added": 0,
+      "removed": 0,
+      "written": 128,
+      "full": true,
+      "metadata_ms": 0.0576,
+      "payload_ms": 0.2109,
+      "reason": "stale"
+    },
+    {
+      "case": "object_layer_switch",
+      "added": 0,
+      "removed": 0,
+      "written": 128,
+      "full": true,
+      "metadata_ms": 0.054,
+      "payload_ms": 0.1973,
+      "reason": "stale"
+    },
+    {
+      "case": "forced_full",
+      "added": 0,
+      "removed": 0,
+      "written": 128,
+      "full": true,
+      "metadata_ms": 0.0564,
+      "payload_ms": 0.2295,
+      "reason": "forced"
+    },
+    {
+      "case": "duplicate",
+      "rejected": true
+    },
+    {
+      "case": "too_short",
+      "rejected": true
+    },
+    {
+      "case": "out_of_range",
+      "rejected": true
+    }
+  ],
+  "max_output_error": 4.649162292480469e-06,
+  "max_recent_error": 0.0,
+  "max_mass_error": 0.0,
+  "min_top204_boundary_gap": 2.2526364773511887e-08,
+  "all_top204_set_and_order": true,
+  "nonfinite": 0
+}
