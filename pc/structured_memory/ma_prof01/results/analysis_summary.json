@@ -1,0 +1,84 @@
+{
+  "schema": "ma-prof01-statistics/v1",
+  "status": "COMPLETE",
+  "all_runs_retained": true,
+  "raw_frame_rows": 198,
+  "raw_layer_rows": 396,
+  "raw_recent_rows": 396,
+  "videos": [
+    "bike-packing",
+    "dog",
+    "drift-straight"
+  ],
+  "frames_per_mode_per_round": 11,
+  "rounds": 3,
+  "coarse_ranking_ms": {
+    "self.total": {
+      "bike-packing": 211.10910606909204,
+      "dog": 211.66757878028986,
+      "drift-straight": 209.3067697009467
+    },
+    "prepare.total": {
+      "bike-packing": 61.861681827753216,
+      "dog": 58.740409094642736,
+      "drift-straight": 61.338315142854825
+    },
+    "cross.formal_total": {
+      "bike-packing": 311.9079606011369,
+      "dog": 313.14003332447487,
+      "drift-straight": 309.64805151928556
+    },
+    "ffn.total": {
+      "bike-packing": 87.3238727164624,
+      "dog": 89.0132151826313,
+      "drift-straight": 87.13673938870092
+    },
+    "self.qk": {
+      "bike-packing": 81.0296242372274,
+      "dog": 80.90107880045913,
+      "drift-straight": 80.22438182149816
+    },
+    "self.softmax": {
+      "bike-packing": 19.491796972667515,
+      "dog": 19.9228272752159,
+      "drift-straight": 19.81496059328713
+    },
+    "self.pv": {
+      "bike-packing": 74.21561516115837,
+      "dog": 74.93045758526546,
+      "drift-straight": 73.85993636721237
+    },
+    "cross.qk": {
+      "bike-packing": 142.2961424175424,
+      "dog": 143.03553332821608,
+      "drift-straight": 141.96481818340322
+    },
+    "cross.softmax": {
+      "bike-packing": 32.05301210453565,
+      "dog": 32.0816121071182,
+      "drift-straight": 31.476987876830567
+    },
+    "cross.pv": {
+      "bike-packing": 130.80483029956338,
+      "dog": 131.65980302834544,
+      "drift-straight": 129.7198575903718
+    }
+  },
+  "coverage_fraction_by_video": {
+    "bike-packing": 0.9851886872490414,
+    "dog": 0.9840188559487331,
+    "drift-straight": 0.9843207707842565
+  },
+  "residual_ms_by_video": {
+    "bike-packing": 2.5193757553069815,
+    "dog": 2.7279303026399724,
+    "drift-straight": 2.6537871229017833
+  },
+  "instrumentation_delta_percent_range": [
+    0.539731912003516,
+    4.548032087446474
+  ],
+  "hardware_cache_dram_occupancy_counters": "UNKNOWN",
+  "independent_recent_diagnostic_not_added_to_r0": true,
+  "theoretical_flops_not_used_as_latency": true
+}

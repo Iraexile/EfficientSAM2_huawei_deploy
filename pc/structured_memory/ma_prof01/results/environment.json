@@ -1,0 +1,30 @@
+{
+  "python": "3.12.16 (main, Dec  1 2026, 16:01:46) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.11.0+cu128",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch_threads": 4,
+  "interop_threads": 1,
+  "float32_matmul_precision": "highest",
+  "mkldnn": true,
+  "cuda_used_for_replay_or_performance": false,
+  "sequences": [
+    "dog",
+    "bike-packing",
+    "drift-straight"
+  ],
+  "frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "rounds": 3,
+  "source_model_workspace_sha256_not_applicable": "private local source; public code pins logical contracts only"
+}

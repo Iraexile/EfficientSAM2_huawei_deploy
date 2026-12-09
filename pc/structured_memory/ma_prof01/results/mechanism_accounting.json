@@ -1,0 +1,31 @@
+{
+  "schema": "ma-prof01-mechanism-accounting/v1",
+  "q": 4096,
+  "compact_kv_mean": 7211.636363636364,
+  "compact_kv_range_F7_F17": [
+    7192,
+    7228
+  ],
+  "head_dim": 256,
+  "layers": 4,
+  "self_qk_plus_pv_gflops_four_layers": 68.719476736,
+  "cross_qk_plus_pv_gflops_four_layers_at_mean_kv": 120.99118098618182,
+  "self_score_mib_per_layer": 64.0,
+  "cross_score_mib_per_layer_at_mean_kv": 112.68181818181819,
+  "recent_raw_score_mib_per_layer": 64.0,
+  "effective_gflops_per_second_using_only_measured_qk_pv": {
+    "dog": {
+      "self": 440.985684475965,
+      "cross": 440.45589776279354
+    },
+    "bike-packing": {
+      "self": 442.65110480878644,
+      "cross": 443.0272795531625
+    },
+    "drift-straight": {
+      "self": 445.9861817465273,
+      "cross": 445.3367884721188
+    }
+  },
+  "interpretation_limit": "Descriptive logical FLOPs divided by measured QK+PV time; not peak utilization, DRAM traffic, or proof of compute/bandwidth bound."
+}
