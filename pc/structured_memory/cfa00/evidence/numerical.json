@@ -1,0 +1,2306 @@
+[
+  {
+    "video": "dog",
+    "frame": 7,
+    "layer": 0,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 7.659196853637695e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.7881393432617188e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "dog",
+    "frame": 7,
+    "layer": 1,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 7.659196853637695e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.635883331298828e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "dog",
+    "frame": 7,
+    "layer": 2,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 7.659196853637695e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 8.344650268554688e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "dog",
+    "frame": 7,
+    "layer": 3,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 7.659196853637695e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 2.9206275939941406e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "dog",
+    "frame": 7,
+    "layer": 0,
+    "mode": "self_sdpa",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 2.1457672119140625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 2.086162567138672e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.5762786865234375e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 6.67572021484375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "dog",
+    "frame": 7,
+    "layer": 1,
+    "mode": "self_sdpa",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 2.1457672119140625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 3.5762786865234375e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 9.5367431640625e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 1.1444091796875e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "dog",
+    "frame": 7,
+    "layer": 2,
+    "mode": "self_sdpa",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 2.1457672119140625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 1.430511474609375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 4.470348358154297e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 5.245208740234375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "dog",
+    "frame": 7,
+    "layer": 3,
+    "mode": "self_sdpa",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 2.1457672119140625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 1.430511474609375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 5.364418029785156e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 4.76837158203125e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "dog",
+    "frame": 7,
+    "layer": 0,
+    "mode": "cross_tile",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 2.086162567138672e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 2.384185791015625e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 4.76837158203125e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "dog",
+    "frame": 7,
+    "layer": 1,
+    "mode": "cross_tile",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 2.086162567138672e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 2.384185791015625e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.1920928955078125e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 1.1444091796875e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "dog",
+    "frame": 7,
+    "layer": 2,
+    "mode": "cross_tile",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 2.086162567138672e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 1.0747462511062622e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.427267074584961e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 5.245208740234375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "dog",
+    "frame": 7,
+    "layer": 3,
+    "mode": "cross_tile",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 2.086162567138672e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 1.7583370208740234e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 8.940696716308594e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 6.198883056640625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "dog",
+    "frame": 8,
+    "layer": 0,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 7.718801498413086e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.9073486328125e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "dog",
+    "frame": 8,
+    "layer": 1,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 7.718801498413086e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.4570693969726562e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "dog",
+    "frame": 8,
+    "layer": 2,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 7.718801498413086e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 9.5367431640625e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "dog",
+    "frame": 8,
+    "layer": 3,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 7.718801498413086e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 2.078711986541748e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "dog",
+    "frame": 17,
+    "layer": 0,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 6.9141387939453125e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.9669532775878906e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "dog",
+    "frame": 17,
+    "layer": 1,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 6.9141387939453125e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 2.9206275939941406e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "dog",
+    "frame": 17,
+    "layer": 2,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 6.9141387939453125e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 9.313225746154785e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "dog",
+    "frame": 17,
+    "layer": 3,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 6.9141387939453125e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.4901161193847656e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "bike-packing",
+    "frame": 7,
+    "layer": 0,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.33514404296875e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 4.649162292480469e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "bike-packing",
+    "frame": 7,
+    "layer": 1,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.33514404296875e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 8.58306884765625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "bike-packing",
+    "frame": 7,
+    "layer": 2,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.33514404296875e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.7881393432617188e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "bike-packing",
+    "frame": 7,
+    "layer": 3,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.33514404296875e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.8253922462463379e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "bike-packing",
+    "frame": 8,
+    "layer": 0,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.4543533325195312e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 4.0531158447265625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "bike-packing",
+    "frame": 8,
+    "layer": 1,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.4543533325195312e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 8.17328691482544e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "bike-packing",
+    "frame": 8,
+    "layer": 2,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.4543533325195312e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.9669532775878906e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "bike-packing",
+    "frame": 8,
+    "layer": 3,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.4543533325195312e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.430511474609375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "bike-packing",
+    "frame": 17,
+    "layer": 0,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.1444091796875e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 4.649162292480469e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "bike-packing",
+    "frame": 17,
+    "layer": 1,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.1444091796875e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 7.867813110351562e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "bike-packing",
+    "frame": 17,
+    "layer": 2,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.1444091796875e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.2516975402832031e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "bike-packing",
+    "frame": 17,
+    "layer": 3,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.1444091796875e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.4570693969726562e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 7,
+    "layer": 0,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.0251998901367188e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.8477439880371094e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 7,
+    "layer": 1,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.0251998901367188e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.6954879760742188e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 7,
+    "layer": 2,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.0251998901367188e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.3560056686401367e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 7,
+    "layer": 3,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.0251998901367188e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 5.036592483520508e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 7,
+    "layer": 0,
+    "mode": "self_sdpa",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 2.86102294921875e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 1.1920928955078125e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 5.960464477539062e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 5.7220458984375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 7,
+    "layer": 1,
+    "mode": "self_sdpa",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 2.86102294921875e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 3.5762786865234375e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 9.685754776000977e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 1.1444091796875e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 7,
+    "layer": 2,
+    "mode": "self_sdpa",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 2.86102294921875e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 2.384185791015625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.8743019104003906e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 7.152557373046875e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 7,
+    "layer": 3,
+    "mode": "self_sdpa",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 2.86102294921875e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 1.6689300537109375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.043081283569336e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 5.245208740234375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 7,
+    "layer": 0,
+    "mode": "cross_tile",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.430511474609375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.5762786865234375e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 6.67572021484375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 7,
+    "layer": 1,
+    "mode": "cross_tile",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.430511474609375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 2.086162567138672e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.3113021850585938e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 9.5367431640625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 7,
+    "layer": 2,
+    "mode": "cross_tile",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.430511474609375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 9.5367431640625e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 4.172325134277344e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 5.245208740234375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 7,
+    "layer": 3,
+    "mode": "cross_tile",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.430511474609375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 9.5367431640625e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 8.940696716308594e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 6.198883056640625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 8,
+    "layer": 0,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 9.59634780883789e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 2.3245811462402344e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 8,
+    "layer": 1,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 9.59634780883789e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.516674041748047e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 8,
+    "layer": 2,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 9.59634780883789e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.519918441772461e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 8,
+    "layer": 3,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 9.59634780883789e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 4.26173210144043e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 17,
+    "layer": 0,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 9.745359420776367e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.4901161193847656e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 17,
+    "layer": 1,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 9.745359420776367e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.039836883544922e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 17,
+    "layer": 2,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 9.745359420776367e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 8.493661880493164e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "drift-straight",
+    "frame": 17,
+    "layer": 3,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 9.745359420776367e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 2.9206275939941406e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "kite-surf",
+    "frame": 7,
+    "layer": 0,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 8.344650268554688e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.337860107421875e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "kite-surf",
+    "frame": 7,
+    "layer": 1,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 8.344650268554688e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.039836883544922e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "kite-surf",
+    "frame": 7,
+    "layer": 2,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 8.344650268554688e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 9.238719940185547e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "kite-surf",
+    "frame": 7,
+    "layer": 3,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 8.344650268554688e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.4901161193847656e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "kite-surf",
+    "frame": 8,
+    "layer": 0,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.0639429092407227e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.5762786865234375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "kite-surf",
+    "frame": 8,
+    "layer": 1,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.0639429092407227e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 4.0531158447265625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "kite-surf",
+    "frame": 8,
+    "layer": 2,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.0639429092407227e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.1622905731201172e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "kite-surf",
+    "frame": 8,
+    "layer": 3,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.0639429092407227e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.5497207641601562e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "kite-surf",
+    "frame": 17,
+    "layer": 0,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 7.987022399902344e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 2.8014183044433594e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "kite-surf",
+    "frame": 17,
+    "layer": 1,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 7.987022399902344e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 2.9206275939941406e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "kite-surf",
+    "frame": 17,
+    "layer": 2,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 7.987022399902344e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.0132789611816406e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "kite-surf",
+    "frame": 17,
+    "layer": 3,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 7.987022399902344e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.6391277313232422e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "goat",
+    "frame": 7,
+    "layer": 0,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 7.3909759521484375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.8477439880371094e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "goat",
+    "frame": 7,
+    "layer": 1,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 7.3909759521484375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.337860107421875e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "goat",
+    "frame": 7,
+    "layer": 2,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 7.3909759521484375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.6093254089355469e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "goat",
+    "frame": 7,
+    "layer": 3,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 7.3909759521484375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.7285346984863281e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "goat",
+    "frame": 8,
+    "layer": 0,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 6.794929504394531e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 2.7418136596679688e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "goat",
+    "frame": 8,
+    "layer": 1,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 6.794929504394531e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.0994415283203125e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "goat",
+    "frame": 8,
+    "layer": 2,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 6.794929504394531e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 2.0265579223632812e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "goat",
+    "frame": 8,
+    "layer": 3,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 6.794929504394531e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.8477439880371094e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "goat",
+    "frame": 17,
+    "layer": 0,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 6.4373016357421875e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.430511474609375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "goat",
+    "frame": 17,
+    "layer": 1,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 6.4373016357421875e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.5762786865234375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "goat",
+    "frame": 17,
+    "layer": 2,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 6.4373016357421875e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 8.940696716308594e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "goat",
+    "frame": 17,
+    "layer": 3,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 6.4373016357421875e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 2.2649765014648438e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 7,
+    "layer": 0,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 8.58306884765625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.4570693969726562e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 7,
+    "layer": 1,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 8.58306884765625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 4.172325134277344e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 7,
+    "layer": 2,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 8.58306884765625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.1920928955078125e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 7,
+    "layer": 3,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 8.58306884765625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.7881393432617188e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 7,
+    "layer": 0,
+    "mode": "self_sdpa",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 4.231929779052734e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 8.940696716308594e-08,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 5.662441253662109e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 5.7220458984375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 7,
+    "layer": 1,
+    "mode": "self_sdpa",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 4.231929779052734e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 2.980232238769531e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.1920928955078125e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 1.1444091796875e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 7,
+    "layer": 2,
+    "mode": "self_sdpa",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 4.231929779052734e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 3.2186508178710938e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 4.172325134277344e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 7.62939453125e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 7,
+    "layer": 3,
+    "mode": "self_sdpa",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 4.231929779052734e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 1.6689300537109375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 5.066394805908203e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 6.318092346191406e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 7,
+    "layer": 0,
+    "mode": "cross_tile",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 2.1457672119140625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 7.82310962677002e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 4.76837158203125e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 7,
+    "layer": 1,
+    "mode": "cross_tile",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 2.1457672119140625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 3.8743019104003906e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.341104507446289e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 9.5367431640625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 7,
+    "layer": 2,
+    "mode": "cross_tile",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 2.1457672119140625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 9.5367431640625e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.5762786865234375e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 4.76837158203125e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 7,
+    "layer": 3,
+    "mode": "cross_tile",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 2.1457672119140625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "self_update": {
+      "bitwise": false,
+      "max_abs": 1.4901161193847656e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 6.258487701416016e-07,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent": {
+      "bitwise": false,
+      "max_abs": 6.198883056640625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "recent_v": {
+      "bitwise": true,
+      "max_abs": 0.0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true,
+    "smr_order": true,
+    "smr_set": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 8,
+    "layer": 0,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.049041748046875e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 4.0531158447265625e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 8,
+    "layer": 1,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.049041748046875e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 3.874301910400391e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 8,
+    "layer": 2,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.049041748046875e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.4007091522216797e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 8,
+    "layer": 3,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 1.049041748046875e-05,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 2.0265579223632812e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 17,
+    "layer": 0,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 9.298324584960938e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 2.8014183044433594e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 17,
+    "layer": 1,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 9.298324584960938e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 4.172325134277344e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 17,
+    "layer": 2,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 9.298324584960938e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.3709068298339844e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  },
+  {
+    "video": "soapbox",
+    "frame": 17,
+    "layer": 3,
+    "mode": "capture",
+    "ma": {
+      "bitwise": false,
+      "max_abs": 9.298324584960938e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "cross": {
+      "bitwise": false,
+      "max_abs": 1.6689300537109375e-06,
+      "nonfinite": 0,
+      "pass": true
+    },
+    "block_equal": true
+  }
+]
