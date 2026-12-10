@@ -1,0 +1,24 @@
+{
+  "available_videos": [
+    "dog",
+    "kite-surf",
+    "goat",
+    "soapbox"
+  ],
+  "missing_videos": [
+    "bike-packing",
+    "drift-straight"
+  ],
+  "representative_tau": 0.995,
+  "selected_fixed": "B2_fixed_g16",
+  "selected_adaptive": "B6_best_g16",
+  "fixed_mean_ratio": 0.6893513997395834,
+  "adaptive_mean_ratios": {
+    "B3_quadtree": 0.6890929539998373,
+    "B4_rectangle": 0.6738637288411459,
+    "B6_quadtree_migrate": 0.6733020146687826,
+    "B6_rectangle_migrate": 0.6706274350484213,
+    "B6_best": 0.6705471674601237
+  },
+  "selection_rule": "lowest equal-weight available-state C; B6_best selects cheaper DP+migration per macro"
+}

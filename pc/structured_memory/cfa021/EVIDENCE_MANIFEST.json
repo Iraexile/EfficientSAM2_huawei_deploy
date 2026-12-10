@@ -1,0 +1,235 @@
+{
+  "schema": "cfa021-evidence-manifest/v1",
+  "task": "Issue #24 / CFA-02.1 corrected revision",
+  "public_files": [
+    {
+      "path": "analysis/oracle_cost.csv",
+      "bytes": 92759,
+      "sha256": "4dac148c98d1b3855cbc704db919a2ca56bb3f47cf81b0185ce5d60351037716",
+      "visibility": "public"
+    },
+    {
+      "path": "analysis/paired.csv",
+      "bytes": 37217,
+      "sha256": "196ffeb2c603fc0505769789541460da9a063bb399e05c85453bd489286ac87c",
+      "visibility": "public"
+    },
+    {
+      "path": "analysis/run.log",
+      "bytes": 4403,
+      "sha256": "cec42c78108963ecf7213d39511e528ed16d121c92ee59e99ce4418d741da917",
+      "visibility": "public"
+    },
+    {
+      "path": "analysis/timing_summary.json",
+      "bytes": 9173,
+      "sha256": "fabdad9174f11b29918d7ed320747cab8bd540d55f13da9812c9bccf5fdcf89a",
+      "visibility": "public"
+    },
+    {
+      "path": "CFA021_REPORT.md",
+      "bytes": 7678,
+      "sha256": "0bee6b8f243dff60310b0d531a4d3537ca357af59d64478d4d9dc94d4d8235df",
+      "visibility": "public"
+    },
+    {
+      "path": "FAILURES.md",
+      "bytes": 1989,
+      "sha256": "3499e84c05e5f6dad3337b5fdf8263bbecbf85f7944a53f955a0724a85ae457c",
+      "visibility": "public"
+    },
+    {
+      "path": "gate/decision.json",
+      "bytes": 221,
+      "sha256": "78a90916be025fff2991d7df95725983685c0f1b294a94de6a1d12f801cd9cdf",
+      "visibility": "public"
+    },
+    {
+      "path": "gate/numerical.csv",
+      "bytes": 12163,
+      "sha256": "235bc0b9f61e6fea19c93bb20238555a74daad59e2ad40107bf191956790689d",
+      "visibility": "public"
+    },
+    {
+      "path": "gate/selection.json",
+      "bytes": 651,
+      "sha256": "9c7317dcba3a212450c29a2f91e7bc4291bc8dcf1a6c2912de14591163ce7e99",
+      "visibility": "public"
+    },
+    {
+      "path": "MISSING_ASSETS.json",
+      "bytes": 16646,
+      "sha256": "1ac45988c972ec538923bd78717e3edaf097747e37f63ffba9a41ff2bf1eb253",
+      "visibility": "public"
+    },
+    {
+      "path": "p0/p0_regression.json",
+      "bytes": 28289,
+      "sha256": "ed4e802dfc3b04b08425a2c462f18e99fcd0b8a74b09a540b0811cc95eaea7ec",
+      "visibility": "public"
+    },
+    {
+      "path": "p1/b_macro_corrected.csv",
+      "bytes": 2359468,
+      "sha256": "197ba8e8a6b64611eef7398384432f920ef095efcbc31e637a33c186c7f62254",
+      "visibility": "public"
+    },
+    {
+      "path": "p1/b_sensitivity.csv",
+      "bytes": 417996,
+      "sha256": "2e36d81dddc2ce53b233530bfc560c6b4c82dc73c220ff11e9922b7a7ebd256d",
+      "visibility": "public"
+    },
+    {
+      "path": "p1/b_state_corrected.csv",
+      "bytes": 179685,
+      "sha256": "90073397631ae1810111799949c0b0a9d15bde70c1fdcc19dd1d23c31927c44b",
+      "visibility": "public"
+    },
+    {
+      "path": "p1/fixed_corrected.csv",
+      "bytes": 1155797,
+      "sha256": "e3dd069b38f4150da395bd0c4253cde444770175184c1ec7e60cc43e0ccbcb8f",
+      "visibility": "public"
+    },
+    {
+      "path": "p1/p1_aggregates.json",
+      "bytes": 46456,
+      "sha256": "57b362f0d7da9da95363658bed4f29d06fe34b828c4c74782d83dadcb5b271a8",
+      "visibility": "public"
+    },
+    {
+      "path": "p1/p1_summary.json",
+      "bytes": 402,
+      "sha256": "d7691386c9e386e144ec947fddb54085b8cf2b961227e3c8af00995aac92269d",
+      "visibility": "public"
+    },
+    {
+      "path": "PROTOCOL.md",
+      "bytes": 2362,
+      "sha256": "f65794ccb9cf63ea3dc4a5579d7dc08129ec9b5cc178afabac198840eb89a4d0",
+      "visibility": "public"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 2935,
+      "sha256": "7dc2c455a5ee59e36b51636647d69cce6fbb2a2107ff5ce8e6166c4291363150",
+      "visibility": "public"
+    },
+    {
+      "path": "run_c/selection.json",
+      "bytes": 651,
+      "sha256": "9c7317dcba3a212450c29a2f91e7bc4291bc8dcf1a6c2912de14591163ce7e99",
+      "visibility": "public"
+    },
+    {
+      "path": "run_c_formal/decision.json",
+      "bytes": 242,
+      "sha256": "1cbe7aa1f467d5939970ce0e6c08f5d0eadbb41f59cfa3ace29b8bb4688a908a",
+      "visibility": "public"
+    },
+    {
+      "path": "run_c_formal/environment.json",
+      "bytes": 233,
+      "sha256": "33f97d80fcdb0a414acc22f4187700174dd276a94bdb30e70bbb618cff0cebef",
+      "visibility": "public"
+    },
+    {
+      "path": "run_c_formal/numerical.csv",
+      "bytes": 12367,
+      "sha256": "7bc56514abd1d48631c15350e7f010c7d5f9c9454748698581decc2745c7e0d3",
+      "visibility": "public"
+    },
+    {
+      "path": "run_c_formal/risk.csv",
+      "bytes": 15731,
+      "sha256": "9349e8c62b8b504a09fb064e6499e853c1bd1dadfdc0c82a09ce5feb64b427cd",
+      "visibility": "public"
+    },
+    {
+      "path": "run_c_formal/selection.json",
+      "bytes": 651,
+      "sha256": "9c7317dcba3a212450c29a2f91e7bc4291bc8dcf1a6c2912de14591163ce7e99",
+      "visibility": "public"
+    },
+    {
+      "path": "run_c_formal/stop_votes.csv",
+      "bytes": 9635,
+      "sha256": "4edb62bd7a48b14fb938a12941bc01de36fe1425731539d9377ae90d0d6bda30",
+      "visibility": "public"
+    },
+    {
+      "path": "run_c_formal/timing.csv",
+      "bytes": 87419,
+      "sha256": "2c2ff3c38f388684b9eaa2af33cc2c81d3c38087a477d8b907939818ae974cf6",
+      "visibility": "public"
+    },
+    {
+      "path": "src/analyze.py",
+      "bytes": 6716,
+      "sha256": "41f219151e41cf3cac59a539ece54d62f5b95ae3c32dbb376cbcc4ccb5b01324",
+      "visibility": "public"
+    },
+    {
+      "path": "src/common.py",
+      "bytes": 15357,
+      "sha256": "9678d267ba52a2b66e62d02ea791a6745cd86ca9e843968942d4f48827e98957",
+      "visibility": "public"
+    },
+    {
+      "path": "src/p0_regression.py",
+      "bytes": 6529,
+      "sha256": "dd3ed67771841288c567dffece94055468fe1aa3c22e778beb8a161810425101",
+      "visibility": "public"
+    },
+    {
+      "path": "src/p1_correct.py",
+      "bytes": 7552,
+      "sha256": "0851a7f6ca11d512b250cf4d722a30941556cdb6ebe8eda1c96475201de39b8d",
+      "visibility": "public"
+    },
+    {
+      "path": "src/run_c.py",
+      "bytes": 19928,
+      "sha256": "25821c2c3677f334b25c154e1f360dd1f877f9ee0c182494141e4f1202c2dc67",
+      "visibility": "public"
+    },
+    {
+      "path": "src/summarize_p1.py",
+      "bytes": 2325,
+      "sha256": "89fa06338604cea6bacba4bca8e7834512f9a6a041548854f2e9481b8be8fdbe",
+      "visibility": "public"
+    },
+    {
+      "path": "src/validate_artifact.py",
+      "bytes": 2292,
+      "sha256": "b107ee384abe0572c7f0faa82fdcb4361dec1d22a2f6ac53858eb24d2744d142",
+      "visibility": "public"
+    }
+  ],
+  "private_files": [
+    {
+      "path": "private/p0/dog_F07_L2_tau100_fixed.npz",
+      "bytes": 272631078,
+      "sha256": "71c70659382ddc9ed7ff641bded09715baa18373e2d6ecd16bfafd7c27eba13d",
+      "visibility": "private_local_only"
+    },
+    {
+      "path": "private/p0/dog_F07_L2_tau100_fixed_block_major.npz",
+      "bytes": 272631198,
+      "sha256": "84a5df2d54a1c45d77da507a3c0965e5fc8d54e60b5d3fc4175a561ecc7c9215",
+      "visibility": "private_local_only"
+    },
+    {
+      "path": "private/p0/dog_F07_L2_tau100_old.npz",
+      "bytes": 272631058,
+      "sha256": "78579d0f1f7c3dcec94151441a57b7770f15e4b33fa1207b9ec7ac23f1412e70",
+      "visibility": "private_local_only"
+    }
+  ],
+  "notes": [
+    "Private NPZ hashes support local verification; tensors and plans are not uploaded.",
+    "bike-packing and drift-straight original P1 captures are MISSING.",
+    "No predictions, model weights, datasets, credentials or absolute local paths are public."
+  ]
+}
