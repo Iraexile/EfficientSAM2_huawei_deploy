@@ -1,0 +1,1850 @@
+{
+  "available": [
+    {
+      "video": "dog",
+      "frame": 7,
+      "object_id": 1,
+      "config": "U50-S64-P1",
+      "source_schema": "kvr011-val-p1-capture/v1",
+      "source_hashes": {
+        "adapter": "e7ed58014b50c7bd87b95a34de68f4402a78669b3a1b029202ed7db981c07dc3",
+        "sampled_runtime": "9691a40501eeea0d6b2a16257d8df50c935549d62c41c15bf913b1b216201e78",
+        "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+        "checkpoint": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "capture_script": "ba61ef3cebdb16db0c06757b0f7eb2c6c6f52d64757c26fe9117074fe1623e3e"
+      },
+      "manifest_sha256": "bc69bfa97358342dd517e165b215a5bb8638a811dce3821369b01e83df97c6a5",
+      "selection_events_sha256": "16af4c7c4bbc87ad52e4e54f4b34faaa463ab6701509cdb6b1d38cfdf9e8c339",
+      "files": [
+        {
+          "path": "F07/curr.npy",
+          "sha256": "923d13a5d8c99ae3e52d2b58e7df55ccb7d8bad488c708b857ad73312813cc88",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/curr_pos.npy",
+          "sha256": "f473984b969cf21ed30ad1b1865731f9880e7ebf5441db15cf81f59f5059a7f6",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/memory.npy",
+          "sha256": "385518681ba0c181a1b2bbc4bef574ec21fbfa8218764230729f0ceafd0511a2",
+          "bytes": 7347328,
+          "shape": [
+            28700,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/memory_pos.npy",
+          "sha256": "1abb64e9f1de0791be272daffa9eee7a2180547b1c7b1213f3c8e19ee6256391",
+          "bytes": 7347328,
+          "shape": [
+            28700,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_ma_output.npy",
+          "sha256": "a34becbbdb8ac08d4a4bfba0db23c9e4fee3df173cf23a0effe7fab3dc3de88d",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/history_mask0.npy",
+          "sha256": "24e01bc9dd90ddeee5cb546a9a0c4a376865002f079dd7d26351015549d8f3b7",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_cross_output_l0.npy",
+          "sha256": "682d19105984cef506d9136c3c68c138426bac65af6632dff5c7d0db822fa856",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/history_mask1.npy",
+          "sha256": "d574890351d211520d6d4a14e425d4ca16bf9bf0bef06a690345775ef2e05d22",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_cross_output_l1.npy",
+          "sha256": "655c00d1faf8c8b0a2b284d8b8afcec9e0416c90aab68beefe2b228447f6a6a0",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/history_mask2.npy",
+          "sha256": "01852b302838b28271adb5056af78b646bee84cccfc06bdfdf25385f9634140a",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_cross_output_l2.npy",
+          "sha256": "90aebc1b280ae9ac897fffbd9aaefc86634641cf5acfece61da1abab0dcbea42",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/history_mask3.npy",
+          "sha256": "95962d3997cfea257ff192de8be6f97cba69b0ef54230bcd0dcc03477b510743",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_cross_output_l3.npy",
+          "sha256": "fea2141da0adfc587d1baac359569fc74eea43b05e20f0952068eb9fd150db04",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        }
+      ]
+    },
+    {
+      "video": "dog",
+      "frame": 8,
+      "object_id": 1,
+      "config": "U50-S64-P1",
+      "source_schema": "kvr011-val-p1-capture/v1",
+      "source_hashes": {
+        "adapter": "e7ed58014b50c7bd87b95a34de68f4402a78669b3a1b029202ed7db981c07dc3",
+        "sampled_runtime": "9691a40501eeea0d6b2a16257d8df50c935549d62c41c15bf913b1b216201e78",
+        "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+        "checkpoint": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "capture_script": "ba61ef3cebdb16db0c06757b0f7eb2c6c6f52d64757c26fe9117074fe1623e3e"
+      },
+      "manifest_sha256": "bc69bfa97358342dd517e165b215a5bb8638a811dce3821369b01e83df97c6a5",
+      "selection_events_sha256": "16af4c7c4bbc87ad52e4e54f4b34faaa463ab6701509cdb6b1d38cfdf9e8c339",
+      "files": [
+        {
+          "path": "F08/curr.npy",
+          "sha256": "930e46842921e587efb50b16606cb4736c39d4ed2579111012e8e511ac978458",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/curr_pos.npy",
+          "sha256": "f473984b969cf21ed30ad1b1865731f9880e7ebf5441db15cf81f59f5059a7f6",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/memory.npy",
+          "sha256": "4f49d938e89838baf85af61174a2f4933b01d22e5484b87186ba1080ea817273",
+          "bytes": 7348352,
+          "shape": [
+            28704,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/memory_pos.npy",
+          "sha256": "3c14f7f382eac18db9ea53b2d7759567ea461307eb4e3cc41ddbe7b17f72d8ed",
+          "bytes": 7348352,
+          "shape": [
+            28704,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_ma_output.npy",
+          "sha256": "140c8d5b1a63f2037de2bd043fa0a4b209e39cd724c8e18cedc7fdf7ead49e8d",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/history_mask0.npy",
+          "sha256": "a924f3bd89ef99cd7afc6ae01b03b18f303e654c70fd71ae74b3d3867296864d",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_cross_output_l0.npy",
+          "sha256": "8d6890839976c141cb99fffc840e0599e310437ef97f278f70918a334b5c52f5",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/history_mask1.npy",
+          "sha256": "2a7a2d03eb855758af44be2bdb58c35b99c29e56829f488af16d66547ec23e4c",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_cross_output_l1.npy",
+          "sha256": "e933fe7f23af8b600bf98116da56216c089e01becc64585b5a73ba25bf7b606d",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/history_mask2.npy",
+          "sha256": "da72320bb83d16a8e33e0110fc75ddba709273a2edc3350ea4bd21aeea6271d7",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_cross_output_l2.npy",
+          "sha256": "96728407e424fe76ec30c4ca35075e9b8bbbba4bce37a72d4f5787a5b107a5b6",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/history_mask3.npy",
+          "sha256": "55fa111c175594ff0311f3f238b7d67f080410f0cc247661653bd5b14642692f",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_cross_output_l3.npy",
+          "sha256": "8d4e3a54563acaa7e8b6816fcc574b9d74197495707da5627b96b47e05126b7f",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        }
+      ]
+    },
+    {
+      "video": "dog",
+      "frame": 17,
+      "object_id": 1,
+      "config": "U50-S64-P1",
+      "source_schema": "kvr011-val-p1-capture/v1",
+      "source_hashes": {
+        "adapter": "e7ed58014b50c7bd87b95a34de68f4402a78669b3a1b029202ed7db981c07dc3",
+        "sampled_runtime": "9691a40501eeea0d6b2a16257d8df50c935549d62c41c15bf913b1b216201e78",
+        "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+        "checkpoint": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "capture_script": "ba61ef3cebdb16db0c06757b0f7eb2c6c6f52d64757c26fe9117074fe1623e3e"
+      },
+      "manifest_sha256": "bc69bfa97358342dd517e165b215a5bb8638a811dce3821369b01e83df97c6a5",
+      "selection_events_sha256": "16af4c7c4bbc87ad52e4e54f4b34faaa463ab6701509cdb6b1d38cfdf9e8c339",
+      "files": [
+        {
+          "path": "F17/curr.npy",
+          "sha256": "73999dc92e9f3ccb04a2c36782e37f8be268cb98688dd39779af3bb3a025d6c2",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/curr_pos.npy",
+          "sha256": "f473984b969cf21ed30ad1b1865731f9880e7ebf5441db15cf81f59f5059a7f6",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/memory.npy",
+          "sha256": "4dba2dc98b1bb44c60bff220b7d122e96fd67b2fe1acedf657ec554a2c640097",
+          "bytes": 7356544,
+          "shape": [
+            28736,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/memory_pos.npy",
+          "sha256": "502c1cbd531de8fa1d3b0faf840d635f8740ffdaf5ea14a0e717aee96c5e537f",
+          "bytes": 7356544,
+          "shape": [
+            28736,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_ma_output.npy",
+          "sha256": "f9253b709a4e2f4e03572843a53354905af01ef7b6ec3649f7b99e57ad22c869",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/history_mask0.npy",
+          "sha256": "b58f0aaac1b43e7412b62a8d06af0e997f3a1bdbd4a37d33e97beb657fa6d860",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_cross_output_l0.npy",
+          "sha256": "a2cb2a28b90f53baf2ab9ddae046a799acf0fde9dae65e8b43c10a51443ba04d",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/history_mask1.npy",
+          "sha256": "ec0c1e1c857980e27b1ebe12f6bb152a7485cdc41a63be14baac793e4976128a",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_cross_output_l1.npy",
+          "sha256": "eae77c1edfc0d7502bf37ab7eddaef33721b6ba2b85630a635c0678e94bd6922",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/history_mask2.npy",
+          "sha256": "d42041448a8ee3f52f63b6df66602d6da484af3fb796e818035301a3653a77bc",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_cross_output_l2.npy",
+          "sha256": "edd26b110944558b2b566801a59f4613289d6bbcf8807709d169bb8040c972f2",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/history_mask3.npy",
+          "sha256": "003d65b3cd1f823282e1ddd2c32f5c95a55a949783a310df70db65fefa708456",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_cross_output_l3.npy",
+          "sha256": "a0f40895c00864122f4cd12f60c79e0fc6175a41566ef66d667a5e3dc37a599f",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        }
+      ]
+    },
+    {
+      "video": "kite-surf",
+      "frame": 7,
+      "object_id": 1,
+      "config": "U50-S64-P1",
+      "source_schema": "kvr011-val-p1-capture/v1",
+      "source_hashes": {
+        "adapter": "e7ed58014b50c7bd87b95a34de68f4402a78669b3a1b029202ed7db981c07dc3",
+        "sampled_runtime": "9691a40501eeea0d6b2a16257d8df50c935549d62c41c15bf913b1b216201e78",
+        "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+        "checkpoint": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "capture_script": "ba61ef3cebdb16db0c06757b0f7eb2c6c6f52d64757c26fe9117074fe1623e3e"
+      },
+      "manifest_sha256": "eb212c1da05764b987c272d1bb606541baae0e951e422663b151e08ac4b4ab42",
+      "selection_events_sha256": "6f73adf11aac9b0acc0780894d3f23c55d1cf32d4e01fa7e799b493f92b45128",
+      "files": [
+        {
+          "path": "F07/curr.npy",
+          "sha256": "5d24ce30e21c236177814972ac9696e52b9685d6cc145e86b43a633da260f5fa",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/curr_pos.npy",
+          "sha256": "f473984b969cf21ed30ad1b1865731f9880e7ebf5441db15cf81f59f5059a7f6",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/memory.npy",
+          "sha256": "68a74d2918daa530d35b23f4d7d88e7f4ed0d6727e1bc52525eabd088b250480",
+          "bytes": 7347328,
+          "shape": [
+            28700,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/memory_pos.npy",
+          "sha256": "1abb64e9f1de0791be272daffa9eee7a2180547b1c7b1213f3c8e19ee6256391",
+          "bytes": 7347328,
+          "shape": [
+            28700,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_ma_output.npy",
+          "sha256": "74e06b57c022cfdf596518703f98aef0a6ef71486ed253adec9a9c0efba3c1ee",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/history_mask0.npy",
+          "sha256": "9a2b7fd1ee783820997c11c841b444ae56f4f042e29f1b460c213234e12d3084",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_cross_output_l0.npy",
+          "sha256": "4f1f76735c382cf0824e9647b2acd24790ead38d745881a3e60719a8f1ab7da7",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/history_mask1.npy",
+          "sha256": "039089974dba107c50c50a7163ade3dc54e78c4007b20f121ba864c8ded56442",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_cross_output_l1.npy",
+          "sha256": "d9deb98f169ebb87f143e345b219246da7d37111c34e370bc08105e113e9480d",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/history_mask2.npy",
+          "sha256": "84f0f0abc21f774c005df853987f4ec3fec93a1cdada57146dcb8f7e66501a7a",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_cross_output_l2.npy",
+          "sha256": "098b7d501aababd5c18da2ca0ef884d905460dd33daa3b59d1f892f05be237b8",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/history_mask3.npy",
+          "sha256": "b2c77b0cc47968679b3093f6e25b95d8d73e2e4110d7fe16a473ed855dad9a2c",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_cross_output_l3.npy",
+          "sha256": "56dd7b1ab38e34cb1ab9418802180087295b6e820a4b88b1df3c51bf3a5e2944",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        }
+      ]
+    },
+    {
+      "video": "kite-surf",
+      "frame": 8,
+      "object_id": 1,
+      "config": "U50-S64-P1",
+      "source_schema": "kvr011-val-p1-capture/v1",
+      "source_hashes": {
+        "adapter": "e7ed58014b50c7bd87b95a34de68f4402a78669b3a1b029202ed7db981c07dc3",
+        "sampled_runtime": "9691a40501eeea0d6b2a16257d8df50c935549d62c41c15bf913b1b216201e78",
+        "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+        "checkpoint": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "capture_script": "ba61ef3cebdb16db0c06757b0f7eb2c6c6f52d64757c26fe9117074fe1623e3e"
+      },
+      "manifest_sha256": "eb212c1da05764b987c272d1bb606541baae0e951e422663b151e08ac4b4ab42",
+      "selection_events_sha256": "6f73adf11aac9b0acc0780894d3f23c55d1cf32d4e01fa7e799b493f92b45128",
+      "files": [
+        {
+          "path": "F08/curr.npy",
+          "sha256": "96cf034374691f6e846a0a548c3c37ff690425af19f04ff8547d76b8eaace14c",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/curr_pos.npy",
+          "sha256": "f473984b969cf21ed30ad1b1865731f9880e7ebf5441db15cf81f59f5059a7f6",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/memory.npy",
+          "sha256": "6d910a32deb631b7bccd20a717f9e03e1450cc409e090ec7b75e1fc155581a45",
+          "bytes": 7348352,
+          "shape": [
+            28704,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/memory_pos.npy",
+          "sha256": "3c14f7f382eac18db9ea53b2d7759567ea461307eb4e3cc41ddbe7b17f72d8ed",
+          "bytes": 7348352,
+          "shape": [
+            28704,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_ma_output.npy",
+          "sha256": "11a5bfc06110a948cc7b54f83c697d62a0df3cb95fb8ae591fd3eb872712ca19",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/history_mask0.npy",
+          "sha256": "8c401b29d043318e67e2493253265619b61b7e3d4e7472d7ad19ec972576e8ce",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_cross_output_l0.npy",
+          "sha256": "18d5116a8310f9a1cd8caf5cca2da06c854395e0f67ce2f39ac0a7aa182fc020",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/history_mask1.npy",
+          "sha256": "5a821a8d09c775a6a9111db2eeeccaec39d1fa61a048a7acdcc99a36fb4c541c",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_cross_output_l1.npy",
+          "sha256": "91664acc373e0aae1c1e45558836d61269b957dcd241054e630e2482bc22b11b",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/history_mask2.npy",
+          "sha256": "2b6a4b1d249a6c97543c06443b96d6f93ef62de57e9928864679a08d7e616cc1",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_cross_output_l2.npy",
+          "sha256": "c4f051c6972f8ff9f80add1137474c4b768c9f879f932bdc440eedfe1e4803b3",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/history_mask3.npy",
+          "sha256": "2afd80de2285e5e99e3a1c6e6aff7b0903110462b0eca2b0eba196e3f8f0c59b",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_cross_output_l3.npy",
+          "sha256": "05536996c6d1760e7f46a2763db2261f3e3818d15608c784e9cbc8c877e6953d",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        }
+      ]
+    },
+    {
+      "video": "kite-surf",
+      "frame": 17,
+      "object_id": 1,
+      "config": "U50-S64-P1",
+      "source_schema": "kvr011-val-p1-capture/v1",
+      "source_hashes": {
+        "adapter": "e7ed58014b50c7bd87b95a34de68f4402a78669b3a1b029202ed7db981c07dc3",
+        "sampled_runtime": "9691a40501eeea0d6b2a16257d8df50c935549d62c41c15bf913b1b216201e78",
+        "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+        "checkpoint": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "capture_script": "ba61ef3cebdb16db0c06757b0f7eb2c6c6f52d64757c26fe9117074fe1623e3e"
+      },
+      "manifest_sha256": "eb212c1da05764b987c272d1bb606541baae0e951e422663b151e08ac4b4ab42",
+      "selection_events_sha256": "6f73adf11aac9b0acc0780894d3f23c55d1cf32d4e01fa7e799b493f92b45128",
+      "files": [
+        {
+          "path": "F17/curr.npy",
+          "sha256": "b032bed2083ae06ce7549d41dfc9faaeb1a16dabc130628fda0590cb717aaf55",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/curr_pos.npy",
+          "sha256": "f473984b969cf21ed30ad1b1865731f9880e7ebf5441db15cf81f59f5059a7f6",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/memory.npy",
+          "sha256": "f0747547100cb6f719bb9ef660f3f0aa9c8bd2788a4789d94ca3d6b9125c6f5a",
+          "bytes": 7356544,
+          "shape": [
+            28736,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/memory_pos.npy",
+          "sha256": "502c1cbd531de8fa1d3b0faf840d635f8740ffdaf5ea14a0e717aee96c5e537f",
+          "bytes": 7356544,
+          "shape": [
+            28736,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_ma_output.npy",
+          "sha256": "1c5010756e7609385fe30211a7efc080fd93285cfe2d5ca0d2779156a4136eb6",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/history_mask0.npy",
+          "sha256": "d4e20de4dfbdfa4f4cb80cdf5ccf3d5d3bd050a10fa44ba40c5b4ee0525d7f16",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_cross_output_l0.npy",
+          "sha256": "8024c8ffcdffd0096706a4db54d2d0d4ca197f80998d19f7b35056cadcfe9715",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/history_mask1.npy",
+          "sha256": "346906be986c48bd2a20a989e62b108c305a8c322642f75558ccc6572b5fae64",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_cross_output_l1.npy",
+          "sha256": "c90430e689ac69229b49f780973666c7669bb670f429d0a78e15e31ca20142aa",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/history_mask2.npy",
+          "sha256": "31a3e3038fc2e3f478f9223ea982a7af3d321cf49fb9972bd989aeff962fde21",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_cross_output_l2.npy",
+          "sha256": "b0a0e6c8404411b6578ecd9618b3dcf5d2eafeacc9186f42a8f12d56ce15d355",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/history_mask3.npy",
+          "sha256": "f11f636107651134b9a2dc0d012616612e997f21965ac8a856bec2e45f1318a1",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_cross_output_l3.npy",
+          "sha256": "7c56fa07366c71fad33e916ce6894aba7275277ce14d6428db11443f027393a8",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        }
+      ]
+    },
+    {
+      "video": "goat",
+      "frame": 7,
+      "object_id": 1,
+      "config": "U50-S64-P1",
+      "source_schema": "kvr011-val-p1-capture/v1",
+      "source_hashes": {
+        "adapter": "e7ed58014b50c7bd87b95a34de68f4402a78669b3a1b029202ed7db981c07dc3",
+        "sampled_runtime": "9691a40501eeea0d6b2a16257d8df50c935549d62c41c15bf913b1b216201e78",
+        "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+        "checkpoint": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "capture_script": "ba61ef3cebdb16db0c06757b0f7eb2c6c6f52d64757c26fe9117074fe1623e3e"
+      },
+      "manifest_sha256": "555ad20b7329f5c8cca8542212a63b1e4c8e547ad459cf8305e2bc38f62454f3",
+      "selection_events_sha256": "2ab5cd02bb482c1bfedd254904f66fbd80df6720562080174923e09a1f1c2502",
+      "files": [
+        {
+          "path": "F07/curr.npy",
+          "sha256": "77e8b40864ce19931f10ee45d9c5c5ad1998db51bb86891e423df705ac64777f",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/curr_pos.npy",
+          "sha256": "f473984b969cf21ed30ad1b1865731f9880e7ebf5441db15cf81f59f5059a7f6",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/memory.npy",
+          "sha256": "aae6d7d46853dcaf3ca8041f835e62a797b939d47f524b73f816613b04c5dfe9",
+          "bytes": 7347328,
+          "shape": [
+            28700,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/memory_pos.npy",
+          "sha256": "1abb64e9f1de0791be272daffa9eee7a2180547b1c7b1213f3c8e19ee6256391",
+          "bytes": 7347328,
+          "shape": [
+            28700,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_ma_output.npy",
+          "sha256": "951d051be85578d0ea727dc548a54fe8e2dbc4e2134779618fd96ac415038fe4",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/history_mask0.npy",
+          "sha256": "59d699c9e0a3dcebaaea74edf400752eea58ea0f76f91e1a19caecb2fb55e132",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_cross_output_l0.npy",
+          "sha256": "5e3dd41650ec8a9091bf6d7d15edc538f61597f9573025e75e4d48ab678295d5",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/history_mask1.npy",
+          "sha256": "618497071419575d8b484cbbd84f65db9b15f70114bbd3df8ff1fe8ad905e8de",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_cross_output_l1.npy",
+          "sha256": "a58f85611c10fc5b4c207c67ae4ae0e0a3aa3ab50dba1db07dc59544f5a5a0ea",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/history_mask2.npy",
+          "sha256": "b1b1b25f4e27b30be26d07f4e273d30244e11e0f5760515ef53f78d32134b2b9",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_cross_output_l2.npy",
+          "sha256": "c24bbd399197d5194ae981eb7fd6dd0cf4efa852b8ae8ec56f8175a5f4123e7f",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/history_mask3.npy",
+          "sha256": "d54958b843522e0d4585a9d07c711eb836887fee52fc58c0802ab77b7bc0c5c6",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_cross_output_l3.npy",
+          "sha256": "46e6e35b070c8de81cfd6b0898cfe3ae94e9b5ba928d6a8dba5be420572bebfb",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        }
+      ]
+    },
+    {
+      "video": "goat",
+      "frame": 8,
+      "object_id": 1,
+      "config": "U50-S64-P1",
+      "source_schema": "kvr011-val-p1-capture/v1",
+      "source_hashes": {
+        "adapter": "e7ed58014b50c7bd87b95a34de68f4402a78669b3a1b029202ed7db981c07dc3",
+        "sampled_runtime": "9691a40501eeea0d6b2a16257d8df50c935549d62c41c15bf913b1b216201e78",
+        "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+        "checkpoint": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "capture_script": "ba61ef3cebdb16db0c06757b0f7eb2c6c6f52d64757c26fe9117074fe1623e3e"
+      },
+      "manifest_sha256": "555ad20b7329f5c8cca8542212a63b1e4c8e547ad459cf8305e2bc38f62454f3",
+      "selection_events_sha256": "2ab5cd02bb482c1bfedd254904f66fbd80df6720562080174923e09a1f1c2502",
+      "files": [
+        {
+          "path": "F08/curr.npy",
+          "sha256": "15886fed2bb874e8fde6488fa7f6b9c627e88c92eab6ca324bc2490fe03e5ac2",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/curr_pos.npy",
+          "sha256": "f473984b969cf21ed30ad1b1865731f9880e7ebf5441db15cf81f59f5059a7f6",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/memory.npy",
+          "sha256": "d0a88088794d991be24663915e9d33d94559b3f17a827efb5113ffedf41ac6cf",
+          "bytes": 7348352,
+          "shape": [
+            28704,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/memory_pos.npy",
+          "sha256": "3c14f7f382eac18db9ea53b2d7759567ea461307eb4e3cc41ddbe7b17f72d8ed",
+          "bytes": 7348352,
+          "shape": [
+            28704,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_ma_output.npy",
+          "sha256": "896546d24fe5cb4c71bd6647de9c04e53234399c8f03f8981b636570e99f83aa",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/history_mask0.npy",
+          "sha256": "9ccb28b3d32ad67e8cc23dc3fdc5cf5b1579764d6b768e472c727d6bb253e600",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_cross_output_l0.npy",
+          "sha256": "ce80e59939ea9758b4bf18b2453534d7204e69c4cc5136a944c7e7009e9fe479",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/history_mask1.npy",
+          "sha256": "06d251b256a2e0e5be679ee1c00ab43531e7cffd9c82f9443887159a9e7fc426",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_cross_output_l1.npy",
+          "sha256": "58cdf71fc905006720eaae55e7e1168fb2f05dd32bd4e7cac27d11ad13eaf364",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/history_mask2.npy",
+          "sha256": "8a937e29c3de029e35228878e4e84340ab15395b4bfc1af2f077a2a608997cb7",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_cross_output_l2.npy",
+          "sha256": "5aa25b86618f643df5995b3501b692289cd8bbefe595699b7b08f398d237e873",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/history_mask3.npy",
+          "sha256": "ce7a95247f808b2d405220fd213f44a118b948aff0b82a62ab4eb38f698f421c",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_cross_output_l3.npy",
+          "sha256": "aaf08145bd114fc8c75541f26674fe7d03ab2e691d5ca3bac94b23b744842be5",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        }
+      ]
+    },
+    {
+      "video": "goat",
+      "frame": 17,
+      "object_id": 1,
+      "config": "U50-S64-P1",
+      "source_schema": "kvr011-val-p1-capture/v1",
+      "source_hashes": {
+        "adapter": "e7ed58014b50c7bd87b95a34de68f4402a78669b3a1b029202ed7db981c07dc3",
+        "sampled_runtime": "9691a40501eeea0d6b2a16257d8df50c935549d62c41c15bf913b1b216201e78",
+        "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+        "checkpoint": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "capture_script": "ba61ef3cebdb16db0c06757b0f7eb2c6c6f52d64757c26fe9117074fe1623e3e"
+      },
+      "manifest_sha256": "555ad20b7329f5c8cca8542212a63b1e4c8e547ad459cf8305e2bc38f62454f3",
+      "selection_events_sha256": "2ab5cd02bb482c1bfedd254904f66fbd80df6720562080174923e09a1f1c2502",
+      "files": [
+        {
+          "path": "F17/curr.npy",
+          "sha256": "72c6f4afb0d4cdc89008cbbe569687f526576acb9a2bdaafc2f527d966128734",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/curr_pos.npy",
+          "sha256": "f473984b969cf21ed30ad1b1865731f9880e7ebf5441db15cf81f59f5059a7f6",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/memory.npy",
+          "sha256": "ebdfb81a80f93bc35d03e1d78ea38c6e54f69ec4647dfc46e6303e7f35633e0c",
+          "bytes": 7356544,
+          "shape": [
+            28736,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/memory_pos.npy",
+          "sha256": "502c1cbd531de8fa1d3b0faf840d635f8740ffdaf5ea14a0e717aee96c5e537f",
+          "bytes": 7356544,
+          "shape": [
+            28736,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_ma_output.npy",
+          "sha256": "0217b6a6dd2679b97a5de5de4355314b6e37d8abb9dca5852f83b8fedf4de49e",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/history_mask0.npy",
+          "sha256": "df8aee3532c58945efd672301915cc7446a68445a2c1e426a9ff4f70cf796193",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_cross_output_l0.npy",
+          "sha256": "60e3397c6f930db08030181f870119df1748f6c68461fe9d91cdd73efb7a019b",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/history_mask1.npy",
+          "sha256": "835789555d56f49e85b6c082ff2748c1ce824081e051a9fc0cbe756fb052b406",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_cross_output_l1.npy",
+          "sha256": "cd4595640d35d2ad93a08b11d409026836c04f2acda47366d806f2bb3afda770",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/history_mask2.npy",
+          "sha256": "2c6744bfdd5103cc54c546558795f72f7892c11106913896e5523d97c67a5c71",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_cross_output_l2.npy",
+          "sha256": "87262700516f3bf69931647244e166284174a2881bfe733dd6a699a77b8d1bf9",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/history_mask3.npy",
+          "sha256": "c75abdfa0a56910f21f075300bc045e0e17bca709a72decf06d6c748426b3538",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_cross_output_l3.npy",
+          "sha256": "d28b2f5483c87773091d9bb181fb3058d0686bac24397c951d18abab6eb38189",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        }
+      ]
+    },
+    {
+      "video": "soapbox",
+      "frame": 7,
+      "object_id": 1,
+      "config": "U50-S64-P1",
+      "source_schema": "kvr011-val-p1-capture/v1",
+      "source_hashes": {
+        "adapter": "e7ed58014b50c7bd87b95a34de68f4402a78669b3a1b029202ed7db981c07dc3",
+        "sampled_runtime": "9691a40501eeea0d6b2a16257d8df50c935549d62c41c15bf913b1b216201e78",
+        "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+        "checkpoint": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "capture_script": "ba61ef3cebdb16db0c06757b0f7eb2c6c6f52d64757c26fe9117074fe1623e3e"
+      },
+      "manifest_sha256": "fe757214f30de03decd2b3a291daf1d0effa6530b2531b7f0a584991143c1f28",
+      "selection_events_sha256": "358c7c1051cce78bc4e56e0acc789c395b8624dbdb49ba3383522aafcfadc2b4",
+      "files": [
+        {
+          "path": "F07/curr.npy",
+          "sha256": "ebefa3339504ef648afb2ec1250ae7514cc23e1680046163e0e0ba65f45163b3",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/curr_pos.npy",
+          "sha256": "f473984b969cf21ed30ad1b1865731f9880e7ebf5441db15cf81f59f5059a7f6",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/memory.npy",
+          "sha256": "d1b4a37c61233fe4229224d685485390c04e78a27389ea57169a479f9331bd60",
+          "bytes": 7347328,
+          "shape": [
+            28700,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/memory_pos.npy",
+          "sha256": "1abb64e9f1de0791be272daffa9eee7a2180547b1c7b1213f3c8e19ee6256391",
+          "bytes": 7347328,
+          "shape": [
+            28700,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_ma_output.npy",
+          "sha256": "a62b1bdc000669c3fe9a91a523e4fe357c504bb6833004a658747e0a5e5c9054",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/history_mask0.npy",
+          "sha256": "b0fedc6f19a3d47dcaaa62d1641b0d6988cdde9878411c0d74d368646a2bcc59",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_cross_output_l0.npy",
+          "sha256": "a637a4f7eb5f4c9e70fadbbecbc4a66e1dbad609f854f403f06a9c2dcbbb124a",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/history_mask1.npy",
+          "sha256": "bf3eaabe81fd4f27ab9da68efd8c13e4b2303750abc8c7ae5e84138a62e3d3a8",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_cross_output_l1.npy",
+          "sha256": "d22adbc009e20a16fa7bc522aab9146315b84ac8e7dbd149349c99605b06d0ef",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/history_mask2.npy",
+          "sha256": "1e66ac471e154da050ca6af09ffe02aec9709bb4d655351b2c1717914d62517d",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_cross_output_l2.npy",
+          "sha256": "b522792b45f7150f32d51ea5aea6cfcf3c2cbac0cb7885e7299b0662e5f7ba20",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/history_mask3.npy",
+          "sha256": "ff4f3912f04b580e21a3c7e91fa9a12afd4c7e5c65b4407dcb94f97b26b10f3a",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F07/reference_cross_output_l3.npy",
+          "sha256": "5942210a595037e0717b4c7d32bc363151a3ca3effd79b315c8f8dccc6e0746b",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        }
+      ]
+    },
+    {
+      "video": "soapbox",
+      "frame": 8,
+      "object_id": 1,
+      "config": "U50-S64-P1",
+      "source_schema": "kvr011-val-p1-capture/v1",
+      "source_hashes": {
+        "adapter": "e7ed58014b50c7bd87b95a34de68f4402a78669b3a1b029202ed7db981c07dc3",
+        "sampled_runtime": "9691a40501eeea0d6b2a16257d8df50c935549d62c41c15bf913b1b216201e78",
+        "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+        "checkpoint": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "capture_script": "ba61ef3cebdb16db0c06757b0f7eb2c6c6f52d64757c26fe9117074fe1623e3e"
+      },
+      "manifest_sha256": "fe757214f30de03decd2b3a291daf1d0effa6530b2531b7f0a584991143c1f28",
+      "selection_events_sha256": "358c7c1051cce78bc4e56e0acc789c395b8624dbdb49ba3383522aafcfadc2b4",
+      "files": [
+        {
+          "path": "F08/curr.npy",
+          "sha256": "46ff4e8e5228a4e7ebbacc36d634d6eee6dead7d0acfff029993e0eb80fa2d15",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/curr_pos.npy",
+          "sha256": "f473984b969cf21ed30ad1b1865731f9880e7ebf5441db15cf81f59f5059a7f6",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/memory.npy",
+          "sha256": "2d822f823987912b08a8e13d28bc5328d35d1093be3054c95a13664eb1170b73",
+          "bytes": 7348352,
+          "shape": [
+            28704,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/memory_pos.npy",
+          "sha256": "3c14f7f382eac18db9ea53b2d7759567ea461307eb4e3cc41ddbe7b17f72d8ed",
+          "bytes": 7348352,
+          "shape": [
+            28704,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_ma_output.npy",
+          "sha256": "114dc121953e1888487c039fac4f603aff5a12d0d0bc942c8168eafb63bf8634",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/history_mask0.npy",
+          "sha256": "e10311f82d182591f78aba98bdd62c1ef6eee2dc43913dbfaafc54535c9ab6cb",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_cross_output_l0.npy",
+          "sha256": "582155d1029de6a987b74345488c94819c38a35aa0f05cdc003f290076653582",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/history_mask1.npy",
+          "sha256": "48145b32260deeacb1a694853008d4d55dca71992b2c750ea32d83a8b968b4e5",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_cross_output_l1.npy",
+          "sha256": "a31de4c4dc295ccb5842024546d45f455c3c9c4c474d60988702c2ed462e3269",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/history_mask2.npy",
+          "sha256": "b3afc8ef1ac684a9483dd9cfef418db60bfb7163017f969a161ba105c06bcc01",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_cross_output_l2.npy",
+          "sha256": "0e6f4b66b77f792d4fdc0168ba6fbe1500d57adfc89b9c38dd3d5313b0b1ca42",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/history_mask3.npy",
+          "sha256": "06ec4c198f47306757e594d74bd3c1bb6534f118aa8afae349f7691b4fc3aba5",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F08/reference_cross_output_l3.npy",
+          "sha256": "b6e8403dad3d7ed4f504ee06a1f94303c63e11559cbeff6c0d0bc19df5ce6365",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        }
+      ]
+    },
+    {
+      "video": "soapbox",
+      "frame": 17,
+      "object_id": 1,
+      "config": "U50-S64-P1",
+      "source_schema": "kvr011-val-p1-capture/v1",
+      "source_hashes": {
+        "adapter": "e7ed58014b50c7bd87b95a34de68f4402a78669b3a1b029202ed7db981c07dc3",
+        "sampled_runtime": "9691a40501eeea0d6b2a16257d8df50c935549d62c41c15bf913b1b216201e78",
+        "sampled_o1": "56df28958e7a87f771f9a4a29bcd74d7deae0ce7b1b92a414d80067fe158e616",
+        "checkpoint": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+        "capture_script": "ba61ef3cebdb16db0c06757b0f7eb2c6c6f52d64757c26fe9117074fe1623e3e"
+      },
+      "manifest_sha256": "fe757214f30de03decd2b3a291daf1d0effa6530b2531b7f0a584991143c1f28",
+      "selection_events_sha256": "358c7c1051cce78bc4e56e0acc789c395b8624dbdb49ba3383522aafcfadc2b4",
+      "files": [
+        {
+          "path": "F17/curr.npy",
+          "sha256": "ec7a77ece1082b31e61981ee064cbb09bd31564af7ac7d7213d3090ec3455317",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/curr_pos.npy",
+          "sha256": "f473984b969cf21ed30ad1b1865731f9880e7ebf5441db15cf81f59f5059a7f6",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/memory.npy",
+          "sha256": "f8353f5e2bba826b2eda471dfae8295767f8d02590f57380682ab24a7268f183",
+          "bytes": 7356544,
+          "shape": [
+            28736,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/memory_pos.npy",
+          "sha256": "502c1cbd531de8fa1d3b0faf840d635f8740ffdaf5ea14a0e717aee96c5e537f",
+          "bytes": 7356544,
+          "shape": [
+            28736,
+            1,
+            64
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_ma_output.npy",
+          "sha256": "a98225915849b0aa8fcc64079ae94b139cc9808492f132e443bc36cabf1d8faa",
+          "bytes": 4194432,
+          "shape": [
+            4096,
+            1,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/history_mask0.npy",
+          "sha256": "72a8d46da9112cff8bfcdf45529567cede29022324be8b418ce373ce27c9e1ec",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_cross_output_l0.npy",
+          "sha256": "e717d7186b395a5f17073fe49b7d1a76894033b79a670a60e98b70675534d115",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/history_mask1.npy",
+          "sha256": "9f74d9eb87302b7c6c35294bad6f4de68dfa2e23b5e6a1fd81a9e6aa216b76ce",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_cross_output_l1.npy",
+          "sha256": "d1319ccee532d6ee9ba66334ac4d1058c427a7cff4e01d191b44d76459598f5e",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/history_mask2.npy",
+          "sha256": "f4301a7c5a534e6fbb670b7d8f24c527611ad8c0f82e4993e015e25a47f8dac3",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_cross_output_l2.npy",
+          "sha256": "2c4fe6410894ac157cebc7711fe758722b0abfe8d4f5bb85f07926903a4cc67c",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/history_mask3.npy",
+          "sha256": "1736706f2bcb8ea85d328ad990b128fe0bd6a85bebb8c06f033eee98fd705caf",
+          "bytes": 82048,
+          "shape": [
+            20480
+          ],
+          "dtype": "float32"
+        },
+        {
+          "path": "F17/reference_cross_output_l3.npy",
+          "sha256": "0493a9c323e45a8bb1183d43bf75621ac00dcaad4c8aa4aa83789be5285d3ac5",
+          "bytes": 4194432,
+          "shape": [
+            1,
+            4096,
+            256
+          ],
+          "dtype": "float32"
+        }
+      ]
+    }
+  ],
+  "missing": [
+    {
+      "video": "bike-packing",
+      "reason": "original KVR-01 P1 capture absent; KVR-02 schema is not a substitute"
+    },
+    {
+      "video": "drift-straight",
+      "reason": "original KVR-01 P1 capture absent; KVR-02 schema is not a substitute"
+    }
+  ]
+}

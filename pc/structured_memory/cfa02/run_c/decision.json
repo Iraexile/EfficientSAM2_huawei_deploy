@@ -1,0 +1,20 @@
+{
+  "numerical_gate": "FAIL",
+  "failed_check": {
+    "video": "dog",
+    "frame": 7,
+    "layer": -1,
+    "candidate": "fixed",
+    "config": "ma_L2_tau1.0",
+    "bitwise": false,
+    "max_abs": 3.4558157920837402,
+    "nonfinite": 0,
+    "pass": false,
+    "block_equal": false,
+    "smr": "MISSING_recent_disabled"
+  },
+  "all_candidates_all_configs_all_rounds_slower": null,
+  "full_causal_quality": "NOT_RUN_numerical_gate_failed",
+  "h3": "BLOCKED_tau100_serial_MA_gate",
+  "note": "Stop before formal performance; earlier pilot timings are not formal evidence."
+}

@@ -1,0 +1,2996 @@
+{
+  "actual_videos": [
+    "dog",
+    "kite-surf",
+    "goat",
+    "soapbox"
+  ],
+  "missing_videos": [
+    "bike-packing",
+    "drift-straight"
+  ],
+  "query_rows": 196608,
+  "layer_states": 48,
+  "reference_checks": {
+    "count": 48,
+    "ma_pass": true,
+    "cross_pass": true,
+    "block_equal": true,
+    "ma_max_abs": 6.16908073425293e-06,
+    "cross_max_abs": 1.9669532775878906e-06,
+    "smr": "NOT_EVALUATED: CFA-01 SDPA patch disables recent return"
+  },
+  "support": [
+    {
+      "layer": 0,
+      "tau": 0.9,
+      "video_equal_mean": 154.0003865559896,
+      "state_p05_mean": 125.5625,
+      "states": 12
+    },
+    {
+      "layer": 0,
+      "tau": 0.95,
+      "video_equal_mean": 191.20235188802081,
+      "state_p05_mean": 167.89583333333334,
+      "states": 12
+    },
+    {
+      "layer": 0,
+      "tau": 0.99,
+      "video_equal_mean": 237.37445068359378,
+      "state_p05_mean": 228.16666666666666,
+      "states": 12
+    },
+    {
+      "layer": 0,
+      "tau": 0.995,
+      "video_equal_mean": 245.7000732421875,
+      "state_p05_mean": 240.08333333333334,
+      "states": 12
+    },
+    {
+      "layer": 0,
+      "tau": 0.999,
+      "video_equal_mean": 253.83996582031247,
+      "state_p05_mean": 252.25,
+      "states": 12
+    },
+    {
+      "layer": 0,
+      "tau": 1.0,
+      "video_equal_mean": 256.0,
+      "state_p05_mean": 256.0,
+      "states": 12
+    },
+    {
+      "layer": 1,
+      "tau": 0.9,
+      "video_equal_mean": 149.55902099609375,
+      "state_p05_mean": 105.33333333333333,
+      "states": 12
+    },
+    {
+      "layer": 1,
+      "tau": 0.95,
+      "video_equal_mean": 182.97283935546875,
+      "state_p05_mean": 141.75,
+      "states": 12
+    },
+    {
+      "layer": 1,
+      "tau": 0.99,
+      "video_equal_mean": 230.27736409505206,
+      "state_p05_mean": 205.89583333333334,
+      "states": 12
+    },
+    {
+      "layer": 1,
+      "tau": 0.995,
+      "video_equal_mean": 240.59710693359372,
+      "state_p05_mean": 224.45833333333334,
+      "states": 12
+    },
+    {
+      "layer": 1,
+      "tau": 0.999,
+      "video_equal_mean": 251.96236165364581,
+      "state_p05_mean": 246.47916666666666,
+      "states": 12
+    },
+    {
+      "layer": 1,
+      "tau": 1.0,
+      "video_equal_mean": 256.0,
+      "state_p05_mean": 256.0,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "tau": 0.9,
+      "video_equal_mean": 35.546284993489586,
+      "state_p05_mean": 5.333333333333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "tau": 0.95,
+      "video_equal_mean": 53.346455891927086,
+      "state_p05_mean": 10.0,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "tau": 0.99,
+      "video_equal_mean": 102.7061767578125,
+      "state_p05_mean": 37.625,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "tau": 0.995,
+      "video_equal_mean": 124.43796793619792,
+      "state_p05_mean": 52.479166666666664,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "tau": 0.999,
+      "video_equal_mean": 173.98722330729166,
+      "state_p05_mean": 91.97916666666667,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "tau": 1.0,
+      "video_equal_mean": 256.0,
+      "state_p05_mean": 256.0,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "tau": 0.9,
+      "video_equal_mean": 50.661112467447914,
+      "state_p05_mean": 7.666666666666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "tau": 0.95,
+      "video_equal_mean": 75.49521891276041,
+      "state_p05_mean": 16.208333333333332,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "tau": 0.99,
+      "video_equal_mean": 135.2799072265625,
+      "state_p05_mean": 51.875,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "tau": 0.995,
+      "video_equal_mean": 159.753662109375,
+      "state_p05_mean": 67.58333333333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "tau": 0.999,
+      "video_equal_mean": 207.2794392903646,
+      "state_p05_mean": 114.33333333333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "tau": 1.0,
+      "video_equal_mean": 256.0,
+      "state_p05_mean": 256.0,
+      "states": 12
+    }
+  ],
+  "pairs": [
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "horizontal",
+      "distance": 1,
+      "jaccard": 0.8384685421958298,
+      "common_left": 0.9396619008333333,
+      "common_right": 0.9397402141666668,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "horizontal",
+      "distance": 2,
+      "jaccard": 0.7560681440100061,
+      "common_left": 0.9312586816666667,
+      "common_right": 0.9308611099999998,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "horizontal",
+      "distance": 4,
+      "jaccard": 0.6295213794885365,
+      "common_left": 0.9064515125,
+      "common_right": 0.9071066441666665,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "horizontal",
+      "distance": 8,
+      "jaccard": 0.4432884838995625,
+      "common_left": 0.8293281991666666,
+      "common_right": 0.8326369675,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "horizontal",
+      "distance": 16,
+      "jaccard": 0.27174508904227945,
+      "common_left": 0.6509389375000001,
+      "common_right": 0.6751227741666668,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "horizontal",
+      "distance": 32,
+      "jaccard": 0.14993098930201168,
+      "common_left": 0.28298590416666664,
+      "common_right": 0.4076967500000001,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "vertical",
+      "distance": 1,
+      "jaccard": 0.8488282638828055,
+      "common_left": 0.9410505016666667,
+      "common_right": 0.9391484041666667,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "vertical",
+      "distance": 2,
+      "jaccard": 0.7774589688847704,
+      "common_left": 0.9355763933333332,
+      "common_right": 0.9313753008333331,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "vertical",
+      "distance": 4,
+      "jaccard": 0.6739490303978773,
+      "common_left": 0.92192127,
+      "common_right": 0.9135600300000001,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "vertical",
+      "distance": 8,
+      "jaccard": 0.5345391232656421,
+      "common_left": 0.8881471508333334,
+      "common_right": 0.8692298383333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "vertical",
+      "distance": 16,
+      "jaccard": 0.410433595339766,
+      "common_left": 0.8166759716666667,
+      "common_right": 0.7760843166666667,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "vertical",
+      "distance": 32,
+      "jaccard": 0.30782905741518946,
+      "common_left": 0.6741541658333334,
+      "common_right": 0.5889370199999999,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "diag_down",
+      "distance": 1,
+      "jaccard": 0.8039268330897146,
+      "common_left": 0.9376064808333332,
+      "common_right": 0.9354860833333335,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "diag_down",
+      "distance": 2,
+      "jaccard": 0.7055657625101367,
+      "common_left": 0.9271586266666668,
+      "common_right": 0.9219437383333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "diag_down",
+      "distance": 4,
+      "jaccard": 0.5498426440129344,
+      "common_left": 0.8833377049999999,
+      "common_right": 0.8700832583333332,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "diag_down",
+      "distance": 8,
+      "jaccard": 0.3331657123207858,
+      "common_left": 0.62097899,
+      "common_right": 0.6112709383333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "diag_down",
+      "distance": 16,
+      "jaccard": 0.14910496306255114,
+      "common_left": 0.15727743833333335,
+      "common_right": 0.16101688283333335,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "diag_down",
+      "distance": 32,
+      "jaccard": 0.031881483125559267,
+      "common_left": 0.008294801541666666,
+      "common_right": 0.016479226416666663,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "diag_up",
+      "distance": 1,
+      "jaccard": 0.8031493834657818,
+      "common_left": 0.9348769058333334,
+      "common_right": 0.9367257883333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "diag_up",
+      "distance": 2,
+      "jaccard": 0.704702477806972,
+      "common_left": 0.9214357516666666,
+      "common_right": 0.9254916208333334,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "diag_up",
+      "distance": 4,
+      "jaccard": 0.5442273230593152,
+      "common_left": 0.8675534025000001,
+      "common_right": 0.8816766091666667,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "diag_up",
+      "distance": 8,
+      "jaccard": 0.32850717289025305,
+      "common_left": 0.6030163666666667,
+      "common_right": 0.6003934108333334,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "diag_up",
+      "distance": 16,
+      "jaccard": 0.1424999892296576,
+      "common_left": 0.14914811083333332,
+      "common_right": 0.13703686624999997,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "top64",
+      "direction": "diag_up",
+      "distance": 32,
+      "jaccard": 0.02921114408604034,
+      "common_left": 0.014661339008333335,
+      "common_right": 0.006580630541666666,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "horizontal",
+      "distance": 1,
+      "jaccard": 0.7612449461586644,
+      "common_left": 0.9337657166666667,
+      "common_right": 0.9327304908333335,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "horizontal",
+      "distance": 2,
+      "jaccard": 0.6716303817282859,
+      "common_left": 0.9137059441666667,
+      "common_right": 0.9135033708333332,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "horizontal",
+      "distance": 4,
+      "jaccard": 0.5506717129631674,
+      "common_left": 0.8592618325000001,
+      "common_right": 0.8620589925000001,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "horizontal",
+      "distance": 8,
+      "jaccard": 0.3891176043380451,
+      "common_left": 0.7195426058333333,
+      "common_right": 0.7248616566666666,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "horizontal",
+      "distance": 16,
+      "jaccard": 0.21237772158682566,
+      "common_left": 0.4569637775,
+      "common_right": 0.4883740766666667,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "horizontal",
+      "distance": 32,
+      "jaccard": 0.07490215444832168,
+      "common_left": 0.13266842575,
+      "common_right": 0.21236356999999997,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "vertical",
+      "distance": 1,
+      "jaccard": 0.7760491519452745,
+      "common_left": 0.9366592125000001,
+      "common_right": 0.9338694675,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "vertical",
+      "distance": 2,
+      "jaccard": 0.6991603178906504,
+      "common_left": 0.9248012275,
+      "common_right": 0.9190540500000001,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "vertical",
+      "distance": 4,
+      "jaccard": 0.5935635111026333,
+      "common_left": 0.8977236133333332,
+      "common_right": 0.8798735416666666,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "vertical",
+      "distance": 8,
+      "jaccard": 0.47653480058466746,
+      "common_left": 0.8144645625000001,
+      "common_right": 0.7836402175,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "vertical",
+      "distance": 16,
+      "jaccard": 0.3366608967053006,
+      "common_left": 0.6600526266666666,
+      "common_right": 0.5940785866666668,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "vertical",
+      "distance": 32,
+      "jaccard": 0.20571671577016573,
+      "common_left": 0.5426892875,
+      "common_right": 0.3065643325,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "diag_down",
+      "distance": 1,
+      "jaccard": 0.7225868009295987,
+      "common_left": 0.9291446466666667,
+      "common_right": 0.9251690733333332,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "diag_down",
+      "distance": 2,
+      "jaccard": 0.6258633692402047,
+      "common_left": 0.9038968775000001,
+      "common_right": 0.8944188225,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "diag_down",
+      "distance": 4,
+      "jaccard": 0.48552719708058767,
+      "common_left": 0.8089224925000001,
+      "common_right": 0.7929112958333332,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "diag_down",
+      "distance": 8,
+      "jaccard": 0.30316073402938026,
+      "common_left": 0.5244579850000001,
+      "common_right": 0.4953982575,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "diag_down",
+      "distance": 16,
+      "jaccard": 0.11641214980015792,
+      "common_left": 0.21421853208333333,
+      "common_right": 0.15917193158333334,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "diag_down",
+      "distance": 32,
+      "jaccard": 0.018164774383254926,
+      "common_left": 0.01580499772666667,
+      "common_right": 0.016155885679166666,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "diag_up",
+      "distance": 1,
+      "jaccard": 0.7177687673774257,
+      "common_left": 0.9250795758333332,
+      "common_right": 0.9272913174999999,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "diag_up",
+      "distance": 2,
+      "jaccard": 0.625705360538705,
+      "common_left": 0.8935484958333334,
+      "common_right": 0.9032303991666667,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "diag_up",
+      "distance": 4,
+      "jaccard": 0.48374206652885166,
+      "common_left": 0.7870531841666666,
+      "common_right": 0.805658395,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "diag_up",
+      "distance": 8,
+      "jaccard": 0.3010758922614611,
+      "common_left": 0.48132298,
+      "common_right": 0.5057555808333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "diag_up",
+      "distance": 16,
+      "jaccard": 0.11671843906304726,
+      "common_left": 0.15287203516666667,
+      "common_right": 0.19262351891666665,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.950",
+      "direction": "diag_up",
+      "distance": 32,
+      "jaccard": 0.0193232790071004,
+      "common_left": 0.016494290786666668,
+      "common_right": 0.01805411661083333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "horizontal",
+      "distance": 1,
+      "jaccard": 0.8214960831209795,
+      "common_left": 0.9849998916666669,
+      "common_right": 0.9847732800000001,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "horizontal",
+      "distance": 2,
+      "jaccard": 0.7533403902455923,
+      "common_left": 0.9784677833333334,
+      "common_right": 0.9786284241666667,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "horizontal",
+      "distance": 4,
+      "jaccard": 0.6567898079589434,
+      "common_left": 0.9588520083333333,
+      "common_right": 0.959560555,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "horizontal",
+      "distance": 8,
+      "jaccard": 0.5283143796940256,
+      "common_left": 0.8934177308333333,
+      "common_right": 0.9014433633333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "horizontal",
+      "distance": 16,
+      "jaccard": 0.3796503175490231,
+      "common_left": 0.758913005,
+      "common_right": 0.7900276108333334,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "horizontal",
+      "distance": 32,
+      "jaccard": 0.25508591019843213,
+      "common_left": 0.5131316383333333,
+      "common_right": 0.6510889849999999,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "vertical",
+      "distance": 1,
+      "jaccard": 0.8287121383272331,
+      "common_left": 0.9857833341666667,
+      "common_right": 0.9849145491666667,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "vertical",
+      "distance": 2,
+      "jaccard": 0.7659412778843754,
+      "common_left": 0.9819680208333333,
+      "common_right": 0.9800113966666668,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "vertical",
+      "distance": 4,
+      "jaccard": 0.6766928776937909,
+      "common_left": 0.9731354808333333,
+      "common_right": 0.9656615091666668,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "vertical",
+      "distance": 8,
+      "jaccard": 0.5685246471835705,
+      "common_left": 0.9451547374999999,
+      "common_right": 0.9286104691666668,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "vertical",
+      "distance": 16,
+      "jaccard": 0.4504306286773712,
+      "common_left": 0.8875285774999999,
+      "common_right": 0.8456067141666667,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "vertical",
+      "distance": 32,
+      "jaccard": 0.34485629100991083,
+      "common_left": 0.8441146733333333,
+      "common_right": 0.7150518875,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "diag_down",
+      "distance": 1,
+      "jaccard": 0.7902351565297915,
+      "common_left": 0.9835144041666665,
+      "common_right": 0.9823078925000001,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "diag_down",
+      "distance": 2,
+      "jaccard": 0.7120414581911408,
+      "common_left": 0.9752469308333334,
+      "common_right": 0.9710564366666666,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "diag_down",
+      "distance": 4,
+      "jaccard": 0.5919162757812009,
+      "common_left": 0.9350367533333336,
+      "common_right": 0.9222380491666669,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "diag_down",
+      "distance": 8,
+      "jaccard": 0.427496335773313,
+      "common_left": 0.7407969233333334,
+      "common_right": 0.72477786,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "diag_down",
+      "distance": 16,
+      "jaccard": 0.25509705598972204,
+      "common_left": 0.40550717683333337,
+      "common_right": 0.3582637833333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "diag_down",
+      "distance": 32,
+      "jaccard": 0.10825235438899145,
+      "common_left": 0.07384453450000002,
+      "common_right": 0.07123236162499999,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "diag_up",
+      "distance": 1,
+      "jaccard": 0.786350830723651,
+      "common_left": 0.9820953833333333,
+      "common_right": 0.9829105491666668,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "diag_up",
+      "distance": 2,
+      "jaccard": 0.7115719077671813,
+      "common_left": 0.9712429958333333,
+      "common_right": 0.9753319966666667,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "diag_up",
+      "distance": 4,
+      "jaccard": 0.5890008082554333,
+      "common_left": 0.9193437325000001,
+      "common_right": 0.9361362758333334,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "diag_up",
+      "distance": 8,
+      "jaccard": 0.42357952244847047,
+      "common_left": 0.7121057041666665,
+      "common_right": 0.7350644399999999,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "diag_up",
+      "distance": 16,
+      "jaccard": 0.25285871821262085,
+      "common_left": 0.32401176583333335,
+      "common_right": 0.3979387196666666,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.990",
+      "direction": "diag_up",
+      "distance": 32,
+      "jaccard": 0.12168464410723999,
+      "common_left": 0.06603138508333332,
+      "common_right": 0.102759425375,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "horizontal",
+      "distance": 1,
+      "jaccard": 0.8481074055127701,
+      "common_left": 0.9922170166666665,
+      "common_right": 0.9920662091666667,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "horizontal",
+      "distance": 2,
+      "jaccard": 0.7915942084773383,
+      "common_left": 0.9883583725000001,
+      "common_right": 0.9882995075,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "horizontal",
+      "distance": 4,
+      "jaccard": 0.7110329225385744,
+      "common_left": 0.97565788,
+      "common_right": 0.9764603258333332,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "horizontal",
+      "distance": 8,
+      "jaccard": 0.5976281951737342,
+      "common_left": 0.9302292283333333,
+      "common_right": 0.93818484,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "horizontal",
+      "distance": 16,
+      "jaccard": 0.45581712591952966,
+      "common_left": 0.8356927675,
+      "common_right": 0.86396402,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "horizontal",
+      "distance": 32,
+      "jaccard": 0.3341768049762172,
+      "common_left": 0.6706835516666666,
+      "common_right": 0.7747306358333335,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "vertical",
+      "distance": 1,
+      "jaccard": 0.8542328615939487,
+      "common_left": 0.9926823933333333,
+      "common_right": 0.9921492633333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "vertical",
+      "distance": 2,
+      "jaccard": 0.7998026099747452,
+      "common_left": 0.9904006483333331,
+      "common_right": 0.9892166333333335,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "vertical",
+      "distance": 4,
+      "jaccard": 0.7197385967247566,
+      "common_left": 0.9849019250000001,
+      "common_right": 0.9800445425000001,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "vertical",
+      "distance": 8,
+      "jaccard": 0.6141499826730699,
+      "common_left": 0.9664557883333332,
+      "common_right": 0.9542916491666666,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "vertical",
+      "distance": 16,
+      "jaccard": 0.4891291765958452,
+      "common_left": 0.9278809741666668,
+      "common_right": 0.8961505158333334,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "vertical",
+      "distance": 32,
+      "jaccard": 0.3826339052800827,
+      "common_left": 0.9043064883333334,
+      "common_right": 0.8032930033333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "diag_down",
+      "distance": 1,
+      "jaccard": 0.8218583468782672,
+      "common_left": 0.9913596775000002,
+      "common_right": 0.9906144683333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "diag_down",
+      "distance": 2,
+      "jaccard": 0.7550611917608664,
+      "common_left": 0.9863821808333334,
+      "common_right": 0.9836562383333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "diag_down",
+      "distance": 4,
+      "jaccard": 0.650060338264517,
+      "common_left": 0.9597316733333332,
+      "common_right": 0.9499212025,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "diag_down",
+      "distance": 8,
+      "jaccard": 0.49592589352904604,
+      "common_left": 0.8086692458333333,
+      "common_right": 0.7955845675000001,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "diag_down",
+      "distance": 16,
+      "jaccard": 0.32314802390818503,
+      "common_left": 0.48795007833333326,
+      "common_right": 0.45450103500000005,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "diag_down",
+      "distance": 32,
+      "jaccard": 0.17470758430543123,
+      "common_left": 0.11870092916666668,
+      "common_right": 0.106705058,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "diag_up",
+      "distance": 1,
+      "jaccard": 0.8179541423651789,
+      "common_left": 0.9905482766666668,
+      "common_right": 0.9910117666666666,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "diag_up",
+      "distance": 2,
+      "jaccard": 0.7551369312203519,
+      "common_left": 0.9839010966666666,
+      "common_right": 0.9865918558333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "diag_up",
+      "distance": 4,
+      "jaccard": 0.6484771426258918,
+      "common_left": 0.9474845441666666,
+      "common_right": 0.9614573416666667,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "diag_up",
+      "distance": 8,
+      "jaccard": 0.49202616723145165,
+      "common_left": 0.7844123925,
+      "common_right": 0.8077651016666668,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "diag_up",
+      "distance": 16,
+      "jaccard": 0.321104200986763,
+      "common_left": 0.4141142666666666,
+      "common_right": 0.48628605499999994,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.995",
+      "direction": "diag_up",
+      "distance": 32,
+      "jaccard": 0.1948871549203389,
+      "common_left": 0.0933496305,
+      "common_right": 0.16569655433333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "horizontal",
+      "distance": 1,
+      "jaccard": 0.8835975650462827,
+      "common_left": 0.9983779533333332,
+      "common_right": 0.9983471933333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "horizontal",
+      "distance": 2,
+      "jaccard": 0.8459644103727818,
+      "common_left": 0.9974216366666666,
+      "common_right": 0.9974070975000001,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "horizontal",
+      "distance": 4,
+      "jaccard": 0.7975392669359275,
+      "common_left": 0.9943141733333332,
+      "common_right": 0.9942510708333335,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "horizontal",
+      "distance": 8,
+      "jaccard": 0.7290953084530227,
+      "common_left": 0.97824918,
+      "common_right": 0.9823895383333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "horizontal",
+      "distance": 16,
+      "jaccard": 0.6271174568224681,
+      "common_left": 0.9421356191666667,
+      "common_right": 0.9563210066666666,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "horizontal",
+      "distance": 32,
+      "jaccard": 0.5225281327326947,
+      "common_left": 0.878684695,
+      "common_right": 0.9221537733333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "vertical",
+      "distance": 1,
+      "jaccard": 0.8887585172424323,
+      "common_left": 0.99847566,
+      "common_right": 0.9983644825,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "vertical",
+      "distance": 2,
+      "jaccard": 0.8505508760179424,
+      "common_left": 0.9979473758333333,
+      "common_right": 0.9976814025,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "vertical",
+      "distance": 4,
+      "jaccard": 0.7986201439315592,
+      "common_left": 0.9965457275,
+      "common_right": 0.9951826991666666,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "vertical",
+      "distance": 8,
+      "jaccard": 0.7308286570099402,
+      "common_left": 0.9905445199999999,
+      "common_right": 0.9860243683333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "vertical",
+      "distance": 16,
+      "jaccard": 0.6274356437747448,
+      "common_left": 0.9733835658333333,
+      "common_right": 0.9614748366666667,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "vertical",
+      "distance": 32,
+      "jaccard": 0.5186844451644245,
+      "common_left": 0.9652976075,
+      "common_right": 0.9188854491666668,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "diag_down",
+      "distance": 1,
+      "jaccard": 0.8656166070472707,
+      "common_left": 0.9981920183333335,
+      "common_right": 0.9980205216666665,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "diag_down",
+      "distance": 2,
+      "jaccard": 0.8215782819401495,
+      "common_left": 0.9969684633333334,
+      "common_right": 0.9963513783333333,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "diag_down",
+      "distance": 4,
+      "jaccard": 0.7571470989890492,
+      "common_left": 0.9897234091666668,
+      "common_right": 0.9860109008333334,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "diag_down",
+      "distance": 8,
+      "jaccard": 0.6621225789447461,
+      "common_left": 0.9223831233333332,
+      "common_right": 0.9165908724999999,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "diag_down",
+      "distance": 16,
+      "jaccard": 0.5262983116080173,
+      "common_left": 0.6840194816666666,
+      "common_right": 0.7021257791666667,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "diag_down",
+      "distance": 32,
+      "jaccard": 0.40459659774054657,
+      "common_left": 0.24392148233333333,
+      "common_right": 0.2877897733333334,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "diag_up",
+      "distance": 1,
+      "jaccard": 0.8635162808277713,
+      "common_left": 0.99798958,
+      "common_right": 0.9980938566666667,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "diag_up",
+      "distance": 2,
+      "jaccard": 0.8221633946809005,
+      "common_left": 0.9963949458333333,
+      "common_right": 0.9970955458333332,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "diag_up",
+      "distance": 4,
+      "jaccard": 0.7571106652204812,
+      "common_left": 0.9855835958333333,
+      "common_right": 0.9909739183333334,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "diag_up",
+      "distance": 8,
+      "jaccard": 0.6614746406938031,
+      "common_left": 0.9072829258333334,
+      "common_right": 0.926083565,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "diag_up",
+      "distance": 16,
+      "jaccard": 0.528260086919597,
+      "common_left": 0.6475478391666666,
+      "common_right": 0.6975239325000001,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "support": "0.999",
+      "direction": "diag_up",
+      "distance": 32,
+      "jaccard": 0.43087586842107545,
+      "common_left": 0.20393248583333334,
+      "common_right": 0.40115914166666666,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "horizontal",
+      "distance": 1,
+      "jaccard": 0.8658753052307854,
+      "common_left": 0.9078766733333333,
+      "common_right": 0.90815,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "horizontal",
+      "distance": 2,
+      "jaccard": 0.7890804802771226,
+      "common_left": 0.9000745466666666,
+      "common_right": 0.9011254708333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "horizontal",
+      "distance": 4,
+      "jaccard": 0.6720042095259767,
+      "common_left": 0.8781073258333333,
+      "common_right": 0.8796319408333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "horizontal",
+      "distance": 8,
+      "jaccard": 0.5091586065189095,
+      "common_left": 0.8212219908333332,
+      "common_right": 0.8301790025,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "horizontal",
+      "distance": 16,
+      "jaccard": 0.34504364114394964,
+      "common_left": 0.7229863225000001,
+      "common_right": 0.7190659158333332,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "horizontal",
+      "distance": 32,
+      "jaccard": 0.23639648898711255,
+      "common_left": 0.5420690025,
+      "common_right": 0.5581774625000001,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "vertical",
+      "distance": 1,
+      "jaccard": 0.8598683203472869,
+      "common_left": 0.9075553799999999,
+      "common_right": 0.9073282450000001,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "vertical",
+      "distance": 2,
+      "jaccard": 0.7759109991415439,
+      "common_left": 0.8982551125000001,
+      "common_right": 0.8962947433333334,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "vertical",
+      "distance": 4,
+      "jaccard": 0.6423384663960895,
+      "common_left": 0.8769988341666667,
+      "common_right": 0.8672211950000001,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "vertical",
+      "distance": 8,
+      "jaccard": 0.4619728338453825,
+      "common_left": 0.8225679091666666,
+      "common_right": 0.7870767066666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "vertical",
+      "distance": 16,
+      "jaccard": 0.32283243563568464,
+      "common_left": 0.7300822041666667,
+      "common_right": 0.6520423408333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "vertical",
+      "distance": 32,
+      "jaccard": 0.22500522348091864,
+      "common_left": 0.4770843566666667,
+      "common_right": 0.3610153116666666,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "diag_down",
+      "distance": 1,
+      "jaccard": 0.8237230656227208,
+      "common_left": 0.9044239658333334,
+      "common_right": 0.9042294891666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "diag_down",
+      "distance": 2,
+      "jaccard": 0.7152062731585115,
+      "common_left": 0.8888035524999999,
+      "common_right": 0.8871357375,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "diag_down",
+      "distance": 4,
+      "jaccard": 0.5456379077962829,
+      "common_left": 0.8364399316666665,
+      "common_right": 0.8304716275000001,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "diag_down",
+      "distance": 8,
+      "jaccard": 0.3255342591523544,
+      "common_left": 0.5913771233333334,
+      "common_right": 0.5459191783333334,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "diag_down",
+      "distance": 16,
+      "jaccard": 0.15939832631077966,
+      "common_left": 0.20803966083333333,
+      "common_right": 0.18179087549999995,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "diag_down",
+      "distance": 32,
+      "jaccard": 0.039987412960027634,
+      "common_left": 0.0296632825,
+      "common_right": 0.029379128875000004,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "diag_up",
+      "distance": 1,
+      "jaccard": 0.822189574824422,
+      "common_left": 0.9029259083333335,
+      "common_right": 0.9034664800000001,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "diag_up",
+      "distance": 2,
+      "jaccard": 0.7134431025944385,
+      "common_left": 0.8857871475,
+      "common_right": 0.8876778241666666,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "diag_up",
+      "distance": 4,
+      "jaccard": 0.5423656171267456,
+      "common_left": 0.8230602574999999,
+      "common_right": 0.8340224675000001,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "diag_up",
+      "distance": 8,
+      "jaccard": 0.32319705629301354,
+      "common_left": 0.5173517191666667,
+      "common_right": 0.5949917558333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "diag_up",
+      "distance": 16,
+      "jaccard": 0.15675540335655266,
+      "common_left": 0.15843381491666667,
+      "common_right": 0.19633850666666663,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "top64",
+      "direction": "diag_up",
+      "distance": 32,
+      "jaccard": 0.03500818641511932,
+      "common_left": 0.026333377033333327,
+      "common_right": 0.015979415250000004,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "horizontal",
+      "distance": 1,
+      "jaccard": 0.8012235135364417,
+      "common_left": 0.9369655416666668,
+      "common_right": 0.9373115433333332,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "horizontal",
+      "distance": 2,
+      "jaccard": 0.7259968512972391,
+      "common_left": 0.9248859416666667,
+      "common_right": 0.9240922141666666,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "horizontal",
+      "distance": 4,
+      "jaccard": 0.6197517794177773,
+      "common_left": 0.8945763758333335,
+      "common_right": 0.8931927658333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "horizontal",
+      "distance": 8,
+      "jaccard": 0.48094870798546013,
+      "common_left": 0.8115679049999999,
+      "common_right": 0.8155357375,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "horizontal",
+      "distance": 16,
+      "jaccard": 0.32779169539497016,
+      "common_left": 0.6788484475,
+      "common_right": 0.6766544649999999,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "horizontal",
+      "distance": 32,
+      "jaccard": 0.21710789892336002,
+      "common_left": 0.5271995225,
+      "common_right": 0.5721331791666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "vertical",
+      "distance": 1,
+      "jaccard": 0.8077140244877774,
+      "common_left": 0.9377158549999999,
+      "common_right": 0.9380580541666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "vertical",
+      "distance": 2,
+      "jaccard": 0.7236098868446786,
+      "common_left": 0.9272721599999999,
+      "common_right": 0.9259393733333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "vertical",
+      "distance": 4,
+      "jaccard": 0.602090387183579,
+      "common_left": 0.8974043191666667,
+      "common_right": 0.8940609400000001,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "vertical",
+      "distance": 8,
+      "jaccard": 0.4552887633068036,
+      "common_left": 0.8229879033333334,
+      "common_right": 0.7946479966666669,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "vertical",
+      "distance": 16,
+      "jaccard": 0.32019872907061625,
+      "common_left": 0.7065166449999999,
+      "common_right": 0.6219083916666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "vertical",
+      "distance": 32,
+      "jaccard": 0.21434753104219353,
+      "common_left": 0.5329405683333334,
+      "common_right": 0.3564198533333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "diag_down",
+      "distance": 1,
+      "jaccard": 0.7624335924435196,
+      "common_left": 0.932330765,
+      "common_right": 0.9326096066666666,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "diag_down",
+      "distance": 2,
+      "jaccard": 0.6611280166093204,
+      "common_left": 0.9104721441666667,
+      "common_right": 0.911124615,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "diag_down",
+      "distance": 4,
+      "jaccard": 0.5139797568912993,
+      "common_left": 0.8334933783333334,
+      "common_right": 0.8346277858333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "diag_down",
+      "distance": 8,
+      "jaccard": 0.33284522305294856,
+      "common_left": 0.6008425108333334,
+      "common_right": 0.5784573283333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "diag_down",
+      "distance": 16,
+      "jaccard": 0.16333950805531905,
+      "common_left": 0.30335695791666667,
+      "common_right": 0.25446251166666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "diag_down",
+      "distance": 32,
+      "jaccard": 0.06035672006512704,
+      "common_left": 0.08065902533333333,
+      "common_right": 0.059606044,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "diag_up",
+      "distance": 1,
+      "jaccard": 0.7633160730830859,
+      "common_left": 0.9325764933333333,
+      "common_right": 0.9318891866666666,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "diag_up",
+      "distance": 2,
+      "jaccard": 0.6621486940196993,
+      "common_left": 0.9106330858333332,
+      "common_right": 0.9095846416666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "diag_up",
+      "distance": 4,
+      "jaccard": 0.5177032900916051,
+      "common_left": 0.8252730575,
+      "common_right": 0.8309259275000002,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "diag_up",
+      "distance": 8,
+      "jaccard": 0.3370641531031074,
+      "common_left": 0.542929825,
+      "common_right": 0.6113629158333334,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "diag_up",
+      "distance": 16,
+      "jaccard": 0.16597052839131224,
+      "common_left": 0.208494115,
+      "common_right": 0.32087823791666664,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.950",
+      "direction": "diag_up",
+      "distance": 32,
+      "jaccard": 0.050180813217875105,
+      "common_left": 0.04219455675,
+      "common_right": 0.05417111746666666,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "horizontal",
+      "distance": 1,
+      "jaccard": 0.8646895170159871,
+      "common_left": 0.986211775,
+      "common_right": 0.9862515058333332,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "horizontal",
+      "distance": 2,
+      "jaccard": 0.8132351771733674,
+      "common_left": 0.9825100483333332,
+      "common_right": 0.9821285841666668,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "horizontal",
+      "distance": 4,
+      "jaccard": 0.7403127927735943,
+      "common_left": 0.9719872866666667,
+      "common_right": 0.9709604458333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "horizontal",
+      "distance": 8,
+      "jaccard": 0.6330093028539044,
+      "common_left": 0.9362597283333333,
+      "common_right": 0.9364185333333332,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "horizontal",
+      "distance": 16,
+      "jaccard": 0.49501044433760005,
+      "common_left": 0.8715423966666668,
+      "common_right": 0.86517955,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "horizontal",
+      "distance": 32,
+      "jaccard": 0.3805468564696122,
+      "common_left": 0.8145321591666667,
+      "common_right": 0.8197665199999999,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "vertical",
+      "distance": 1,
+      "jaccard": 0.8709884183538624,
+      "common_left": 0.9865113225000002,
+      "common_right": 0.9867092858333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "vertical",
+      "distance": 2,
+      "jaccard": 0.814660268453784,
+      "common_left": 0.983285605,
+      "common_right": 0.9831428033333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "vertical",
+      "distance": 4,
+      "jaccard": 0.735116705619916,
+      "common_left": 0.9735916466666666,
+      "common_right": 0.9730252908333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "vertical",
+      "distance": 8,
+      "jaccard": 0.6212541333624834,
+      "common_left": 0.9450481391666669,
+      "common_right": 0.9344405641666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "vertical",
+      "distance": 16,
+      "jaccard": 0.4866359148125592,
+      "common_left": 0.8884773508333335,
+      "common_right": 0.8527651758333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "vertical",
+      "distance": 32,
+      "jaccard": 0.37214111961623325,
+      "common_left": 0.8182666833333334,
+      "common_right": 0.7130626366666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "diag_down",
+      "distance": 1,
+      "jaccard": 0.839514973568868,
+      "common_left": 0.9848732383333334,
+      "common_right": 0.9850215516666664,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "diag_down",
+      "distance": 2,
+      "jaccard": 0.7715454115385484,
+      "common_left": 0.9778300108333333,
+      "common_right": 0.978202575,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "diag_down",
+      "distance": 4,
+      "jaccard": 0.6681266991970226,
+      "common_left": 0.9451295749999998,
+      "common_right": 0.9445685375,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "diag_down",
+      "distance": 8,
+      "jaccard": 0.5185136216483732,
+      "common_left": 0.7990573716666667,
+      "common_right": 0.7923857366666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "diag_down",
+      "distance": 16,
+      "jaccard": 0.34330837932136005,
+      "common_left": 0.5396422183333335,
+      "common_right": 0.5165726091666666,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "diag_down",
+      "distance": 32,
+      "jaccard": 0.21105401642156188,
+      "common_left": 0.20111966291666664,
+      "common_right": 0.15730553558333332,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "diag_up",
+      "distance": 1,
+      "jaccard": 0.8399847145657985,
+      "common_left": 0.9850121833333333,
+      "common_right": 0.9845953733333332,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "diag_up",
+      "distance": 2,
+      "jaccard": 0.7723814598831115,
+      "common_left": 0.9783398224999998,
+      "common_right": 0.9769668266666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "diag_up",
+      "distance": 4,
+      "jaccard": 0.670169200916269,
+      "common_left": 0.9436571641666668,
+      "common_right": 0.9412052016666665,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "diag_up",
+      "distance": 8,
+      "jaccard": 0.5196873383260248,
+      "common_left": 0.7670876075,
+      "common_right": 0.8016194258333335,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "diag_up",
+      "distance": 16,
+      "jaccard": 0.3461996533229945,
+      "common_left": 0.46841151583333335,
+      "common_right": 0.5628642991666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.990",
+      "direction": "diag_up",
+      "distance": 32,
+      "jaccard": 0.23080065424504306,
+      "common_left": 0.13992879066666666,
+      "common_right": 0.22597406075000004,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "horizontal",
+      "distance": 1,
+      "jaccard": 0.8837375851212522,
+      "common_left": 0.9929109983333332,
+      "common_right": 0.9929292550000001,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "horizontal",
+      "distance": 2,
+      "jaccard": 0.8407849461685578,
+      "common_left": 0.990723345,
+      "common_right": 0.9904726174999999,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "horizontal",
+      "distance": 4,
+      "jaccard": 0.7783896840626104,
+      "common_left": 0.9843457558333334,
+      "common_right": 0.9833797816666666,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "horizontal",
+      "distance": 8,
+      "jaccard": 0.687000356973768,
+      "common_left": 0.9606320341666666,
+      "common_right": 0.9608772166666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "horizontal",
+      "distance": 16,
+      "jaccard": 0.5655935092007321,
+      "common_left": 0.9153626291666668,
+      "common_right": 0.9114639358333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "horizontal",
+      "distance": 32,
+      "jaccard": 0.4614892183824655,
+      "common_left": 0.8727093841666668,
+      "common_right": 0.8728228258333331,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "vertical",
+      "distance": 1,
+      "jaccard": 0.8910131614435332,
+      "common_left": 0.9931041966666667,
+      "common_right": 0.9932251483333334,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "vertical",
+      "distance": 2,
+      "jaccard": 0.8449479684233318,
+      "common_left": 0.9913019950000002,
+      "common_right": 0.9912592025000001,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "vertical",
+      "distance": 4,
+      "jaccard": 0.779291445186125,
+      "common_left": 0.9855832366666665,
+      "common_right": 0.9854861025,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "vertical",
+      "distance": 8,
+      "jaccard": 0.6867544334327591,
+      "common_left": 0.9675946325,
+      "common_right": 0.9608126075,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "vertical",
+      "distance": 16,
+      "jaccard": 0.5622291700307297,
+      "common_left": 0.9280601833333334,
+      "common_right": 0.9051840616666665,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "vertical",
+      "distance": 32,
+      "jaccard": 0.44539318971611125,
+      "common_left": 0.8789211566666667,
+      "common_right": 0.8050368816666668,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "diag_down",
+      "distance": 1,
+      "jaccard": 0.863992446194381,
+      "common_left": 0.9921681366666667,
+      "common_right": 0.9922546175,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "diag_down",
+      "distance": 2,
+      "jaccard": 0.8068228178064487,
+      "common_left": 0.9881768766666665,
+      "common_right": 0.9881513900000001,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "diag_down",
+      "distance": 4,
+      "jaccard": 0.7218910997027311,
+      "common_left": 0.9671388383333334,
+      "common_right": 0.9657139966666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "diag_down",
+      "distance": 8,
+      "jaccard": 0.5990196502892576,
+      "common_left": 0.8587152208333334,
+      "common_right": 0.8505276358333332,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "diag_down",
+      "distance": 16,
+      "jaccard": 0.4423230314551856,
+      "common_left": 0.6437443375,
+      "common_right": 0.6166108833333334,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "diag_down",
+      "distance": 32,
+      "jaccard": 0.31802925535318133,
+      "common_left": 0.26658216458333334,
+      "common_right": 0.21697986466666666,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "diag_up",
+      "distance": 1,
+      "jaccard": 0.8643138919131187,
+      "common_left": 0.9922930066666668,
+      "common_right": 0.9920347208333332,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "diag_up",
+      "distance": 2,
+      "jaccard": 0.8089576689725387,
+      "common_left": 0.9885708516666667,
+      "common_right": 0.9876634566666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "diag_up",
+      "distance": 4,
+      "jaccard": 0.7241533049160108,
+      "common_left": 0.9665678074999998,
+      "common_right": 0.9634906675,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "diag_up",
+      "distance": 8,
+      "jaccard": 0.599172907730603,
+      "common_left": 0.8327988249999999,
+      "common_right": 0.85581766,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "diag_up",
+      "distance": 16,
+      "jaccard": 0.442897597089792,
+      "common_left": 0.5807527608333333,
+      "common_right": 0.6565364925,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.995",
+      "direction": "diag_up",
+      "distance": 32,
+      "jaccard": 0.3505596020487694,
+      "common_left": 0.2017928715,
+      "common_right": 0.3364334559166667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "horizontal",
+      "distance": 1,
+      "jaccard": 0.9201956863348237,
+      "common_left": 0.9985146908333332,
+      "common_right": 0.9985192716666668,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "horizontal",
+      "distance": 2,
+      "jaccard": 0.8920359970604559,
+      "common_left": 0.9979836958333334,
+      "common_right": 0.9978942591666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "horizontal",
+      "distance": 4,
+      "jaccard": 0.8522537336372572,
+      "common_left": 0.9961333458333334,
+      "common_right": 0.9958790708333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "horizontal",
+      "distance": 8,
+      "jaccard": 0.7994305487462384,
+      "common_left": 0.9876087766666665,
+      "common_right": 0.9882426058333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "horizontal",
+      "distance": 16,
+      "jaccard": 0.7337161903594359,
+      "common_left": 0.9689319900000001,
+      "common_right": 0.9684214158333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "horizontal",
+      "distance": 32,
+      "jaccard": 0.6815520889770235,
+      "common_left": 0.9505221233333333,
+      "common_right": 0.9524672108333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "vertical",
+      "distance": 1,
+      "jaccard": 0.9277332078198194,
+      "common_left": 0.9985695850000001,
+      "common_right": 0.9985870774999999,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "vertical",
+      "distance": 2,
+      "jaccard": 0.8980297467223145,
+      "common_left": 0.9981692650000001,
+      "common_right": 0.998144345,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "vertical",
+      "distance": 4,
+      "jaccard": 0.856190806853517,
+      "common_left": 0.9968746191666664,
+      "common_right": 0.9968320199999999,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "vertical",
+      "distance": 8,
+      "jaccard": 0.7984583897184673,
+      "common_left": 0.9919104566666666,
+      "common_right": 0.9895339150000001,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "vertical",
+      "distance": 16,
+      "jaccard": 0.7228649271242754,
+      "common_left": 0.9757730133333333,
+      "common_right": 0.9672983008333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "vertical",
+      "distance": 32,
+      "jaccard": 0.6556807091937664,
+      "common_left": 0.9506485441666667,
+      "common_right": 0.9130691658333334,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "diag_down",
+      "distance": 1,
+      "jaccard": 0.9081906837038863,
+      "common_left": 0.9983429058333332,
+      "common_right": 0.9983579433333333,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "diag_down",
+      "distance": 2,
+      "jaccard": 0.870894315877158,
+      "common_left": 0.9974496258333332,
+      "common_right": 0.9973171233333332,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "diag_down",
+      "distance": 4,
+      "jaccard": 0.8160869683095636,
+      "common_left": 0.9918119825000001,
+      "common_right": 0.9908842833333334,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "diag_down",
+      "distance": 8,
+      "jaccard": 0.7447567763048033,
+      "common_left": 0.9475649741666666,
+      "common_right": 0.9362499366666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "diag_down",
+      "distance": 16,
+      "jaccard": 0.6553217187745143,
+      "common_left": 0.8321071558333334,
+      "common_right": 0.781581735,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "diag_down",
+      "distance": 32,
+      "jaccard": 0.6111883484733401,
+      "common_left": 0.4774413516666667,
+      "common_right": 0.41695902833333337,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "diag_up",
+      "distance": 1,
+      "jaccard": 0.9093846942407774,
+      "common_left": 0.9983752574999999,
+      "common_right": 0.9983316158333334,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "diag_up",
+      "distance": 2,
+      "jaccard": 0.8732664007850622,
+      "common_left": 0.9974696575,
+      "common_right": 0.9973811674999999,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "diag_up",
+      "distance": 4,
+      "jaccard": 0.8194406010488704,
+      "common_left": 0.9922401050000001,
+      "common_right": 0.9906167083333332,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "diag_up",
+      "distance": 8,
+      "jaccard": 0.7460729866393748,
+      "common_left": 0.9303076958333333,
+      "common_right": 0.9396765041666666,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "diag_up",
+      "distance": 16,
+      "jaccard": 0.6563974266410616,
+      "common_left": 0.7734492441666666,
+      "common_right": 0.8195456516666667,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "support": "0.999",
+      "direction": "diag_up",
+      "distance": 32,
+      "jaccard": 0.6500003630920445,
+      "common_left": 0.3999543083333333,
+      "common_right": 0.623835505,
+      "states": 12
+    }
+  ],
+  "fixed": [
+    {
+      "layer": 0,
+      "query_side": 1,
+      "ratio": 0.9597659111022949,
+      "union": 245.7000732421875,
+      "states": 12
+    },
+    {
+      "layer": 1,
+      "query_side": 1,
+      "ratio": 0.9398324489593506,
+      "union": 240.59710693359375,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "query_side": 1,
+      "ratio": 0.48608581225077313,
+      "union": 124.43796793619792,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "query_side": 1,
+      "ratio": 0.6240377426147461,
+      "union": 159.753662109375,
+      "states": 12
+    },
+    {
+      "layer": 0,
+      "query_side": 2,
+      "ratio": 0.9750563303629557,
+      "union": 249.61442057291666,
+      "states": 12
+    },
+    {
+      "layer": 1,
+      "query_side": 2,
+      "ratio": 0.9627126057942709,
+      "union": 246.45442708333334,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "query_side": 2,
+      "ratio": 0.5467767715454102,
+      "union": 139.974853515625,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "query_side": 2,
+      "ratio": 0.6821972529093424,
+      "union": 174.64249674479166,
+      "states": 12
+    },
+    {
+      "layer": 0,
+      "query_side": 4,
+      "ratio": 0.9870758056640625,
+      "union": 252.69140625,
+      "states": 12
+    },
+    {
+      "layer": 1,
+      "query_side": 4,
+      "ratio": 0.9807039896647135,
+      "union": 251.06022135416666,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "query_side": 4,
+      "ratio": 0.6246376037597656,
+      "union": 159.9072265625,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "query_side": 4,
+      "ratio": 0.754065195719401,
+      "union": 193.04069010416666,
+      "states": 12
+    },
+    {
+      "layer": 0,
+      "query_side": 8,
+      "ratio": 0.9955851236979166,
+      "union": 254.86979166666666,
+      "states": 12
+    },
+    {
+      "layer": 1,
+      "query_side": 8,
+      "ratio": 0.9924418131510416,
+      "union": 254.06510416666666,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "query_side": 8,
+      "ratio": 0.7261454264322916,
+      "union": 185.89322916666666,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "query_side": 8,
+      "ratio": 0.842010498046875,
+      "union": 215.5546875,
+      "states": 12
+    },
+    {
+      "layer": 0,
+      "query_side": 16,
+      "ratio": 0.9995930989583334,
+      "union": 255.89583333333334,
+      "states": 12
+    },
+    {
+      "layer": 1,
+      "query_side": 16,
+      "ratio": 0.9979248046875,
+      "union": 255.46875,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "query_side": 16,
+      "ratio": 0.851318359375,
+      "union": 217.9375,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "query_side": 16,
+      "ratio": 0.9416097005208334,
+      "union": 241.05208333333334,
+      "states": 12
+    },
+    {
+      "layer": 0,
+      "query_side": 32,
+      "ratio": 1.0,
+      "union": 256.0,
+      "states": 12
+    },
+    {
+      "layer": 1,
+      "query_side": 32,
+      "ratio": 1.0,
+      "union": 256.0,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "query_side": 32,
+      "ratio": 0.9696451822916666,
+      "union": 248.22916666666666,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "query_side": 32,
+      "ratio": 0.9955240885416666,
+      "union": 254.85416666666666,
+      "states": 12
+    },
+    {
+      "layer": 0,
+      "query_side": 64,
+      "ratio": 1.0,
+      "union": 256.0,
+      "states": 12
+    },
+    {
+      "layer": 1,
+      "query_side": 64,
+      "ratio": 1.0,
+      "union": 256.0,
+      "states": 12
+    },
+    {
+      "layer": 2,
+      "query_side": 64,
+      "ratio": 1.0,
+      "union": 256.0,
+      "states": 12
+    },
+    {
+      "layer": 3,
+      "query_side": 64,
+      "ratio": 1.0,
+      "union": 256.0,
+      "states": 12
+    }
+  ],
+  "b": [
+    {
+      "g": 1,
+      "method": "B0_dense",
+      "video_equal_ratio": 1.0,
+      "planning_ms_mean": 0.0,
+      "accepted_moves_mean": 0.0,
+      "states": 72
+    },
+    {
+      "g": 1,
+      "method": "B1_query_oracle",
+      "video_equal_ratio": 0.5881799327002631,
+      "planning_ms_mean": 0.0,
+      "accepted_moves_mean": 0.0,
+      "states": 72
+    },
+    {
+      "g": 1,
+      "method": "B2_fixed",
+      "video_equal_ratio": 0.905609130859375,
+      "planning_ms_mean": 0.0,
+      "accepted_moves_mean": 0.0,
+      "states": 72
+    },
+    {
+      "g": 4,
+      "method": "B0_dense",
+      "video_equal_ratio": 1.0,
+      "planning_ms_mean": 0.0,
+      "accepted_moves_mean": 0.0,
+      "states": 72
+    },
+    {
+      "g": 4,
+      "method": "B1_query_oracle",
+      "video_equal_ratio": 0.5881799327002631,
+      "planning_ms_mean": 0.0,
+      "accepted_moves_mean": 0.0,
+      "states": 72
+    },
+    {
+      "g": 4,
+      "method": "B2_fixed",
+      "video_equal_ratio": 0.8078850640190971,
+      "planning_ms_mean": 0.0,
+      "accepted_moves_mean": 0.0,
+      "states": 72
+    },
+    {
+      "g": 4,
+      "method": "B3_quadtree",
+      "video_equal_ratio": 0.8078850640190971,
+      "planning_ms_mean": 0.8264930555555555,
+      "accepted_moves_mean": 0.0,
+      "states": 72
+    },
+    {
+      "g": 4,
+      "method": "B4_rectangle",
+      "video_equal_ratio": 0.7927960819668239,
+      "planning_ms_mean": 131.57980138888888,
+      "accepted_moves_mean": 0.0,
+      "states": 72
+    },
+    {
+      "g": 4,
+      "method": "B5_fixed_migrate",
+      "video_equal_ratio": 0.7904111544291178,
+      "planning_ms_mean": 106.21560694444445,
+      "accepted_moves_mean": 188.06944444444446,
+      "states": 72
+    },
+    {
+      "g": 4,
+      "method": "B6_quadtree_migrate",
+      "video_equal_ratio": 0.7904111544291178,
+      "planning_ms_mean": 105.2205763888889,
+      "accepted_moves_mean": 188.06944444444446,
+      "states": 72
+    },
+    {
+      "g": 4,
+      "method": "B6_rectangle_migrate",
+      "video_equal_ratio": 0.7853735817803277,
+      "planning_ms_mean": 65.10082777777777,
+      "accepted_moves_mean": 105.47222222222223,
+      "states": 72
+    },
+    {
+      "g": 16,
+      "method": "B0_dense",
+      "video_equal_ratio": 1.0,
+      "planning_ms_mean": 0.0,
+      "accepted_moves_mean": 0.0,
+      "states": 72
+    },
+    {
+      "g": 16,
+      "method": "B1_query_oracle",
+      "video_equal_ratio": 0.5881799327002631,
+      "planning_ms_mean": 0.0,
+      "accepted_moves_mean": 0.0,
+      "states": 72
+    },
+    {
+      "g": 16,
+      "method": "B2_fixed",
+      "video_equal_ratio": 0.719209247165256,
+      "planning_ms_mean": 0.0,
+      "accepted_moves_mean": 0.0,
+      "states": 72
+    },
+    {
+      "g": 16,
+      "method": "B3_quadtree",
+      "video_equal_ratio": 0.7187422116597494,
+      "planning_ms_mean": 85.62090277777777,
+      "accepted_moves_mean": 0.0,
+      "states": 72
+    },
+    {
+      "g": 16,
+      "method": "B4_rectangle",
+      "video_equal_ratio": 0.7040642102559408,
+      "planning_ms_mean": 3744.744890277778,
+      "accepted_moves_mean": 0.0,
+      "states": 72
+    },
+    {
+      "g": 16,
+      "method": "B5_fixed_migrate",
+      "video_equal_ratio": 0.7039485507541232,
+      "planning_ms_mean": 409.8361625,
+      "accepted_moves_mean": 290.6666666666667,
+      "states": 72
+    },
+    {
+      "g": 16,
+      "method": "B6_quadtree_migrate",
+      "video_equal_ratio": 0.7036556137932671,
+      "planning_ms_mean": 390.9355208333333,
+      "accepted_moves_mean": 287.7916666666667,
+      "states": 72
+    },
+    {
+      "g": 16,
+      "method": "B6_rectangle_migrate",
+      "video_equal_ratio": 0.7009494569566516,
+      "planning_ms_mean": 159.64584305555556,
+      "accepted_moves_mean": 102.40277777777777,
+      "states": 72
+    }
+  ],
+  "c_selection": {
+    "available_videos": [
+      "dog",
+      "kite-surf",
+      "goat",
+      "soapbox"
+    ],
+    "missing_videos": [
+      "bike-packing",
+      "drift-straight"
+    ],
+    "representative_tau": 0.995,
+    "selected_fixed": "B2_fixed_g16",
+    "selected_adaptive": "B6_best_g16",
+    "fixed_mean_ratio": 0.6893513997395834,
+    "adaptive_mean_ratios": {
+      "B3_quadtree": 0.6890929539998373,
+      "B4_rectangle": 0.6738637288411459,
+      "B6_quadtree_migrate": 0.6733020146687826,
+      "B6_rectangle_migrate": 0.6706274350484213,
+      "B6_best": 0.6705471674601237
+    },
+    "selection_rule": "lowest equal-weight available-state C; B6_best selects cheaper DP+migration per macro"
+  },
+  "c_decision": {
+    "numerical_gate": "FAIL",
+    "failed_check": {
+      "video": "dog",
+      "frame": 7,
+      "layer": -1,
+      "candidate": "fixed",
+      "config": "ma_L2_tau1.0",
+      "bitwise": false,
+      "max_abs": 3.4558157920837402,
+      "nonfinite": 0,
+      "pass": false,
+      "block_equal": false,
+      "smr": "MISSING_recent_disabled"
+    },
+    "all_candidates_all_configs_all_rounds_slower": null,
+    "full_causal_quality": "NOT_RUN_numerical_gate_failed",
+    "h3": "BLOCKED_tau100_serial_MA_gate",
+    "note": "Stop before formal performance; earlier pilot timings are not formal evidence."
+  },
+  "c_numerical_checks": 6,
+  "h1": "Supported locally only on four available videos; see pair Jaccard/common-mass distributions.",
+  "h2": "Compare equal-g adaptive vs fixed C on four videos; proxy improvement is not latency.",
+  "h3": "UNKNOWN/BLOCKED: tau=100% serial MA numerical gate failed before formal performance.",
+  "full_sequence_quality": "NOT_RUN; two fixed inputs missing and C numerical gate failed"
+}
