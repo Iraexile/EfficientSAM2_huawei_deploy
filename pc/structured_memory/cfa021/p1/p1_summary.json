@@ -1,0 +1,19 @@
+{
+  "fixed_rows": 4848,
+  "logical_token_rows_changed": 1296,
+  "unchanged": [
+    "C",
+    "C/C_dense",
+    "rho",
+    "support",
+    "partition_labels"
+  ],
+  "logical_tokens": "C*key_side^2",
+  "kv_load_tokens": "sum_group_union_blocks*key_side^2",
+  "migration_planning": "initial_DP_plus_migration",
+  "sensitivity_rows": 4608,
+  "missing_videos": [
+    "bike-packing",
+    "drift-straight"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "torch": "2.11.0+cu128",
+  "threads": 4,
+  "interop": 1,
+  "backend": "CPU Self SDPA + Dense Cross with real recent",
+  "precision": "FP32 highest",
+  "measurement": "3-round ABBA; four serial MA layers; one Output Projection"
+}
