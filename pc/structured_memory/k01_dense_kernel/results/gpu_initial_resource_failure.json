@@ -1,0 +1,18 @@
+{
+  "status": "FAIL_RETAINED",
+  "attempts": [
+    {
+      "launch": "Triton default software pipelining",
+      "variants_observed_before_stop": ["query_Bq16_Bk256", "query_Bq32_Bk256"],
+      "error": "OutOfResources: shared memory required 1081344/1114112 bytes; hardware limit 101376 bytes"
+    },
+    {
+      "launch": "num_stages=1, num_warps=8",
+      "variants_observed_before_stop": ["query_Bq16_Bk256", "query_Bq32_Bk256"],
+      "error": "OutOfResources: shared memory required 294912/327680 bytes; hardware limit 101376 bytes"
+    }
+  ],
+  "cause_boundary": "Triton compilation before numerical or performance gates; d=256 live Q/K/V and score tiles exceed usable SMEM for the original Tile matrix",
+  "action": "Retained both failures and reduced the final scan to Bq=16/32/64, Bk=16/32/64 hardware probes. No tolerance or algorithm changed.",
+  "local_log_excluded": "Raw console logs contain machine-local paths and are therefore not publicly archived."
+}

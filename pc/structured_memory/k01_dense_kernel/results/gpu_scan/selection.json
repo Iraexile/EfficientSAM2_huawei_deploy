@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "video": "dog",
+      "frame": 7,
+      "layer": 2
+    }
+  ],
+  "variants": [
+    {
+      "name": "query_Bq16_Bk16",
+      "organization": "query",
+      "bq": 16,
+      "bk": 16
+    },
+    {
+      "name": "query_Bq16_Bk32",
+      "organization": "query",
+      "bq": 16,
+      "bk": 32
+    },
+    {
+      "name": "query_Bq16_Bk64",
+      "organization": "query",
+      "bq": 16,
+      "bk": 64
+    },
+    {
+      "name": "query_Bq32_Bk16",
+      "organization": "query",
+      "bq": 32,
+      "bk": 16
+    },
+    {
+      "name": "query_Bq32_Bk32",
+      "organization": "query",
+      "bq": 32,
+      "bk": 32
+    },
+    {
+      "name": "query_Bq64_Bk16",
+      "organization": "query",
+      "bq": 64,
+      "bk": 16
+    },
+    {
+      "name": "kv_Bq16_Bk16",
+      "organization": "kv",
+      "bq": 16,
+      "bk": 16
+    },
+    {
+      "name": "kv_Bq16_Bk32",
+      "organization": "kv",
+      "bq": 16,
+      "bk": 32
+    },
+    {
+      "name": "kv_Bq16_Bk64",
+      "organization": "kv",
+      "bq": 16,
+      "bk": 64
+    }
+  ],
+  "hierarchical": "NOT_RUN: no minimal reliable kernel-internal hierarchical implementation in K-01",
+  "selection": "fixed representatives plus scan minimum; no positive result assumed"
+}

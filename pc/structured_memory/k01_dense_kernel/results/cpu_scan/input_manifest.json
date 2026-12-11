@@ -1,0 +1,22 @@
+{
+  "cases": [
+    {
+      "video": "dog",
+      "frame": 7,
+      "layer": 0,
+      "file": "dog_F07_L0.npz",
+      "bytes": 30877168,
+      "sha256": "b600b44eb344303d7fad6ec9076878bdd24bc1e10bd4815f6fb022981d5e5d49",
+      "q_shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "dtype": "torch.float32",
+      "layout": "shape=[1, 1, 4096, 256],stride=[1048576, 1048576, 256, 1],contiguous=True",
+      "source": "CFA-02 real P1 post-RoPE capture; native B2 not included"
+    }
+  ],
+  "scope": "P1 Replay, not native B2; no Output Projection in this kernel boundary"
+}

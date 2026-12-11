@@ -1,0 +1,217 @@
+{
+  "torch": "2.11.0+cu128",
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "capability": [
+    12,
+    0
+  ],
+  "tf32": false,
+  "records": [
+    {
+      "backend": "DEFAULT",
+      "status": "PASS",
+      "kernels": [
+        {
+          "name": "aten::scaled_dot_product_attention",
+          "count": 1,
+          "device_time_total_us": 12114.755000000001
+        },
+        {
+          "name": "aten::_scaled_dot_product_efficient_attention",
+          "count": 1,
+          "device_time_total_us": 12114.755000000001
+        },
+        {
+          "name": "aten::_efficient_attention_forward",
+          "count": 1,
+          "device_time_total_us": 12114.755000000001
+        },
+        {
+          "name": "Activity Buffer Request",
+          "count": 1,
+          "device_time_total_us": 2422.951
+        },
+        {
+          "name": "cudaFuncSetAttribute",
+          "count": 1,
+          "device_time_total_us": 7268.853
+        },
+        {
+          "name": "Runtime Triggered Module Loading",
+          "count": 2,
+          "device_time_total_us": 4845.902
+        },
+        {
+          "name": "Lazy Function Loading",
+          "count": 1,
+          "device_time_total_us": 2422.951
+        },
+        {
+          "name": "_Z42fmha_cutlassF_f32_aligned_32x128_gmem_sm80N22PyTorchMemEffAttention15AttentionKernelIfN7cutlass4arch4Sm80ELb1ELi32ELi128ELi65536ELb1ELb1EE6ParamsE",
+          "count": 1,
+          "device_time_total_us": 2422.951
+        }
+      ]
+    },
+    {
+      "backend": "FLASH",
+      "status": "FAIL",
+      "error": "RuntimeError: No available kernel. Aborting execution."
+    },
+    {
+      "backend": "EFFICIENT",
+      "status": "PASS",
+      "output_nonfinite": 0,
+      "kernels": [
+        {
+          "name": "aten::scaled_dot_product_attention",
+          "count": 1,
+          "device_time_total_us": 4841.7
+        },
+        {
+          "name": "aten::_scaled_dot_product_efficient_attention",
+          "count": 1,
+          "device_time_total_us": 4841.7
+        },
+        {
+          "name": "aten::_efficient_attention_forward",
+          "count": 1,
+          "device_time_total_us": 4841.7
+        },
+        {
+          "name": "Activity Buffer Request",
+          "count": 1,
+          "device_time_total_us": 2420.85
+        },
+        {
+          "name": "_Z42fmha_cutlassF_f32_aligned_32x128_gmem_sm80N22PyTorchMemEffAttention15AttentionKernelIfN7cutlass4arch4Sm80ELb1ELi32ELi128ELi65536ELb1ELb1EE6ParamsE",
+          "count": 1,
+          "device_time_total_us": 2420.85
+        }
+      ]
+    },
+    {
+      "backend": "MATH",
+      "status": "PASS",
+      "output_nonfinite": 0,
+      "kernels": [
+        {
+          "name": "aten::scaled_dot_product_attention",
+          "count": 1,
+          "device_time_total_us": 1990.602
+        },
+        {
+          "name": "aten::_scaled_dot_product_attention_math",
+          "count": 1,
+          "device_time_total_us": 1990.602
+        },
+        {
+          "name": "aten::mul",
+          "count": 2,
+          "device_time_total_us": 32.76800000000026
+        },
+        {
+          "name": "Activity Buffer Request",
+          "count": 1,
+          "device_time_total_us": 10.976000000000113
+        },
+        {
+          "name": "aten::matmul",
+          "count": 2,
+          "device_time_total_us": 1103.0769999999998
+        },
+        {
+          "name": "aten::bmm",
+          "count": 2,
+          "device_time_total_us": 1103.0769999999998
+        },
+        {
+          "name": "aten::_safe_softmax",
+          "count": 1,
+          "device_time_total_us": 854.7570000000001
+        },
+        {
+          "name": "aten::softmax",
+          "count": 1,
+          "device_time_total_us": 325.47400000000016
+        },
+        {
+          "name": "aten::_softmax",
+          "count": 1,
+          "device_time_total_us": 325.47400000000016
+        },
+        {
+          "name": "_ZN2at6native29vectorized_elementwise_kernelILi4ENS0_13AUnaryFunctorIfffNS0_15binary_internal10MulFunctorIfEEEESt5arrayIPcLy2EEEEviT0_T1_",
+          "count": 2,
+          "device_time_total_us": 21.792000000000144
+        },
+        {
+          "name": "aten::isneginf",
+          "count": 1,
+          "device_time_total_us": 203.6489999999999
+        },
+        {
+          "name": "_Z20magma_sgemmEx_kernelIfffLb1ELb0ELi6ELi4ELi6ELi3ELi4EEviii6TensoriS0_iS0_iS0_iiiPKT_S3_S1_S1_i18cublasLtEpilogue_tiPKvx",
+          "count": 1,
+          "device_time_total_us": 649.6990000000001
+        },
+        {
+          "name": "aten::all",
+          "count": 1,
+          "device_time_total_us": 13.471999999999753
+        },
+        {
+          "name": "aten::scalar_tensor",
+          "count": 1,
+          "device_time_total_us": 0.7680000000000291
+        },
+        {
+          "name": "aten::fill_",
+          "count": 1,
+          "device_time_total_us": 0.7680000000000291
+        },
+        {
+          "name": "aten::where",
+          "count": 1,
+          "device_time_total_us": 311.39400000000023
+        },
+        {
+          "name": "_ZN2at6native43_GLOBAL__N__c5dc35cd_10_SoftMax_cu_0af7be2122cunn_SoftMaxForwardRegIfffNS1_22SoftMaxForwardEpilogueExLi4EEEvPT1_PKT_T3_",
+          "count": 1,
+          "device_time_total_us": 325.47400000000016
+        },
+        {
+          "name": "_ZN2at6native29vectorized_elementwise_kernelILi4EZZZNS0_49_GLOBAL__N__97375e57_16_TensorCompare_cu_71e06f4e20isneginf_kernel_implERNS_18TensorIteratorBaseEENKUlvE_clEvENKUlvE0_clEvEUlfE_St5arrayIPcLy2EEEEviT0_T1_",
+          "count": 1,
+          "device_time_total_us": 203.6489999999999
+        },
+        {
+          "name": "_ZN2at6native13reduce_kernelILi512ELi1ENS0_8ReduceOpIbNS0_14func_wrapper_tIbZZZNS0_15and_kernel_cudaERNS_14TensorIteratorEENKUlvE_clEvENKUlvE10_clEvEUlbbE_EEjbLi4ELi4EEEEEvT1_",
+          "count": 1,
+          "device_time_total_us": 13.471999999999753
+        },
+        {
+          "name": "_ZN2at6native29vectorized_elementwise_kernelILi4ENS0_11FillFunctorIfEESt5arrayIPcLy1EEEEviT0_T1_",
+          "count": 1,
+          "device_time_total_us": 0.7680000000000291
+        },
+        {
+          "name": "_ZN2at6native18elementwise_kernelILi128ELi2EZNS0_22gpu_kernel_impl_nocastIZZZNS0_49_GLOBAL__N__97375e57_16_TensorCompare_cu_71e06f4e17where_kernel_implERNS_14TensorIteratorEENKUlvE_clEvENKUlvE9_clEvEUlbffE_EEvRNS_18TensorIteratorBaseERKT_EUliE_EEviT1_",
+          "count": 1,
+          "device_time_total_us": 311.39400000000023
+        },
+        {
+          "name": "Memset (Device)",
+          "count": 1,
+          "device_time_total_us": 0.2559999999998581
+        },
+        {
+          "name": "_ZN7cutlass7Kernel2I43cutlass_80_simt_sgemm_256x128_8x4_nn_align1EEvNT_6ParamsE",
+          "count": 1,
+          "device_time_total_us": 453.12199999999984
+        }
+      ]
+    }
+  ],
+  "nvml": "UNKNOWN: nvidia-smi NVML initialization failed; no power/temperature claims"
+}

@@ -1,0 +1,145 @@
+{
+  "cases": [
+    {
+      "video": "dog",
+      "frame": 7,
+      "layer": 0
+    }
+  ],
+  "variants": [
+    {
+      "name": "dense",
+      "organization": "explicit_dense",
+      "bq": 4096,
+      "bk": 4096,
+      "r": 1
+    },
+    {
+      "name": "query_Bq16_Bk512",
+      "organization": "query",
+      "bq": 16,
+      "bk": 512,
+      "r": 1
+    },
+    {
+      "name": "query_Bq32_Bk512",
+      "organization": "query",
+      "bq": 32,
+      "bk": 512,
+      "r": 1
+    },
+    {
+      "name": "query_Bq64_Bk512",
+      "organization": "query",
+      "bq": 64,
+      "bk": 512,
+      "r": 1
+    },
+    {
+      "name": "query_Bq128_Bk512",
+      "organization": "query",
+      "bq": 128,
+      "bk": 512,
+      "r": 1
+    },
+    {
+      "name": "query_Bq256_Bk512",
+      "organization": "query",
+      "bq": 256,
+      "bk": 512,
+      "r": 1
+    },
+    {
+      "name": "query_Bq64_Bk16",
+      "organization": "query",
+      "bq": 64,
+      "bk": 16,
+      "r": 1
+    },
+    {
+      "name": "query_Bq64_Bk32",
+      "organization": "query",
+      "bq": 64,
+      "bk": 32,
+      "r": 1
+    },
+    {
+      "name": "query_Bq64_Bk64",
+      "organization": "query",
+      "bq": 64,
+      "bk": 64,
+      "r": 1
+    },
+    {
+      "name": "query_Bq64_Bk128",
+      "organization": "query",
+      "bq": 64,
+      "bk": 128,
+      "r": 1
+    },
+    {
+      "name": "query_Bq64_Bk256",
+      "organization": "query",
+      "bq": 64,
+      "bk": 256,
+      "r": 1
+    },
+    {
+      "name": "hier_Bq64_Bk512_r1",
+      "organization": "hierarchical",
+      "bq": 64,
+      "bk": 512,
+      "r": 1
+    },
+    {
+      "name": "hier_Bq64_Bk512_r2",
+      "organization": "hierarchical",
+      "bq": 64,
+      "bk": 512,
+      "r": 2
+    },
+    {
+      "name": "hier_Bq64_Bk512_r4",
+      "organization": "hierarchical",
+      "bq": 64,
+      "bk": 512,
+      "r": 4
+    },
+    {
+      "name": "hier_Bq64_Bk512_r8",
+      "organization": "hierarchical",
+      "bq": 64,
+      "bk": 512,
+      "r": 8
+    },
+    {
+      "name": "hier_Bq64_Bk512_r16",
+      "organization": "hierarchical",
+      "bq": 64,
+      "bk": 512,
+      "r": 16
+    },
+    {
+      "name": "kv_Bq64_Bk64",
+      "organization": "kv",
+      "bq": 64,
+      "bk": 64,
+      "r": 1
+    },
+    {
+      "name": "kv_Bq64_Bk128",
+      "organization": "kv",
+      "bq": 64,
+      "bk": 128,
+      "r": 1
+    },
+    {
+      "name": "kv_Bq64_Bk512",
+      "organization": "kv",
+      "bq": 64,
+      "bk": 512,
+      "r": 1
+    }
+  ],
+  "selection": "pre-registered representatives plus scan minimum; no positive result assumed"
+}

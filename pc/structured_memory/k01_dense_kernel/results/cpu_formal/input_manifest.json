@@ -1,0 +1,90 @@
+{
+  "cases": [
+    {
+      "video": "dog",
+      "frame": 7,
+      "layer": 0,
+      "file": "dog_F07_L0.npz",
+      "bytes": 30877168,
+      "sha256": "b600b44eb344303d7fad6ec9076878bdd24bc1e10bd4815f6fb022981d5e5d49",
+      "q_shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "dtype": "torch.float32",
+      "layout": "shape=[1, 1, 4096, 256],stride=[1048576, 1048576, 256, 1],contiguous=True",
+      "source": "CFA-02 real P1 post-RoPE capture; native B2 not included"
+    },
+    {
+      "video": "dog",
+      "frame": 7,
+      "layer": 2,
+      "file": "dog_F07_L2.npz",
+      "bytes": 30877168,
+      "sha256": "c71eeb77866b90e8211b3240f434418ae80940df358b20d221785b902d63b060",
+      "q_shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "dtype": "torch.float32",
+      "layout": "shape=[1, 1, 4096, 256],stride=[1048576, 1048576, 256, 1],contiguous=True",
+      "source": "CFA-02 real P1 post-RoPE capture; native B2 not included"
+    },
+    {
+      "video": "dog",
+      "frame": 7,
+      "layer": 3,
+      "file": "dog_F07_L3.npz",
+      "bytes": 30877168,
+      "sha256": "5ee72b94e3b21085bb5f4ce77157cda9da458ddd2e3b65cca6afc3d15e96d98f",
+      "q_shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "dtype": "torch.float32",
+      "layout": "shape=[1, 1, 4096, 256],stride=[1048576, 1048576, 256, 1],contiguous=True",
+      "source": "CFA-02 real P1 post-RoPE capture; native B2 not included"
+    },
+    {
+      "video": "kite-surf",
+      "frame": 7,
+      "layer": 2,
+      "file": "kite-surf_F07_L2.npz",
+      "bytes": 30877168,
+      "sha256": "21d539d15d691cdf816c473952982ee63923272ad49aff2282694c65f2aa9f6a",
+      "q_shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "dtype": "torch.float32",
+      "layout": "shape=[1, 1, 4096, 256],stride=[1048576, 1048576, 256, 1],contiguous=True",
+      "source": "CFA-02 real P1 post-RoPE capture; native B2 not included"
+    },
+    {
+      "video": "kite-surf",
+      "frame": 7,
+      "layer": 3,
+      "file": "kite-surf_F07_L3.npz",
+      "bytes": 30877168,
+      "sha256": "0e32f4c171508eb8b27703b7b5c9772bf532bcc84ccf3faf4b31ea62b774788d",
+      "q_shape": [
+        1,
+        1,
+        4096,
+        256
+      ],
+      "dtype": "torch.float32",
+      "layout": "shape=[1, 1, 4096, 256],stride=[1048576, 1048576, 256, 1],contiguous=True",
+      "source": "CFA-02 real P1 post-RoPE capture; native B2 not included"
+    }
+  ],
+  "scope": "P1 Replay, not native B2; no Output Projection in this kernel boundary"
+}

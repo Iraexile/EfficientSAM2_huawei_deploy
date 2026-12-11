@@ -1,0 +1,17 @@
+{
+  "torch": "2.11.0+cu128",
+  "threads": 4,
+  "interop": 1,
+  "operators": [
+    {
+      "name": "aten::scaled_dot_product_attention",
+      "count": 1,
+      "cpu_time_total_us": 45073.799999999996
+    },
+    {
+      "name": "aten::_scaled_dot_product_flash_attention_for_cpu",
+      "count": 1,
+      "cpu_time_total_us": 44885.6
+    }
+  ]
+}

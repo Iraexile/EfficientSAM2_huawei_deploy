@@ -1,0 +1,43 @@
+{
+  "variant_stats": [
+    {
+      "name": "query_Bq16_Bk32",
+      "organization": "query",
+      "status": "TIMED",
+      "n_pairs": 15,
+      "mean_b0_wall_ms": 2.4066666666666667,
+      "mean_candidate_wall_ms": 6.942896666666667,
+      "p50_candidate_wall_ms": 6.824249999999999,
+      "mean_delta_wall_ms": 4.53623,
+      "mean_reduction_pct": -188.58206240504188,
+      "positive_pairs": 0
+    },
+    {
+      "name": "kv_Bq16_Bk32",
+      "organization": "kv",
+      "status": "TIMED",
+      "n_pairs": 15,
+      "mean_b0_wall_ms": 2.6800166666666665,
+      "mean_candidate_wall_ms": 8.342356666666666,
+      "p50_candidate_wall_ms": 8.02985,
+      "mean_delta_wall_ms": 5.66234,
+      "mean_reduction_pct": -211.60515078003797,
+      "positive_pairs": 0
+    },
+    {
+      "name": "query_Bq32_Bk32",
+      "organization": "query",
+      "status": "TIMED",
+      "n_pairs": 15,
+      "mean_b0_wall_ms": 2.3452666666666664,
+      "mean_candidate_wall_ms": 6.009429999999998,
+      "p50_candidate_wall_ms": 5.9352,
+      "mean_delta_wall_ms": 3.664163333333334,
+      "mean_reduction_pct": -156.33913698711862,
+      "positive_pairs": 0
+    }
+  ],
+  "failures": [],
+  "hierarchical": "NOT_RUN",
+  "boundary": "GPU self-attention only; event and synchronized wall retained; no H2D in steady-state; no E2E"
+}

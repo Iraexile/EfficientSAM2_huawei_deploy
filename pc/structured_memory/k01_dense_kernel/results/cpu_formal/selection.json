@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "video": "dog",
+      "frame": 7,
+      "layer": 0
+    },
+    {
+      "video": "dog",
+      "frame": 7,
+      "layer": 2
+    },
+    {
+      "video": "dog",
+      "frame": 7,
+      "layer": 3
+    },
+    {
+      "video": "kite-surf",
+      "frame": 7,
+      "layer": 2
+    },
+    {
+      "video": "kite-surf",
+      "frame": 7,
+      "layer": 3
+    }
+  ],
+  "variants": [
+    {
+      "name": "dense",
+      "organization": "explicit_dense",
+      "bq": 4096,
+      "bk": 4096,
+      "r": 1
+    },
+    {
+      "name": "query_Bq64_Bk512",
+      "organization": "query",
+      "bq": 64,
+      "bk": 512,
+      "r": 1
+    },
+    {
+      "name": "kv_Bq64_Bk512",
+      "organization": "kv",
+      "bq": 64,
+      "bk": 512,
+      "r": 1
+    },
+    {
+      "name": "hier_Bq64_Bk512_r4",
+      "organization": "hierarchical",
+      "bq": 64,
+      "bk": 512,
+      "r": 4
+    },
+    {
+      "name": "query_Bq256_Bk512",
+      "organization": "query",
+      "bq": 256,
+      "bk": 512,
+      "r": 1
+    }
+  ],
+  "selection": "pre-registered representatives plus scan minimum; no positive result assumed"
+}

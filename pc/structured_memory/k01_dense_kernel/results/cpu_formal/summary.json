@@ -1,0 +1,65 @@
+{
+  "variant_stats": [
+    {
+      "name": "dense",
+      "organization": "explicit_dense",
+      "n_pairs": 15,
+      "mean_b0_ms": 40.04910333333335,
+      "mean_candidate_ms": 46.19161999999999,
+      "p50_candidate_ms": 45.88205,
+      "mean_delta_ms": 6.142516666666668,
+      "p50_delta_ms": 6.1263000000000005,
+      "mean_reduction_pct": -15.402377189291867,
+      "positive_pairs": 0
+    },
+    {
+      "name": "query_Bq64_Bk512",
+      "organization": "query",
+      "n_pairs": 15,
+      "mean_b0_ms": 39.814373333333336,
+      "mean_candidate_ms": 93.54333,
+      "p50_candidate_ms": 91.50399999999999,
+      "mean_delta_ms": 53.72895666666667,
+      "p50_delta_ms": 51.3283,
+      "mean_reduction_pct": -134.98347232381917,
+      "positive_pairs": 0
+    },
+    {
+      "name": "kv_Bq64_Bk512",
+      "organization": "kv",
+      "n_pairs": 15,
+      "mean_b0_ms": 39.912643333333335,
+      "mean_candidate_ms": 91.16540333333334,
+      "p50_candidate_ms": 89.66669999999999,
+      "mean_delta_ms": 51.252759999999995,
+      "p50_delta_ms": 50.217099999999995,
+      "mean_reduction_pct": -128.39960959788846,
+      "positive_pairs": 0
+    },
+    {
+      "name": "hier_Bq64_Bk512_r4",
+      "organization": "hierarchical",
+      "n_pairs": 15,
+      "mean_b0_ms": 40.03183000000001,
+      "mean_candidate_ms": 98.11285000000001,
+      "p50_candidate_ms": 97.33664999999999,
+      "mean_delta_ms": 58.08102,
+      "p50_delta_ms": 57.56335,
+      "mean_reduction_pct": -145.39010843058213,
+      "positive_pairs": 0
+    },
+    {
+      "name": "query_Bq256_Bk512",
+      "organization": "query",
+      "n_pairs": 15,
+      "mean_b0_ms": 40.99705000000001,
+      "mean_candidate_ms": 64.28904666666666,
+      "p50_candidate_ms": 63.75215,
+      "mean_delta_ms": 23.291996666666666,
+      "p50_delta_ms": 23.61435,
+      "mean_reduction_pct": -57.16999085786972,
+      "positive_pairs": 0
+    }
+  ],
+  "boundary": "Host-orchestrated CPU proxy, not native kernel-internal scheduling; no E2E"
+}

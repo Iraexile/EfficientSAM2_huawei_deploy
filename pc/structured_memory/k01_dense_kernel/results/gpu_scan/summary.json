@@ -1,0 +1,115 @@
+{
+  "variant_stats": [
+    {
+      "name": "query_Bq16_Bk16",
+      "organization": "query",
+      "status": "TIMED",
+      "n_pairs": 3,
+      "mean_b0_wall_ms": 2.6291333333333333,
+      "mean_candidate_wall_ms": 11.490266666666665,
+      "p50_candidate_wall_ms": 11.58535,
+      "mean_delta_wall_ms": 8.861133333333333,
+      "mean_reduction_pct": -343.67529980657764,
+      "positive_pairs": 0
+    },
+    {
+      "name": "query_Bq16_Bk32",
+      "organization": "query",
+      "status": "TIMED",
+      "n_pairs": 3,
+      "mean_b0_wall_ms": 2.2608333333333333,
+      "mean_candidate_wall_ms": 6.59705,
+      "p50_candidate_wall_ms": 6.6301000000000005,
+      "mean_delta_wall_ms": 4.336216666666666,
+      "mean_reduction_pct": -191.8231852107075,
+      "positive_pairs": 0
+    },
+    {
+      "name": "query_Bq16_Bk64",
+      "organization": "query",
+      "status": "TIMED",
+      "n_pairs": 3,
+      "mean_b0_wall_ms": 2.4625166666666667,
+      "mean_candidate_wall_ms": 6.743066666666667,
+      "p50_candidate_wall_ms": 6.88145,
+      "mean_delta_wall_ms": 4.28055,
+      "mean_reduction_pct": -173.94602503156705,
+      "positive_pairs": 0
+    },
+    {
+      "name": "query_Bq32_Bk16",
+      "organization": "query",
+      "status": "TIMED",
+      "n_pairs": 3,
+      "mean_b0_wall_ms": 2.2791833333333336,
+      "mean_candidate_wall_ms": 6.232266666666667,
+      "p50_candidate_wall_ms": 6.207800000000001,
+      "mean_delta_wall_ms": 3.9530833333333333,
+      "mean_reduction_pct": -173.499290002968,
+      "positive_pairs": 0
+    },
+    {
+      "name": "query_Bq32_Bk32",
+      "organization": "query",
+      "status": "TIMED",
+      "n_pairs": 3,
+      "mean_b0_wall_ms": 2.319516666666667,
+      "mean_candidate_wall_ms": 6.1070166666666665,
+      "p50_candidate_wall_ms": 6.0225,
+      "mean_delta_wall_ms": 3.7875,
+      "mean_reduction_pct": -163.31666433058942,
+      "positive_pairs": 0
+    },
+    {
+      "name": "query_Bq64_Bk16",
+      "organization": "query",
+      "status": "TIMED",
+      "n_pairs": 3,
+      "mean_b0_wall_ms": 2.3270999999999997,
+      "mean_candidate_wall_ms": 8.497083333333332,
+      "p50_candidate_wall_ms": 8.398399999999999,
+      "mean_delta_wall_ms": 6.169983333333332,
+      "mean_reduction_pct": -265.05982909100345,
+      "positive_pairs": 0
+    },
+    {
+      "name": "kv_Bq16_Bk16",
+      "organization": "kv",
+      "status": "TIMED",
+      "n_pairs": 3,
+      "mean_b0_wall_ms": 2.408066666666667,
+      "mean_candidate_wall_ms": 13.538199999999998,
+      "p50_candidate_wall_ms": 13.41845,
+      "mean_delta_wall_ms": 11.130133333333333,
+      "mean_reduction_pct": -462.237982601293,
+      "positive_pairs": 0
+    },
+    {
+      "name": "kv_Bq16_Bk32",
+      "organization": "kv",
+      "status": "TIMED",
+      "n_pairs": 3,
+      "mean_b0_wall_ms": 2.87325,
+      "mean_candidate_wall_ms": 9.339183333333333,
+      "p50_candidate_wall_ms": 9.519449999999999,
+      "mean_delta_wall_ms": 6.465933333333333,
+      "mean_reduction_pct": -225.03989876336607,
+      "positive_pairs": 0
+    },
+    {
+      "name": "kv_Bq16_Bk64",
+      "organization": "kv",
+      "status": "TIMED",
+      "n_pairs": 3,
+      "mean_b0_wall_ms": 2.4777833333333334,
+      "mean_candidate_wall_ms": 7.278016666666666,
+      "p50_candidate_wall_ms": 7.2075499999999995,
+      "mean_delta_wall_ms": 4.800233333333333,
+      "mean_reduction_pct": -193.91967564190045,
+      "positive_pairs": 0
+    }
+  ],
+  "failures": [],
+  "hierarchical": "NOT_RUN",
+  "boundary": "GPU self-attention only; event and synchronized wall retained; no H2D in steady-state; no E2E"
+}

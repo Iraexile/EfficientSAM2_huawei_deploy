@@ -1,0 +1,10 @@
+name,logical_flops,query_tiles,kv_tiles,padding_interactions,q_reads_bytes,kv_reads_bytes,qk_score_write_read_bytes,partial_z_write_read_bytes,ml_state_write_read_bytes,semantics
+query_Bq16_Bk16,17179869184,256,256,0,1073741824,2147483648,134217728,2147483648,8388608,"logical algorithmic addresses, not physical DRAM/cache traffic; FP32 m/l/z"
+query_Bq16_Bk32,17179869184,256,128,0,536870912,2147483648,134217728,1073741824,4194304,"logical algorithmic addresses, not physical DRAM/cache traffic; FP32 m/l/z"
+query_Bq16_Bk64,17179869184,256,64,0,268435456,2147483648,134217728,536870912,2097152,"logical algorithmic addresses, not physical DRAM/cache traffic; FP32 m/l/z"
+query_Bq32_Bk16,17179869184,128,256,0,1073741824,1073741824,134217728,2147483648,8388608,"logical algorithmic addresses, not physical DRAM/cache traffic; FP32 m/l/z"
+query_Bq32_Bk32,17179869184,128,128,0,536870912,1073741824,134217728,1073741824,4194304,"logical algorithmic addresses, not physical DRAM/cache traffic; FP32 m/l/z"
+query_Bq64_Bk16,17179869184,64,256,0,1073741824,536870912,134217728,2147483648,8388608,"logical algorithmic addresses, not physical DRAM/cache traffic; FP32 m/l/z"
+kv_Bq16_Bk16,17179869184,256,256,0,1073741824,2147483648,134217728,2147483648,8388608,"logical algorithmic addresses, not physical DRAM/cache traffic; FP32 m/l/z"
+kv_Bq16_Bk32,17179869184,256,128,0,536870912,2147483648,134217728,1073741824,4194304,"logical algorithmic addresses, not physical DRAM/cache traffic; FP32 m/l/z"
+kv_Bq16_Bk64,17179869184,256,64,0,268435456,2147483648,134217728,536870912,2097152,"logical algorithmic addresses, not physical DRAM/cache traffic; FP32 m/l/z"
