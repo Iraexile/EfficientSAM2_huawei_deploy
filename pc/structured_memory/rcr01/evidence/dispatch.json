@@ -1,0 +1,61 @@
+{
+  "probe": "matching FP32 CPU shapes after timing, zero values, independent K/V in timing",
+  "shapes": [
+    {
+      "nq": 2048,
+      "nk": 4096,
+      "operators": [
+        "aten::scaled_dot_product_attention",
+        "aten::_scaled_dot_product_flash_attention_for_cpu"
+      ]
+    },
+    {
+      "nq": 3072,
+      "nk": 4096,
+      "operators": [
+        "aten::scaled_dot_product_attention",
+        "aten::_scaled_dot_product_flash_attention_for_cpu"
+      ]
+    },
+    {
+      "nq": 3072,
+      "nk": 7192,
+      "operators": [
+        "aten::scaled_dot_product_attention",
+        "aten::_scaled_dot_product_flash_attention_for_cpu"
+      ]
+    },
+    {
+      "nq": 4096,
+      "nk": 4096,
+      "operators": [
+        "aten::scaled_dot_product_attention",
+        "aten::_scaled_dot_product_flash_attention_for_cpu"
+      ]
+    },
+    {
+      "nq": 4096,
+      "nk": 5144,
+      "operators": [
+        "aten::scaled_dot_product_attention",
+        "aten::_scaled_dot_product_flash_attention_for_cpu"
+      ]
+    },
+    {
+      "nq": 4096,
+      "nk": 6168,
+      "operators": [
+        "aten::scaled_dot_product_attention",
+        "aten::_scaled_dot_product_flash_attention_for_cpu"
+      ]
+    },
+    {
+      "nq": 4096,
+      "nk": 7192,
+      "operators": [
+        "aten::scaled_dot_product_attention",
+        "aten::_scaled_dot_product_flash_attention_for_cpu"
+      ]
+    }
+  ]
+}

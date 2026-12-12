@@ -1,0 +1,87 @@
+{
+  "qualification": "failed precheck evidence only, no device ranking",
+  "issue": 17,
+  "completed_steady_state_records": 0,
+  "source_base": "857f330d357904c57cf3583038458d156295e51d",
+  "quality_files_only": "no matched successful trace",
+  "records": [
+    {
+      "rows": 7,
+      "case": "bike-packing_r0_precheck_d0",
+      "samples_sha256": "b191562a4ada90358b26ecc707bbef4721e621df360f76e05a367ab52907c04f",
+      "report_sha256": "9353d0c1c8ab58ae80018b66a19dca83dc2faf110fe4c139cb8ddf0c174c9ea0",
+      "sanitized_final_sample": {
+        "frame": "6",
+        "encoder_predict_ms": "3930.62",
+        "build_memory_ms": "553.452",
+        "build_memory_l0_ms": "138.707",
+        "build_memory_l1_ms": "138.54",
+        "build_memory_l2_ms": "138.068",
+        "build_memory_l3_ms": "138.137",
+        "kvr_init_ms": "0",
+        "kvr_cache_ms": "0",
+        "ma_graph_load_ms": "930.464",
+        "ma_or_prompt_predict_ms": "7693.57",
+        "ma_module_ms": "10891.2",
+        "track_predict_ms": "109.566",
+        "memory_encoder_predict_ms": "194.08",
+        "model_predict_ms": "11927.8",
+        "frame_wall_ms": "17836.3"
+      },
+      "last_completed_frame": 6
+    },
+    {
+      "rows": 7,
+      "case": "bike-packing_r1_precheck_d0",
+      "samples_sha256": "0e2161d1b395c7e6f15f798d649d63ad246ce84c8ddd93e1051d8084219cc71c",
+      "report_sha256": "46723d3e2326da952fad9415cf828d833302264bcda0f92912c3cf7d3f2d738c",
+      "sanitized_final_sample": {
+        "frame": "6",
+        "encoder_predict_ms": "3990.06",
+        "build_memory_ms": "549.42",
+        "build_memory_l0_ms": "137.667",
+        "build_memory_l1_ms": "137.598",
+        "build_memory_l2_ms": "137.335",
+        "build_memory_l3_ms": "136.82",
+        "kvr_init_ms": "0",
+        "kvr_cache_ms": "0",
+        "ma_graph_load_ms": "118.673",
+        "ma_or_prompt_predict_ms": "7641.89",
+        "ma_module_ms": "9903.75",
+        "track_predict_ms": "186.956",
+        "memory_encoder_predict_ms": "197.87",
+        "model_predict_ms": "12016.8",
+        "frame_wall_ms": "16998.5"
+      },
+      "last_completed_frame": 6
+    },
+    {
+      "rows": 7,
+      "case": "bike-packing_r4_precheck_d0",
+      "samples_sha256": "967c1ed346fa80228a97db5d52014c228fa2990160d28224ac134cf9dbb98a62",
+      "report_sha256": "0bb4f7df3b4e36902c1d4ee1a006d7aff671e7c6ca04e6581e8ffa86ea6293b8",
+      "sanitized_final_sample": {
+        "frame": "6",
+        "encoder_predict_ms": "3897.26",
+        "build_memory_ms": "596.125",
+        "build_memory_l0_ms": "151.795",
+        "build_memory_l1_ms": "149.016",
+        "build_memory_l2_ms": "149.371",
+        "build_memory_l3_ms": "145.943",
+        "kvr_init_ms": "0",
+        "kvr_cache_ms": "0",
+        "ma_graph_load_ms": "129.405",
+        "ma_or_prompt_predict_ms": "8132.81",
+        "ma_module_ms": "10442.5",
+        "track_predict_ms": "208.153",
+        "memory_encoder_predict_ms": "198.225",
+        "model_predict_ms": "12436.5",
+        "frame_wall_ms": "17446.5"
+      },
+      "last_completed_frame": 6
+    }
+  ],
+  "issue_comments": 0,
+  "issue_state": "OPEN",
+  "local_source": "unpublished KVR-02 precheck"
+}
