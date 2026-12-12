@@ -1,0 +1,15 @@
+{
+  "stage": "SignHap",
+  "reason": "expired application signing certificate",
+  "leaf_not_after_jst": "2026-12-11T19:45:18+09:00",
+  "native_compilation_passed": true,
+  "source_restored": true,
+  "new_hap_installed": false,
+  "selected_log": [
+    "> hvigor ERROR: Failed :entry:default@SignHap...",
+    "12-12 23:48:49.060  ERROR - The certificate has expired! NotAfter: Fri Dec 11 19:45:18 JST 2026",
+    "ERROR: 11013002 Certificate format is incorrect, please check your appCertFile parameter.",
+    "Error Message: The certificate has expired! NotAfter: Fri Dec 11 19:45:18 JST 2026",
+    "> hvigor ERROR: BUILD FAILED in 6 s 528 ms"
+  ]
+}
