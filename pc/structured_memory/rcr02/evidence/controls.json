@@ -1,0 +1,251 @@
+[
+  {
+    "movie": "dog",
+    "passed": true,
+    "checks": {
+      "allclose": true,
+      "all_masks_equal": true,
+      "all_ordered_ids_equal": true,
+      "same_dispatch": true,
+      "same_condition_memory": true,
+      "control_frames": true
+    },
+    "comparison": {
+      "self_l0": {
+        "shape": [
+          1,
+          4096,
+          256
+        ],
+        "max_abs": 0.0,
+        "nonzero": 0,
+        "outside": 0,
+        "passed": true
+      },
+      "self_l1": {
+        "shape": [
+          1,
+          4096,
+          256
+        ],
+        "max_abs": 0.0,
+        "nonzero": 0,
+        "outside": 0,
+        "passed": true
+      },
+      "self_l2": {
+        "shape": [
+          1,
+          4096,
+          256
+        ],
+        "max_abs": 0.0,
+        "nonzero": 0,
+        "outside": 0,
+        "passed": true
+      },
+      "self_l3": {
+        "shape": [
+          1,
+          4096,
+          256
+        ],
+        "max_abs": 0.0,
+        "nonzero": 0,
+        "outside": 0,
+        "passed": true
+      },
+      "logits": {
+        "shape": [
+          8,
+          1,
+          480,
+          854
+        ],
+        "max_abs": 0.0,
+        "nonzero": 0,
+        "outside": 0,
+        "passed": true
+      },
+      "memory": {
+        "shape": [
+          8,
+          1,
+          64,
+          64,
+          64
+        ],
+        "max_abs": 0.0,
+        "nonzero": 0,
+        "outside": 0,
+        "passed": true
+      }
+    }
+  },
+  {
+    "movie": "drift-straight",
+    "passed": true,
+    "checks": {
+      "allclose": true,
+      "all_masks_equal": true,
+      "all_ordered_ids_equal": true,
+      "same_dispatch": true,
+      "same_condition_memory": true,
+      "control_frames": true
+    },
+    "comparison": {
+      "self_l0": {
+        "shape": [
+          1,
+          4096,
+          256
+        ],
+        "max_abs": 0.0,
+        "nonzero": 0,
+        "outside": 0,
+        "passed": true
+      },
+      "self_l1": {
+        "shape": [
+          1,
+          4096,
+          256
+        ],
+        "max_abs": 0.0,
+        "nonzero": 0,
+        "outside": 0,
+        "passed": true
+      },
+      "self_l2": {
+        "shape": [
+          1,
+          4096,
+          256
+        ],
+        "max_abs": 0.0,
+        "nonzero": 0,
+        "outside": 0,
+        "passed": true
+      },
+      "self_l3": {
+        "shape": [
+          1,
+          4096,
+          256
+        ],
+        "max_abs": 0.0,
+        "nonzero": 0,
+        "outside": 0,
+        "passed": true
+      },
+      "logits": {
+        "shape": [
+          8,
+          1,
+          480,
+          854
+        ],
+        "max_abs": 0.0,
+        "nonzero": 0,
+        "outside": 0,
+        "passed": true
+      },
+      "memory": {
+        "shape": [
+          8,
+          1,
+          64,
+          64,
+          64
+        ],
+        "max_abs": 0.0,
+        "nonzero": 0,
+        "outside": 0,
+        "passed": true
+      }
+    }
+  },
+  {
+    "movie": "soapbox",
+    "passed": true,
+    "checks": {
+      "allclose": true,
+      "all_masks_equal": true,
+      "all_ordered_ids_equal": true,
+      "same_dispatch": true,
+      "same_condition_memory": true,
+      "control_frames": true
+    },
+    "comparison": {
+      "self_l0": {
+        "shape": [
+          1,
+          4096,
+          256
+        ],
+        "max_abs": 0.0,
+        "nonzero": 0,
+        "outside": 0,
+        "passed": true
+      },
+      "self_l1": {
+        "shape": [
+          1,
+          4096,
+          256
+        ],
+        "max_abs": 0.0,
+        "nonzero": 0,
+        "outside": 0,
+        "passed": true
+      },
+      "self_l2": {
+        "shape": [
+          1,
+          4096,
+          256
+        ],
+        "max_abs": 0.0,
+        "nonzero": 0,
+        "outside": 0,
+        "passed": true
+      },
+      "self_l3": {
+        "shape": [
+          1,
+          4096,
+          256
+        ],
+        "max_abs": 0.0,
+        "nonzero": 0,
+        "outside": 0,
+        "passed": true
+      },
+      "logits": {
+        "shape": [
+          8,
+          1,
+          480,
+          854
+        ],
+        "max_abs": 0.0,
+        "nonzero": 0,
+        "outside": 0,
+        "passed": true
+      },
+      "memory": {
+        "shape": [
+          8,
+          1,
+          64,
+          64,
+          64
+        ],
+        "max_abs": 0.0,
+        "nonzero": 0,
+        "outside": 0,
+        "passed": true
+      }
+    }
+  }
+]

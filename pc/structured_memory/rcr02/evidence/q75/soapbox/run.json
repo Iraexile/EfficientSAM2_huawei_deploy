@@ -1,0 +1,20 @@
+{
+  "completed": true,
+  "frames": 99,
+  "scope": "independent F0 to final frame",
+  "layers": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "mode": "q75",
+  "dispatch": [
+    "aten::scaled_dot_product_attention",
+    "aten::_scaled_dot_product_efficient_attention"
+  ],
+  "condition_memory_unmodified": true,
+  "condition_memory_sha256": {
+    "0": "9cae63cb2bd552567c128fe6487ff0b5ffeece005c7fa5f13089ff5860187b6f"
+  }
+}

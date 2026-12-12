@@ -1,0 +1,39 @@
+{
+  "status": "method_fail_excluded",
+  "issue": "Initial wrapper copied context before Output Projection; RCR-01 projects representatives before copying the update.",
+  "baseline_reused": true,
+  "first_baseline_preflight": "dog completed propagation; assertion on F1 SMR observation failed. Correct vendor condition starts at F2. Full baseline captured once after probe fix.",
+  "excluded_q50": [
+    {
+      "movie": "dog",
+      "official": {
+        "J": 95.94895041980519,
+        "F": 98.75500886875272,
+        "JF": 97.35197964427896,
+        "delta_pp": -0.15371713500822026
+      },
+      "passed": true
+    },
+    {
+      "movie": "drift-straight",
+      "official": {
+        "J": 95.9420621168901,
+        "F": 97.7005541801531,
+        "JF": 96.82130814852161,
+        "delta_pp": -0.5102043161819436
+      },
+      "passed": true
+    },
+    {
+      "movie": "soapbox",
+      "official": {
+        "J": 89.69586779195812,
+        "F": 93.3764588824962,
+        "JF": 91.53616333722715,
+        "delta_pp": -1.8570109131099966
+      },
+      "passed": false
+    }
+  ],
+  "vendor_warning": "SAM2 CUDA _C extension unavailable, same P1 runner fallback in all arms skips hole filling."
+}
