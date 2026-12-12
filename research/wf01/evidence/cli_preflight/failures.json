@@ -1,0 +1,128 @@
+[
+  {
+    "usage": {
+      "input_tokens": 61171,
+      "cached_input_tokens": 51072,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1534,
+      "reasoning_output_tokens": 88
+    },
+    "calls": [
+      {
+        "status": "failed",
+        "output_bytes": 0
+      },
+      {
+        "status": "failed",
+        "output_bytes": 0
+      }
+    ],
+    "approval_failure": true,
+    "meta": {
+      "task_chars": 5178,
+      "initial_rules_bytes": 12134,
+      "initial_rules_chars": 7993,
+      "effort": "medium",
+      "input_names": [
+        "evidence.txt",
+        "fixtures.md",
+        "gacp-bootstrap.json",
+        "gacp-context.md",
+        "gacp-project.json",
+        "gacp-README.md",
+        "state.md"
+      ],
+      "task_bytes": 10043,
+      "model_alias": "gpt-6-astra",
+      "sandbox": "read-only",
+      "prompt_bytes": 23315,
+      "arm": "W0",
+      "exit": 0
+    },
+    "arm": "W0"
+  },
+  {
+    "usage": {
+      "input_tokens": 82625,
+      "cached_input_tokens": 68736,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1310,
+      "reasoning_output_tokens": 27
+    },
+    "calls": [
+      {
+        "status": "failed",
+        "output_bytes": 0
+      },
+      {
+        "status": "failed",
+        "output_bytes": 0
+      }
+    ],
+    "approval_failure": true,
+    "meta": {
+      "task_chars": 1273,
+      "initial_rules_bytes": 4312,
+      "initial_rules_chars": 2100,
+      "effort": "medium",
+      "input_names": [
+        "evidence.txt",
+        "fixtures.md",
+        "gacp-bootstrap.json",
+        "gacp-context.md",
+        "gacp-project.json",
+        "gacp-README.md",
+        "state.md"
+      ],
+      "task_bytes": 2638,
+      "model_alias": "gpt-6-astra",
+      "sandbox": "read-only",
+      "prompt_bytes": 8088,
+      "arm": "W1",
+      "exit": 0
+    },
+    "arm": "W1"
+  },
+  {
+    "usage": {
+      "input_tokens": 49502,
+      "cached_input_tokens": 43392,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1246,
+      "reasoning_output_tokens": 112
+    },
+    "calls": [
+      {
+        "status": "failed",
+        "output_bytes": 0
+      },
+      {
+        "status": "failed",
+        "output_bytes": 0
+      }
+    ],
+    "approval_failure": true,
+    "meta": {
+      "task_chars": 434,
+      "initial_rules_bytes": 3345,
+      "initial_rules_chars": 1489,
+      "effort": "medium",
+      "input_names": [
+        "evidence.txt",
+        "fixtures.md",
+        "gacp-bootstrap.json",
+        "gacp-context.md",
+        "gacp-project.json",
+        "gacp-README.md",
+        "state.md"
+      ],
+      "task_bytes": 943,
+      "model_alias": "gpt-6-astra",
+      "sandbox": "read-only",
+      "prompt_bytes": 5426,
+      "arm": "W2",
+      "exit": 0
+    },
+    "arm": "W2"
+  }
+]

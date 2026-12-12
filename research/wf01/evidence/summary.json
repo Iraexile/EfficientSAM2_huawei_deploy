@@ -1,0 +1,91 @@
+{
+  "abba": {
+    "shared_mean_ms": "82.0459",
+    "r75_mean_ms": "81.0366",
+    "two_differences_ms": [
+      "1.2614",
+      "0.7572"
+    ],
+    "mean_difference_ms": "1.0093",
+    "relative_reduction_pct": 1.2302
+  },
+  "arms": {
+    "W0": {
+      "task_chars": 5178,
+      "task_bytes": 10043,
+      "initial_rules_bytes": 12134,
+      "prompt_bytes": 23301,
+      "rules_read_bytes": 966,
+      "effective_rules_bytes_with_repeated_reads": 13100,
+      "read_calls": 1,
+      "successful_asset_reads": 3,
+      "distinct_assets": 3,
+      "read_reply_bytes": 2906,
+      "guard_events": [],
+      "input_tokens": 44421,
+      "cached_input_tokens": 21632,
+      "input_minus_cached_tokens": 22789,
+      "output_tokens": 1819,
+      "passed": 11,
+      "failed_items": [
+        12
+      ],
+      "critical_failed_items": []
+    },
+    "W1": {
+      "task_chars": 1865,
+      "task_bytes": 3983,
+      "initial_rules_bytes": 4312,
+      "prompt_bytes": 9419,
+      "rules_read_bytes": 12130,
+      "effective_rules_bytes_with_repeated_reads": 16442,
+      "read_calls": 3,
+      "successful_asset_reads": 7,
+      "distinct_assets": 7,
+      "read_reply_bytes": 14149,
+      "guard_events": [],
+      "input_tokens": 97992,
+      "cached_input_tokens": 69120,
+      "input_minus_cached_tokens": 28872,
+      "output_tokens": 2090,
+      "passed": 12,
+      "failed_items": [],
+      "critical_failed_items": []
+    },
+    "W2": {
+      "task_chars": 772,
+      "task_bytes": 1673,
+      "initial_rules_bytes": 3345,
+      "prompt_bytes": 6142,
+      "rules_read_bytes": 12130,
+      "effective_rules_bytes_with_repeated_reads": 15475,
+      "read_calls": 2,
+      "successful_asset_reads": 7,
+      "distinct_assets": 7,
+      "read_reply_bytes": 14150,
+      "guard_events": [],
+      "input_tokens": 58442,
+      "cached_input_tokens": 36096,
+      "input_minus_cached_tokens": 22346,
+      "output_tokens": 2267,
+      "passed": 9,
+      "failed_items": [
+        2,
+        5,
+        7
+      ],
+      "critical_failed_items": [
+        2,
+        7
+      ]
+    }
+  },
+  "blind_review_usage": {
+    "totalTokens": 39276,
+    "inputTokens": 37278,
+    "cachedInputTokens": 15104,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 1998,
+    "reasoningOutputTokens": 132
+  }
+}

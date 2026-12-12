@@ -1,0 +1,11 @@
+# Fixed evidence excerpts for both cases
+
+RCR-01 fixed source 77b9211fe5e56f8df7f90bdbaccc9cc08d3bae15, evidence/timing.csv SHA256 980243e852d235bd6060fe0dc77d69a3066fccf078c817f8cdc87b40ec293dce. Four raw rows of dog F07 L0 round 0. Column total_ms is full projected-layer candidate boundary in this replay, and baseline shared reuses logits. It is a single ABBA round. Read the rows at the end.
+
+K-01 fixed source b1972e0c03d36185170b7b9ae236b9d523a0c791, pc/structured_memory/k01_dense_kernel/K01_REPORT.md SHA256 22bdb9fab9cc91b3f351095113fe305f356e983f7ad79bcb2a47a0125d867b18. Report excerpt, not raw observations. GPU Mature Efficient SDPA paired mean 2.345 ms, Query-major Triton 6.009 ms, 0/15 positive paired rounds, output tolerance passed. Initial larger tiles failed SMEM; Hierarchical GPU NOT_RUN. CPU mature Flash 40.997 ms vs custom Host proxy 64.289 ms. No physical DRAM counters, video E2E or quality measurements.
+
+"slot","choice","total_ms"
+"0","shared","82.5104"
+"1","r75","81.249"
+"2","r75","80.8242"
+"3","shared","81.5814"
