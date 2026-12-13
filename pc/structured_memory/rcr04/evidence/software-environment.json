@@ -1,0 +1,16 @@
+{
+  "python": "3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)]",
+  "host_system": "Windows",
+  "host_machine": "AMD64",
+  "davis_metrics_sha256": "a71bfb6d2da563ebf50251bda9876cf0b4b6193842543b0a3a286190529e26be",
+  "evaluation_dependency_precedence": "pinned davis2017-evaluation-deps before PC site-packages; see analyze.py/analyze_full.py",
+  "inference_backend": "Mate 80 CPU FP32, four requested inference threads; no host performance experiment",
+  "host_distribution_metadata": {
+    "torch": "2.11.0+cu128",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "Pillow": "13.0.0",
+    "onnx": "1.23.2",
+    "onnxruntime": "UNKNOWN (distribution metadata unavailable)"
+  }
+}

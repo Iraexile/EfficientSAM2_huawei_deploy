@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "comparison": {
+    "bitwise": false,
+    "max_abs": 2.7477741241455078e-05,
+    "nonfinite": 0,
+    "pass": true
+  },
+  "ids": [
+    {
+      "layer": 0,
+      "s64_equal": true,
+      "smr_equal": true
+    },
+    {
+      "layer": 1,
+      "s64_equal": true,
+      "smr_equal": true
+    },
+    {
+      "layer": 2,
+      "s64_equal": true,
+      "smr_equal": true
+    },
+    {
+      "layer": 3,
+      "s64_equal": true,
+      "smr_equal": true
+    }
+  ],
+  "scope": "actual native F7 inputs vs original CFA-00/P1 replay; no candidate snapshot injection"
+}

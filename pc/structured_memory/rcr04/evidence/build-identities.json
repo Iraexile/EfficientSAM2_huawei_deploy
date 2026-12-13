@@ -1,0 +1,185 @@
+{
+  "B": {
+    "hap": {
+      "bytes": 139449751,
+      "sha256": "501e4ac4779ef52026fa330b792a195eda16ad44058ade9235cedfb80dc81075"
+    },
+    "arm64_libraries": {
+      "libs/arm64-v8a/libc++_shared.so": {
+        "bytes": 1262504,
+        "sha256": "965803c3fe53e02452e4c0479ad13c88f166c04207d27e3c531161a7c75a6c17"
+      },
+      "libs/arm64-v8a/libcasm_memory_probe.so": {
+        "bytes": 219568,
+        "sha256": "71328e92ad1bb4a2e84ebfa88a548fa9a05d062fe04446b13ae08de76f81242d"
+      },
+      "libs/arm64-v8a/libentry.so": {
+        "bytes": 401104,
+        "sha256": "2ffb3807a7fb7760740f6fbab8cbb25805f5c7ad7ef39d20f7355ff48320d497"
+      },
+      "libs/arm64-v8a/libgpu_fa_perf_probe.so": {
+        "bytes": 9410808,
+        "sha256": "9d358cd9bd154ba5c6b6c3718268d8fa66575a581450c1ae5cae443da1b2fda1"
+      },
+      "libs/arm64-v8a/libgpu_fa_probe.so": {
+        "bytes": 9439840,
+        "sha256": "d4797e700aa51c2310bfcf4d3667a9a089aca17bc556ca00a3386bc305a6f380"
+      },
+      "libs/arm64-v8a/libgpu_fine_probe.so": {
+        "bytes": 9430832,
+        "sha256": "45153d7b43eb61b8144a680f561d5586b31747693fab900fc69a86f0acc44ea0"
+      },
+      "libs/arm64-v8a/libgpu_probe.so": {
+        "bytes": 9812008,
+        "sha256": "2a5ff05ae550a8421098643f14378d54d724d4f2080e6b08921614f2d6069d3a"
+      },
+      "libs/arm64-v8a/libkvr02_probe.so": {
+        "bytes": 576184,
+        "sha256": "4219f446eebc99fb5620d8980d6a5b0440b270241528b0ef676cca4d6da99c01"
+      },
+      "libs/arm64-v8a/libmvp03_a1_capture_probe.so": {
+        "bytes": 517104,
+        "sha256": "e1eedc71cbb5e1d0f396aa8f7eb76a390085755175122738998f1a111f261513"
+      },
+      "libs/arm64-v8a/libmvp05_b1_probe.so": {
+        "bytes": 346016,
+        "sha256": "086149e3636627cc405bdbc0aacc6975dab2fd161a8e99d9210116c9dc7470b9"
+      },
+      "libs/arm64-v8a/libmvp05_cpu_probe.so": {
+        "bytes": 193808,
+        "sha256": "0418e60e0d69fb13abdacc3f4b8491ef4027bb4d8dd0e736110bb0a89b4d7031"
+      },
+      "libs/arm64-v8a/libnpu_cann_probe.so": {
+        "bytes": 192328,
+        "sha256": "88a7cd34ff7d0ba6b8dd6e3b444c026bea88860eb56b97daa4d716b92e6cadd6"
+      },
+      "libs/arm64-v8a/libomp.so": {
+        "bytes": 792000,
+        "sha256": "a70b41fd0011f23333ebc2a3a7713d7f9a710d70004f37a09313573d0476b069"
+      },
+      "libs/arm64-v8a/libp2a_probe.so": {
+        "bytes": 263104,
+        "sha256": "bca6b097435026fb834d59e79e06a913d7afaff430481c1735c9b8c3b806250a"
+      },
+      "libs/arm64-v8a/libp4_c2_probe.so": {
+        "bytes": 9397648,
+        "sha256": "b921a73ceb2f3da48626b029a704104092167603dcc8a2eb62128a4a838ead4b"
+      },
+      "libs/arm64-v8a/libp4_probe.so": {
+        "bytes": 9281808,
+        "sha256": "0fb22d6c39d3029fd80d51cb1b6085da84ad69c7e2d50d88f58eb8b47aa32555"
+      },
+      "libs/arm64-v8a/libphase_c_video_probe.so": {
+        "bytes": 512768,
+        "sha256": "dbb8237b6db01a2614a1dca8b7cbb659dd587a966633e3aa43db4ae6063a22d1"
+      },
+      "libs/arm64-v8a/libphase_d_mvp03_b_probe.so": {
+        "bytes": 525544,
+        "sha256": "99638fc92c96d487e1c989f90d27f279e3ae322cc72a7b71d7e3084c1fef4cee"
+      },
+      "libs/arm64-v8a/libqk_cf01_preflight_probe.so": {
+        "bytes": 9188008,
+        "sha256": "1b4bd5526ec841f0cf32a1ed0f8f1bb9ebcd38e7d54c109f8d5d92c8b2343303"
+      },
+      "libs/arm64-v8a/libtrack_b_cpu_probe.so": {
+        "bytes": 180312,
+        "sha256": "33bd8dd2bd779f2c6996fc3d2cc0d4d2cac6771fa64ceaa90c799a40cbfabe52"
+      }
+    }
+  },
+  "C": {
+    "hap": {
+      "bytes": 139455597,
+      "sha256": "3a9e7b4f0a2fc12bdf9f63a5d93c07a555fc66e15fa04baede57c6309ff7590e"
+    },
+    "arm64_libraries": {
+      "libs/arm64-v8a/libc++_shared.so": {
+        "bytes": 1262504,
+        "sha256": "965803c3fe53e02452e4c0479ad13c88f166c04207d27e3c531161a7c75a6c17"
+      },
+      "libs/arm64-v8a/libcasm_memory_probe.so": {
+        "bytes": 219568,
+        "sha256": "71328e92ad1bb4a2e84ebfa88a548fa9a05d062fe04446b13ae08de76f81242d"
+      },
+      "libs/arm64-v8a/libentry.so": {
+        "bytes": 401104,
+        "sha256": "2ffb3807a7fb7760740f6fbab8cbb25805f5c7ad7ef39d20f7355ff48320d497"
+      },
+      "libs/arm64-v8a/libgpu_fa_perf_probe.so": {
+        "bytes": 9410808,
+        "sha256": "9d358cd9bd154ba5c6b6c3718268d8fa66575a581450c1ae5cae443da1b2fda1"
+      },
+      "libs/arm64-v8a/libgpu_fa_probe.so": {
+        "bytes": 9439840,
+        "sha256": "d4797e700aa51c2310bfcf4d3667a9a089aca17bc556ca00a3386bc305a6f380"
+      },
+      "libs/arm64-v8a/libgpu_fine_probe.so": {
+        "bytes": 9430832,
+        "sha256": "45153d7b43eb61b8144a680f561d5586b31747693fab900fc69a86f0acc44ea0"
+      },
+      "libs/arm64-v8a/libgpu_probe.so": {
+        "bytes": 9812008,
+        "sha256": "2a5ff05ae550a8421098643f14378d54d724d4f2080e6b08921614f2d6069d3a"
+      },
+      "libs/arm64-v8a/libkvr02_probe.so": {
+        "bytes": 577336,
+        "sha256": "ca57bc22c54ce48a97a7e8084f15a7f710e4ae749c0c385366a730cbfcd6d953"
+      },
+      "libs/arm64-v8a/libmvp03_a1_capture_probe.so": {
+        "bytes": 517104,
+        "sha256": "e1eedc71cbb5e1d0f396aa8f7eb76a390085755175122738998f1a111f261513"
+      },
+      "libs/arm64-v8a/libmvp05_b1_probe.so": {
+        "bytes": 346016,
+        "sha256": "086149e3636627cc405bdbc0aacc6975dab2fd161a8e99d9210116c9dc7470b9"
+      },
+      "libs/arm64-v8a/libmvp05_cpu_probe.so": {
+        "bytes": 193808,
+        "sha256": "0418e60e0d69fb13abdacc3f4b8491ef4027bb4d8dd0e736110bb0a89b4d7031"
+      },
+      "libs/arm64-v8a/libnpu_cann_probe.so": {
+        "bytes": 192328,
+        "sha256": "88a7cd34ff7d0ba6b8dd6e3b444c026bea88860eb56b97daa4d716b92e6cadd6"
+      },
+      "libs/arm64-v8a/libomp.so": {
+        "bytes": 792000,
+        "sha256": "a70b41fd0011f23333ebc2a3a7713d7f9a710d70004f37a09313573d0476b069"
+      },
+      "libs/arm64-v8a/libp2a_probe.so": {
+        "bytes": 263104,
+        "sha256": "bca6b097435026fb834d59e79e06a913d7afaff430481c1735c9b8c3b806250a"
+      },
+      "libs/arm64-v8a/libp4_c2_probe.so": {
+        "bytes": 9397648,
+        "sha256": "b921a73ceb2f3da48626b029a704104092167603dcc8a2eb62128a4a838ead4b"
+      },
+      "libs/arm64-v8a/libp4_probe.so": {
+        "bytes": 9281808,
+        "sha256": "0fb22d6c39d3029fd80d51cb1b6085da84ad69c7e2d50d88f58eb8b47aa32555"
+      },
+      "libs/arm64-v8a/libphase_c_video_probe.so": {
+        "bytes": 512768,
+        "sha256": "dbb8237b6db01a2614a1dca8b7cbb659dd587a966633e3aa43db4ae6063a22d1"
+      },
+      "libs/arm64-v8a/libphase_d_mvp03_b_probe.so": {
+        "bytes": 525544,
+        "sha256": "99638fc92c96d487e1c989f90d27f279e3ae322cc72a7b71d7e3084c1fef4cee"
+      },
+      "libs/arm64-v8a/libqk_cf01_preflight_probe.so": {
+        "bytes": 9188008,
+        "sha256": "1b4bd5526ec841f0cf32a1ed0f8f1bb9ebcd38e7d54c109f8d5d92c8b2343303"
+      },
+      "libs/arm64-v8a/libtrack_b_cpu_probe.so": {
+        "bytes": 180312,
+        "sha256": "33bd8dd2bd779f2c6996fc3d2cc0d4d2cac6771fa64ceaa90c799a40cbfabe52"
+      }
+    }
+  },
+  "compiler_flags": "-fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -fno-addrsig -Wa,--noexecstack -Wformat -Werror=format-security -D__MUSL__ -O0 -g -fno-limit-debug-info -fPIC",
+  "backend": "MindSpore Lite CPU FP32, 4 requested inference threads; process total thread count is separately observed",
+  "converter_version": "2.11.0",
+  "runtime_semver": "UNKNOWN (actual packaged runtime bytes are pinned)",
+  "shared_mslite_runner_blob": "078f14e8979f112d5bb0c649d55acff24a15e812",
+  "frozen_b2_mslite_runner_blob": "078f14e8979f112d5bb0c649d55acff24a15e812",
+  "shared_runner_matches_b2": true
+}

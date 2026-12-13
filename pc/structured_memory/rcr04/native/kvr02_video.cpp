@@ -21,6 +21,7 @@
 namespace sam2 {
 namespace {
 
+
 struct IntTensor {
     std::vector<int64_t> shape;
     std::vector<int64_t> data;
@@ -189,7 +190,7 @@ std::string RunKvr02Video(const std::string &root, int threads, const std::strin
     const bool diagnostic = kind == "precheck";
     if (mode != "R0" && mode != "R1" && mode != "R4") return "ERR mode must be R0/R1/R4";
     if (kind != "profile" && kind != "precheck") return "ERR kind must be profile/precheck";
-    if (frameCount < 17) return "ERR frame count below online contract";
+    if (frameCount < 8) return "ERR frame count below F7 control contract";
     const int onlineStart = 7;
     const bool needsCondK = mode == "R1" || mode == "R4";
     const std::vector<int64_t> blockTokens = BlockTokens();
@@ -293,6 +294,10 @@ std::string RunKvr02Video(const std::string &root, int threads, const std::strin
                 FTensor curr, currPos;
                 TokensFromNchw(fpn2, &curr);
                 TokensFromNchw(pos2, &currPos);
+                if (writeDiagnostics && frame == 7) {
+                    WriteF32(root + "/diag_F07_curr.bin", curr);
+                    WriteF32(root + "/diag_F07_curr_pos.bin", currPos);
+                }
                 std::map<std::string, std::vector<char>> inputs{
                     {"curr", AsBytes(curr)}, {"curr_pos", AsBytes(currPos)},
                 };
@@ -523,6 +528,8 @@ std::string RunKvr02Video(const std::string &root, int threads, const std::strin
                 }
                 FTensor backbone;
                 NchwFromTokens(maOutput, &backbone);
+                // Include graph release in the full MA interval after copying outputs.
+                kvrGraphs.clear();
                 maModuleMs = NowMs() - maModuleStart;
                 std::map<std::string, std::vector<char>> trackInputs{
                     {"backbone_features", AsBytes(backbone)}, {"fpn0", AsBytes(fpn0)}, {"fpn1", AsBytes(fpn1)},
@@ -579,9 +586,28 @@ std::string RunKvr02Video(const std::string &root, int threads, const std::strin
                 WriteF32(root + "/diag_" + fn + "_bank_entry_ptr.bin", effectivePtr);
             }
             bank.push_back(std::move(entry));
-            // Bound graph residency after all graph outputs have been copied.
-            kvrGraphs.clear();
             double frameWall = NowMs() - frameStart;
+            // Quality evidence is written after the measured frame wall interval.
+            if (!writeDiagnostics) WriteF32(root + "/diag_" + fn + "_mask_logits.bin", maskHr);
+            // Phase C observation only, outside both measured intervals.
+            // Hashes show state identity/divergence, not numerical error bounds.
+            auto stateHash = [](const std::vector<float>& values) {
+                uint64_t h = UINT64_C(14695981039346656037);
+                const unsigned char* bytes = reinterpret_cast<const unsigned char*>(values.data());
+                for (size_t i = 0; i < values.size() * sizeof(float); ++i) {
+                    h ^= bytes[i]; h *= UINT64_C(1099511628211);
+                }
+                return h;
+            };
+            report << "STATE " << fn << " bank_fnv64=" << stateHash(bank.back().feat)
+                   << " ptr_fnv64=" << stateHash(bank.back().ptr) << "\n";
+            if (!fifo.empty() && fifo.back().frame == frame) {
+                for (int layer = 0; layer < 4; ++layer) {
+                    report << "FIFO_IDS " << fn << " layer=" << layer;
+                    for (int64_t id : fifo.back().ids[layer]) report << ' ' << id;
+                    report << "\n";
+                }
+            }
             const double modelPredictMs = encoderMs + maOrPromptMs + trackMs + memoryMs;
             framesWallMs += frameWall;
             if (frame >= onlineStart) onlineFramesWallMs += frameWall;

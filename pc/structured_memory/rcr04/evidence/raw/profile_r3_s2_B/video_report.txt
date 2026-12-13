@@ -1,0 +1,81 @@
+CONFIG kvr_mode=R0 kind=profile frames=18 diagnostics=0
+PROCESS stage=start vmrss_kb=88524 vmhwm_kb=88524 threads=33
+CPU_FREQ stage=start cpu=0 value=1600000
+CPU_FREQ stage=start cpu=1 value=1600000
+CPU_FREQ stage=start cpu=2 value=1600000
+CPU_FREQ stage=start cpu=3 value=1600000
+CPU_FREQ stage=start cpu=4 value=418000
+CPU_FREQ stage=start cpu=5 value=418000
+CPU_FREQ stage=start cpu=6 value=418000
+CPU_FREQ stage=start cpu=7 value=418000
+BACKEND MindSpore Lite CPU FP32 threads=4
+BUILD image_encoder.ms ms=107.644
+BUILD mask_prompt.ms ms=21.7042
+BUILD samheads_track.ms ms=21.8941
+BUILD memenc_binarize.ms ms=13.2072
+BUILD memenc_sigmoid.ms ms=11.6041
+INITIALIZATION_MS 187.529
+FRAME F00 bank=0 fifo=0
+FRAME_END F00 wall_ms=5682.62
+FRAME F01 bank=1 fifo=0
+BUILD F01.ms ms=87.8064
+FRAME_END F01 wall_ms=9560.81
+FRAME F02 bank=2 fifo=0
+BUILD F02.ms ms=104.545
+FRAME_END F02 wall_ms=11072.7
+FRAME F03 bank=3 fifo=1
+BUILD F03.ms ms=83.8983
+FRAME_END F03 wall_ms=12559.2
+FRAME F04 bank=4 fifo=2
+BUILD F04.ms ms=115.96
+FRAME_END F04 wall_ms=13576.6
+FRAME F05 bank=5 fifo=3
+BUILD F05.ms ms=121.469
+FRAME_END F05 wall_ms=15693.9
+FRAME F06 bank=6 fifo=4
+BUILD F06.ms ms=136.627
+FRAME_END F06 wall_ms=16887.6
+FRAME F07 bank=7 fifo=5
+BUILD kvr S7 ms=78.0575
+FRAME_END F07 wall_ms=11215.1
+FRAME F08 bank=8 fifo=5
+BUILD kvr S8 ms=78.6645
+FRAME_END F08 wall_ms=11256.7
+FRAME F09 bank=9 fifo=5
+BUILD kvr S9 ms=76.2202
+FRAME_END F09 wall_ms=10733
+FRAME F10 bank=10 fifo=5
+BUILD kvr S10 ms=74.2802
+FRAME_END F10 wall_ms=10607.3
+FRAME F11 bank=11 fifo=5
+BUILD kvr S11 ms=74.1795
+FRAME_END F11 wall_ms=11209.6
+FRAME F12 bank=12 fifo=5
+BUILD kvr S12 ms=73.5652
+FRAME_END F12 wall_ms=10866.5
+FRAME F13 bank=13 fifo=5
+BUILD kvr S13 ms=77.0998
+FRAME_END F13 wall_ms=10938.3
+FRAME F14 bank=14 fifo=5
+BUILD kvr S14 ms=83.4817
+FRAME_END F14 wall_ms=11522.4
+FRAME F15 bank=15 fifo=5
+BUILD kvr S15 ms=80.4139
+FRAME_END F15 wall_ms=10861.1
+FRAME F16 bank=16 fifo=5
+BUILD kvr S16 ms=82.9641
+FRAME_END F16 wall_ms=10939.2
+FRAME F17 bank=17 fifo=5
+BUILD kvr S16 ms=77.2181
+FRAME_END F17 wall_ms=10913.2
+TIMING_SUMMARY initialization_ms=187.529 frames_wall_ms=206096 online_frames_wall_ms=121062 clip_wall_ms=213574
+PROCESS stage=end vmrss_kb=2335396 vmhwm_kb=5753816 threads=43
+CPU_FREQ stage=end cpu=0 value=418000
+CPU_FREQ stage=end cpu=1 value=418000
+CPU_FREQ stage=end cpu=2 value=418000
+CPU_FREQ stage=end cpu=3 value=418000
+CPU_FREQ stage=end cpu=4 value=418000
+CPU_FREQ stage=end cpu=5 value=418000
+CPU_FREQ stage=end cpu=6 value=418000
+CPU_FREQ stage=end cpu=7 value=418000
+KVR02_VIDEO_PASS frames=18 mode=R0 kind=profile clip_wall_ms=213574

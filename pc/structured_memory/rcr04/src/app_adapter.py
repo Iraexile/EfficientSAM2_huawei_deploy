@@ -1,7 +1,7 @@
 """Apply or restore only the independent KVR-02 application additions.
 
 The build runs in the main HarmonyOS application workspace (which holds the
-signing configuration); the KVR-02 sources stay in the .kvr02 worktree and are
+signing configuration); the RCR-04 sources stay in this isolated worktree and are
 referenced by absolute path from the injected CMake target. Backups use SHA-256
 identity checks and restore removes only the files this adapter created.
 """
@@ -18,7 +18,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 APP_WORKSPACE = Path(os.environ["RCR04_APP_WORKSPACE"])
 ENTRY = APP_WORKSPACE / "entry"
-BACKUPS = ROOT / "artifacts/app_adapter_backup"
+BACKUPS = ROOT / "artifacts/app_adapter_backup_resigned"
 TARGETS = {
     "page": ENTRY / "src/main/ets/pages/Kvr02.ets",
     "ability": ENTRY / "src/main/ets/gpuprobe/Kvr02Ability.ets",

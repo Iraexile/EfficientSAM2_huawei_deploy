@@ -1,0 +1,28 @@
+--- a/native/kvr02_video.cpp
++++ b/native/kvr02_video.cpp
+@@ -589,6 +589,25 @@
+             double frameWall = NowMs() - frameStart;
+             // Quality evidence is written after the measured frame wall interval.
+             if (!writeDiagnostics) WriteF32(root + "/diag_" + fn + "_mask_logits.bin", maskHr);
++            // Phase C observation only, outside both measured intervals.
++            // Hashes show state identity/divergence, not numerical error bounds.
++            auto stateHash = [](const std::vector<float>& values) {
++                uint64_t h = UINT64_C(14695981039346656037);
++                const unsigned char* bytes = reinterpret_cast<const unsigned char*>(values.data());
++                for (size_t i = 0; i < values.size() * sizeof(float); ++i) {
++                    h ^= bytes[i]; h *= UINT64_C(1099511628211);
++                }
++                return h;
++            };
++            report << "STATE " << fn << " bank_fnv64=" << stateHash(bank.back().feat)
++                   << " ptr_fnv64=" << stateHash(bank.back().ptr) << "\n";
++            if (!fifo.empty() && fifo.back().frame == frame) {
++                for (int layer = 0; layer < 4; ++layer) {
++                    report << "FIFO_IDS " << fn << " layer=" << layer;
++                    for (int64_t id : fifo.back().ids[layer]) report << ' ' << id;
++                    report << "\n";
++                }
++            }
+             const double modelPredictMs = encoderMs + maOrPromptMs + trackMs + memoryMs;
+             framesWallMs += frameWall;
+             if (frame >= onlineStart) onlineFramesWallMs += frameWall;

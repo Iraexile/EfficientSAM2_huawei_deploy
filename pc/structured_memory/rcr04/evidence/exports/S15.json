@@ -1,0 +1,1427 @@
+{
+  "mode": "q75",
+  "frame": 15,
+  "checks": [
+    {
+      "name": "output",
+      "match": false,
+      "max_abs": 1.400657296180725
+    },
+    {
+      "name": "block_ids0",
+      "match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "block_ids1",
+      "match": false,
+      "max_abs": 12.0
+    },
+    {
+      "name": "block_ids2",
+      "match": false,
+      "max_abs": 15.0
+    },
+    {
+      "name": "block_ids3",
+      "match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "smr_token_ids0",
+      "match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "smr_token_ids1",
+      "match": false,
+      "max_abs": 110.0
+    },
+    {
+      "name": "smr_token_ids2",
+      "match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "smr_token_ids3",
+      "match": true,
+      "max_abs": 0.0
+    },
+    {
+      "name": "smr_boundary_gap0",
+      "match": true,
+      "max_abs": 3.1653326004743576e-07
+    },
+    {
+      "name": "smr_boundary_gap1",
+      "match": true,
+      "max_abs": 7.584458217024803e-07
+    },
+    {
+      "name": "smr_boundary_gap2",
+      "match": true,
+      "max_abs": 4.002824425697327e-06
+    },
+    {
+      "name": "smr_boundary_gap3",
+      "match": true,
+      "max_abs": 2.6123598217964172e-06
+    }
+  ],
+  "ort": [
+    {
+      "shape": [
+        4096,
+        1,
+        256
+      ],
+      "max_absolute_error": 4.887580871582031e-06,
+      "relative_l2": 4.116136267384718e-07,
+      "violations": 0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    {
+      "shape": [
+        128
+      ],
+      "exact_equal": true,
+      "different_elements": 0
+    },
+    {
+      "shape": [
+        128
+      ],
+      "exact_equal": true,
+      "different_elements": 0
+    },
+    {
+      "shape": [
+        128
+      ],
+      "exact_equal": true,
+      "different_elements": 0
+    },
+    {
+      "shape": [
+        128
+      ],
+      "exact_equal": true,
+      "different_elements": 0
+    },
+    {
+      "shape": [
+        204
+      ],
+      "exact_equal": true,
+      "different_elements": 0
+    },
+    {
+      "shape": [
+        204
+      ],
+      "exact_equal": true,
+      "different_elements": 0
+    },
+    {
+      "shape": [
+        204
+      ],
+      "exact_equal": true,
+      "different_elements": 0
+    },
+    {
+      "shape": [
+        204
+      ],
+      "exact_equal": true,
+      "different_elements": 0
+    },
+    {
+      "shape": [],
+      "max_absolute_error": 3.4924596548080444e-10,
+      "relative_l2": 0.00010785547056002542,
+      "violations": 0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    {
+      "shape": [],
+      "max_absolute_error": 2.153683453798294e-09,
+      "relative_l2": 0.002492589643225074,
+      "violations": 0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    {
+      "shape": [],
+      "max_absolute_error": 2.3283064365386963e-10,
+      "relative_l2": 3.792979259742424e-05,
+      "violations": 0,
+      "nonfinite": 0,
+      "pass": true
+    },
+    {
+      "shape": [],
+      "max_absolute_error": 8.149072527885437e-10,
+      "relative_l2": 0.0026099926326423883,
+      "violations": 0,
+      "nonfinite": 0,
+      "pass": true
+    }
+  ],
+  "matmuls": [
+    {
+      "name": "/q75_wrappers.0/q_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.0/k_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.0/v_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.0/MatMul",
+      "inputs": [
+        [
+          0,
+          0,
+          3072,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        3072,
+        0
+      ]
+    },
+    {
+      "name": "/q75_wrappers.0/MatMul_1",
+      "inputs": [
+        [
+          0,
+          0,
+          3072,
+          0
+        ],
+        [
+          1,
+          1,
+          4096,
+          256
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        3072,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.0/out_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          3072,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        3072,
+        256
+      ]
+    },
+    {
+      "name": "/q_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/k_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          5176,
+          64
+        ],
+        null
+      ],
+      "output": [
+        1,
+        5176,
+        256
+      ]
+    },
+    {
+      "name": "/k_proj_1/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          64
+        ],
+        [
+          64,
+          256
+        ]
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/MatMul",
+      "inputs": [
+        [
+          0,
+          0,
+          64,
+          0
+        ],
+        [
+          1,
+          1,
+          256,
+          0
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        64,
+        0
+      ]
+    },
+    {
+      "name": "/v_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          0,
+          64
+        ],
+        null
+      ],
+      "output": [
+        1,
+        0,
+        256
+      ]
+    },
+    {
+      "name": "/v_proj_1/MatMul",
+      "inputs": [
+        [
+          1,
+          5176,
+          64
+        ],
+        [
+          64,
+          256
+        ]
+      ],
+      "output": [
+        1,
+        5176,
+        256
+      ]
+    },
+    {
+      "name": "/MatMul_1",
+      "inputs": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          256,
+          0
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "/MatMul_2",
+      "inputs": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          7224,
+          256
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        256
+      ]
+    },
+    {
+      "name": "/out_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/linear1/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        2048
+      ]
+    },
+    {
+      "name": "/linear2/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          2048
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.1/q_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.1/k_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.1/v_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.1/MatMul",
+      "inputs": [
+        [
+          0,
+          0,
+          3072,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        3072,
+        0
+      ]
+    },
+    {
+      "name": "/q75_wrappers.1/MatMul_1",
+      "inputs": [
+        [
+          0,
+          0,
+          3072,
+          0
+        ],
+        [
+          1,
+          1,
+          4096,
+          256
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        3072,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.1/out_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          3072,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        3072,
+        256
+      ]
+    },
+    {
+      "name": "/q_proj_1/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/k_proj_2/MatMul",
+      "inputs": [
+        [
+          1,
+          5176,
+          64
+        ],
+        null
+      ],
+      "output": [
+        1,
+        5176,
+        256
+      ]
+    },
+    {
+      "name": "/k_proj_3/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          64
+        ],
+        [
+          64,
+          256
+        ]
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/MatMul_3",
+      "inputs": [
+        [
+          0,
+          0,
+          64,
+          0
+        ],
+        [
+          1,
+          1,
+          256,
+          0
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        64,
+        0
+      ]
+    },
+    {
+      "name": "/v_proj_2/MatMul",
+      "inputs": [
+        [
+          1,
+          0,
+          64
+        ],
+        null
+      ],
+      "output": [
+        1,
+        0,
+        256
+      ]
+    },
+    {
+      "name": "/v_proj_3/MatMul",
+      "inputs": [
+        [
+          1,
+          5176,
+          64
+        ],
+        [
+          64,
+          256
+        ]
+      ],
+      "output": [
+        1,
+        5176,
+        256
+      ]
+    },
+    {
+      "name": "/MatMul_4",
+      "inputs": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          256,
+          0
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "/MatMul_5",
+      "inputs": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          7224,
+          256
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        256
+      ]
+    },
+    {
+      "name": "/out_proj_1/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/linear1_1/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        2048
+      ]
+    },
+    {
+      "name": "/linear2_1/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          2048
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.2/q_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.2/k_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.2/v_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.2/MatMul",
+      "inputs": [
+        [
+          0,
+          0,
+          3072,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        3072,
+        0
+      ]
+    },
+    {
+      "name": "/q75_wrappers.2/MatMul_1",
+      "inputs": [
+        [
+          0,
+          0,
+          3072,
+          0
+        ],
+        [
+          1,
+          1,
+          4096,
+          256
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        3072,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.2/out_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          3072,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        3072,
+        256
+      ]
+    },
+    {
+      "name": "/q_proj_2/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/k_proj_4/MatMul",
+      "inputs": [
+        [
+          1,
+          5176,
+          64
+        ],
+        null
+      ],
+      "output": [
+        1,
+        5176,
+        256
+      ]
+    },
+    {
+      "name": "/k_proj_5/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          64
+        ],
+        [
+          64,
+          256
+        ]
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/MatMul_6",
+      "inputs": [
+        [
+          0,
+          0,
+          64,
+          0
+        ],
+        [
+          1,
+          1,
+          256,
+          0
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        64,
+        0
+      ]
+    },
+    {
+      "name": "/v_proj_4/MatMul",
+      "inputs": [
+        [
+          1,
+          0,
+          64
+        ],
+        null
+      ],
+      "output": [
+        1,
+        0,
+        256
+      ]
+    },
+    {
+      "name": "/v_proj_5/MatMul",
+      "inputs": [
+        [
+          1,
+          5176,
+          64
+        ],
+        [
+          64,
+          256
+        ]
+      ],
+      "output": [
+        1,
+        5176,
+        256
+      ]
+    },
+    {
+      "name": "/MatMul_7",
+      "inputs": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          256,
+          0
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "/MatMul_8",
+      "inputs": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          7224,
+          256
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        256
+      ]
+    },
+    {
+      "name": "/out_proj_2/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/linear1_2/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        2048
+      ]
+    },
+    {
+      "name": "/linear2_2/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          2048
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.3/q_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.3/k_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.3/v_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.3/MatMul",
+      "inputs": [
+        [
+          0,
+          0,
+          3072,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        3072,
+        0
+      ]
+    },
+    {
+      "name": "/q75_wrappers.3/MatMul_1",
+      "inputs": [
+        [
+          0,
+          0,
+          3072,
+          0
+        ],
+        [
+          1,
+          1,
+          4096,
+          256
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        3072,
+        256
+      ]
+    },
+    {
+      "name": "/q75_wrappers.3/out_proj/MatMul",
+      "inputs": [
+        [
+          1,
+          3072,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        3072,
+        256
+      ]
+    },
+    {
+      "name": "/q_proj_3/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/k_proj_6/MatMul",
+      "inputs": [
+        [
+          1,
+          5176,
+          64
+        ],
+        null
+      ],
+      "output": [
+        1,
+        5176,
+        256
+      ]
+    },
+    {
+      "name": "/k_proj_7/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          64
+        ],
+        [
+          64,
+          256
+        ]
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/MatMul_9",
+      "inputs": [
+        [
+          0,
+          0,
+          64,
+          0
+        ],
+        [
+          1,
+          1,
+          256,
+          0
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        64,
+        0
+      ]
+    },
+    {
+      "name": "/v_proj_6/MatMul",
+      "inputs": [
+        [
+          1,
+          0,
+          64
+        ],
+        null
+      ],
+      "output": [
+        1,
+        0,
+        256
+      ]
+    },
+    {
+      "name": "/v_proj_7/MatMul",
+      "inputs": [
+        [
+          1,
+          5176,
+          64
+        ],
+        [
+          64,
+          256
+        ]
+      ],
+      "output": [
+        1,
+        5176,
+        256
+      ]
+    },
+    {
+      "name": "/MatMul_10",
+      "inputs": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          256,
+          0
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "/MatMul_11",
+      "inputs": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          7224,
+          256
+        ]
+      ],
+      "output": [
+        0,
+        0,
+        0,
+        256
+      ]
+    },
+    {
+      "name": "/out_proj_3/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    },
+    {
+      "name": "/linear1_3/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          256
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        2048
+      ]
+    },
+    {
+      "name": "/linear2_3/MatMul",
+      "inputs": [
+        [
+          1,
+          4096,
+          2048
+        ],
+        null
+      ],
+      "output": [
+        1,
+        4096,
+        256
+      ]
+    }
+  ]
+}

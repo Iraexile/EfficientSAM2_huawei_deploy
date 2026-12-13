@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "native_baseline_frames": 18,
+  "q100_comparisons": 106,
+  "q100_bitwise": true,
+  "q75_f0_f6_comparisons": 63,
+  "q75_f0_f6_bitwise": true,
+  "q75_native_short_control": "F0-F7 complete, no callback",
+  "independent_same_state": "PASS",
+  "actual_compact_shapes": [
+    "3072x256",
+    "3072x256",
+    "3072x256",
+    "3072x256"
+  ],
+  "shape_probe": "existing generic native graph runner, actual compact outputs match reference",
+  "formal_hap_sha256": "501e4ac4779ef52026fa330b792a195eda16ad44058ade9235cedfb80dc81075",
+  "formal_so_sha256": "4219f446eebc99fb5620d8980d6a5b0440b270241528b0ef676cca4d6da99c01",
+  "intermediate_so_sha256": "426aac108d008033423c295cd9ac83a1bfc2d01976d8dc6200e8b4a5dbc8e4fc",
+  "formal_so_scope": "actual ARM64 SO extracted from the frozen signed HAP"
+}

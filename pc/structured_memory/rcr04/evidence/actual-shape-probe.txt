@@ -1,0 +1,42 @@
+BUILD backend=CPU fp16=false threads=4 status=0 ms=155.068
+RSS stage=after_build vmrss_kb=292868 vmhwm_kb=292868
+INPUT index=0 name=curr dtype=43 bytes=4194304 shape=4096,1,256,
+INPUT index=1 name=curr_pos dtype=43 bytes=4194304 shape=4096,1,256,
+INPUT index=2 name=cond_raw0 dtype=43 bytes=1048576 shape=4096,1,64,
+INPUT index=3 name=cond_pos0 dtype=43 bytes=1048576 shape=4096,1,64,
+INPUT index=4 name=tail_raw0 dtype=43 bytes=1316864 shape=5144,1,64,
+INPUT index=5 name=tail_pos0 dtype=43 bytes=1316864 shape=5144,1,64,
+INPUT index=6 name=tail_pos_ids0 dtype=34 bytes=20464 shape=5116,
+INPUT index=7 name=cond_raw1 dtype=43 bytes=1048576 shape=4096,1,64,
+INPUT index=8 name=cond_pos1 dtype=43 bytes=1048576 shape=4096,1,64,
+INPUT index=9 name=tail_raw1 dtype=43 bytes=1316864 shape=5144,1,64,
+INPUT index=10 name=tail_pos1 dtype=43 bytes=1316864 shape=5144,1,64,
+INPUT index=11 name=tail_pos_ids1 dtype=34 bytes=20464 shape=5116,
+INPUT index=12 name=cond_raw2 dtype=43 bytes=1048576 shape=4096,1,64,
+INPUT index=13 name=cond_pos2 dtype=43 bytes=1048576 shape=4096,1,64,
+INPUT index=14 name=tail_raw2 dtype=43 bytes=1316864 shape=5144,1,64,
+INPUT index=15 name=tail_pos2 dtype=43 bytes=1316864 shape=5144,1,64,
+INPUT index=16 name=tail_pos_ids2 dtype=34 bytes=20464 shape=5116,
+INPUT index=17 name=cond_raw3 dtype=43 bytes=1048576 shape=4096,1,64,
+INPUT index=18 name=cond_pos3 dtype=43 bytes=1048576 shape=4096,1,64,
+INPUT index=19 name=tail_raw3 dtype=43 bytes=1316864 shape=5144,1,64,
+INPUT index=20 name=tail_pos3 dtype=43 bytes=1316864 shape=5144,1,64,
+INPUT index=21 name=tail_pos_ids3 dtype=34 bytes=20464 shape=5116,
+PREFLIGHT phase=primary status=0 ms=2590.135
+COMPARE phase=primary output=output max_abs=2.77757645e-05 relative_l2=4.21000644e-06 violations=0 total=1048576 nonfinite=0 atol=1e-4 rtol=1e-4
+COMPARE phase=primary output=compact_update_l0 max_abs=2.38418579e-07 relative_l2=5.36808789e-07 violations=0 total=786432 nonfinite=0 atol=1e-4 rtol=1e-4
+COMPARE phase=primary output=compact_update_l1 max_abs=8.76188278e-06 relative_l2=1.34509672e-05 violations=0 total=786432 nonfinite=0 atol=1e-4 rtol=1e-4
+COMPARE phase=primary output=compact_update_l2 max_abs=1.23977661e-05 relative_l2=4.39882657e-06 violations=0 total=786432 nonfinite=0 atol=1e-4 rtol=1e-4
+COMPARE phase=primary output=compact_update_l3 max_abs=1.15633011e-05 relative_l2=4.26360835e-06 violations=0 total=786432 nonfinite=0 atol=1e-4 rtol=1e-4
+DYNAMIC_ID_CHECK required=0 same_build=1 sequence=primary
+RSS stage=after_preflight vmrss_kb=859032 vmhwm_kb=859032
+SAMPLE phase=formal iteration=0 status=0 ms=2616.292
+RSS stage=after_first_timed_predict vmrss_kb=846348 vmhwm_kb=859080
+COMPARE phase=formal_final output=output max_abs=2.77757645e-05 relative_l2=4.21000644e-06 violations=0 total=1048576 nonfinite=0 atol=1e-4 rtol=1e-4
+COMPARE phase=formal_final output=compact_update_l0 max_abs=2.38418579e-07 relative_l2=5.36808789e-07 violations=0 total=786432 nonfinite=0 atol=1e-4 rtol=1e-4
+COMPARE phase=formal_final output=compact_update_l1 max_abs=8.76188278e-06 relative_l2=1.34509672e-05 violations=0 total=786432 nonfinite=0 atol=1e-4 rtol=1e-4
+COMPARE phase=formal_final output=compact_update_l2 max_abs=1.23977661e-05 relative_l2=4.39882657e-06 violations=0 total=786432 nonfinite=0 atol=1e-4 rtol=1e-4
+COMPARE phase=formal_final output=compact_update_l3 max_abs=1.15633011e-05 relative_l2=4.26360835e-06 violations=0 total=786432 nonfinite=0 atol=1e-4 rtol=1e-4
+RSS stage=after_samples vmrss_kb=850448 vmhwm_kb=859080
+HARDWARE_EXECUTION backend=CPU scope=ModelPredict excludes_input_load_build_and_dynamic_preflight includes_exported_graph_ops exit_code=0
+MVP05_CPU_EXIT=0

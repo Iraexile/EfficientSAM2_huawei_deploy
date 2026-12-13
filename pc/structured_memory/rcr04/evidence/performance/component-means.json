@@ -1,0 +1,36 @@
+{
+  "A": {
+    "encoder_predict_ms": 4013.9657575757574,
+    "build_memory_ms": 217.97077272727273,
+    "build_memory_l0_ms": 54.586112121212125,
+    "build_memory_l1_ms": 54.51411515151515,
+    "build_memory_l2_ms": 54.34108181818182,
+    "build_memory_l3_ms": 54.52945606060606,
+    "kvr_init_ms": 0.0,
+    "kvr_cache_ms": 0.0,
+    "ma_graph_load_ms": 100.96978787878788,
+    "ma_or_prompt_predict_ms": 3403.6004545454543,
+    "ma_module_ms": 4519.826818181818,
+    "track_predict_ms": 126.00656666666667,
+    "memory_encoder_predict_ms": 200.3393787878788,
+    "model_predict_ms": 7743.911515151515,
+    "frame_wall_ms": 11233.665151515152
+  },
+  "B": {
+    "encoder_predict_ms": 4025.2334848484847,
+    "build_memory_ms": 215.54930303030304,
+    "build_memory_l0_ms": 53.95288333333333,
+    "build_memory_l1_ms": 53.509831818181816,
+    "build_memory_l2_ms": 53.87586515151515,
+    "build_memory_l3_ms": 54.210713636363636,
+    "kvr_init_ms": 0.0,
+    "kvr_cache_ms": 0.0,
+    "ma_graph_load_ms": 75.28202575757575,
+    "ma_or_prompt_predict_ms": 3214.2051515151516,
+    "ma_module_ms": 4281.067878787879,
+    "track_predict_ms": 144.64969696969698,
+    "memory_encoder_predict_ms": 202.12318181818182,
+    "model_predict_ms": 7586.210909090909,
+    "frame_wall_ms": 11016.780303030304
+  }
+}

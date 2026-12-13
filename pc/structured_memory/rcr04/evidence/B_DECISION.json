@@ -1,0 +1,57 @@
+{
+  "stage": "B",
+  "decision": "PASS_CONTINUE_C",
+  "basis": "All frozen exploratory thresholds pass, 3/3 positive MA rounds; mean 5.28% with descriptive paired 95% CI 2.59..7.96%; E2E mean 1.93% but CI includes zero; no production claim.",
+  "statistics": {
+    "ma_ms": {
+      "mean": 2626.348333333335,
+      "median": 2370.529999999999,
+      "ci95": [
+        1232.9502566081756,
+        4019.746410058495
+      ],
+      "positive": 3
+    },
+    "e2e_ms": {
+      "mean": 2385.733333333342,
+      "median": 1829.6000000000058,
+      "ci95": [
+        -146.48627408569382,
+        4917.952940752379
+      ],
+      "positive": 3
+    },
+    "ma_ms_reduction_pct": {
+      "mean": 5.276745506924086,
+      "median": 4.776891944162354,
+      "ci95": [
+        2.5891849843405454,
+        7.964306029507626
+      ],
+      "positive": 3
+    },
+    "e2e_ms_reduction_pct": {
+      "mean": 1.9266258981705369,
+      "median": 1.4887657020800535,
+      "ci95": [
+        -0.07779616953074586,
+        3.9310479658718194
+      ],
+      "positive": 3
+    }
+  },
+  "quality_delta_pp": -0.08504315322623768,
+  "formal_runs": 12,
+  "formal_repeats_added": 0,
+  "excluded_runs": 0,
+  "stage_c": {
+    "algorithm_changes": false,
+    "graphs": "same exact A/B graph bytes as B",
+    "outside_timer_observation": "Per-frame bank/effective pointer FNV64 and literal FIFO IDs added solely for causal feedback evidence. Hashes do not bound numerical error.",
+    "hap_sha256": "3a9e7b4f0a2fc12bdf9f63a5d93c07a555fc66e15fa04baede57c6309ff7590e",
+    "packaged_arm64_so_sha256": "ca57bc22c54ce48a97a7e8084f15a7f710e4ae749c0c385366a730cbfcd6d953",
+    "so_bytes": 577336,
+    "run_order": "dog A/B, drift-straight A/B, soapbox A/B, bike-packing A/B, kite-surf A/B, goat A/B; exactly once each; descriptive timings",
+    "cache": "distinct per-video cache tag to prevent size-only image-cache contamination"
+  }
+}

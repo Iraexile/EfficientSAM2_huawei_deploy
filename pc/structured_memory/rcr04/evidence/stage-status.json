@@ -1,13 +1,30 @@
 {
-  "A": "BLOCKED",
-  "B": "NOT_RUN",
-  "C": "NOT_RUN",
-  "native_baseline_completed_frames": 13,
-  "native_last_completed_frame": 12,
-  "process_exit_reason": "UNKNOWN",
-  "corrected_graph_residency": "compiled; device validation blocked by signing",
-  "pc_q100": "PASS",
-  "pc_q75": "PASS against its own PyTorch output; native contract not yet validated",
-  "native_q100": "NOT_RUN",
-  "native_q75": "NOT_RUN"
+  "latest": {
+    "A": "PASS",
+    "B": "EXPLORATORY_PASS",
+    "C": "PASS",
+    "valid_formal_B_clips": 12,
+    "valid_full_C_clips": 12,
+    "C_partial_native_frames": 37,
+    "formal_gacp_state": "unchanged",
+    "production_baseline": "not merged or replaced"
+  },
+  "historical_status": {
+    "A": "BLOCKED",
+    "B": "NOT_RUN",
+    "C": "NOT_RUN",
+    "native_baseline_completed_frames": 13,
+    "native_last_completed_frame": 12,
+    "process_exit_reason": "UNKNOWN",
+    "corrected_graph_residency": "compiled; device validation blocked by signing",
+    "pc_q100": "PASS",
+    "pc_q75": "PASS against its own PyTorch output; native contract not yet validated",
+    "native_q100": "NOT_RUN",
+    "native_q75": "NOT_RUN",
+    "signing": "RESTORED",
+    "new_hap_installed": true,
+    "native_repaired_baseline": "NOT_STARTED",
+    "active_blocker": "10106105: target application is under appStore control",
+    "awaiting": "user-managed device application launch authorization"
+  }
 }

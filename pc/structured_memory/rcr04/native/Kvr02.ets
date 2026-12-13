@@ -91,7 +91,7 @@ struct Kvr02 {
         const result = await taskpool.execute(runVideo, dir, log, job.kvr_mode, job.kvr_kind,
           job.threads, job.frames, job.write_diagnostics) as string;
         hilog.info(0x1234, 'KVR02', '%{public}s', job.suite + '\n' + result);
-        const names = ['probe.txt', 'samples.csv', 'video_report.txt'];
+        const names = ['probe.txt', 'samples.csv', 'video_report.txt', 'diag_F07_curr.bin', 'diag_F07_curr_pos.bin'];
         for (let layer = 0; layer < 4; layer++) names.push('diag_cond_k' + layer.toString() + '.bin');
         for (let frame = 0; frame < job.frames; frame++) {
           const fn = 'F' + frame.toString().padStart(2, '0');
@@ -117,6 +117,7 @@ struct Kvr02 {
           names.push('diag_' + fn + '_cond_pos.bin');
         }
         for (const name of names) {
+          if (!job.write_diagnostics && name.endsWith('.bin') && !name.endsWith('_mask_logits.bin')) continue;
           if (!fs.accessSync(dir + '/' + name)) continue;
           const f = fs.openSync(dir + '/' + name, fs.OpenMode.READ_ONLY);
           const bytes = new ArrayBuffer(fs.statSync(f.fd).size);

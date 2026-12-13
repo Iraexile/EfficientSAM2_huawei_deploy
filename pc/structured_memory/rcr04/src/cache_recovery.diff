@@ -1,0 +1,32 @@
+--- a/native/Kvr02.ets
++++ b/native/Kvr02.ets
+@@ -66,7 +66,7 @@
+     }
+     const jobs = JSON.parse(manifestText) as SuiteJob[];
+     for (const job of jobs) {
+-      if (job.kind !== 'kvr02_video') throw new Error('KVR-02 received ' + job.kind);
++      if (job.kind !== 'kvr02_video' && job.kind !== 'kvr02_recover') throw new Error('KVR-02 received ' + job.kind);
+       const dir = base + '/' + job.cache_tag + (job.shared_cache ? '' : '/' + job.suite);
+       this.ensureDir(dir);
+       try {
+@@ -88,7 +88,8 @@
+         }
+         this.result = job.suite + ' native causal execution ' + job.kvr_mode + '/' + job.kvr_kind;
+         const log = dir + '/probe.txt';
+-        const result = await taskpool.execute(runVideo, dir, log, job.kvr_mode, job.kvr_kind,
++        const result = job.kind === 'kvr02_recover' ? 'CACHE_RECOVERY_ONLY_NO_INFERENCE' :
++          await taskpool.execute(runVideo, dir, log, job.kvr_mode, job.kvr_kind,
+           job.threads, job.frames, job.write_diagnostics) as string;
+         hilog.info(0x1234, 'KVR02', '%{public}s', job.suite + '\n' + result);
+         const names = ['probe.txt', 'samples.csv', 'video_report.txt', 'diag_F07_curr.bin', 'diag_F07_curr_pos.bin'];
+@@ -120,7 +121,9 @@
+           if (!job.write_diagnostics && name.endsWith('.bin') && !name.endsWith('_mask_logits.bin')) continue;
+           if (!fs.accessSync(dir + '/' + name)) continue;
+           const f = fs.openSync(dir + '/' + name, fs.OpenMode.READ_ONLY);
+-          const bytes = new ArrayBuffer(fs.statSync(f.fd).size);
++          const size = fs.statSync(f.fd).size;
++          if (size === 0) { fs.closeSync(f); continue; }
++          const bytes = new ArrayBuffer(size);
+           fs.readSync(f.fd, bytes);
+           fs.closeSync(f);
+           await this.upload(job.suite, name, bytes);

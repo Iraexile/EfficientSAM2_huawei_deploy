@@ -1,7 +1,46 @@
 {
-  "cmake": true,
-  "module": true,
-  "pages": true,
-  "page": true,
-  "ability": true
+  "passed": true,
+  "scope": "five temporary adapter paths only; all unrelated pre-existing modifications preserved",
+  "files": [
+    {
+      "key": "cmake",
+      "path": "entry\\src\\main\\cpp\\CMakeLists.txt",
+      "originally_existed": true,
+      "current_sha256": "150ebce1fec30000bcb08818a2b6555dc613875e86aeef315c890577d2733829",
+      "expected_sha256": "150ebce1fec30000bcb08818a2b6555dc613875e86aeef315c890577d2733829",
+      "restored": true
+    },
+    {
+      "key": "module",
+      "path": "entry\\src\\main\\module.json5",
+      "originally_existed": true,
+      "current_sha256": "3986a3f098d686b3a8d60f7daf52f71fa9cabee865a4f92959b25aaea38c6bb3",
+      "expected_sha256": "3986a3f098d686b3a8d60f7daf52f71fa9cabee865a4f92959b25aaea38c6bb3",
+      "restored": true
+    },
+    {
+      "key": "pages",
+      "path": "entry\\src\\main\\resources\\base\\profile\\main_pages.json",
+      "originally_existed": true,
+      "current_sha256": "c5ac481693c80217eb7a052c8b5a7f68c6d0167e2d0f5e24afc307a314531920",
+      "expected_sha256": "c5ac481693c80217eb7a052c8b5a7f68c6d0167e2d0f5e24afc307a314531920",
+      "restored": true
+    },
+    {
+      "key": "page",
+      "path": "entry\\src\\main\\ets\\pages\\Kvr02.ets",
+      "originally_existed": false,
+      "current_sha256": null,
+      "expected_sha256": null,
+      "restored": true
+    },
+    {
+      "key": "ability",
+      "path": "entry\\src\\main\\ets\\gpuprobe\\Kvr02Ability.ets",
+      "originally_existed": false,
+      "current_sha256": null,
+      "expected_sha256": null,
+      "restored": true
+    }
+  ]
 }

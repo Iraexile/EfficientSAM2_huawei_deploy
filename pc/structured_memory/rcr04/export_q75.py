@@ -13,6 +13,7 @@ def main():
     parser.add_argument("--out",type=Path,required=True)
     parser.add_argument("--frame",type=int,default=7)
     parser.add_argument("--mode",choices=("q100","q75"),required=True)
+    parser.add_argument("--diagnostic",action="store_true")
     a=parser.parse_args()
     torch.set_num_threads(4)
     torch.set_num_interop_threads(1)
@@ -29,7 +30,7 @@ def main():
     del predictor
     raw=existing.frame_inputs(a.frame)
     inputs=existing.build_inputs("R0",raw,[],[],[])
-    graph=KvrOnlineGraph(copy.deepcopy(ma),"R0",raw["num_ptr"],diagnostic=False).eval()
+    graph=KvrOnlineGraph(copy.deepcopy(ma),"R0",raw["num_ptr"],diagnostic=a.diagnostic).eval()
     original=copy.deepcopy(graph)
     keep,inverse=q_map(None,"q75") if a.mode=="q75" else (torch.arange(4096),torch.arange(4096))
     wrappers=torch.nn.ModuleList([Q75Self(b,graph.self_query_cos,graph.self_query_sin,keep,inverse)
@@ -44,16 +45,16 @@ def main():
         actual=graph(*values)
         full=original(*values)
     checks=[]
-    for name,x,y in zip(kvr_output_names("R0"),actual,full):
+    for name,x,y in zip(kvr_output_names("R0",a.diagnostic),actual,full):
         integer=not x.is_floating_point()
         eq=torch.equal(x,y) if integer else torch.allclose(x,y,atol=1e-4,rtol=1e-4)
         checks.append(dict(name=name,match=bool(eq),max_abs=float((x-y).abs().max())))
     if a.mode=="q100": assert all(v["match"] for v in checks),checks
     assert all(torch.isfinite(v).all() for v in actual)
     path=a.out/"model.onnx"
-    torch.onnx.export(graph,tuple(values),str(path),input_names=names,output_names=kvr_output_names("R0"),
+    torch.onnx.export(graph,tuple(values),str(path),input_names=names,output_names=kvr_output_names("R0",a.diagnostic),
                       opset_version=17,dynamo=False)
-    ort=existing.ort_check("R0",inputs,path,dict(zip(kvr_output_names("R0"),actual)),False)
+    ort=existing.ort_check("R0",inputs,path,dict(zip(kvr_output_names("R0",a.diagnostic),actual)),a.diagnostic)
     inferred=onnx.shape_inference.infer_shapes(onnx.load(path))
     shape={v.name:[x.dim_value for x in v.type.tensor_type.shape.dim] for v in inferred.graph.value_info}
     matmuls=[dict(name=n.name,inputs=[shape.get(x) for x in n.input],output=shape.get(n.output[0]))
