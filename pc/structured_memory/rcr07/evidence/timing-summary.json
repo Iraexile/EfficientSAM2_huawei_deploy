@@ -1,0 +1,158 @@
+{
+  "arm_A": "R1",
+  "arm_B": "R2",
+  "measured_slots": 24,
+  "videos": [
+    {
+      "video": "soapbox",
+      "per_arm": {
+        "A": {
+          "ma_ms": {
+            "mean": 632.7198666666667,
+            "p50": 627.652,
+            "min": 607.1377,
+            "max": 660.3137
+          },
+          "feedback_ms": {
+            "mean": 38.25256666666667,
+            "p50": 38.01685,
+            "min": 36.1191,
+            "max": 41.8099
+          },
+          "total_ms": {
+            "mean": 670.9724333333334,
+            "p50": 667.34695,
+            "min": 643.2568,
+            "max": 696.8904
+          }
+        },
+        "B": {
+          "ma_ms": {
+            "mean": 627.4245666666667,
+            "p50": 628.2237,
+            "min": 605.5805,
+            "max": 653.8767
+          },
+          "feedback_ms": {
+            "mean": 37.7058,
+            "p50": 37.732150000000004,
+            "min": 37.1495,
+            "max": 38.372
+          },
+          "total_ms": {
+            "mean": 665.1303666666666,
+            "p50": 666.0689,
+            "min": 642.8744,
+            "max": 691.0262
+          }
+        }
+      },
+      "paired": [
+        {
+          "round": 1,
+          "order": "ABBA",
+          "ma_ms": 8.123250000000098,
+          "feedback_ms": -0.8111499999999978,
+          "total_ms": 7.312099999999987
+        },
+        {
+          "round": 2,
+          "order": "BAAB",
+          "ma_ms": 27.743349999999964,
+          "feedback_ms": 2.617199999999997,
+          "total_ms": 30.36054999999999
+        },
+        {
+          "round": 3,
+          "order": "ABBA",
+          "ma_ms": -19.98070000000007,
+          "feedback_ms": -0.16575000000000273,
+          "total_ms": -20.14644999999996
+        }
+      ],
+      "mean_R1_minus_R2_ms": 5.84206666666671,
+      "R2_reduction_vs_R1_pct": 0.870686540376007,
+      "positive_rounds_for_R2": 2,
+      "round_delta_range_ms": [
+        -20.14644999999996,
+        30.36054999999999
+      ]
+    },
+    {
+      "video": "drift-straight",
+      "per_arm": {
+        "A": {
+          "ma_ms": {
+            "mean": 624.0079833333333,
+            "p50": 626.10065,
+            "min": 602.6687,
+            "max": 641.8794
+          },
+          "feedback_ms": {
+            "mean": 38.267833333333336,
+            "p50": 37.973749999999995,
+            "min": 37.1265,
+            "max": 39.5743
+          },
+          "total_ms": {
+            "mean": 662.2758166666667,
+            "p50": 664.0744,
+            "min": 639.7952,
+            "max": 680.9306
+          }
+        },
+        "B": {
+          "ma_ms": {
+            "mean": 637.1318333333334,
+            "p50": 633.31205,
+            "min": 628.584,
+            "max": 651.6642
+          },
+          "feedback_ms": {
+            "mean": 38.868066666666664,
+            "p50": 38.94045,
+            "min": 37.9036,
+            "max": 40.0695
+          },
+          "total_ms": {
+            "mean": 675.9999,
+            "p50": 672.6732,
+            "min": 666.4939,
+            "max": 691.7337
+          }
+        }
+      },
+      "paired": [
+        {
+          "round": 1,
+          "order": "ABBA",
+          "ma_ms": -30.530000000000086,
+          "feedback_ms": -1.5067999999999984,
+          "total_ms": -32.036800000000085
+        },
+        {
+          "round": 2,
+          "order": "BAAB",
+          "ma_ms": -0.8105999999999085,
+          "feedback_ms": 0.17779999999999774,
+          "total_ms": -0.6327999999999747
+        },
+        {
+          "round": 3,
+          "order": "ABBA",
+          "ma_ms": -8.030950000000075,
+          "feedback_ms": -0.47169999999999845,
+          "total_ms": -8.502649999999903
+        }
+      ],
+      "mean_R1_minus_R2_ms": -13.724083333333283,
+      "R2_reduction_vs_R1_pct": -2.07226098069059,
+      "positive_rounds_for_R2": 0,
+      "round_delta_range_ms": [
+        -32.036800000000085,
+        -0.6327999999999747
+      ]
+    }
+  ],
+  "interpretation": "Positive difference favours R2; three rounds per fixed state, sign alone is not significance. Equal Q/K/V budgets; downstream states may differ."
+}

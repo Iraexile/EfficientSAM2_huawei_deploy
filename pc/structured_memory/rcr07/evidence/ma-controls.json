@@ -1,0 +1,458 @@
+[
+  {
+    "video": "soapbox",
+    "arms": {
+      "A": {
+        "passed": true,
+        "audit": {
+          "shapes": [
+            [
+              [
+                1,
+                1,
+                2048,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                2048,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                2048,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                2048,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ]
+            ]
+          ],
+          "projections": [
+            {
+              "input_tokens": 2048,
+              "output_tokens": 4096
+            },
+            {
+              "input_tokens": 2048,
+              "output_tokens": 4096
+            },
+            {
+              "input_tokens": 2048,
+              "output_tokens": 4096
+            },
+            {
+              "input_tokens": 2048,
+              "output_tokens": 4096
+            }
+          ],
+          "dispatch": []
+        },
+        "self_cross_recent_finite": true,
+        "feedback_layers": 4,
+        "preheat_runs": 1
+      },
+      "B": {
+        "passed": true,
+        "audit": {
+          "shapes": [
+            [
+              [
+                1,
+                1,
+                2048,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                2048,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                2048,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                2048,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ]
+            ]
+          ],
+          "projections": [
+            {
+              "input_tokens": 2048,
+              "output_tokens": 4096
+            },
+            {
+              "input_tokens": 2048,
+              "output_tokens": 4096
+            },
+            {
+              "input_tokens": 2048,
+              "output_tokens": 4096
+            },
+            {
+              "input_tokens": 2048,
+              "output_tokens": 4096
+            }
+          ],
+          "dispatch": [
+            "aten::scaled_dot_product_attention",
+            "aten::_scaled_dot_product_flash_attention_for_cpu"
+          ]
+        },
+        "self_cross_recent_finite": true,
+        "feedback_layers": 4,
+        "preheat_runs": 1
+      }
+    },
+    "passed": true,
+    "q100_reused": true
+  },
+  {
+    "video": "drift-straight",
+    "arms": {
+      "A": {
+        "passed": true,
+        "audit": {
+          "shapes": [
+            [
+              [
+                1,
+                1,
+                2048,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                2048,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                2048,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                2048,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ]
+            ]
+          ],
+          "projections": [
+            {
+              "input_tokens": 2048,
+              "output_tokens": 4096
+            },
+            {
+              "input_tokens": 2048,
+              "output_tokens": 4096
+            },
+            {
+              "input_tokens": 2048,
+              "output_tokens": 4096
+            },
+            {
+              "input_tokens": 2048,
+              "output_tokens": 4096
+            }
+          ],
+          "dispatch": []
+        },
+        "self_cross_recent_finite": true,
+        "feedback_layers": 4,
+        "preheat_runs": 1
+      },
+      "B": {
+        "passed": true,
+        "audit": {
+          "shapes": [
+            [
+              [
+                1,
+                1,
+                2048,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                2048,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                2048,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ]
+            ],
+            [
+              [
+                1,
+                1,
+                2048,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ],
+              [
+                1,
+                1,
+                4096,
+                256
+              ]
+            ]
+          ],
+          "projections": [
+            {
+              "input_tokens": 2048,
+              "output_tokens": 4096
+            },
+            {
+              "input_tokens": 2048,
+              "output_tokens": 4096
+            },
+            {
+              "input_tokens": 2048,
+              "output_tokens": 4096
+            },
+            {
+              "input_tokens": 2048,
+              "output_tokens": 4096
+            }
+          ],
+          "dispatch": [
+            "aten::scaled_dot_product_attention",
+            "aten::_scaled_dot_product_flash_attention_for_cpu"
+          ]
+        },
+        "self_cross_recent_finite": true,
+        "feedback_layers": 4,
+        "preheat_runs": 1
+      }
+    },
+    "passed": true,
+    "q100_reused": true
+  }
+]

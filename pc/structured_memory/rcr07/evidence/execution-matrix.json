@@ -1,0 +1,19 @@
+{
+  "new_video_runs": 5,
+  "new_video_frames": 319,
+  "new_R1_frames": 269,
+  "new_R2_frames": 50,
+  "new_intervened_frame_layer_calls": 1136,
+  "old_video_inference_repeats": 0,
+  "new_Q100_runs": 0,
+  "old_geometry_repeats": 0,
+  "performance_formal_slots": 24,
+  "performance_warmups": 4,
+  "R1_six_video": "PASS",
+  "R2_two_video": "PASS",
+  "R2_four_other_videos": "NOT_RUN outside scope",
+  "C_R2_vs_R1": "No consistent R2 advantage; soapbox INCONCLUSIVE, drift observed slower in limited three rounds",
+  "next": "STOP awaiting research review",
+  "phone": false,
+  "Q75_modified": false
+}
