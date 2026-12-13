@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "mode": "F",
+      "query_rows": 2048,
+      "key_rows": 4096,
+      "value_rows": 4096,
+      "ordered_unique": true,
+      "row_boundaries_preserved": true
+    },
+    {
+      "mode": "D",
+      "query_rows": 2048,
+      "key_rows": 4096,
+      "value_rows": 4096,
+      "ordered_unique": true,
+      "row_boundaries_preserved": true
+    },
+    {
+      "mode": "I",
+      "query_rows": 2048,
+      "key_rows": 4096,
+      "value_rows": 4096,
+      "ordered_unique": true,
+      "row_boundaries_preserved": true
+    },
+    {
+      "mode": "Q100",
+      "query_rows": 4096,
+      "key_rows": 4096,
+      "value_rows": 4096,
+      "ordered_unique": true,
+      "row_boundaries_preserved": true
+    }
+  ],
+  "additional": [
+    "D ties prefer 6+6",
+    "D largest seam selects 5+7 and 7+5",
+    "F nearest tie lower index",
+    "I affine update reconstruction including tails"
+  ]
+}

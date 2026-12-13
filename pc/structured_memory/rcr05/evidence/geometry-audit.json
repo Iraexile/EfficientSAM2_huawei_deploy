@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "independent_reference": "literal row/group intervals from Issue #31",
+  "cases": {
+    "constant_5": true,
+    "constant_6": true,
+    "constant_7": true,
+    "mixed_rows_and_macros": true,
+    "actual_D_F07_L0": true,
+    "actual_D_F07_L1": true,
+    "actual_D_F07_L2": true,
+    "actual_D_F07_L3": true,
+    "I_literal_piecewise_and_anchor_preservation": true,
+    "D_ties_6_first": true,
+    "D_seam_5": true,
+    "D_seam_7": true
+  },
+  "scope": "index/geometry audit of existing code and logs; no inference or tuning"
+}

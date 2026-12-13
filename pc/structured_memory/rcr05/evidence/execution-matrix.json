@@ -1,0 +1,54 @@
+{
+  "A": {
+    "status": "PASS",
+    "states": [
+      "soapbox/F07",
+      "drift-straight/F07"
+    ],
+    "layers": 4,
+    "sampled_queries_per_layer": 160,
+    "probability_rows": 1280,
+    "diagnostic_rows": 3840,
+    "seam_rows": 288
+  },
+  "control": {
+    "status": "PASS",
+    "mode": "Q100",
+    "movie": "soapbox",
+    "frames": 8
+  },
+  "B": {
+    "status": "FAIL_STOP",
+    "soapbox": {
+      "F": {
+        "frames": 99,
+        "quality": "FAIL",
+        "stability": "PASS",
+        "delta_pp": -3.603341094302172
+      },
+      "D": {
+        "frames": 99,
+        "quality": "FAIL",
+        "stability": "PASS",
+        "delta_pp": -2.1724514308280423
+      },
+      "I": {
+        "frames": 99,
+        "quality": "FAIL",
+        "stability": "PASS",
+        "delta_pp": -1.899396878823028
+      }
+    },
+    "drift_straight": "NOT_RUN: no soapbox candidate passed"
+  },
+  "C": {
+    "status": "NOT_RUN",
+    "reason": "B prerequisite failed; no new performance data"
+  },
+  "old_full_candidate_reruns": 0,
+  "phone_connected": false,
+  "new_kernel": false,
+  "Q75_modified": false,
+  "formal_gacp_state": "unchanged",
+  "new_causal_video_frames": 305
+}

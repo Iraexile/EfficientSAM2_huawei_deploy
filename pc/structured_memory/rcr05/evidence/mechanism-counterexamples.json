@@ -1,0 +1,105 @@
+{
+  "same_positions": 1280,
+  "D_TV_lower_but_update_error_higher_count": 10,
+  "D_counterexamples": [
+    {
+      "video": "drift-straight",
+      "layer": 2,
+      "token": 2698,
+      "F_TV": 0.22127051651477814,
+      "D_TV": 0.19665494561195374,
+      "F_error_over_residual": 0.03868144378066063,
+      "D_error_over_residual": 0.0586359016597271,
+      "increase": 0.019954457879066467
+    },
+    {
+      "video": "drift-straight",
+      "layer": 1,
+      "token": 4090,
+      "F_TV": 0.14823183417320251,
+      "D_TV": 0.11308538913726807,
+      "F_error_over_residual": 0.022812597453594208,
+      "D_error_over_residual": 0.03586068004369736,
+      "increase": 0.01304808259010315
+    },
+    {
+      "video": "drift-straight",
+      "layer": 1,
+      "token": 1351,
+      "F_TV": 0.17685623466968536,
+      "D_TV": 0.15403389930725098,
+      "F_error_over_residual": 0.052944768220186234,
+      "D_error_over_residual": 0.06234143301844597,
+      "increase": 0.009396664798259735
+    },
+    {
+      "video": "drift-straight",
+      "layer": 2,
+      "token": 1351,
+      "F_TV": 0.17650091648101807,
+      "D_TV": 0.13705207407474518,
+      "F_error_over_residual": 0.02170945331454277,
+      "D_error_over_residual": 0.030848238617181778,
+      "increase": 0.009138785302639008
+    },
+    {
+      "video": "soapbox",
+      "layer": 1,
+      "token": 4042,
+      "F_TV": 0.0964401364326477,
+      "D_TV": 0.07999667525291443,
+      "F_error_over_residual": 0.017239850014448166,
+      "D_error_over_residual": 0.025547754019498825,
+      "increase": 0.00830790400505066
+    }
+  ],
+  "I_locally_worse_position_count": 177,
+  "I_counterexamples": [
+    {
+      "video": "drift-straight",
+      "layer": 2,
+      "token": 1396,
+      "F_error_over_residual": 0.031308457255363464,
+      "I_error_over_residual": 0.07468491047620773,
+      "increase": 0.04337645322084427
+    },
+    {
+      "video": "soapbox",
+      "layer": 1,
+      "token": 31,
+      "F_error_over_residual": 0.0750780925154686,
+      "I_error_over_residual": 0.10960929840803146,
+      "increase": 0.034531205892562866
+    },
+    {
+      "video": "drift-straight",
+      "layer": 2,
+      "token": 1377,
+      "F_error_over_residual": 0.0756482258439064,
+      "I_error_over_residual": 0.10572455823421478,
+      "increase": 0.03007633239030838
+    },
+    {
+      "video": "soapbox",
+      "layer": 1,
+      "token": 57,
+      "F_error_over_residual": 0.036354754120111465,
+      "I_error_over_residual": 0.06282518804073334,
+      "increase": 0.026470433920621872
+    },
+    {
+      "video": "soapbox",
+      "layer": 3,
+      "token": 1345,
+      "F_error_over_residual": 0.0368524007499218,
+      "I_error_over_residual": 0.059609539806842804,
+      "increase": 0.022757139056921005
+    }
+  ],
+  "actual_tail_F_D_identical": true,
+  "spatial_tail_mean_error_over_residual": {
+    "F": 0.01869755754523794,
+    "D": 0.01869755754523794,
+    "I": 0.01293978093235637
+  }
+}
