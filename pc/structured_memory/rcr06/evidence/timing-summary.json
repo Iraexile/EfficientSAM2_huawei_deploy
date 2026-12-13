@@ -1,0 +1,159 @@
+{
+  "measured_slots": 24,
+  "videos": [
+    {
+      "video": "soapbox",
+      "per_arm": {
+        "A": {
+          "ma_ms": {
+            "mean": 619.7522666666666,
+            "p50": 619.64655,
+            "min": 602.8453,
+            "max": 642.6409
+          },
+          "feedback_ms": {
+            "mean": 38.17985,
+            "p50": 37.8815,
+            "min": 36.1831,
+            "max": 40.3784
+          },
+          "total_ms": {
+            "mean": 657.9321166666666,
+            "p50": 656.3353,
+            "min": 640.2786,
+            "max": 680.9706
+          }
+        },
+        "B": {
+          "ma_ms": {
+            "mean": 578.5989166666667,
+            "p50": 578.8226,
+            "min": 565.5292,
+            "max": 595.0399
+          },
+          "feedback_ms": {
+            "mean": 36.931983333333335,
+            "p50": 36.2806,
+            "min": 35.4885,
+            "max": 39.6238
+          },
+          "total_ms": {
+            "mean": 615.5309,
+            "p50": 614.85345,
+            "min": 601.5172,
+            "max": 630.9436
+          }
+        }
+      },
+      "paired": [
+        {
+          "round": 1,
+          "order": "ABBA",
+          "ma_ms": 33.00495000000001,
+          "feedback_ms": -0.5182000000000002,
+          "total_ms": 32.486749999999915
+        },
+        {
+          "round": 2,
+          "order": "BAAB",
+          "ma_ms": 63.037900000000036,
+          "feedback_ms": 2.940249999999999,
+          "total_ms": 65.97815000000014
+        },
+        {
+          "round": 3,
+          "order": "ABBA",
+          "ma_ms": 27.417200000000093,
+          "feedback_ms": 1.321550000000002,
+          "total_ms": 28.738749999999982
+        }
+      ],
+      "mean_total_delta_ms": 42.40121666666664,
+      "total_reduction_pct": 6.444618767280623,
+      "positive_total_rounds": 3,
+      "round_delta_range_ms": [
+        28.738749999999982,
+        65.97815000000014
+      ]
+    },
+    {
+      "video": "drift-straight",
+      "per_arm": {
+        "A": {
+          "ma_ms": {
+            "mean": 619.30375,
+            "p50": 619.56325,
+            "min": 609.289,
+            "max": 627.4029
+          },
+          "feedback_ms": {
+            "mean": 36.438433333333336,
+            "p50": 36.4616,
+            "min": 35.7442,
+            "max": 36.8271
+          },
+          "total_ms": {
+            "mean": 655.7421833333333,
+            "p50": 656.2058999999999,
+            "min": 645.6256,
+            "max": 664.23
+          }
+        },
+        "B": {
+          "ma_ms": {
+            "mean": 574.9948333333333,
+            "p50": 573.24005,
+            "min": 558.6815,
+            "max": 590.1832
+          },
+          "feedback_ms": {
+            "mean": 37.334666666666664,
+            "p50": 37.490300000000005,
+            "min": 36.3707,
+            "max": 38.3921
+          },
+          "total_ms": {
+            "mean": 612.3295,
+            "p50": 610.9183499999999,
+            "min": 597.0736,
+            "max": 627.6147
+          }
+        }
+      },
+      "paired": [
+        {
+          "round": 1,
+          "order": "ABBA",
+          "ma_ms": 42.68995000000007,
+          "feedback_ms": -0.3230999999999966,
+          "total_ms": 42.36685
+        },
+        {
+          "round": 2,
+          "order": "BAAB",
+          "ma_ms": 51.888849999999934,
+          "feedback_ms": -1.3887500000000017,
+          "total_ms": 50.500099999999975
+        },
+        {
+          "round": 3,
+          "order": "ABBA",
+          "ma_ms": 38.34794999999997,
+          "feedback_ms": -0.9768499999999989,
+          "total_ms": 37.371099999999956
+        }
+      ],
+      "mean_total_delta_ms": 43.412683333333234,
+      "total_reduction_pct": 6.620388993834986,
+      "positive_total_rounds": 3,
+      "round_delta_range_ms": [
+        37.371099999999956,
+        50.500099999999975
+      ]
+    }
+  ],
+  "arm_A": "same-path Q75",
+  "arm_B": "R1",
+  "scope": "two real F7 states, CPU FP32 four threads, full serial four-layer MA plus actual SMR; no E2E or phone extrapolation",
+  "uncertainty": "Only three paired rounds per fixed state. Report sign/range and size; do not infer general population significance or append runs to chase a positive result."
+}

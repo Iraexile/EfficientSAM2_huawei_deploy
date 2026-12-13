@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "checks": {
+    "pre_B_frozen_code_and_protocol_unchanged": true,
+    "original_P1_sources_still_equal": true,
+    "python_AST_parse": true,
+    "raw_quality_statistics_and_908_call_shapes": true,
+    "raw_24_slot_paired_statistics": true,
+    "standalone_svg_syntax_and_no_external_assets": true,
+    "public_text_and_decompressed_privacy_scope": true
+  },
+  "quality_recomputed": [
+    {
+      "movie": "soapbox",
+      "mode": "R1",
+      "frames": 99,
+      "calls": 368,
+      "metrics": {
+        "J": 90.66624211422545,
+        "F": 94.90852666433362,
+        "JF": 92.78738438927954,
+        "delta_pp": -0.605789861057616
+      }
+    },
+    {
+      "movie": "soapbox",
+      "mode": "R2",
+      "frames": 99,
+      "calls": 368,
+      "metrics": {
+        "J": 91.21295432919825,
+        "F": 94.74259392571275,
+        "JF": 92.9777741274555,
+        "delta_pp": -0.41540012288164974
+      }
+    },
+    {
+      "movie": "drift-straight",
+      "mode": "R1",
+      "frames": 50,
+      "calls": 172,
+      "metrics": {
+        "J": 96.43766412389816,
+        "F": 98.06890437439772,
+        "JF": 97.25328424914794,
+        "delta_pp": -0.07822821555559756
+      }
+    }
+  ],
+  "new_experiments_in_audit": 0,
+  "formal_state_unchanged": true
+}

@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "checks": {
+    "numeric": true,
+    "ordered_s64_smr_fifo": true,
+    "all_masks": true,
+    "condition_memory": true,
+    "dispatch": true
+  },
+  "comparisons": {
+    "self_l0": {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "dtype": "float32",
+      "strict_bytes_equal": true,
+      "max_abs": 0.0,
+      "outside": 0,
+      "finite": true
+    },
+    "self_l1": {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "dtype": "float32",
+      "strict_bytes_equal": true,
+      "max_abs": 0.0,
+      "outside": 0,
+      "finite": true
+    },
+    "self_l2": {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "dtype": "float32",
+      "strict_bytes_equal": true,
+      "max_abs": 0.0,
+      "outside": 0,
+      "finite": true
+    },
+    "self_l3": {
+      "shape": [
+        1,
+        4096,
+        256
+      ],
+      "dtype": "float32",
+      "strict_bytes_equal": true,
+      "max_abs": 0.0,
+      "outside": 0,
+      "finite": true
+    },
+    "logits": {
+      "shape": [
+        8,
+        1,
+        480,
+        854
+      ],
+      "dtype": "float32",
+      "strict_bytes_equal": true,
+      "max_abs": 0.0,
+      "outside": 0,
+      "finite": true
+    },
+    "memory": {
+      "shape": [
+        8,
+        1,
+        64,
+        64,
+        64
+      ],
+      "dtype": "float32",
+      "strict_bytes_equal": true,
+      "max_abs": 0.0,
+      "outside": 0,
+      "finite": true
+    }
+  }
+}

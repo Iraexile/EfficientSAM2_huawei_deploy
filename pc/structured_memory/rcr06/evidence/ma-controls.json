@@ -1,0 +1,676 @@
+[
+  {
+    "video": "soapbox",
+    "passed": true,
+    "comparisons": {
+      "endpoint": {
+        "bitwise": false,
+        "max_abs": 9.775161743164062e-06,
+        "nonfinite": 0,
+        "pass": true
+      },
+      "q100_endpoint": {
+        "bitwise": true,
+        "max_abs": 0.0,
+        "nonfinite": 0,
+        "pass": true
+      }
+    },
+    "q100_layers": [
+      {
+        "cross": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "recent": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "recent_v": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "self": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        }
+      },
+      {
+        "cross": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "recent": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "recent_v": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "self": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        }
+      },
+      {
+        "cross": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "recent": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "recent_v": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "self": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        }
+      },
+      {
+        "cross": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "recent": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "recent_v": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "self": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        }
+      }
+    ],
+    "q100_ordered_s64_smr_equal": true,
+    "q75_audit": {
+      "shapes": [
+        [
+          [
+            1,
+            1,
+            3072,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3072,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3072,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3072,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ]
+        ]
+      ],
+      "projections": [
+        {
+          "input_tokens": 3072,
+          "output_tokens": 4096
+        },
+        {
+          "input_tokens": 3072,
+          "output_tokens": 4096
+        },
+        {
+          "input_tokens": 3072,
+          "output_tokens": 4096
+        },
+        {
+          "input_tokens": 3072,
+          "output_tokens": 4096
+        }
+      ],
+      "dispatch": [
+        "aten::scaled_dot_product_attention",
+        "aten::_scaled_dot_product_flash_attention_for_cpu"
+      ]
+    },
+    "candidate_audit": {
+      "shapes": [
+        [
+          [
+            1,
+            1,
+            2048,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2048,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2048,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2048,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ]
+        ]
+      ],
+      "projections": [
+        {
+          "input_tokens": 2048,
+          "output_tokens": 4096
+        },
+        {
+          "input_tokens": 2048,
+          "output_tokens": 4096
+        },
+        {
+          "input_tokens": 2048,
+          "output_tokens": 4096
+        },
+        {
+          "input_tokens": 2048,
+          "output_tokens": 4096
+        }
+      ],
+      "dispatch": [
+        "aten::scaled_dot_product_attention",
+        "aten::_scaled_dot_product_flash_attention_for_cpu"
+      ]
+    }
+  },
+  {
+    "video": "drift-straight",
+    "passed": true,
+    "comparisons": {
+      "endpoint": {
+        "bitwise": false,
+        "max_abs": 9.387731552124023e-06,
+        "nonfinite": 0,
+        "pass": true
+      },
+      "q100_endpoint": {
+        "bitwise": true,
+        "max_abs": 0.0,
+        "nonfinite": 0,
+        "pass": true
+      }
+    },
+    "q100_layers": [
+      {
+        "cross": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "recent": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "recent_v": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "self": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        }
+      },
+      {
+        "cross": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "recent": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "recent_v": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "self": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        }
+      },
+      {
+        "cross": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "recent": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "recent_v": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "self": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        }
+      },
+      {
+        "cross": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "recent": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "recent_v": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        },
+        "self": {
+          "bitwise": true,
+          "max_abs": 0.0,
+          "nonfinite": 0,
+          "pass": true
+        }
+      }
+    ],
+    "q100_ordered_s64_smr_equal": true,
+    "q75_audit": {
+      "shapes": [
+        [
+          [
+            1,
+            1,
+            3072,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3072,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3072,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            3072,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ]
+        ]
+      ],
+      "projections": [
+        {
+          "input_tokens": 3072,
+          "output_tokens": 4096
+        },
+        {
+          "input_tokens": 3072,
+          "output_tokens": 4096
+        },
+        {
+          "input_tokens": 3072,
+          "output_tokens": 4096
+        },
+        {
+          "input_tokens": 3072,
+          "output_tokens": 4096
+        }
+      ],
+      "dispatch": [
+        "aten::scaled_dot_product_attention",
+        "aten::_scaled_dot_product_flash_attention_for_cpu"
+      ]
+    },
+    "candidate_audit": {
+      "shapes": [
+        [
+          [
+            1,
+            1,
+            2048,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2048,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2048,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            2048,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ],
+          [
+            1,
+            1,
+            4096,
+            256
+          ]
+        ]
+      ],
+      "projections": [
+        {
+          "input_tokens": 2048,
+          "output_tokens": 4096
+        },
+        {
+          "input_tokens": 2048,
+          "output_tokens": 4096
+        },
+        {
+          "input_tokens": 2048,
+          "output_tokens": 4096
+        },
+        {
+          "input_tokens": 2048,
+          "output_tokens": 4096
+        }
+      ],
+      "dispatch": [
+        "aten::scaled_dot_product_attention",
+        "aten::_scaled_dot_product_flash_attention_for_cpu"
+      ]
+    }
+  }
+]

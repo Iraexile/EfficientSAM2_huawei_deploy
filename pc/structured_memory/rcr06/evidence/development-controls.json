@@ -1,0 +1,16 @@
+{
+  "pre_inference_failure": {
+    "test": "constant field, exact equality, R2 real edge three-neighbour mean",
+    "reason": "reciprocal FP32 1/3 weighting can round constant7 to7.0000005",
+    "resolution": "sum valid neighbours then divide actual count; fixed geometry and mathematical method unchanged",
+    "preserved": true
+  },
+  "final_geometry_controls": "geometry-controls.json",
+  "new_causal_runs_before_fix": 0,
+  "pre_inference_environment_failure": {
+    "type": "UTF8 task metadata read with GBK default",
+    "resolution": "explicit UTF8 read and PYTHONUTF8=1",
+    "new_model_runs_before_failure": 0,
+    "preserved": true
+  }
+}

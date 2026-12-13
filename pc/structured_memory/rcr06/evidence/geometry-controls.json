@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "mode": "R0",
+      "field": "constant",
+      "oracle_max_abs": 0.0,
+      "retained_bytes_equal": true,
+      "passed": true
+    },
+    {
+      "mode": "R0",
+      "field": "affine",
+      "oracle_max_abs": 0.0,
+      "retained_bytes_equal": true,
+      "passed": true
+    },
+    {
+      "mode": "R0",
+      "field": "arbitrary",
+      "oracle_max_abs": 0.0,
+      "retained_bytes_equal": true,
+      "passed": true
+    },
+    {
+      "mode": "R1",
+      "field": "constant",
+      "oracle_max_abs": 0.0,
+      "retained_bytes_equal": true,
+      "passed": true
+    },
+    {
+      "mode": "R1",
+      "field": "affine",
+      "oracle_max_abs": 0.0,
+      "retained_bytes_equal": true,
+      "passed": true
+    },
+    {
+      "mode": "R1",
+      "field": "arbitrary",
+      "oracle_max_abs": 0.0,
+      "retained_bytes_equal": true,
+      "passed": true
+    },
+    {
+      "mode": "R2",
+      "field": "constant",
+      "oracle_max_abs": 0.0,
+      "retained_bytes_equal": true,
+      "passed": true
+    },
+    {
+      "mode": "R2",
+      "field": "affine",
+      "oracle_max_abs": 0.0,
+      "retained_bytes_equal": true,
+      "passed": true
+    },
+    {
+      "mode": "R2",
+      "field": "arbitrary",
+      "oracle_max_abs": 0.0,
+      "retained_bytes_equal": true,
+      "passed": true
+    },
+    {
+      "mode": "Q100",
+      "field": "constant",
+      "oracle_max_abs": 0.0,
+      "retained_bytes_equal": true,
+      "passed": true
+    },
+    {
+      "mode": "Q100",
+      "field": "affine",
+      "oracle_max_abs": 0.0,
+      "retained_bytes_equal": true,
+      "passed": true
+    },
+    {
+      "mode": "Q100",
+      "field": "arbitrary",
+      "oracle_max_abs": 0.0,
+      "retained_bytes_equal": true,
+      "passed": true
+    }
+  ],
+  "missing_neighbor_counts": {
+    "3": 124,
+    "2": 2,
+    "4": 1922
+  },
+  "q50_coordinate_and_order_equal": true,
+  "q50_original_inverse_equal": true,
+  "notes": [
+    "R2 interior affine exact; no affine claim at real boundaries",
+    "All retained updates compare raw bytes",
+    "R0 is the original asymmetric A-copy, not a nearest rule"
+  ]
+}

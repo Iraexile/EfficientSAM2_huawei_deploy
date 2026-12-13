@@ -1,0 +1,22 @@
+{
+  "new_causal_video_frames": 256,
+  "candidate_intervened_frame_layer_calls": 908,
+  "q100_frames": 8,
+  "mechanism_new_attention_calls": 0,
+  "raw_mechanism_missing_rows": 49152,
+  "ma_formal_slots": 24,
+  "stages": {
+    "A": "PASS provenance and controls; diagnostics only",
+    "Q100": "PASS",
+    "soapbox_R1": "PASS",
+    "soapbox_R2": "PASS",
+    "drift_R1": "PASS",
+    "drift_R2": "NOT_RUN fixed selection rule",
+    "C_R1": "observed positive net benefit",
+    "C_R2": "NOT_RUN"
+  },
+  "next": "STOP awaiting research review",
+  "phone": false,
+  "Q75_modified": false,
+  "baseline_rerun": false
+}
