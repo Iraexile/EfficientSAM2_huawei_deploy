@@ -1,0 +1,117 @@
+{
+  "schema": "researchgroup-report/source-manifest-v1",
+  "report": "EfficientSAM2_Weekly_Research_Report_2026-12-14_v4_final.html",
+  "generated_offline_self_contained": true,
+  "report_bytes": 1567614,
+  "report_sha256": "915e66a2374b7c0c69bb92c2ebf8c128d5b3fc55639892e931161760bf330038",
+  "sources": {
+    "html": {
+      "path": "report.v4final.work.html",
+      "bytes": 1247000,
+      "sha256": "2412a199ebcc42c3583888e2db4db09826c057f89278d0f2e100207c01e874b2"
+    },
+    "data": {
+      "path": "report-data.json",
+      "bytes": 77156,
+      "sha256": "cafc9d7174e6a9496be6efa84591c7f27d1879d84cb1a4394740591f5f77cd48"
+    },
+    "media": [
+      {
+        "path": "cat_distribution.png",
+        "bytes": 50560,
+        "sha256": "09639dd064a8484aed69d1f0ba7420ca9d3b809a1eba4346b509ca9549a8f532"
+      },
+      {
+        "path": "compact.png",
+        "bytes": 7587,
+        "sha256": "76146cb6212c275c4e4df407f49da554ec0e1008f8ce36cf395ee2da22937767"
+      },
+      {
+        "path": "fragmented.png",
+        "bytes": 7752,
+        "sha256": "b1645d94ecaa82cc9f63614d3a11468ea8747f1b970da3e9245a1f1f39367ef4"
+      },
+      {
+        "path": "temporal_change.png",
+        "bytes": 7438,
+        "sha256": "a9ee096fb884debf351e2c95b0b924a20c09b0ba88f046757e1cc3a9e458055b"
+      },
+      {
+        "path": "row_run.png",
+        "bytes": 6933,
+        "sha256": "3166e9989387ae767cbe14c5c0eaae74c3ab8a34a94ad572a9a6d0f8f1745f38"
+      },
+      {
+        "path": "support_counterexamples.png",
+        "bytes": 43893,
+        "sha256": "7fe27c5c393a6f24895201d2ce2eaea59f1f3e5faf0decca2912965d97e36de6"
+      },
+      {
+        "path": "rcr06_mean_p99.png",
+        "bytes": 48283,
+        "sha256": "770283235661f7829d545a7001073af53bdbb8466a6cfbbf0e51277a2e6e5668"
+      }
+    ],
+    "media_manifest": {
+      "path": "media-public.json",
+      "bytes": 1370,
+      "sha256": "430c39e23fec5a53031e30f77eeec020e7a40268813577b3a1cefc4a1a11ed5c"
+    },
+    "app_script": {
+      "path": "report.final.app.js",
+      "bytes": 12936,
+      "sha256": "0e790d0ea3732c20538ad665d9ad70e4c28f2679d650dc2fdb54f524905d4340"
+    }
+  },
+  "embedded_assets": [
+    {
+      "key": "cat_distribution",
+      "source_file": "assets/cat_distribution.png",
+      "mime": "image/png",
+      "bytes": 50560,
+      "sha256": "09639dd064a8484aed69d1f0ba7420ca9d3b809a1eba4346b509ca9549a8f532"
+    },
+    {
+      "key": "cat_compact",
+      "source_file": "assets/compact.png",
+      "mime": "image/png",
+      "bytes": 7587,
+      "sha256": "76146cb6212c275c4e4df407f49da554ec0e1008f8ce36cf395ee2da22937767"
+    },
+    {
+      "key": "cat_fragmented",
+      "source_file": "assets/fragmented.png",
+      "mime": "image/png",
+      "bytes": 7752,
+      "sha256": "b1645d94ecaa82cc9f63614d3a11468ea8747f1b970da3e9245a1f1f39367ef4"
+    },
+    {
+      "key": "cat_temporal",
+      "source_file": "assets/temporal_change.png",
+      "mime": "image/png",
+      "bytes": 7438,
+      "sha256": "a9ee096fb884debf351e2c95b0b924a20c09b0ba88f046757e1cc3a9e458055b"
+    },
+    {
+      "key": "cat_rowrun",
+      "source_file": "assets/row_run.png",
+      "mime": "image/png",
+      "bytes": 6933,
+      "sha256": "3166e9989387ae767cbe14c5c0eaae74c3ab8a34a94ad572a9a6d0f8f1745f38"
+    },
+    {
+      "key": "cfa_counterexample",
+      "source_file": "assets/support_counterexamples.png",
+      "mime": "image/png",
+      "bytes": 43893,
+      "sha256": "7fe27c5c393a6f24895201d2ce2eaea59f1f3e5faf0decca2912965d97e36de6"
+    },
+    {
+      "key": "rcr06_mean_p99",
+      "source_file": "assets/rcr06_mean_p99.png",
+      "mime": "image/png",
+      "bytes": 48283,
+      "sha256": "770283235661f7829d545a7001073af53bdbb8466a6cfbbf0e51277a2e6e5668"
+    }
+  ]
+}

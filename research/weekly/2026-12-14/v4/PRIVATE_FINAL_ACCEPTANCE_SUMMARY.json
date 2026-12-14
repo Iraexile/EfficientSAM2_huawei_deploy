@@ -1,0 +1,674 @@
+{
+  "status": "PASS",
+  "mode": "headless",
+  "report_sha256": "898a8d72c3ffef2e3417d7f1eca10950e53cde7d7c7443c8634af4f1e8c2f6ed",
+  "report_bytes": 176197716,
+  "slides": 38,
+  "screenshots": 38,
+  "external_http_requests": [],
+  "console_errors": [],
+  "runtime_errors": [],
+  "failures": [],
+  "checks": [
+    {
+      "name": "输入为存在的 HTML 文件",
+      "status": "PASS"
+    },
+    {
+      "name": "本机 Chrome 可用",
+      "status": "PASS"
+    },
+    {
+      "name": "最终 HTML 单独复制到空目录且哈希一致",
+      "status": "PASS"
+    },
+    {
+      "name": "断网 file:// 打开独立副本",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-01",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-02",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-03",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-04",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-05",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-06",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-07",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-08",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-09",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-10",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-11",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-12",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-13",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-14",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-15",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-16",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-17",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-18",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-19",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-20",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-21",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-22",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-23",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-24",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-25",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-26",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-27",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-28",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-29",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-30",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-31",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-32",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-33",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-34",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-35",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-36",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-37",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-38",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-01",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-02",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-03",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-04",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-05",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-06",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-07",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-08",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-09",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-10",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-11",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-12",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-13",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-14",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-15",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-16",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-17",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-18",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-19",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-20",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-21",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-22",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-23",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-24",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-25",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-26",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-27",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-28",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-29",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-30",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-31",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-32",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-33",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-34",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-35",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-36",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-37",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-38",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-01",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-02",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-03",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-04",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-05",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-06",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-07",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-08",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-09",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-10",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-11",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-12",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-13",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-14",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-15",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-16",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-17",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-18",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-19",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-20",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-21",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-22",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-23",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-24",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-25",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-26",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-27",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-28",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-29",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-30",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-31",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-32",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-33",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-34",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-35",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-36",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-37",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-38",
+      "status": "PASS"
+    },
+    {
+      "name": "保存全部页面 1600×900 截图",
+      "status": "PASS"
+    },
+    {
+      "name": "键盘 ArrowRight 翻页",
+      "status": "PASS"
+    },
+    {
+      "name": "键盘 ArrowLeft 翻页",
+      "status": "PASS"
+    },
+    {
+      "name": "键盘 End 跳转末页",
+      "status": "PASS"
+    },
+    {
+      "name": "键盘 Home 跳转首页",
+      "status": "PASS"
+    },
+    {
+      "name": "顶部章节导航与当前章节高亮",
+      "status": "PASS"
+    },
+    {
+      "name": "URL Hash 与 hashchange 定位",
+      "status": "PASS"
+    },
+    {
+      "name": "N 键逐页讲述稿",
+      "status": "PASS"
+    },
+    {
+      "name": "Esc 关闭讲述稿",
+      "status": "PASS"
+    },
+    {
+      "name": "全屏需使用 --headful 在真实窗口验收",
+      "status": "SKIP"
+    },
+    {
+      "name": "ECharts Tooltip 离线显示",
+      "status": "PASS"
+    },
+    {
+      "name": "全部内嵌图片可离线解码",
+      "status": "PASS"
+    },
+    {
+      "name": "点击真实图片打开大图",
+      "status": "PASS"
+    },
+    {
+      "name": "图像放大至 125%",
+      "status": "PASS"
+    },
+    {
+      "name": "图像缩小与缩放复位",
+      "status": "PASS"
+    },
+    {
+      "name": "Esc 关闭大图",
+      "status": "PASS"
+    },
+    {
+      "name": "视频加载、解码与实际播放 video_dog",
+      "status": "PASS"
+    },
+    {
+      "name": "视频加载、解码与实际播放 video_drift-straight",
+      "status": "PASS"
+    },
+    {
+      "name": "视频加载、解码与实际播放 video_soapbox",
+      "status": "PASS"
+    },
+    {
+      "name": "视频加载、解码与实际播放 video_bike-packing",
+      "status": "PASS"
+    },
+    {
+      "name": "视频加载、解码与实际播放 video_kite-surf",
+      "status": "PASS"
+    },
+    {
+      "name": "视频加载、解码与实际播放 video_goat",
+      "status": "PASS"
+    },
+    {
+      "name": "视频加载、解码与实际播放 video_combined",
+      "status": "PASS"
+    },
+    {
+      "name": "六视频首末帧与指标同步 dog",
+      "status": "PASS"
+    },
+    {
+      "name": "独立视频播放暂停与 seek dog",
+      "status": "PASS"
+    },
+    {
+      "name": "六视频首末帧与指标同步 drift-straight",
+      "status": "PASS"
+    },
+    {
+      "name": "独立视频播放暂停与 seek drift-straight",
+      "status": "PASS"
+    },
+    {
+      "name": "六视频首末帧与指标同步 soapbox",
+      "status": "PASS"
+    },
+    {
+      "name": "独立视频播放暂停与 seek soapbox",
+      "status": "PASS"
+    },
+    {
+      "name": "六视频首末帧与指标同步 bike-packing",
+      "status": "PASS"
+    },
+    {
+      "name": "独立视频播放暂停与 seek bike-packing",
+      "status": "PASS"
+    },
+    {
+      "name": "六视频首末帧与指标同步 kite-surf",
+      "status": "PASS"
+    },
+    {
+      "name": "独立视频播放暂停与 seek kite-surf",
+      "status": "PASS"
+    },
+    {
+      "name": "六视频首末帧与指标同步 goat",
+      "status": "PASS"
+    },
+    {
+      "name": "独立视频播放暂停与 seek goat",
+      "status": "PASS"
+    },
+    {
+      "name": "视频选择控件聚焦时键盘不抢翻页",
+      "status": "PASS"
+    },
+    {
+      "name": "逐帧图像点击放大",
+      "status": "PASS"
+    },
+    {
+      "name": "真实科研图表渲染",
+      "status": "PASS"
+    },
+    {
+      "name": "逐帧质量曲线双序列与F7标记渲染",
+      "status": "PASS"
+    },
+    {
+      "name": "E缺失视频显式DEFERRED且不补值",
+      "status": "PASS"
+    },
+    {
+      "name": "相对SCMA差值、真实离散帧与F7定位",
+      "status": "PASS"
+    },
+    {
+      "name": "CAT真实compact/fragmented实例切换",
+      "status": "PASS"
+    },
+    {
+      "name": "4/8连通BFS分量着色与计数",
+      "status": "PASS"
+    },
+    {
+      "name": "直接以末页 Hash 打开独立文件",
+      "status": "PASS"
+    },
+    {
+      "name": "断网验收期间无 HTTP/HTTPS 请求",
+      "status": "PASS"
+    },
+    {
+      "name": "浏览器控制台与 JavaScript 异常为零",
+      "status": "PASS"
+    },
+    {
+      "name": "报告内资源与交互错误列表为零",
+      "status": "PASS"
+    }
+  ]
+}

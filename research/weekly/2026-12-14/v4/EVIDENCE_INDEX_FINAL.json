@@ -1,0 +1,28 @@
+{
+  "schema": "weekly-report-v4-final-evidence-v1",
+  "issue": 35,
+  "authorization_comment": 7695960846,
+  "visual_parent_commit": "f5f8d96f637066196aa3400dbd77fad963551515",
+  "main_slides": 26,
+  "appendix_slides": 12,
+  "experiment_rerun": false,
+  "experimental_data_modified": false,
+  "figures": [
+    {"pages": [1,2,3,22,28], "topic": "SCMA、三层模型位置、Self/Cross完整张量路径", "source": "P1/B2；CFA00；RCR02；RCR08", "evidence": "SCHEMATIC + MEASURED"},
+    {"pages": [4,5,6,29,30,31,32,33], "topic": "CAT真实拓扑、捕获、矩阵组织、Softmax归并与规划负结果", "source": "CAT00/00V 14228事件；CAT01；CAT02A/AR", "evidence": "EVALUATED + MEASURED + SCHEMATIC"},
+    {"pages": [7,8,9,10,34], "topic": "KVR五策略、TIR与Direct SMR IDs", "source": "KVR00/01/01.1；CAT-TIR；MVP03B", "evidence": "MEASURED + DERIVED + SCHEMATIC"},
+    {"pages": [11,12,13,14,15,35], "topic": "Profiling、CFA全局依赖、共享支持负结果与成熟Kernel", "source": "MA-PROF01；CFA00/01/02.1；K01", "evidence": "MEASURED + EVALUATED + SCHEMATIC"},
+    {"pages": [16,17,18,19,20,21,36,37], "topic": "Query减量、F/D/I失败与R0/R1/R2二维恢复", "source": "RCR01–07；RCR06 49152诊断行；完整因果质量", "evidence": "EVALUATED + MEASURED + DERIVED"},
+    {"pages": [23,24,25,26,38], "topic": "RCR08真机四臂、六视频质量、真实视频与逐帧曲线", "source": "RCR08固定原始CSV与私有媒体", "evidence": "MEASURED + EVALUATED + INTERACTIVE"}
+  ],
+  "final_metrics": {
+    "ma_ms": [4616.230,4250.456,3980.358,3788.670],
+    "e2e_ms": [10822.055,10465.973,10192.823,10024.050],
+    "e_to_r_ma_reduction_percent": 17.909509,
+    "e_to_r_e2e_reduction_percent": 7.365959,
+    "r_vs_q_ma_reduction_percent": 4.811497,
+    "six_video_r_minus_s_jf_pp": -0.060156
+  },
+  "coverage": {"main": "1–26", "appendix": "27–38", "private_frames": 418, "independent_videos": 6, "combined_videos": 1, "e_quality": "共同三视频，其余DEFERRED"},
+  "acceptance": {"public": "142 PASS / 3 SKIP", "private": "164 PASS / 1 SKIP", "http_requests": 0, "console_errors": 0, "runtime_errors": 0}
+}

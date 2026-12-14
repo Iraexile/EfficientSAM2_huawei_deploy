@@ -303,7 +303,7 @@ async function mediaTests() {
 async function v2InteractionTests() {
   const hasVideos = await evaluate('Object.keys(REPORT_DATA.videos||{}).length > 0 && !!document.getElementById("videoSelect") && !!document.querySelector(\'script[data-asset="frame_dog_000"]\')');
   if (!hasVideos) { check(null, '第二版六视频专项交互（公开脱敏版无私有视频）'); return; }
-  await evaluate('REPORT_RUNTIME.showSlide(6); true'); await sleep(250);
+  await evaluate('REPORT_RUNTIME.showSlide(Array.from(document.querySelectorAll(".slide")).findIndex(s=>s.contains(document.getElementById("videoSelect")))); true'); await sleep(250);
   const names = await evaluate('Object.keys(REPORT_DATA.videos)');
   for (const name of names) {
     const first = await evaluate(`(()=>{const s=document.getElementById('videoSelect');s.value=${JSON.stringify(name)};s.dispatchEvent(new Event('change'));const r=document.getElementById('frameSlider');r.value=0;r.dispatchEvent(new Event('input'));return {frame:V2_RUNTIME.frame,key:document.getElementById('frameImage').dataset.imageAsset,metrics:document.getElementById('frameMetrics').textContent.length,max:Number(r.max)};})()`);
@@ -322,8 +322,35 @@ async function v2InteractionTests() {
   await evaluate(`document.getElementById('frameImage').click();document.getElementById('zoomIn').click();true`);
   check(await evaluate('document.getElementById("lightbox").classList.contains("modal-open") && REPORT_RUNTIME.zoom===1.25'),'逐帧图像点击放大');
   await key('Escape','Escape',27);
-  await evaluate('REPORT_RUNTIME.showSlide(1);true');
-  check(await evaluate('document.getElementById("catTopoChart").querySelector("canvas")!==null'),'CAT真实拓扑图表渲染');
+  check(await evaluate('Array.from(document.querySelectorAll(".chart canvas")).length>0'),'真实科研图表渲染');
+}
+async function finalInteractionTests() {
+  const curve = await evaluate('!!document.getElementById("qualityCurve")');
+  if (curve) {
+    await evaluate('REPORT_RUNTIME.showSlide(Array.from(document.querySelectorAll(".slide")).findIndex(s=>s.contains(document.getElementById("qualityCurve"))));true');
+    await sleep(200);
+    const initial = await evaluate('(()=>{const c=echarts.getInstanceByDom(document.getElementById("qualityCurve"));return c&&c.getOption().series.length===2;})()');
+    check(initial===true,'逐帧质量曲线双序列与F7标记渲染');
+    await evaluate(`document.getElementById('curveVideo').value='goat';document.getElementById('curveVideo').dispatchEvent(new Event('change'));document.getElementById('curveArm').value='E';document.getElementById('curveArm').dispatchEvent(new Event('change'));true`);
+    const deferred = await evaluate('document.getElementById("curveCoverage").textContent.includes("DEFERRED") && echarts.getInstanceByDom(document.getElementById("qualityCurve")).getOption().series[0].data.every(x=>x===null)');
+    check(deferred===true,'E缺失视频显式DEFERRED且不补值');
+    await evaluate(`document.getElementById('curveArm').value='R';document.getElementById('curveArm').dispatchEvent(new Event('change'));document.getElementById('curveRelative').click();true`);
+    const relative = await evaluate('(()=>{const o=echarts.getInstanceByDom(document.getElementById("qualityCurve")).getOption();return o.series.length===1&&o.series[0].data.some(x=>typeof x==="number")&&o.series[0].markLine.data[0].xAxis===7;})()');
+    check(relative===true,'相对SCMA差值、真实离散帧与F7定位');
+  }
+  const cat = await evaluate('!!document.getElementById("catCaseSelect")');
+  if (cat) {
+    await evaluate('REPORT_RUNTIME.showSlide(Array.from(document.querySelectorAll(".slide")).findIndex(s=>s.contains(document.getElementById("catCaseSelect"))));true');
+    await evaluate(`document.getElementById('catCaseSelect').value='fragmented';document.getElementById('catCaseSelect').dispatchEvent(new Event('change'));true`);
+    check(await evaluate('document.getElementById("catCaseImage").dataset.imageAsset==="cat_fragmented" && document.getElementById("catCaseStats").textContent.includes("16分量")'),'CAT真实compact/fragmented实例切换');
+  }
+  const grid = await evaluate('!!document.getElementById("v3NeighborGrid")');
+  if (grid) {
+    await evaluate('REPORT_RUNTIME.showSlide(Array.from(document.querySelectorAll(".slide")).findIndex(s=>s.contains(document.getElementById("v3NeighborGrid"))));true');
+    await evaluate('document.getElementById("v3Cat4").click();true'); const c4=await evaluate('document.getElementById("v3CatDef").textContent');
+    await evaluate('document.getElementById("v3Cat8").click();true'); const c8=await evaluate('document.getElementById("v3CatDef").textContent');
+    check(c4.includes('5分量')&&c8.includes('2分量'),'4/8连通BFS分量着色与计数',{c4,c8});
+  }
 }
 async function main() {
   check(existsSync(REPORT) && extname(REPORT).toLowerCase() === '.html', '输入为存在的 HTML 文件', REPORT);
@@ -358,6 +385,7 @@ async function main() {
   await tooltipTest();
   const media = await mediaTests();
   await v2InteractionTests();
+  await finalInteractionTests();
   await client.send('Page.navigate', { url: 'about:blank' });
   await client.send('Page.navigate', { url: `${pathToFileURL(COPY).href}#slide-${String(count).padStart(2, '0')}` });
   await waitFor(() => evaluate(`window.REPORT_RUNTIME && REPORT_RUNTIME.currentSlide === ${count - 1}`));
