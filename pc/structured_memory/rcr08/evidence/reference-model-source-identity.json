@@ -1,0 +1,406 @@
+{
+  "passed": true,
+  "reference_commit": "03aaf9cd6330263904e025a7eece4b22172167bc",
+  "items": [
+    {
+      "path": "pc/checkpoints/sam2.1_hiera_tiny.pt",
+      "bytes": 156008466,
+      "expected_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+      "actual_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+      "matched": true
+    },
+    {
+      "path": "pc/structured_memory/p0_smr_trace.py",
+      "bytes": 12298,
+      "expected_sha256": "f51b70081055ce61f3dbfe9cf451a125974b7f2496d4d9fff58224960867d9e2",
+      "actual_sha256": "f51b70081055ce61f3dbfe9cf451a125974b7f2496d4d9fff58224960867d9e2",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/davis2017-evaluation/davis2017/metrics.py",
+      "bytes": 6823,
+      "expected_sha256": "a71bfb6d2da563ebf50251bda9876cf0b4b6193842543b0a3a286190529e26be",
+      "actual_sha256": "a71bfb6d2da563ebf50251bda9876cf0b4b6193842543b0a3a286190529e26be",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/build_model/merge.py",
+      "bytes": 24930,
+      "expected_sha256": "0fe1138b45bfccd68cfdb8b30a1123eccefa83e2cc73a89f724c4931489bc068",
+      "actual_sha256": "0fe1138b45bfccd68cfdb8b30a1123eccefa83e2cc73a89f724c4931489bc068",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/build_model/merge_patch.py",
+      "bytes": 40131,
+      "expected_sha256": "9d514920b1befedf6b98c5487cfaf0796a971f7188860b1e86b1899a20813bcd",
+      "actual_sha256": "9d514920b1befedf6b98c5487cfaf0796a971f7188860b1e86b1899a20813bcd",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/build_model/merger.py",
+      "bytes": 19604,
+      "expected_sha256": "7bfe9856296fccfe7bee666c9e6b0921bf48af10d332e0e8d3eb70cff9223c4c",
+      "actual_sha256": "7bfe9856296fccfe7bee666c9e6b0921bf48af10d332e0e8d3eb70cff9223c4c",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/build_model/utils.py",
+      "bytes": 1753,
+      "expected_sha256": "d02110c9d2da1860b2f1c8715b529196c1365be63961d5d1e2ccaccc378816c8",
+      "actual_sha256": "d02110c9d2da1860b2f1c8715b529196c1365be63961d5d1e2ccaccc378816c8",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/build_model/vis.py",
+      "bytes": 2142,
+      "expected_sha256": "cc18767ad892500d6bd6d0e85ad4531fb2386c4af0a82cb379186a90a0835e51",
+      "actual_sha256": "cc18767ad892500d6bd6d0e85ad4531fb2386c4af0a82cb379186a90a0835e51",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/build_model/window_bypass.py",
+      "bytes": 70161,
+      "expected_sha256": "a750612a24aedf96e7de2bb733f455efb2ed0882199ace5481c4e979e42e19db",
+      "actual_sha256": "a750612a24aedf96e7de2bb733f455efb2ed0882199ace5481c4e979e42e19db",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/bypass/bypass_modeling.py",
+      "bytes": 7687,
+      "expected_sha256": "cc04d636aaf38920cdd782b27b07beb44f6f3dff61518ec98f1d5e6bc4d0747b",
+      "actual_sha256": "cc04d636aaf38920cdd782b27b07beb44f6f3dff61518ec98f1d5e6bc4d0747b",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/__init__.py",
+      "bytes": 395,
+      "expected_sha256": "b87ca1e95cd54b81766e8c74acf0e937952639529e40d2b4088693286f49419e",
+      "actual_sha256": "b87ca1e95cd54b81766e8c74acf0e937952639529e40d2b4088693286f49419e",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/automatic_mask_generator.py",
+      "bytes": 18461,
+      "expected_sha256": "66df266dbe14412305ae3398f0ec1bb21b303a93216b102d767e6c4ee5d4c3d7",
+      "actual_sha256": "66df266dbe14412305ae3398f0ec1bb21b303a93216b102d767e6c4ee5d4c3d7",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/benchmark.py",
+      "bytes": 2811,
+      "expected_sha256": "9b7a3506b88842ec09031fb7cd0fc1d3fed82e137ce06dbca10495e6c180dda9",
+      "actual_sha256": "9b7a3506b88842ec09031fb7cd0fc1d3fed82e137ce06dbca10495e6c180dda9",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/build_sam.py",
+      "bytes": 6615,
+      "expected_sha256": "81e27ecdf6e6e86d58c1ca0394d2675627147dccc3c873f4d49bb821750c3cbf",
+      "actual_sha256": "81e27ecdf6e6e86d58c1ca0394d2675627147dccc3c873f4d49bb821750c3cbf",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/configs/sam2/sam2_hiera_b+.yaml",
+      "bytes": 3548,
+      "expected_sha256": "644d1a9aaa7e14183802246dee4f43627e067d77dd89f1f40d83657db18d038b",
+      "actual_sha256": "644d1a9aaa7e14183802246dee4f43627e067d77dd89f1f40d83657db18d038b",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/configs/sam2/sam2_hiera_l.yaml",
+      "bytes": 3696,
+      "expected_sha256": "0ee9f2037fd98489212bb0b78a56f33ac82eb177cf5e52c88be3714cb84eea26",
+      "actual_sha256": "0ee9f2037fd98489212bb0b78a56f33ac82eb177cf5e52c88be3714cb84eea26",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/configs/sam2/sam2_hiera_s.yaml",
+      "bytes": 3659,
+      "expected_sha256": "20e0ade957a4ab5e8138c93c346a8d8965c0b00d1a05fa0e79ce477985904188",
+      "actual_sha256": "20e0ade957a4ab5e8138c93c346a8d8965c0b00d1a05fa0e79ce477985904188",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/configs/sam2/sam2_hiera_t.yaml",
+      "bytes": 3753,
+      "expected_sha256": "33399c73cd13bbc3d0c1cea843fa2fc255fdb20139fe07f042743e046ac46b6b",
+      "actual_sha256": "33399c73cd13bbc3d0c1cea843fa2fc255fdb20139fe07f042743e046ac46b6b",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/configs/sam2.1/sam2.1_hiera_b+.yaml",
+      "bytes": 3650,
+      "expected_sha256": "37d6c56b07a7f8d08baaa314315c60dc3aabe2edc66cd92bac6d1ed50038e788",
+      "actual_sha256": "37d6c56b07a7f8d08baaa314315c60dc3aabe2edc66cd92bac6d1ed50038e788",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/configs/sam2.1/sam2.1_hiera_l.yaml",
+      "bytes": 3798,
+      "expected_sha256": "1dbd6cb6dfebeaf588c7006ee222c6efbfa9049a7ad472a3cdfb2f5d919e8107",
+      "actual_sha256": "1dbd6cb6dfebeaf588c7006ee222c6efbfa9049a7ad472a3cdfb2f5d919e8107",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/configs/sam2.1/sam2.1_hiera_s.yaml",
+      "bytes": 3761,
+      "expected_sha256": "0f36b91e86e58d06c87e42997166212468b88b98b60e4d816d5e4d4d088b6f55",
+      "actual_sha256": "0f36b91e86e58d06c87e42997166212468b88b98b60e4d816d5e4d4d088b6f55",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/configs/sam2.1/sam2.1_hiera_t.yaml",
+      "bytes": 3855,
+      "expected_sha256": "f932eac1c6241e910031b2f000a81cd9f8a8d4896e2277ab5ffb721f378b188d",
+      "actual_sha256": "f932eac1c6241e910031b2f000a81cd9f8a8d4896e2277ab5ffb721f378b188d",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/configs/sam2.1_training/sam2.1_hiera_b+_MOSE_finetune.yaml",
+      "bytes": 11256,
+      "expected_sha256": "d96919e157527116c3a80c6ec961151bda98e5eb988ae4dd85be6e7efbd2b51f",
+      "actual_sha256": "d96919e157527116c3a80c6ec961151bda98e5eb988ae4dd85be6e7efbd2b51f",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/edgetam_inference.py",
+      "bytes": 60338,
+      "expected_sha256": "baab71a56d5ef9080de22d80e6ade9150bf7db4bb09741eaa304b0c497df28a4",
+      "actual_sha256": "baab71a56d5ef9080de22d80e6ade9150bf7db4bb09741eaa304b0c497df28a4",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/modeling/__init__.py",
+      "bytes": 197,
+      "expected_sha256": "34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa",
+      "actual_sha256": "34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/modeling/backbones/__init__.py",
+      "bytes": 197,
+      "expected_sha256": "34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa",
+      "actual_sha256": "34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/modeling/backbones/hieradet.py",
+      "bytes": 10595,
+      "expected_sha256": "261a0dd179a3354a4a89696ce44000bbcf70129fa2b0dfb7825d5b8e656b942b",
+      "actual_sha256": "261a0dd179a3354a4a89696ce44000bbcf70129fa2b0dfb7825d5b8e656b942b",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/modeling/backbones/hieradet_MP.py",
+      "bytes": 10003,
+      "expected_sha256": "03785581ca304d0451ae0df7a08ee0bf1e1dbe66fad285066e6b9ffc0d88d64f",
+      "actual_sha256": "03785581ca304d0451ae0df7a08ee0bf1e1dbe66fad285066e6b9ffc0d88d64f",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/modeling/backbones/image_encoder.py",
+      "bytes": 5686,
+      "expected_sha256": "9eb27a03ec3c786623505325f5f023b3a75f0953384af65b1adb1671cce44666",
+      "actual_sha256": "9eb27a03ec3c786623505325f5f023b3a75f0953384af65b1adb1671cce44666",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/modeling/backbones/utils.py",
+      "bytes": 3087,
+      "expected_sha256": "0e575a4db2837d3e699732aa5f48b3cc8a2dc54147b3640556f59b2e9f3cb87b",
+      "actual_sha256": "0e575a4db2837d3e699732aa5f48b3cc8a2dc54147b3640556f59b2e9f3cb87b",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/modeling/memory_attention.py",
+      "bytes": 5898,
+      "expected_sha256": "0dee241ad93a5070f42d3985adfb83dabe5b57300c7905485c67e2c706b62901",
+      "actual_sha256": "0dee241ad93a5070f42d3985adfb83dabe5b57300c7905485c67e2c706b62901",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/modeling/memory_encoder.py",
+      "bytes": 5687,
+      "expected_sha256": "e47925d53f7dbc7e4c9900d3aad78947166b2eafb7021288530a8df292970c0f",
+      "actual_sha256": "e47925d53f7dbc7e4c9900d3aad78947166b2eafb7021288530a8df292970c0f",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/modeling/position_encoding.py",
+      "bytes": 9247,
+      "expected_sha256": "75a37cb3bf4187ec93864d32d72dc2db159dde5f30db6ee21cdae41a00883efd",
+      "actual_sha256": "75a37cb3bf4187ec93864d32d72dc2db159dde5f30db6ee21cdae41a00883efd",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/modeling/sam/__init__.py",
+      "bytes": 197,
+      "expected_sha256": "34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa",
+      "actual_sha256": "34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/modeling/sam/mask_decoder.py",
+      "bytes": 12690,
+      "expected_sha256": "ccec6729106d6c90513df8e2aac7d25afb1c17fa18bfaf43523b24c4e98cd3be",
+      "actual_sha256": "ccec6729106d6c90513df8e2aac7d25afb1c17fa18bfaf43523b24c4e98cd3be",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/modeling/sam/prompt_encoder.py",
+      "bytes": 7541,
+      "expected_sha256": "4965ccb4a4504aa4d7246b2ad66ffeacd2626415c86a261dc1c65ffd8ae1d40d",
+      "actual_sha256": "4965ccb4a4504aa4d7246b2ad66ffeacd2626415c86a261dc1c65ffd8ae1d40d",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/modeling/sam/transformer.py",
+      "bytes": 13767,
+      "expected_sha256": "a93d5f263c337a71c4f96d7c96083987030008bafb11839a4e2b6496da1012e3",
+      "actual_sha256": "a93d5f263c337a71c4f96d7c96083987030008bafb11839a4e2b6496da1012e3",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/modeling/sam2_base.py",
+      "bytes": 63692,
+      "expected_sha256": "76746db7be106fadd004070337c456a988da2574fa62c92d443aa9220f1369b3",
+      "actual_sha256": "76746db7be106fadd004070337c456a988da2574fa62c92d443aa9220f1369b3",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/modeling/sam2_base_mem_filter.py",
+      "bytes": 65806,
+      "expected_sha256": "f4a915ad509fad714599d6a25de281a953efb958117cc72c08d761d3a603a40a",
+      "actual_sha256": "f4a915ad509fad714599d6a25de281a953efb958117cc72c08d761d3a603a40a",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/modeling/sam2_base_ori.py",
+      "bytes": 58999,
+      "expected_sha256": "04890bc1f5c3a32e44cf8a0aa3ce639754e6346ca4300eed9e870f7dee16679e",
+      "actual_sha256": "04890bc1f5c3a32e44cf8a0aa3ce639754e6346ca4300eed9e870f7dee16679e",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/modeling/sam2_utils.py",
+      "bytes": 13173,
+      "expected_sha256": "e35bbf13bc2e544a0272cd3f9539af38a752676ac3cd744be31cd8220afee804",
+      "actual_sha256": "e35bbf13bc2e544a0272cd3f9539af38a752676ac3cd744be31cd8220afee804",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/sam2_base_ori.py",
+      "bytes": 46982,
+      "expected_sha256": "236f6730980bbd9b5f36fd6110a037bea45e58f9e66b14a92b2c4b17b60bc25d",
+      "actual_sha256": "236f6730980bbd9b5f36fd6110a037bea45e58f9e66b14a92b2c4b17b60bc25d",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/sam2_hiera_b+.yaml",
+      "bytes": 31,
+      "expected_sha256": "212887bd5b1d90c07a3439a911593ec6ec8a586cce0b12799f1ebec38bbe401d",
+      "actual_sha256": "212887bd5b1d90c07a3439a911593ec6ec8a586cce0b12799f1ebec38bbe401d",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/sam2_hiera_l.yaml",
+      "bytes": 30,
+      "expected_sha256": "0e313563f8f467c382c81192a0e2aff4624dda2b23218f1a78df30ebe4b4eb1a",
+      "actual_sha256": "0e313563f8f467c382c81192a0e2aff4624dda2b23218f1a78df30ebe4b4eb1a",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/sam2_hiera_s.yaml",
+      "bytes": 30,
+      "expected_sha256": "6fff1ab952d4ff7bc4bf8bb480f6283bcf12a763057f5bb697b25151a20f7608",
+      "actual_sha256": "6fff1ab952d4ff7bc4bf8bb480f6283bcf12a763057f5bb697b25151a20f7608",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/sam2_hiera_t.yaml",
+      "bytes": 30,
+      "expected_sha256": "4ba0a249a1da9a6cc4070d47894808f206f67249d0c6fda21c6280af692dd77e",
+      "actual_sha256": "4ba0a249a1da9a6cc4070d47894808f206f67249d0c6fda21c6280af692dd77e",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/sam2_image_predictor.py",
+      "bytes": 19937,
+      "expected_sha256": "f13e5f9d94e5c8d9d2c3622dab20c8f334c089ef2ee5ea8e199da7d332b029ba",
+      "actual_sha256": "f13e5f9d94e5c8d9d2c3622dab20c8f334c089ef2ee5ea8e199da7d332b029ba",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/sam2_video_predictor.py",
+      "bytes": 121670,
+      "expected_sha256": "413ab54a15404370902d45ae24523ef861810262a58b39394e3568aa9bf75dcf",
+      "actual_sha256": "413ab54a15404370902d45ae24523ef861810262a58b39394e3568aa9bf75dcf",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/sam2_video_predictor_legacy.py",
+      "bytes": 58777,
+      "expected_sha256": "e0c054112f21bfa63620f2026c8bb2e0f4e284b138d09426a08d39f2e882c3f2",
+      "actual_sha256": "e0c054112f21bfa63620f2026c8bb2e0f4e284b138d09426a08d39f2e882c3f2",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/sam2_video_predictor_with_bypass.py",
+      "bytes": 144804,
+      "expected_sha256": "fa729cd1be061b7e9367faab87218d101edae153888446a99a525266065784d6",
+      "actual_sha256": "fa729cd1be061b7e9367faab87218d101edae153888446a99a525266065784d6",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/sam2_video_predictor_with_bypass_mem_filter.py",
+      "bytes": 145338,
+      "expected_sha256": "b9030a4b4f1a743c8ece1effeb30e130506a71fa2fdeef8549f4628d5890a0ca",
+      "actual_sha256": "b9030a4b4f1a743c8ece1effeb30e130506a71fa2fdeef8549f4628d5890a0ca",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/sam2_video_predictor_with_bypass_stg.py",
+      "bytes": 149591,
+      "expected_sha256": "6522c2ef80f9f12b5ba6e257beeffbb2b10afab27dbe052344755b0f10f756b2",
+      "actual_sha256": "6522c2ef80f9f12b5ba6e257beeffbb2b10afab27dbe052344755b0f10f756b2",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/utils/__init__.py",
+      "bytes": 197,
+      "expected_sha256": "34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa",
+      "actual_sha256": "34bd8069c54764e7b8d73a78905dbe6467140a2f73170875128f6ca4d8cdd0aa",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/utils/amg.py",
+      "bytes": 12842,
+      "expected_sha256": "b7b33090e2af72e04dbb815c8f32aff41a4ed1abf9668f62b59f1bdd640ca5d8",
+      "actual_sha256": "b7b33090e2af72e04dbb815c8f32aff41a4ed1abf9668f62b59f1bdd640ca5d8",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/utils/misc.py",
+      "bytes": 13090,
+      "expected_sha256": "01600c01c161cd079d7106fb1d4da845cf91aa31ab2bcecaf8cb151b6d6d20a2",
+      "actual_sha256": "01600c01c161cd079d7106fb1d4da845cf91aa31ab2bcecaf8cb151b6d6d20a2",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/utils/transforms.py",
+      "bytes": 4885,
+      "expected_sha256": "ba3a64f4600c62f209206a6df3b40e3fcf133edae32fad658831bb0c2a6d1146",
+      "actual_sha256": "ba3a64f4600c62f209206a6df3b40e3fcf133edae32fad658831bb0c2a6d1146",
+      "matched": true
+    },
+    {
+      "path": "pc/vendor/Efficient-SAM2/sam2/utils/wb.py",
+      "bytes": 503,
+      "expected_sha256": "cc9e913d7efedd27bb9d7d0b35f5c7366fa9c46edcd9509bae24568411ff41ba",
+      "actual_sha256": "cc9e913d7efedd27bb9d7d0b35f5c7366fa9c46edcd9509bae24568411ff41ba",
+      "matched": true
+    }
+  ],
+  "scope": "read-only checkpoint/helper/vendor/config/evaluator identity; no model invocation"
+}

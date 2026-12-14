@@ -1,0 +1,514 @@
+{
+  "R_six_video_quality_pass": true,
+  "recovery_continuity_pass": true,
+  "early_native_logits_all_equal": true,
+  "six_video_unweighted": {
+    "S": {
+      "J": 82.72453392105712,
+      "F": 86.90722137845108,
+      "JF": 84.8158776497541
+    },
+    "Q": {
+      "J": 82.34218562622539,
+      "F": 87.02342232936857,
+      "JF": 84.68280397779698
+    },
+    "R": {
+      "J": 82.34275186211732,
+      "F": 87.1686923231294,
+      "JF": 84.75572209262337
+    }
+  },
+  "three_video_common": {
+    "E": {
+      "J": 76.1276206734457,
+      "F": 80.54782918592524,
+      "JF": 78.33772492968546
+    },
+    "S": {
+      "J": 76.11168488621834,
+      "F": 80.71935898453462,
+      "JF": 78.41552193537649
+    },
+    "Q": {
+      "J": 75.63292077931835,
+      "F": 80.8680204070966,
+      "JF": 78.25047059320747
+    },
+    "R": {
+      "J": 75.44658164933726,
+      "F": 80.89720749307446,
+      "JF": 78.17189457120585
+    }
+  },
+  "pairs": [
+    {
+      "video": "dog",
+      "pair": "S_to_R",
+      "primary_delta_pp": -0.06560242364687952,
+      "active_delta_pp": -0.07353312440771731,
+      "worst_frame": 14,
+      "worst_delta_pp": -0.6516498257973211,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "dog",
+      "pair": "Q_to_R",
+      "primary_delta_pp": -0.09671287825287322,
+      "active_delta_pp": -0.10969982774992104,
+      "worst_frame": 48,
+      "worst_delta_pp": -0.8331630002790149,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "dog",
+      "pair": "E_to_S",
+      "primary_delta_pp": 0.0011799860309480437,
+      "active_delta_pp": 0.0010631287785969334,
+      "worst_frame": 52,
+      "worst_delta_pp": -0.056725256692473636,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "dog",
+      "pair": "E_to_Q",
+      "primary_delta_pp": 0.03229044063694175,
+      "active_delta_pp": 0.037229832120800666,
+      "worst_frame": 14,
+      "worst_delta_pp": -0.36118366717349204,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "dog",
+      "pair": "E_to_R",
+      "primary_delta_pp": -0.06442243761593147,
+      "active_delta_pp": -0.07246999562912038,
+      "worst_frame": 14,
+      "worst_delta_pp": -0.6483298274334857,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "drift-straight",
+      "pair": "S_to_R",
+      "primary_delta_pp": -0.07429450880252375,
+      "active_delta_pp": -0.11404632594692998,
+      "worst_frame": 49,
+      "worst_delta_pp": -1.3378555931965508,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "drift-straight",
+      "pair": "Q_to_R",
+      "primary_delta_pp": 0.13428208560193866,
+      "active_delta_pp": 0.12329545028879352,
+      "worst_frame": 49,
+      "worst_delta_pp": -1.1438357464745224,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "soapbox",
+      "pair": "S_to_R",
+      "primary_delta_pp": -0.5984086691277497,
+      "active_delta_pp": -0.6310767851349226,
+      "worst_frame": 29,
+      "worst_delta_pp": -2.2083835321857492,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "soapbox",
+      "pair": "Q_to_R",
+      "primary_delta_pp": -0.172744960285641,
+      "active_delta_pp": -0.1733196848147145,
+      "worst_frame": 26,
+      "worst_delta_pp": -2.4547272988318696,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "soapbox",
+      "pair": "E_to_S",
+      "primary_delta_pp": 0.31673077260876425,
+      "active_delta_pp": 0.34433141665320477,
+      "worst_frame": 7,
+      "worst_delta_pp": -1.399723327774609,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "soapbox",
+      "pair": "E_to_Q",
+      "primary_delta_pp": -0.10893293623334444,
+      "active_delta_pp": -0.11342568366700334,
+      "worst_frame": 38,
+      "worst_delta_pp": -2.285251858988957,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "soapbox",
+      "pair": "E_to_R",
+      "primary_delta_pp": -0.28167789651898545,
+      "active_delta_pp": -0.28674536848171783,
+      "worst_frame": 16,
+      "worst_delta_pp": -2.3661907589381457,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "bike-packing",
+      "pair": "S_to_R",
+      "primary_delta_pp": 0.5638418700921477,
+      "active_delta_pp": 0.5791147101380716,
+      "worst_frame": 68,
+      "worst_delta_pp": -1.872293267613344,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "bike-packing",
+      "pair": "Q_to_R",
+      "primary_delta_pp": 0.5838317871296681,
+      "active_delta_pp": 0.6295368497286518,
+      "worst_frame": 45,
+      "worst_delta_pp": -1.2819167594165464,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "kite-surf",
+      "pair": "S_to_R",
+      "primary_delta_pp": -0.06687099973724742,
+      "active_delta_pp": -0.2216054681607318,
+      "worst_frame": 49,
+      "worst_delta_pp": -6.319227143523605,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "kite-surf",
+      "pair": "Q_to_R",
+      "primary_delta_pp": 0.03372977253367537,
+      "active_delta_pp": -0.0064377101260220115,
+      "worst_frame": 45,
+      "worst_delta_pp": -5.481559604014478,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "kite-surf",
+      "pair": "E_to_S",
+      "primary_delta_pp": -0.08451974156666608,
+      "active_delta_pp": -0.1074870080857977,
+      "worst_frame": 12,
+      "worst_delta_pp": -3.439615814829075,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "kite-surf",
+      "pair": "E_to_Q",
+      "primary_delta_pp": -0.18512051383758887,
+      "active_delta_pp": -0.3226547661205075,
+      "worst_frame": 47,
+      "worst_delta_pp": -5.66895896466103,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "kite-surf",
+      "pair": "E_to_R",
+      "primary_delta_pp": -0.1513907413039135,
+      "active_delta_pp": -0.3290924762465295,
+      "worst_frame": 49,
+      "worst_delta_pp": -6.884220896012934,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "goat",
+      "pair": "S_to_R",
+      "primary_delta_pp": -0.11959861156213947,
+      "active_delta_pp": -0.13259441317363496,
+      "worst_frame": 18,
+      "worst_delta_pp": -0.7980296295910279,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    },
+    {
+      "video": "goat",
+      "pair": "Q_to_R",
+      "primary_delta_pp": -0.04487711776842218,
+      "active_delta_pp": -0.05315152783610699,
+      "worst_frame": 88,
+      "worst_delta_pp": -0.8727488987750149,
+      "new_empty": [],
+      "new_empty_streak": 0,
+      "severe_streak": 0,
+      "quality_pass": true,
+      "empty_nonempty_gt": []
+    }
+  ],
+  "coverage": [
+    {
+      "video": "dog",
+      "arm": "S",
+      "frames": 60,
+      "job": "quality_dog_A",
+      "source": "RCR04 historical; matched",
+      "status": "complete"
+    },
+    {
+      "video": "dog",
+      "arm": "Q",
+      "frames": 60,
+      "job": "quality_dog_B",
+      "source": "RCR04 historical; matched",
+      "status": "complete"
+    },
+    {
+      "video": "dog",
+      "arm": "R",
+      "frames": 60,
+      "job": "quality_dog_R",
+      "source": "native RCR08",
+      "status": "complete"
+    },
+    {
+      "video": "dog",
+      "arm": "E",
+      "frames": 60,
+      "job": "quality_dog_E",
+      "source": "native RCR08",
+      "status": "complete"
+    },
+    {
+      "video": "drift-straight",
+      "arm": "S",
+      "frames": 50,
+      "job": "quality_drift-straight_A",
+      "source": "RCR04 historical; matched",
+      "status": "complete"
+    },
+    {
+      "video": "drift-straight",
+      "arm": "Q",
+      "frames": 50,
+      "job": "quality_drift-straight_B",
+      "source": "RCR04 historical; matched",
+      "status": "complete"
+    },
+    {
+      "video": "drift-straight",
+      "arm": "R",
+      "frames": 50,
+      "job": "quality_drift-straight_R",
+      "source": "native RCR08",
+      "status": "complete"
+    },
+    {
+      "video": "drift-straight",
+      "arm": "E",
+      "frames": 0,
+      "job": null,
+      "source": "prospective amendment",
+      "status": "DEFERRED"
+    },
+    {
+      "video": "soapbox",
+      "arm": "S",
+      "frames": 99,
+      "job": "quality_soapbox_A_resume1",
+      "source": "RCR04 historical; matched",
+      "status": "complete"
+    },
+    {
+      "video": "soapbox",
+      "arm": "Q",
+      "frames": 99,
+      "job": "quality_soapbox_B",
+      "source": "RCR04 historical; matched",
+      "status": "complete"
+    },
+    {
+      "video": "soapbox",
+      "arm": "R",
+      "frames": 99,
+      "job": "quality_soapbox_R",
+      "source": "native RCR08",
+      "status": "complete"
+    },
+    {
+      "video": "soapbox",
+      "arm": "E",
+      "frames": 99,
+      "job": "quality_soapbox_E",
+      "source": "native RCR08",
+      "status": "complete"
+    },
+    {
+      "video": "bike-packing",
+      "arm": "S",
+      "frames": 69,
+      "job": "quality_bike-packing_A",
+      "source": "RCR04 historical; matched",
+      "status": "complete"
+    },
+    {
+      "video": "bike-packing",
+      "arm": "Q",
+      "frames": 69,
+      "job": "quality_bike-packing_B",
+      "source": "RCR04 historical; matched",
+      "status": "complete"
+    },
+    {
+      "video": "bike-packing",
+      "arm": "R",
+      "frames": 69,
+      "job": "quality_bike-packing_R_resume1",
+      "source": "native RCR08",
+      "status": "complete"
+    },
+    {
+      "video": "bike-packing",
+      "arm": "E",
+      "frames": 0,
+      "job": null,
+      "source": "prospective amendment",
+      "status": "DEFERRED"
+    },
+    {
+      "video": "kite-surf",
+      "arm": "S",
+      "frames": 50,
+      "job": "quality_kite-surf_A",
+      "source": "RCR04 historical; matched",
+      "status": "complete"
+    },
+    {
+      "video": "kite-surf",
+      "arm": "Q",
+      "frames": 50,
+      "job": "quality_kite-surf_B",
+      "source": "RCR04 historical; matched",
+      "status": "complete"
+    },
+    {
+      "video": "kite-surf",
+      "arm": "R",
+      "frames": 50,
+      "job": "quality_kite-surf_R",
+      "source": "native RCR08",
+      "status": "complete"
+    },
+    {
+      "video": "kite-surf",
+      "arm": "E",
+      "frames": 50,
+      "job": "quality_kite-surf_E",
+      "source": "native RCR08",
+      "status": "complete"
+    },
+    {
+      "video": "goat",
+      "arm": "S",
+      "frames": 90,
+      "job": "quality_goat_A",
+      "source": "RCR04 historical; matched",
+      "status": "complete"
+    },
+    {
+      "video": "goat",
+      "arm": "Q",
+      "frames": 90,
+      "job": "quality_goat_B",
+      "source": "RCR04 historical; matched",
+      "status": "complete"
+    },
+    {
+      "video": "goat",
+      "arm": "R",
+      "frames": 90,
+      "job": "quality_goat_R",
+      "source": "native RCR08",
+      "status": "complete"
+    },
+    {
+      "video": "goat",
+      "arm": "E",
+      "frames": 0,
+      "job": null,
+      "source": "prospective amendment",
+      "status": "DEFERRED"
+    }
+  ],
+  "limits": "object1 only; S/Q fixed historical native with exact current prefix plus frozen identity, system runtime binary UNKNOWN; E only three videos; natural timing descriptive only"
+}

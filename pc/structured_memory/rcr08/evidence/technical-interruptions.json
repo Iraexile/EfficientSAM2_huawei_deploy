@@ -1,0 +1,396 @@
+{
+  "quality_bike-packing_R": {
+    "status": "TECHNICAL_INCOMPLETE",
+    "job": "quality_bike-packing_R",
+    "video": "bike-packing",
+    "arm": "R",
+    "planned_frames": 69,
+    "confirmed_frames": 27,
+    "confirmed_frame_range": [
+      0,
+      26
+    ],
+    "probe_bytes": 0,
+    "complete_exit_marker": false,
+    "full_causal_checkpoint": false,
+    "orphan_F27": "not received; official transfer log retained privately",
+    "host_driver_and_server": "absent after interrupted turn",
+    "device_app_process": "absent at recovery",
+    "termination_cause": "UNKNOWN; do not label algorithm quality failure",
+    "recovery_method": "official HDC file recv -b debug-bundle interface, no root or permission-setting changes",
+    "debug_shell": "read denied; no privilege escalation attempted",
+    "replay_job": "quality_bike-packing_R_resume1",
+    "replay_reason": "incomplete causal segment has no serialized Bank/Pointer/FIFO checkpoint; preserve partial and restart only this segment from F0",
+    "excluded_from_formal_timing_and_primary_full_quality": true,
+    "retained_masks": [
+      {
+        "frame": 0,
+        "file": "diag_F00_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "267a59f63b39407fd770215823abd534a4438f4cccae90dcb591edb18aad2f8c",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 1,
+        "file": "diag_F01_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "ff9e357a25e5caf92bb5ba1056232d15c93476c75d8a04ab858cab3ec5014d6e",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 2,
+        "file": "diag_F02_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "83a112ee4e0032d8a56267ca913696aa1b8869fa13865393034f79006cee7f00",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 3,
+        "file": "diag_F03_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "9f3cc717afd0ad682c143da193eba5dbcdfebe6ce13945d79314cb2309bead53",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 4,
+        "file": "diag_F04_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "6c537bb4f730878c3b1ec8eb8cade61b68179c4aee0f6262629d7bd6dd4359da",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 5,
+        "file": "diag_F05_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "de0a7f85c96b6095f3c3c1332e915fbae9c2d060529a28ddb0a21c00747cd57f",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 6,
+        "file": "diag_F06_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "07b271d3dd1317fac8b1538a44564f2deb1f081c55c67135eecbb8b267cf69bb",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 7,
+        "file": "diag_F07_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "1c65c0291d4b77765ede4bad214ec295c299649f27e0e89ab1a4c7a4c392a38c",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 8,
+        "file": "diag_F08_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "c8bac15a17814598d16b2e662170906f92c22b960b619d14b988347c97c5878e",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 9,
+        "file": "diag_F09_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "e3ad23993c64b34f3e8e92f9a9a9eff13deb98380baf1b43b156817defb2b1ba",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 10,
+        "file": "diag_F10_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "1910885ab9e8125356c6937715189d98b61b5bde3e8830159b177e5871cf2521",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 11,
+        "file": "diag_F11_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "37b973301bc44a9bd8140297f959e1c52f6f3b0a0ea1b9de80977fb1d83d275a",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 12,
+        "file": "diag_F12_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "eb8f20ac3474cee73682709f01d413bb55c4d47fa3d7a8c3cc40057901512e43",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 13,
+        "file": "diag_F13_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "01ff3dc0d3a407fd5ac5dbd5c9517248764f19bc906d9c3ac587eccf54e1afda",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 14,
+        "file": "diag_F14_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "7613adde9d4a33694c2720682424af1e8d4042efb041df817d17702f3a4da6c7",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 15,
+        "file": "diag_F15_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "9e26d2d124839b6d155eb0463cb082e8665d45eb4010a23ecdafded9b9c99e37",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 16,
+        "file": "diag_F16_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "8f13514f929c2aa94085c4039915cfb378850e44d8ae416e970060164c6171e2",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 17,
+        "file": "diag_F17_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "376bf2eadf7f3a0ccf25a78fd1208a767db5add74ccde20a9c898c584cf74746",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 18,
+        "file": "diag_F18_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "fd2df69f33e367ce91322ea5ebcb752024924d06c5120a420fbc4c2d89f30f1a",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 19,
+        "file": "diag_F19_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "9a2e3b0d20029fbdae02914ce36a65f9dc95127f3f0eee50871c122a7e42037e",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 20,
+        "file": "diag_F20_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "ae439b555a00835820a7ca39c5a9bd3f08e5a45163501dad59bd23427025f2ae",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 21,
+        "file": "diag_F21_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "d62614bc015c64976fff4c935807b0386972bd0b6fa119bfbcda87dcfae190c0",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 22,
+        "file": "diag_F22_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "c2794a31eb58f8327d9c2f9cf6c8c4dc1e7de8d24737fd2a21727119a23d0917",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 23,
+        "file": "diag_F23_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "d01e7a433df729b70525513378ecfaa8392527f66a4f7a4949d464731c88d04f",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 24,
+        "file": "diag_F24_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "6871591859f1686593d55a67bd1d1edb8cc8e23710464cda93ae2005f1ac7527",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 25,
+        "file": "diag_F25_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "fd58fdd3e434d816d53f959b2fb3dcfa0f1e2003fd8a837a7ca718ea5eaf3ae0",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      },
+      {
+        "frame": 26,
+        "file": "diag_F26_mask_logits.bin",
+        "bytes": 4194304,
+        "sha256": "37d62c27f4a86a53aadf7f79239bc996d8738a832a70d0335e8008d02e8d3fea",
+        "dtype": "float32",
+        "shape": [
+          1,
+          1,
+          1024,
+          1024
+        ]
+      }
+    ],
+    "scalar_files": {
+      "probe.txt": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "samples.csv": {
+        "bytes": 3177,
+        "sha256": "884c2378591b99cf5b23fcd5d33990e5eb8a4e8f31c98dbc96870ad91d56b486"
+      },
+      "video_report.txt": {
+        "bytes": 107594,
+        "sha256": "3122c268a87ff6d75eefc34ec7a6cc98071ba29002e8a1d37ef12cc1845e1b08"
+      }
+    },
+    "model_hap_unchanged": "184ea3793237583c3f9dff55a80d2b2e30219ea9d05de973dc7705e5399887bb",
+    "new_recovery_application": false,
+    "new_model_algorithm": false
+  }
+}

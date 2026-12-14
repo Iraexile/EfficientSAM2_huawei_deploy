@@ -1,0 +1,59 @@
+{
+  "branch": "four_arm_merged_16",
+  "orders": [
+    "ESRQ",
+    "SQER",
+    "QRSE",
+    "REQS"
+  ],
+  "formal_runs": 16,
+  "frames_per_run": 18,
+  "steady_frames": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "rounds": 4,
+  "source_issue": 34,
+  "amendment_id": 7672363912,
+  "metrics": "11 steady frames accumulated per run; round-block direct pairs; no frame pseudo-replicates",
+  "gate": {
+    "MA_mean_pct_gt0": true,
+    "MA_median_pct_gt0": true,
+    "positive_rounds_at_least": 3,
+    "E2E_mean_median_slowdown_at_most_pct": 2,
+    "quality_drop_at_most_pp": 1
+  },
+  "raw_old_reuse_rule": {
+    "SQ_graphs_and_shared_inputs": "fixed original bytes",
+    "host": "original source plus inactive E/control guards, same original shared runner",
+    "empirical": "new formal S/Q dog F0-F17 logits must exactly match fixed old full native dog prefixes across all ten graph lengths",
+    "system_binary_anchor": "unknown; record limitation, do not claim binary hash equivalence",
+    "if_empirical_mismatch": "historical reference only; do not silently call strict quality baseline"
+  },
+  "before_formal": true,
+  "full_quality_if_gate_pass": {
+    "R": {
+      "dog": 60,
+      "drift-straight": 50,
+      "soapbox": 99,
+      "bike-packing": 69,
+      "kite-surf": 50,
+      "goat": 90
+    },
+    "E": {
+      "dog": 60,
+      "soapbox": 99,
+      "kite-surf": 50
+    }
+  },
+  "no_extra_ABBA": true
+}

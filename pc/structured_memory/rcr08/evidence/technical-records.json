@@ -1,0 +1,37 @@
+{
+  "records": [
+    {
+      "kind": "approval_service_failure",
+      "actions_not_executed": [
+        "E control launch",
+        "R offline check"
+      ],
+      "reason": "automatic approval usage limit; not an unsafe-action determination",
+      "resolution": "user continued; normal approval review restored; no bypass; R control not rerun"
+    },
+    {
+      "kind": "host_service_interruption",
+      "completed_native_R_control_preserved": true,
+      "resolution": "restart local loopback server; no inference repeat"
+    },
+    {
+      "kind": "device_read_permission",
+      "resources": [
+        "app process maps",
+        "installed entry.hap"
+      ],
+      "status": "denied",
+      "resolution": "UNKNOWN; no device permission escalation"
+    },
+    {
+      "kind": "control_cache_artifact_boundary",
+      "E_S64_and_compact_probe": "not produced by E; stale control-cache copies may be uploaded, excluded from E evidence",
+      "R_control_original_host_copy": "preserved; independent per-job local results"
+    },
+    {
+      "kind": "source_read",
+      "MCP_CodeGraph": "request stalled and terminated; no mutation",
+      "fallback": "normal codegraph CLI succeeded before reading indexed code"
+    }
+  ]
+}

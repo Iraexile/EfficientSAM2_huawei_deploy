@@ -1,0 +1,31 @@
+{
+  "frozen_rcr04_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+  "inherited_files": {
+    "phase_c_video_memory.hpp": {
+      "old_sha256": "65830f6ca9297a37ed3fd85cff46e3c38896a0f7f099a698ddb15e4ba1ac3f36",
+      "current_sha256": "65830f6ca9297a37ed3fd85cff46e3c38896a0f7f099a698ddb15e4ba1ac3f36",
+      "strict_bytes_equal": true
+    },
+    "kvr02_memory.hpp": {
+      "old_sha256": "ba22f8d2bd82014e0d14d5e07a746d91ef2e275c05746fd34856a2eac6edfc70",
+      "current_sha256": "ba22f8d2bd82014e0d14d5e07a746d91ef2e275c05746fd34856a2eac6edfc70",
+      "strict_bytes_equal": true
+    },
+    "kvr02_bridge.cpp": {
+      "old_sha256": "74a74ac2681dd9d383a8c795c2fe9f2de7fd211a1fef78f93d67b4017a2385cf",
+      "current_sha256": "74a74ac2681dd9d383a8c795c2fe9f2de7fd211a1fef78f93d67b4017a2385cf",
+      "strict_bytes_equal": true
+    },
+    "Kvr02Ability.ets": {
+      "old_sha256": "23305508d67c72a5a7a13f6ee0b4ff109e740d4041de5482c698fdf09551c1fd",
+      "current_sha256": "23305508d67c72a5a7a13f6ee0b4ff109e740d4041de5482c698fdf09551c1fd",
+      "strict_bytes_equal": true
+    }
+  },
+  "native_final_sha256": "728c472f3ebc21543429de100393e04db80c5bf5c19e661abe5f40474c3b87e3",
+  "native_initial_adaptation_sha256": "d75fccc982853bcdc756ace76053ab633a42a99192002424d2a7e9e04f53fb1f",
+  "hash_boundary": "source-adaptation initial hash predates adding explicit Q75/Q50R1 mode names; build-identities and formal-code-identity are the actual compiled/frozen identities",
+  "native_delta": "mode names, raw-condition guard equivalent for R0; E skips S64 extraction; R probe copies only in diagnostics at F7. Other S/Q/R algorithm/state/lifecycle unchanged.",
+  "original_shared_runner_git_blob": "078f14e8979f112d5bb0c649d55acff24a15e812",
+  "p0_original_helper_sha256": "f51b70081055ce61f3dbfe9cf451a125974b7f2496d4d9fff58224960867d9e2"
+}

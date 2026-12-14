@@ -1,0 +1,23 @@
+{
+  "source": "actual compile_commands.json for this packaged native source",
+  "raw_command_private_sha256": "1fc947652fa2c10b10fa52e31b9e787cb4bca2fb5ffa236b7b46f180106014c4",
+  "compiler": "DevEco HMS native BiSheng clang++",
+  "target": "aarch64-linux-ohos",
+  "flags": [
+    "-fdata-sections",
+    "-ffunction-sections",
+    "-funwind-tables",
+    "-fstack-protector-strong",
+    "-no-canonical-prefixes",
+    "-fno-addrsig",
+    "-Wa,--noexecstack",
+    "-Wformat",
+    "-Werror=format-security",
+    "-D__MUSL__",
+    "-O0",
+    "-g",
+    "-fno-limit-debug-info",
+    "-fPIC"
+  ],
+  "host_scope": "native host only; actual system Lite kernel build flags UNKNOWN; all arms same HAP/SO"
+}

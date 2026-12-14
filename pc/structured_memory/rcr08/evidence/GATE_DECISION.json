@@ -1,0 +1,20 @@
+{
+  "decision": "PASS",
+  "scope": "exploratory advancement to the fixed full native causal quality stage only; not production acceptance",
+  "reason": "完整冻结四轮Q→R MA相对节省平均4.811497%、中位4.969707%，4/4正向（逐轮2.482794%至6.823779%）；11帧累计差均值2108.5675ms。各轮均有正净收益，幅度可辨，描述区间MA节省[1.847000%,7.775994%]提供辅助而非新增显著性门。E2E平均/中位相对节省1.655272%/1.418604%，满足不超过2%降速限制；n=4仍仅探索，不声称稳定或生产端到端加速。R对Q片段主J&F下降0.111045pp，R对S亦通过1pp及稳定性门。16次完整独立片段、相同HAP/SO/CPU FP32四线程及冻结源码；144份S/Q实际历史前缀直接逐字节相等，共同前七帧SHA一致，每臂四次完整logits SHA一致。温度和系统Lite二进制锚UNKNOWN保留，位置平衡及本批一致结果支持有限探索晋级，不视为已消除热/历史环境不确定性。",
+  "numerical_exploratory_conditions_passed": true,
+  "clip_quality_passed": true,
+  "strict_historical_prefix_checks": 144,
+  "historical_runtime_binary_hash": "UNKNOWN; byte identity of graph/input/source plus observed full dog prefix is the reuse support, not binary attestation",
+  "formal_group_completed": 16,
+  "new_timing_repetitions": 0,
+  "next_authorized_runs": {
+    "R": {"dog": 60, "drift-straight": 50, "soapbox": 99, "bike-packing": 69, "kite-surf": 50, "goat": 90},
+    "E": {"dog": 60, "soapbox": 99, "kite-surf": 50}
+  },
+  "old_SQ": "reuse fixed twelve full native runs, 836 frames; no repeated old inference",
+  "E_other_three_videos": "DEFERRED by prospective user amendment",
+  "new_algorithm_or_kernel": false,
+  "formal_GACP_Approval_Claim_Result": false,
+  "task_state_changed": false
+}

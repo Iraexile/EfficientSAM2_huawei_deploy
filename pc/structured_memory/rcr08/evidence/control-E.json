@@ -1,0 +1,387 @@
+{
+  "passed": true,
+  "arm": "E",
+  "comparisons": [
+    {
+      "name": "complete_MA",
+      "shape": [
+        4096,
+        1,
+        256
+      ],
+      "strict_bytes_equal": false,
+      "outside": 0,
+      "first_outside": null,
+      "max_abs": 3.090500831604004e-05,
+      "passed": true
+    },
+    {
+      "name": "SMR_order_l0",
+      "shape": [
+        204
+      ],
+      "strict_bytes_equal": true,
+      "outside": 0,
+      "first_outside": null,
+      "max_abs": 0.0,
+      "passed": true
+    },
+    {
+      "name": "SMR_order_l1",
+      "shape": [
+        204
+      ],
+      "strict_bytes_equal": true,
+      "outside": 0,
+      "first_outside": null,
+      "max_abs": 0.0,
+      "passed": true
+    },
+    {
+      "name": "SMR_order_l2",
+      "shape": [
+        204
+      ],
+      "strict_bytes_equal": true,
+      "outside": 0,
+      "first_outside": null,
+      "max_abs": 0.0,
+      "passed": true
+    },
+    {
+      "name": "SMR_order_l3",
+      "shape": [
+        204
+      ],
+      "strict_bytes_equal": true,
+      "outside": 0,
+      "first_outside": null,
+      "max_abs": 0.0,
+      "passed": true
+    }
+  ],
+  "production_RCR06_self_checks": [],
+  "early_f0_f6": [
+    {
+      "name": "diag_F00_bank_entry_ptr.bin",
+      "bytes": 1024,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F00_mask_logits.bin",
+      "bytes": 4194304,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F00_memory_bank.bin",
+      "bytes": 1048576,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F00_memory_encoder.bin",
+      "bytes": 1048576,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F00_obj_ptr.bin",
+      "bytes": 1024,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F00_object_score.bin",
+      "bytes": 4,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F00_raw_obj_ptr.bin",
+      "bytes": 1024,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F01_bank_entry_ptr.bin",
+      "bytes": 1024,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F01_mask_logits.bin",
+      "bytes": 4194304,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F01_memory_bank.bin",
+      "bytes": 1048576,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F01_memory_encoder.bin",
+      "bytes": 1048576,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F01_object_score.bin",
+      "bytes": 4,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F01_raw_obj_ptr.bin",
+      "bytes": 1024,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F02_bank_entry_ptr.bin",
+      "bytes": 1024,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F02_mask_logits.bin",
+      "bytes": 4194304,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F02_memory_bank.bin",
+      "bytes": 1048576,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F02_memory_encoder.bin",
+      "bytes": 1048576,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F02_object_score.bin",
+      "bytes": 4,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F02_raw_obj_ptr.bin",
+      "bytes": 1024,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F02_smr_token_ids0.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F02_smr_token_ids1.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F02_smr_token_ids2.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F02_smr_token_ids3.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F03_bank_entry_ptr.bin",
+      "bytes": 1024,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F03_mask_logits.bin",
+      "bytes": 4194304,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F03_memory_bank.bin",
+      "bytes": 1048576,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F03_memory_encoder.bin",
+      "bytes": 1048576,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F03_object_score.bin",
+      "bytes": 4,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F03_raw_obj_ptr.bin",
+      "bytes": 1024,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F03_smr_token_ids0.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F03_smr_token_ids1.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F03_smr_token_ids2.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F03_smr_token_ids3.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F04_bank_entry_ptr.bin",
+      "bytes": 1024,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F04_mask_logits.bin",
+      "bytes": 4194304,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F04_memory_bank.bin",
+      "bytes": 1048576,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F04_memory_encoder.bin",
+      "bytes": 1048576,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F04_object_score.bin",
+      "bytes": 4,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F04_raw_obj_ptr.bin",
+      "bytes": 1024,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F04_smr_token_ids0.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F04_smr_token_ids1.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F04_smr_token_ids2.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F04_smr_token_ids3.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F05_bank_entry_ptr.bin",
+      "bytes": 1024,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F05_mask_logits.bin",
+      "bytes": 4194304,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F05_memory_bank.bin",
+      "bytes": 1048576,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F05_memory_encoder.bin",
+      "bytes": 1048576,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F05_object_score.bin",
+      "bytes": 4,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F05_raw_obj_ptr.bin",
+      "bytes": 1024,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F05_smr_token_ids0.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F05_smr_token_ids1.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F05_smr_token_ids2.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F05_smr_token_ids3.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F06_bank_entry_ptr.bin",
+      "bytes": 1024,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F06_mask_logits.bin",
+      "bytes": 4194304,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F06_memory_bank.bin",
+      "bytes": 1048576,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F06_memory_encoder.bin",
+      "bytes": 1048576,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F06_object_score.bin",
+      "bytes": 4,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F06_raw_obj_ptr.bin",
+      "bytes": 1024,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F06_smr_token_ids0.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F06_smr_token_ids1.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F06_smr_token_ids2.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    },
+    {
+      "name": "diag_F06_smr_token_ids3.bin",
+      "bytes": 1632,
+      "strict_bytes_equal": true
+    }
+  ],
+  "q100_reused": "RCR04 fixed source/graphs and same original shared runner; no new old-control experiment",
+  "actual_compact_shape": null,
+  "limitations": [
+    "S07 actual intermediate probe retains downstream outputs; other lengths require static conversion plus execution coverage",
+    "Control timings excluded from formal samples"
+  ]
+}

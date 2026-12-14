@@ -1,0 +1,817 @@
+{
+  "scope": "full R six videos; E three; matched historical S/Q, system runtime binary UNKNOWN",
+  "offline_only": true,
+  "playback_fps_not_device_fps": 10,
+  "layout": "RGB | GT | E / S | Q | R",
+  "object_id": 1,
+  "evaluation": "native FP32 logits -> bilinear align_corners=False to original GT size -> >0; GT==1; presentation overlay only",
+  "color": "mask RGB(255,64,64) opacity .45; one-pixel yellow inner contour; no smoothing",
+  "alignment": {
+    "frames_checked": 418,
+    "index_file": "visualization-alignment.json",
+    "index_sha256": "9a0b49f95aaf084e15b579fc4a6d1571b4b47bddd586d9c02c9991963d8ea9fa",
+    "per_frame_rgb_gt_and_native_logit_hashes": true,
+    "mask_shape_and_pixels_checked": true,
+    "RGB_GT_match_frozen_RCR07": true
+  },
+  "ffmpeg_sha256": "2ce797a0f88d7f067180338fb227f7b1928ea727bd9a4d7a1d022f7c52af71a3",
+  "outputs": [
+    {
+      "file": "dog.mp4",
+      "sha256": "24b64bed2e816aa4a1b99053d0d5a076ad0dc5049dcc50554b8b5e5a9b53f7b0",
+      "bytes": 7684755,
+      "video": "dog",
+      "frame_count": 60,
+      "resolution": [
+        1920,
+        900
+      ],
+      "fps": 10,
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "full_decode_passed": true,
+      "coverage": {
+        "S": {
+          "frames": 60,
+          "job": "quality_dog_A",
+          "label": "RCR04 historical; matched",
+          "provenance": "fixed RCR04 graph/input/host plus exact current dog prefix; runtime binary hash UNKNOWN"
+        },
+        "Q": {
+          "frames": 60,
+          "job": "quality_dog_B",
+          "label": "RCR04 historical; matched",
+          "provenance": "fixed RCR04 graph/input/host plus exact current dog prefix; runtime binary hash UNKNOWN"
+        },
+        "R": {
+          "frames": 60,
+          "job": "quality_dog_R",
+          "label": "native RCR08",
+          "provenance": "this task full causal native execution"
+        },
+        "E": {
+          "frames": 60,
+          "job": "quality_dog_E",
+          "label": "native RCR08",
+          "provenance": "this task full causal native execution"
+        }
+      }
+    },
+    {
+      "file": "drift-straight.mp4",
+      "sha256": "16cc7a8800740b578460e5fe7fb413a61a10a5d682e9eae0180e926ac3357486",
+      "bytes": 3845462,
+      "video": "drift-straight",
+      "frame_count": 50,
+      "resolution": [
+        1920,
+        900
+      ],
+      "fps": 10,
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "full_decode_passed": true,
+      "coverage": {
+        "S": {
+          "frames": 50,
+          "job": "quality_drift-straight_A",
+          "label": "RCR04 historical; matched",
+          "provenance": "fixed RCR04 graph/input/host plus exact current dog prefix; runtime binary hash UNKNOWN"
+        },
+        "Q": {
+          "frames": 50,
+          "job": "quality_drift-straight_B",
+          "label": "RCR04 historical; matched",
+          "provenance": "fixed RCR04 graph/input/host plus exact current dog prefix; runtime binary hash UNKNOWN"
+        },
+        "R": {
+          "frames": 50,
+          "job": "quality_drift-straight_R",
+          "label": "native RCR08",
+          "provenance": "this task full causal native execution"
+        },
+        "E": {
+          "frames": 0,
+          "label": "DEFERRED",
+          "missing": "DEFERRED",
+          "job": null
+        }
+      }
+    },
+    {
+      "file": "soapbox.mp4",
+      "sha256": "db7b64a2450ca0d627103fd58ff9576082eb5eb50229d42dd949f20c488e363d",
+      "bytes": 7755230,
+      "video": "soapbox",
+      "frame_count": 99,
+      "resolution": [
+        1920,
+        900
+      ],
+      "fps": 10,
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "full_decode_passed": true,
+      "coverage": {
+        "S": {
+          "frames": 99,
+          "job": "quality_soapbox_A_resume1",
+          "label": "RCR04 historical; matched",
+          "provenance": "fixed RCR04 graph/input/host plus exact current dog prefix; runtime binary hash UNKNOWN"
+        },
+        "Q": {
+          "frames": 99,
+          "job": "quality_soapbox_B",
+          "label": "RCR04 historical; matched",
+          "provenance": "fixed RCR04 graph/input/host plus exact current dog prefix; runtime binary hash UNKNOWN"
+        },
+        "R": {
+          "frames": 99,
+          "job": "quality_soapbox_R",
+          "label": "native RCR08",
+          "provenance": "this task full causal native execution"
+        },
+        "E": {
+          "frames": 99,
+          "job": "quality_soapbox_E",
+          "label": "native RCR08",
+          "provenance": "this task full causal native execution"
+        }
+      }
+    },
+    {
+      "file": "bike-packing.mp4",
+      "sha256": "c81f19bb0924b369c37ca895bcca3fac23e8e4aa70fc56c1a7fa39c3c26d3198",
+      "bytes": 4201822,
+      "video": "bike-packing",
+      "frame_count": 69,
+      "resolution": [
+        1920,
+        900
+      ],
+      "fps": 10,
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "full_decode_passed": true,
+      "coverage": {
+        "S": {
+          "frames": 69,
+          "job": "quality_bike-packing_A",
+          "label": "RCR04 historical; matched",
+          "provenance": "fixed RCR04 graph/input/host plus exact current dog prefix; runtime binary hash UNKNOWN"
+        },
+        "Q": {
+          "frames": 69,
+          "job": "quality_bike-packing_B",
+          "label": "RCR04 historical; matched",
+          "provenance": "fixed RCR04 graph/input/host plus exact current dog prefix; runtime binary hash UNKNOWN"
+        },
+        "R": {
+          "frames": 69,
+          "job": "quality_bike-packing_R_resume1",
+          "label": "native RCR08",
+          "provenance": "this task full causal native execution"
+        },
+        "E": {
+          "frames": 0,
+          "label": "DEFERRED",
+          "missing": "DEFERRED",
+          "job": null
+        }
+      }
+    },
+    {
+      "file": "kite-surf.mp4",
+      "sha256": "b59700176f0857056f8bc596b6662ac8de1cb2151163f0ddeb7f979a555106e7",
+      "bytes": 5630966,
+      "video": "kite-surf",
+      "frame_count": 50,
+      "resolution": [
+        1920,
+        900
+      ],
+      "fps": 10,
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "full_decode_passed": true,
+      "coverage": {
+        "S": {
+          "frames": 50,
+          "job": "quality_kite-surf_A",
+          "label": "RCR04 historical; matched",
+          "provenance": "fixed RCR04 graph/input/host plus exact current dog prefix; runtime binary hash UNKNOWN"
+        },
+        "Q": {
+          "frames": 50,
+          "job": "quality_kite-surf_B",
+          "label": "RCR04 historical; matched",
+          "provenance": "fixed RCR04 graph/input/host plus exact current dog prefix; runtime binary hash UNKNOWN"
+        },
+        "R": {
+          "frames": 50,
+          "job": "quality_kite-surf_R",
+          "label": "native RCR08",
+          "provenance": "this task full causal native execution"
+        },
+        "E": {
+          "frames": 50,
+          "job": "quality_kite-surf_E",
+          "label": "native RCR08",
+          "provenance": "this task full causal native execution"
+        }
+      }
+    },
+    {
+      "file": "goat.mp4",
+      "sha256": "616a8d71b39518565f595412228276b76c62612acae73c833c18c658f51c9bc3",
+      "bytes": 6870791,
+      "video": "goat",
+      "frame_count": 90,
+      "resolution": [
+        1920,
+        900
+      ],
+      "fps": 10,
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "full_decode_passed": true,
+      "coverage": {
+        "S": {
+          "frames": 90,
+          "job": "quality_goat_A",
+          "label": "RCR04 historical; matched",
+          "provenance": "fixed RCR04 graph/input/host plus exact current dog prefix; runtime binary hash UNKNOWN"
+        },
+        "Q": {
+          "frames": 90,
+          "job": "quality_goat_B",
+          "label": "RCR04 historical; matched",
+          "provenance": "fixed RCR04 graph/input/host plus exact current dog prefix; runtime binary hash UNKNOWN"
+        },
+        "R": {
+          "frames": 90,
+          "job": "quality_goat_R",
+          "label": "native RCR08",
+          "provenance": "this task full causal native execution"
+        },
+        "E": {
+          "frames": 0,
+          "label": "DEFERRED",
+          "missing": "DEFERRED",
+          "job": null
+        }
+      }
+    },
+    {
+      "file": "RCR08_native_comparison.mp4",
+      "sha256": "bc17c2105950455df11d93be3634380383527a0db8d471b3005987ae016e35e8",
+      "bytes": 35984998,
+      "video": "concatenated; explicit BEGIN/END labels, video names/frame IDs always visible",
+      "segments": [
+        {
+          "video": "dog",
+          "output_start_frame": 0,
+          "frames": 60,
+          "source_frames": [
+            0,
+            59
+          ],
+          "start_seconds": 0.0
+        },
+        {
+          "video": "drift-straight",
+          "output_start_frame": 60,
+          "frames": 50,
+          "source_frames": [
+            0,
+            49
+          ],
+          "start_seconds": 6.0
+        },
+        {
+          "video": "soapbox",
+          "output_start_frame": 110,
+          "frames": 99,
+          "source_frames": [
+            0,
+            98
+          ],
+          "start_seconds": 11.0
+        },
+        {
+          "video": "bike-packing",
+          "output_start_frame": 209,
+          "frames": 69,
+          "source_frames": [
+            0,
+            68
+          ],
+          "start_seconds": 20.9
+        },
+        {
+          "video": "kite-surf",
+          "output_start_frame": 278,
+          "frames": 50,
+          "source_frames": [
+            0,
+            49
+          ],
+          "start_seconds": 27.8
+        },
+        {
+          "video": "goat",
+          "output_start_frame": 328,
+          "frames": 90,
+          "source_frames": [
+            0,
+            89
+          ],
+          "start_seconds": 32.8
+        }
+      ],
+      "frame_count": 418,
+      "resolution": [
+        1920,
+        900
+      ],
+      "fps": 10,
+      "codec": "H.264",
+      "pixel_format": "yuv420p",
+      "full_decode_passed": true
+    },
+    {
+      "file": "RCR08_keyframes.png",
+      "sha256": "b84205a4b32f45844429b7299ea8682bb16ab2360f4ab2f783f6a19c0eeeecd3",
+      "bytes": 5418580,
+      "resolution": [
+        1920,
+        4900
+      ],
+      "kind": "PNG contact sheet",
+      "selections": [
+        {
+          "video": "dog",
+          "frame": 7,
+          "reasons": [
+            "fixed intervention F7"
+          ]
+        },
+        {
+          "video": "dog",
+          "frame": 10,
+          "reasons": [
+            "S active J&F closest to median; earliest tie; ordinary frame"
+          ]
+        },
+        {
+          "video": "dog",
+          "frame": 14,
+          "reasons": [
+            "R worst active delta vs S",
+            "Q worst active delta vs S"
+          ]
+        },
+        {
+          "video": "dog",
+          "frame": 46,
+          "reasons": [
+            "S minimum active-frame absolute J&F",
+            "Q minimum active-frame absolute J&F",
+            "E minimum active-frame absolute J&F"
+          ]
+        },
+        {
+          "video": "dog",
+          "frame": 48,
+          "reasons": [
+            "R minimum active-frame absolute J&F",
+            "R worst active delta vs Q"
+          ]
+        },
+        {
+          "video": "dog",
+          "frame": 52,
+          "reasons": [
+            "S worst active delta vs E"
+          ]
+        },
+        {
+          "video": "soapbox",
+          "frame": 7,
+          "reasons": [
+            "fixed intervention F7",
+            "S worst active delta vs E"
+          ]
+        },
+        {
+          "video": "soapbox",
+          "frame": 9,
+          "reasons": [
+            "S minimum active-frame absolute J&F"
+          ]
+        },
+        {
+          "video": "soapbox",
+          "frame": 18,
+          "reasons": [
+            "Q minimum active-frame absolute J&F"
+          ]
+        },
+        {
+          "video": "soapbox",
+          "frame": 25,
+          "reasons": [
+            "R minimum active-frame absolute J&F"
+          ]
+        },
+        {
+          "video": "soapbox",
+          "frame": 26,
+          "reasons": [
+            "E minimum active-frame absolute J&F",
+            "R worst active delta vs Q"
+          ]
+        },
+        {
+          "video": "soapbox",
+          "frame": 29,
+          "reasons": [
+            "R worst active delta vs S"
+          ]
+        },
+        {
+          "video": "soapbox",
+          "frame": 38,
+          "reasons": [
+            "Q worst active delta vs S"
+          ]
+        },
+        {
+          "video": "soapbox",
+          "frame": 79,
+          "reasons": [
+            "S active J&F closest to median; earliest tie; ordinary frame"
+          ]
+        },
+        {
+          "video": "kite-surf",
+          "frame": 7,
+          "reasons": [
+            "fixed intervention F7"
+          ]
+        },
+        {
+          "video": "kite-surf",
+          "frame": 12,
+          "reasons": [
+            "Q minimum active-frame absolute J&F",
+            "S worst active delta vs E"
+          ]
+        },
+        {
+          "video": "kite-surf",
+          "frame": 19,
+          "reasons": [
+            "S minimum active-frame absolute J&F",
+            "R minimum active-frame absolute J&F",
+            "E minimum active-frame absolute J&F"
+          ]
+        },
+        {
+          "video": "kite-surf",
+          "frame": 20,
+          "reasons": [
+            "S active J&F closest to median; earliest tie; ordinary frame"
+          ]
+        },
+        {
+          "video": "kite-surf",
+          "frame": 45,
+          "reasons": [
+            "R worst active delta vs Q"
+          ]
+        },
+        {
+          "video": "kite-surf",
+          "frame": 49,
+          "reasons": [
+            "R worst active delta vs S",
+            "Q worst active delta vs S"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "keyframe_dog_F007.png",
+      "sha256": "096803950ea51c96f358313aa99f15c337c2b51288a3f094fc0578e7718e3a29",
+      "bytes": 887016,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "dog",
+      "frame": 7,
+      "reasons": [
+        "fixed intervention F7"
+      ]
+    },
+    {
+      "file": "keyframe_dog_F010.png",
+      "sha256": "71f7e7c077b2a7aa70c7a11ce2653beedee307fed142986d4999dd561685b54f",
+      "bytes": 910965,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "dog",
+      "frame": 10,
+      "reasons": [
+        "S active J&F closest to median; earliest tie; ordinary frame"
+      ]
+    },
+    {
+      "file": "keyframe_dog_F014.png",
+      "sha256": "91c47da25ae2244b6f347246c6cdb163795fda4d9cbd14d770bd54d35a3d94af",
+      "bytes": 799807,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "dog",
+      "frame": 14,
+      "reasons": [
+        "R worst active delta vs S",
+        "Q worst active delta vs S"
+      ]
+    },
+    {
+      "file": "keyframe_dog_F046.png",
+      "sha256": "5cca822da7ce43be01c57b3891075aa028b91b834e46debe4cab4a42ce43b8a1",
+      "bytes": 665326,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "dog",
+      "frame": 46,
+      "reasons": [
+        "S minimum active-frame absolute J&F",
+        "Q minimum active-frame absolute J&F",
+        "E minimum active-frame absolute J&F"
+      ]
+    },
+    {
+      "file": "keyframe_dog_F048.png",
+      "sha256": "ae91047c0b5c2008dff96b6595d541f982555aa791ccd6c38d7ac2c5e80c1e5c",
+      "bytes": 714875,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "dog",
+      "frame": 48,
+      "reasons": [
+        "R minimum active-frame absolute J&F",
+        "R worst active delta vs Q"
+      ]
+    },
+    {
+      "file": "keyframe_dog_F052.png",
+      "sha256": "efb0095f166917069bf6683a7593f91b5e50706316a733fb2d6f417e37aa2e72",
+      "bytes": 889887,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "dog",
+      "frame": 52,
+      "reasons": [
+        "S worst active delta vs E"
+      ]
+    },
+    {
+      "file": "keyframe_soapbox_F007.png",
+      "sha256": "2ec36891399690377e38296d0fee0b9f2795d4a7e3dbf9d63369003911ede116",
+      "bytes": 797136,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "soapbox",
+      "frame": 7,
+      "reasons": [
+        "fixed intervention F7",
+        "S worst active delta vs E"
+      ]
+    },
+    {
+      "file": "keyframe_soapbox_F009.png",
+      "sha256": "e99a679af410663c3982badcff9e7317d5704b430a2a0987bd4a4318962f146a",
+      "bytes": 804644,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "soapbox",
+      "frame": 9,
+      "reasons": [
+        "S minimum active-frame absolute J&F"
+      ]
+    },
+    {
+      "file": "keyframe_soapbox_F018.png",
+      "sha256": "4eb96139fbd18f9ca377eba593a2ae4c55784d87518f7a43b76e80c3bb426a00",
+      "bytes": 816339,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "soapbox",
+      "frame": 18,
+      "reasons": [
+        "Q minimum active-frame absolute J&F"
+      ]
+    },
+    {
+      "file": "keyframe_soapbox_F025.png",
+      "sha256": "0b3bf532825268e73c6c84fcb0feefb59d7a65ab299f272bbaf9db42c7298452",
+      "bytes": 804149,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "soapbox",
+      "frame": 25,
+      "reasons": [
+        "R minimum active-frame absolute J&F"
+      ]
+    },
+    {
+      "file": "keyframe_soapbox_F026.png",
+      "sha256": "716472bbd91ac7d6e4354de9d0f9d281f62b912bdf3e4919fbd5c497aa6db799",
+      "bytes": 799908,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "soapbox",
+      "frame": 26,
+      "reasons": [
+        "E minimum active-frame absolute J&F",
+        "R worst active delta vs Q"
+      ]
+    },
+    {
+      "file": "keyframe_soapbox_F029.png",
+      "sha256": "ff1e69862acfc0d7afb57faa1bfec297fdbc3cb54ff26753cd21e682ba759c95",
+      "bytes": 806126,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "soapbox",
+      "frame": 29,
+      "reasons": [
+        "R worst active delta vs S"
+      ]
+    },
+    {
+      "file": "keyframe_soapbox_F038.png",
+      "sha256": "7874ab8eeea00aae19a23148fff40f5dc42e33b92a5198f4146c2e663021e425",
+      "bytes": 840094,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "soapbox",
+      "frame": 38,
+      "reasons": [
+        "Q worst active delta vs S"
+      ]
+    },
+    {
+      "file": "keyframe_soapbox_F079.png",
+      "sha256": "5571107e48b66efd9b735286e48043d115c1d1f8c1aaef9bca27f4b21fe51d5f",
+      "bytes": 786438,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "soapbox",
+      "frame": 79,
+      "reasons": [
+        "S active J&F closest to median; earliest tie; ordinary frame"
+      ]
+    },
+    {
+      "file": "keyframe_kite-surf_F007.png",
+      "sha256": "928ac15aaca0e027654216a2f2da3baa98301acbedee7fd8d0960109e167550a",
+      "bytes": 694351,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "kite-surf",
+      "frame": 7,
+      "reasons": [
+        "fixed intervention F7"
+      ]
+    },
+    {
+      "file": "keyframe_kite-surf_F012.png",
+      "sha256": "5d08c643baf2cefe0156ab6bd0ed26320734cf5d993e6008b96be3b8b0c2f2b7",
+      "bytes": 682028,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "kite-surf",
+      "frame": 12,
+      "reasons": [
+        "Q minimum active-frame absolute J&F",
+        "S worst active delta vs E"
+      ]
+    },
+    {
+      "file": "keyframe_kite-surf_F019.png",
+      "sha256": "c26c81b0904c4521315224e2ada64f203717bb89d254c9d06e80ce7ae23c224f",
+      "bytes": 683807,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "kite-surf",
+      "frame": 19,
+      "reasons": [
+        "S minimum active-frame absolute J&F",
+        "R minimum active-frame absolute J&F",
+        "E minimum active-frame absolute J&F"
+      ]
+    },
+    {
+      "file": "keyframe_kite-surf_F020.png",
+      "sha256": "c64c028ad81081223dc66bec57fa4010261971949433c52b5d6c9f470c7a77c6",
+      "bytes": 683424,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "kite-surf",
+      "frame": 20,
+      "reasons": [
+        "S active J&F closest to median; earliest tie; ordinary frame"
+      ]
+    },
+    {
+      "file": "keyframe_kite-surf_F045.png",
+      "sha256": "911b87c6084256115d950692c4880152dd0414aed350160e310b25c3d255d3fa",
+      "bytes": 696861,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "kite-surf",
+      "frame": 45,
+      "reasons": [
+        "R worst active delta vs Q"
+      ]
+    },
+    {
+      "file": "keyframe_kite-surf_F049.png",
+      "sha256": "8094b33a5b808eeb9870e74de21ff8393581bf6308c45988039e8cfc82386f59",
+      "bytes": 679282,
+      "resolution": [
+        1920,
+        900
+      ],
+      "kind": "PNG full-size six-panel keyframe",
+      "video": "kite-surf",
+      "frame": 49,
+      "reasons": [
+        "R worst active delta vs S",
+        "Q worst active delta vs S"
+      ]
+    }
+  ],
+  "source_plan_sha256": "495c24b5f42d36ec63be1c7d0b4f6f16d0aa20fbbb661c23b29f7f8e03af7e9c",
+  "private_media_not_uploaded": true
+}

@@ -1,0 +1,130 @@
+{
+  "passed": true,
+  "items": [
+    {
+      "video": "dog",
+      "arm": "S",
+      "job": "quality_dog_A",
+      "frames": 60,
+      "status": "recovered original native predictions",
+      "mask_cache_sha256": "fdb47c6d8c6bc7bd33d3b0e747e3b4a27a37c9a384442278a6216c91b62515aa",
+      "source_csv_sha256": "0026beee0a868410e2b652b5443f9a881ea79f81d3e13f4a4cb53606c727e896",
+      "source_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73"
+    },
+    {
+      "video": "dog",
+      "arm": "Q",
+      "job": "quality_dog_B",
+      "frames": 60,
+      "status": "recovered original native predictions",
+      "mask_cache_sha256": "6fd1ae535dc6f0d897ea979b9ae63982109427d6cf19046536ba4e0942108de2",
+      "source_csv_sha256": "0026beee0a868410e2b652b5443f9a881ea79f81d3e13f4a4cb53606c727e896",
+      "source_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73"
+    },
+    {
+      "video": "drift-straight",
+      "arm": "S",
+      "job": "quality_drift-straight_A",
+      "frames": 50,
+      "status": "recovered original native predictions",
+      "mask_cache_sha256": "d86ed9353c45bbe4e4dbc7d5e4052afd3da8fcf54e1e8c05be93b5e8ef32f3b8",
+      "source_csv_sha256": "a0f581ea7076252e44b128b86eb72205f78e4a3602f525a976c727600b7798a5",
+      "source_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73"
+    },
+    {
+      "video": "drift-straight",
+      "arm": "Q",
+      "job": "quality_drift-straight_B",
+      "frames": 50,
+      "status": "recovered original native predictions",
+      "mask_cache_sha256": "656b69d76f716b9db965466dc7366d90608349cebd74e361a646f8234f76d48d",
+      "source_csv_sha256": "a0f581ea7076252e44b128b86eb72205f78e4a3602f525a976c727600b7798a5",
+      "source_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73"
+    },
+    {
+      "video": "soapbox",
+      "arm": "S",
+      "job": "quality_soapbox_A_resume1",
+      "frames": 99,
+      "status": "recovered original native predictions",
+      "mask_cache_sha256": "879e39219ae36f694a0b5ffa893c8b6f47dcd48c322440157d7df3bf36ff33c2",
+      "source_csv_sha256": "1cadf9dc6d45f6a992cd04e627dc15f364f6bea1a6363569dd0df493bc2d3f42",
+      "source_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73"
+    },
+    {
+      "video": "soapbox",
+      "arm": "Q",
+      "job": "quality_soapbox_B",
+      "frames": 99,
+      "status": "recovered original native predictions",
+      "mask_cache_sha256": "a1c163dcd52edadf02463c6ae8659b87a5620bebf19a5b93bb8010c9f546c48c",
+      "source_csv_sha256": "1cadf9dc6d45f6a992cd04e627dc15f364f6bea1a6363569dd0df493bc2d3f42",
+      "source_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73"
+    },
+    {
+      "video": "bike-packing",
+      "arm": "S",
+      "job": "quality_bike-packing_A",
+      "frames": 69,
+      "status": "recovered original native predictions",
+      "mask_cache_sha256": "50adeb8e26406559c63acb347b25834777fc12df4ada93614c9658950f2d1c0a",
+      "source_csv_sha256": "9eaaf6bad38b23dbd1f3c8f11d30fd7f820cfea040bd6a23c063dd5dfd3b7adc",
+      "source_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73"
+    },
+    {
+      "video": "bike-packing",
+      "arm": "Q",
+      "job": "quality_bike-packing_B",
+      "frames": 69,
+      "status": "recovered original native predictions",
+      "mask_cache_sha256": "1dc7817f2033e27567ff654db17e771f9dbc6f456b9529eb271731499babfdf3",
+      "source_csv_sha256": "9eaaf6bad38b23dbd1f3c8f11d30fd7f820cfea040bd6a23c063dd5dfd3b7adc",
+      "source_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73"
+    },
+    {
+      "video": "kite-surf",
+      "arm": "S",
+      "job": "quality_kite-surf_A",
+      "frames": 50,
+      "status": "recovered original native predictions",
+      "mask_cache_sha256": "22c01cf9cca53f7e42c982063fa8959e1980fcd7f032512caf223b9b8b2e7a1c",
+      "source_csv_sha256": "e0ec203479b3f4f89c9e094fff4e3bb2ee5a683cde57b453514f9b95ae11c5cf",
+      "source_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73"
+    },
+    {
+      "video": "kite-surf",
+      "arm": "Q",
+      "job": "quality_kite-surf_B",
+      "frames": 50,
+      "status": "recovered original native predictions",
+      "mask_cache_sha256": "3f037adf6c8cc941185948002d35250e5bb2a6fd901b81e44f597233da64d7a2",
+      "source_csv_sha256": "e0ec203479b3f4f89c9e094fff4e3bb2ee5a683cde57b453514f9b95ae11c5cf",
+      "source_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73"
+    },
+    {
+      "video": "goat",
+      "arm": "S",
+      "job": "quality_goat_A",
+      "frames": 90,
+      "status": "recovered original native predictions",
+      "mask_cache_sha256": "33440a4fa9d20ab62b5843fc571acb407555d19db47291d952e99375394cab39",
+      "source_csv_sha256": "d34e006f90bdde322832c0ee002df5b01ea479258168a39f3cd16e146ce919b1",
+      "source_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73"
+    },
+    {
+      "video": "goat",
+      "arm": "Q",
+      "job": "quality_goat_B",
+      "frames": 90,
+      "status": "recovered original native predictions",
+      "mask_cache_sha256": "5b3e8dfa3ec699649b1729d6313b7cedfb1d55bad28bfedc0f58a494161ec3a7",
+      "source_csv_sha256": "d34e006f90bdde322832c0ee002df5b01ea479258168a39f3cd16e146ce919b1",
+      "source_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73"
+    }
+  ],
+  "frames_total": 836,
+  "new_inference_runs": 0,
+  "old_metrics_recomputed": false,
+  "strict_current_runtime_reuse_requires_formal_prefix_check": true,
+  "mask_cache_scope": "private derived booleans; not published"
+}

@@ -1,0 +1,912 @@
+{
+  "S07": {
+    "S": {
+      "bytes": 74717776,
+      "sha256": "bfdc6fd13b43c2faa6c2d1982d2fc70cf6fdb6bedb9a049befcbdffe1cd9e9ea",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "Q": {
+      "bytes": 57449880,
+      "sha256": "bbc33a3e452ed7cdc7a395655e43d666ca055ec32164d18277d5facc228197f1",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "R": {
+      "bytes": 57439032,
+      "sha256": "e8e8312ca72337fab0a32692d4d0355bca5e07bc1395908c66106d334a907c1d",
+      "onnx_sha256": "ce429e030980bf3df8f3fadc2cf18a601714c956bb1d2b7f26ed21f53ad0e493",
+      "onnx_bytes": 57443047,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "e8e8312ca72337fab0a32692d4d0355bca5e07bc1395908c66106d334a907c1d",
+        "ms_bytes": 57439032
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "layer": 0,
+          "max_abs": 2.086162567138672e-07,
+          "passed": true
+        },
+        {
+          "layer": 1,
+          "max_abs": 3.5762786865234375e-07,
+          "passed": true
+        },
+        {
+          "layer": 2,
+          "max_abs": 1.3113021850585938e-06,
+          "passed": true
+        },
+        {
+          "layer": 3,
+          "max_abs": 1.0728836059570312e-06,
+          "passed": true
+        }
+      ]
+    },
+    "E": {
+      "bytes": 57371336,
+      "sha256": "893ff132ecbc95548be4a6ff19be3b3c2ef1f454d444c89232e6956fae7113fc",
+      "onnx_sha256": "6b529e981c75fd1242317785245a9f7d6687b1fbaf22f96eaf5b18f93d7e7d59",
+      "onnx_bytes": 57370348,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "893ff132ecbc95548be4a6ff19be3b3c2ef1f454d444c89232e6956fae7113fc",
+        "ms_bytes": 57371336
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "kind": "original_C0_complete_MA",
+          "max_abs": 0.0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 1,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 2,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 3,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "S08": {
+    "S": {
+      "bytes": 74717776,
+      "sha256": "5da76a0a1a7f3f4f4e76326b896a9261f27911b57974b9c093e634e4c75220e1",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "Q": {
+      "bytes": 57449880,
+      "sha256": "c18f21517c90684909ab688106d829b0f27e1ae724815af7e6345b05cb394917",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "R": {
+      "bytes": 57439032,
+      "sha256": "4e9672651361c53e34344596927714702e2b53af3348c7f3192d9fd18a73f022",
+      "onnx_sha256": "922d69daaa43bce4620e0e6cb99398c3b0a3c18c2190cb5b54fba38c63145f72",
+      "onnx_bytes": 57443047,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "4e9672651361c53e34344596927714702e2b53af3348c7f3192d9fd18a73f022",
+        "ms_bytes": 57439032
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "layer": 0,
+          "max_abs": 1.1920928955078125e-07,
+          "passed": true
+        },
+        {
+          "layer": 1,
+          "max_abs": 4.172325134277344e-07,
+          "passed": true
+        },
+        {
+          "layer": 2,
+          "max_abs": 1.6689300537109375e-06,
+          "passed": true
+        },
+        {
+          "layer": 3,
+          "max_abs": 1.430511474609375e-06,
+          "passed": true
+        }
+      ]
+    },
+    "E": {
+      "bytes": 57371336,
+      "sha256": "66857cc0534086d347b758ca3b41fdcd0d95b7675b03d547ef4a5dddb62b4e7d",
+      "onnx_sha256": "81eb9a3b3bf9336aa28bd17735f510e975c815a13ae2e91ed1f990bcc5cffcf6",
+      "onnx_bytes": 57370348,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "66857cc0534086d347b758ca3b41fdcd0d95b7675b03d547ef4a5dddb62b4e7d",
+        "ms_bytes": 57371336
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "kind": "original_C0_complete_MA",
+          "max_abs": 0.0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 1,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 2,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 3,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "S09": {
+    "S": {
+      "bytes": 74717776,
+      "sha256": "52176fbfda8adc558f0d5f92ac752b295156a7dde8569e4f9d72dee9e02ac4d6",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "Q": {
+      "bytes": 57449880,
+      "sha256": "31c543830cf163d64bdaaf1f14f7e23d7e5adf51f2a2b7514273dd7933ab2830",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "R": {
+      "bytes": 57439032,
+      "sha256": "5fedac06c61bae481e248c9d672f4d723d666a3585e05a2a5c94c2fb4b68fd90",
+      "onnx_sha256": "13ff3b96fd5457b642ad93884e309611ccab8cc2fa73c57624115e288edafd0d",
+      "onnx_bytes": 57443047,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "5fedac06c61bae481e248c9d672f4d723d666a3585e05a2a5c94c2fb4b68fd90",
+        "ms_bytes": 57439032
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "layer": 0,
+          "max_abs": 1.1920928955078125e-07,
+          "passed": true
+        },
+        {
+          "layer": 1,
+          "max_abs": 4.76837158203125e-07,
+          "passed": true
+        },
+        {
+          "layer": 2,
+          "max_abs": 1.1920928955078125e-06,
+          "passed": true
+        },
+        {
+          "layer": 3,
+          "max_abs": 1.1920928955078125e-06,
+          "passed": true
+        }
+      ]
+    },
+    "E": {
+      "bytes": 57371336,
+      "sha256": "2e235cd6c9381b254238e1fad9c5cc9f1e96890d5abec8a606f8d373c659ad05",
+      "onnx_sha256": "c53306c5730b879b6ff71c6f7b254a9112cca25a93e63efd2758bca70a5ac2c4",
+      "onnx_bytes": 57370348,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "2e235cd6c9381b254238e1fad9c5cc9f1e96890d5abec8a606f8d373c659ad05",
+        "ms_bytes": 57371336
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "kind": "original_C0_complete_MA",
+          "max_abs": 0.0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 1,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 2,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 3,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "S10": {
+    "S": {
+      "bytes": 74717776,
+      "sha256": "4c62bec2a15cca6b9f44bff46f1f880cd37e5bcd7d0162e5c697e7a1ee9fbd6c",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "Q": {
+      "bytes": 57449880,
+      "sha256": "24dca3a90e5285d8c6d7a7ec662a88ace5d3731551752b05a860c4e5c954b04d",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "R": {
+      "bytes": 57439032,
+      "sha256": "5dd4cfc14100f636c5b2f2a2de6a14631bd2441adb62de0d8b787d3e04d10ff6",
+      "onnx_sha256": "e81816bf068bab798143eab3e7ba2285fb33c221db4538b45a83da295038bca5",
+      "onnx_bytes": 57443047,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "5dd4cfc14100f636c5b2f2a2de6a14631bd2441adb62de0d8b787d3e04d10ff6",
+        "ms_bytes": 57439032
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "layer": 0,
+          "max_abs": 1.7881393432617188e-07,
+          "passed": true
+        },
+        {
+          "layer": 1,
+          "max_abs": 4.76837158203125e-07,
+          "passed": true
+        },
+        {
+          "layer": 2,
+          "max_abs": 1.9669532775878906e-06,
+          "passed": true
+        },
+        {
+          "layer": 3,
+          "max_abs": 1.0728836059570312e-06,
+          "passed": true
+        }
+      ]
+    },
+    "E": {
+      "bytes": 57371336,
+      "sha256": "6a48c421a560d0bdcd046361cc7bacb1069532a8bd832f2cba91fa46f216a8b1",
+      "onnx_sha256": "897c4a371e7dc66ec51d9560539b888983f5a4586b4b64577387df7f77b09737",
+      "onnx_bytes": 57370348,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "6a48c421a560d0bdcd046361cc7bacb1069532a8bd832f2cba91fa46f216a8b1",
+        "ms_bytes": 57371336
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "kind": "original_C0_complete_MA",
+          "max_abs": 0.0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 1,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 2,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 3,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "S11": {
+    "S": {
+      "bytes": 74717776,
+      "sha256": "43f801949f447204d04fbe44119c0529ae1b67f039e16c57e3c6b11e8a348404",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "Q": {
+      "bytes": 57449880,
+      "sha256": "79908b8840860d87ad8d6ffb395cc2cbdce85e59cc264e05c57057db07626ec9",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "R": {
+      "bytes": 57439032,
+      "sha256": "659a2bfce885d7e70a2480fddeb2e88bf4522e936eafa9f809ef2e2ec57d0fc8",
+      "onnx_sha256": "f79285804f7190055cd3780fe9fbc538b3119fe31cdf062eda60871071270a8a",
+      "onnx_bytes": 57443047,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "659a2bfce885d7e70a2480fddeb2e88bf4522e936eafa9f809ef2e2ec57d0fc8",
+        "ms_bytes": 57439032
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "layer": 0,
+          "max_abs": 1.1920928955078125e-07,
+          "passed": true
+        },
+        {
+          "layer": 1,
+          "max_abs": 4.76837158203125e-07,
+          "passed": true
+        },
+        {
+          "layer": 2,
+          "max_abs": 1.7881393432617188e-06,
+          "passed": true
+        },
+        {
+          "layer": 3,
+          "max_abs": 9.5367431640625e-07,
+          "passed": true
+        }
+      ]
+    },
+    "E": {
+      "bytes": 57371336,
+      "sha256": "6acbc31c86b011349d84b8559be74a224cd4f443bf8a1a0ebf137f89cabb563e",
+      "onnx_sha256": "fab81372054c443142f839c0d268c723e160e77842bdd01d5b496a9e167a01ee",
+      "onnx_bytes": 57370348,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "6acbc31c86b011349d84b8559be74a224cd4f443bf8a1a0ebf137f89cabb563e",
+        "ms_bytes": 57371336
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "kind": "original_C0_complete_MA",
+          "max_abs": 0.0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 1,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 2,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 3,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "S12": {
+    "S": {
+      "bytes": 74717776,
+      "sha256": "8ccc210e846a5be5f4b2cf8e9b842163a95eb1c5e7c011dae87065fe3441c9c2",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "Q": {
+      "bytes": 57449880,
+      "sha256": "666bdfb7c1f9a137b40389d0b972b771199d07768d8a73bd599dd359d09b7f2f",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "R": {
+      "bytes": 57439032,
+      "sha256": "ec907e74d748b8e1b741c31dc69b49ff0e0f06416c3dd9ee5d6cb2a86aefb4ac",
+      "onnx_sha256": "b81b74f1dd0fb4d9d6ee1d5fe954332b39917d6c5754bdd36aba99a6c6ec8eff",
+      "onnx_bytes": 57443047,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "ec907e74d748b8e1b741c31dc69b49ff0e0f06416c3dd9ee5d6cb2a86aefb4ac",
+        "ms_bytes": 57439032
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "layer": 0,
+          "max_abs": 1.4901161193847656e-07,
+          "passed": true
+        },
+        {
+          "layer": 1,
+          "max_abs": 3.5762786865234375e-07,
+          "passed": true
+        },
+        {
+          "layer": 2,
+          "max_abs": 2.86102294921875e-06,
+          "passed": true
+        },
+        {
+          "layer": 3,
+          "max_abs": 1.1920928955078125e-06,
+          "passed": true
+        }
+      ]
+    },
+    "E": {
+      "bytes": 57371336,
+      "sha256": "8b6eee5d92700455b6f6713f95ae9a0963ac31aeac52e90af1586a44104c6e8e",
+      "onnx_sha256": "36b31931e3db453129f82fa68cb2d2e40082fcdbdd1be91d1722dbdf149d4005",
+      "onnx_bytes": 57370348,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "8b6eee5d92700455b6f6713f95ae9a0963ac31aeac52e90af1586a44104c6e8e",
+        "ms_bytes": 57371336
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "kind": "original_C0_complete_MA",
+          "max_abs": 0.0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 1,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 2,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 3,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "S13": {
+    "S": {
+      "bytes": 74717776,
+      "sha256": "0879700172e23ac31351dbd4785faf35c917f31b9ed43016bd854be21b477d89",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "Q": {
+      "bytes": 57449880,
+      "sha256": "b7922fc31be22bb654fc2dd4c6f46d6073603613133e426846dd9722c9820eee",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "R": {
+      "bytes": 57439032,
+      "sha256": "38c472a5e55971270a6c080c5fcfc3f5bd9e1eece1d0fb3a6835fdb7eb444a5e",
+      "onnx_sha256": "28d499ad185c6a7d4606848678dd8ca74f7d71fd19c9102d50f3c6607f4eaaba",
+      "onnx_bytes": 57443047,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "38c472a5e55971270a6c080c5fcfc3f5bd9e1eece1d0fb3a6835fdb7eb444a5e",
+        "ms_bytes": 57439032
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "layer": 0,
+          "max_abs": 1.341104507446289e-07,
+          "passed": true
+        },
+        {
+          "layer": 1,
+          "max_abs": 3.5762786865234375e-07,
+          "passed": true
+        },
+        {
+          "layer": 2,
+          "max_abs": 9.5367431640625e-07,
+          "passed": true
+        },
+        {
+          "layer": 3,
+          "max_abs": 1.3113021850585938e-06,
+          "passed": true
+        }
+      ]
+    },
+    "E": {
+      "bytes": 57371336,
+      "sha256": "3b0979b146ee609256b0e3ff22e3322967bee27af41a1fe28400ec2ac78d4860",
+      "onnx_sha256": "81b42b6e97eee47422c8e20d74ee2c5df52275a6eeadc8b7c65fefe46bcb734b",
+      "onnx_bytes": 57370348,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "3b0979b146ee609256b0e3ff22e3322967bee27af41a1fe28400ec2ac78d4860",
+        "ms_bytes": 57371336
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "kind": "original_C0_complete_MA",
+          "max_abs": 0.0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 1,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 2,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 3,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "S14": {
+    "S": {
+      "bytes": 74717776,
+      "sha256": "4e0725e510171fb96431c094f2d8add1ab87de287265ca1bd5bf382aec53915b",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "Q": {
+      "bytes": 57449880,
+      "sha256": "b110534e2d183ffc5293995beff6d4adf3fc323c1e6813b2b22e10548ca4505e",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "R": {
+      "bytes": 57439032,
+      "sha256": "192ed210a1c40ec7fd1bb68b832f7894e7a4ee0acba9455dd4f530ea7a6cecb7",
+      "onnx_sha256": "2833f8d054568bdb4ab072c43e63bd42483d4b0c9d86e154bd16bdd9fa1b0f11",
+      "onnx_bytes": 57443047,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "192ed210a1c40ec7fd1bb68b832f7894e7a4ee0acba9455dd4f530ea7a6cecb7",
+        "ms_bytes": 57439032
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "layer": 0,
+          "max_abs": 1.1920928955078125e-07,
+          "passed": true
+        },
+        {
+          "layer": 1,
+          "max_abs": 4.172325134277344e-07,
+          "passed": true
+        },
+        {
+          "layer": 2,
+          "max_abs": 1.4901161193847656e-06,
+          "passed": true
+        },
+        {
+          "layer": 3,
+          "max_abs": 1.0728836059570312e-06,
+          "passed": true
+        }
+      ]
+    },
+    "E": {
+      "bytes": 57371336,
+      "sha256": "f26a560d0ebc705b4daeb47dec72717272702f6c742fd04bd829b3851f66af4d",
+      "onnx_sha256": "efa589a7f6ef4a0881d8f1644fbed726054b4d2a7d2e861ddb8aca0ccb7c819b",
+      "onnx_bytes": 57370348,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "f26a560d0ebc705b4daeb47dec72717272702f6c742fd04bd829b3851f66af4d",
+        "ms_bytes": 57371336
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "kind": "original_C0_complete_MA",
+          "max_abs": 0.0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 1,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 2,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 3,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "S15": {
+    "S": {
+      "bytes": 74717776,
+      "sha256": "1d1c9552bdad36d9d7e92ae8e26e69106dd524331db6ba75532ababa1cfbae17",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "Q": {
+      "bytes": 57449880,
+      "sha256": "77290c68909f1e0e80239132a8aeb25ea550b8448f519a496ed4f69b00e75588",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "R": {
+      "bytes": 57439032,
+      "sha256": "40a9dfed5c8315f048fe197ed665ba60e5a0b7e387b9a7f39585ec3f94b3b8d6",
+      "onnx_sha256": "4a4bac2212754b08811f020344c78207df0e632918a655338ddc27202208b115",
+      "onnx_bytes": 57443047,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "40a9dfed5c8315f048fe197ed665ba60e5a0b7e387b9a7f39585ec3f94b3b8d6",
+        "ms_bytes": 57439032
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "layer": 0,
+          "max_abs": 1.1920928955078125e-07,
+          "passed": true
+        },
+        {
+          "layer": 1,
+          "max_abs": 3.5762786865234375e-07,
+          "passed": true
+        },
+        {
+          "layer": 2,
+          "max_abs": 1.3113021850585938e-06,
+          "passed": true
+        },
+        {
+          "layer": 3,
+          "max_abs": 1.0728836059570312e-06,
+          "passed": true
+        }
+      ]
+    },
+    "E": {
+      "bytes": 57371336,
+      "sha256": "2b1af5f831dc587f0e98d15070d20cf2c947bf5e18ac5fd62aa2d9600ef714d6",
+      "onnx_sha256": "aaf349a300e30f7177eb73599eb69788d71e7023c5759924ffd033fdc8352769",
+      "onnx_bytes": 57370348,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "2b1af5f831dc587f0e98d15070d20cf2c947bf5e18ac5fd62aa2d9600ef714d6",
+        "ms_bytes": 57371336
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "kind": "original_C0_complete_MA",
+          "max_abs": 0.0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 1,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 2,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 3,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "S16": {
+    "S": {
+      "bytes": 74717776,
+      "sha256": "1a908be8a5d118e5d33ded5b4d8afce62a48bdf75aec3a07288b4eea95fc2b28",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "Q": {
+      "bytes": 57449880,
+      "sha256": "9538d0ee89dfd9b472051b0ce99478c8ff6178ff1e0b4526b642ef9aba6e7bb7",
+      "reused_commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+      "unchanged": true
+    },
+    "R": {
+      "bytes": 57439032,
+      "sha256": "954035633245a7e85b5a442316394689ead21635860cb0d0dfb6b81272d7ee0e",
+      "onnx_sha256": "6b8fe5713b50446be73587e1c87ecafe916b8ba5fe38a9b7a35ac1f955f46ff6",
+      "onnx_bytes": 57443047,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "954035633245a7e85b5a442316394689ead21635860cb0d0dfb6b81272d7ee0e",
+        "ms_bytes": 57439032
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "layer": 0,
+          "max_abs": 1.1920928955078125e-07,
+          "passed": true
+        },
+        {
+          "layer": 1,
+          "max_abs": 2.980232238769531e-07,
+          "passed": true
+        },
+        {
+          "layer": 2,
+          "max_abs": 1.9073486328125e-06,
+          "passed": true
+        },
+        {
+          "layer": 3,
+          "max_abs": 1.2516975402832031e-06,
+          "passed": true
+        }
+      ]
+    },
+    "E": {
+      "bytes": 57371336,
+      "sha256": "d506c9e587022daeb0a003114ebc573c25e487dae750882f1b70152e09d6e954",
+      "onnx_sha256": "73dfa1a8f4cc70df2e54bc7f4a75930abd32a00b5a834893b9d29e506301c784",
+      "onnx_bytes": 57370348,
+      "converter": {
+        "exit": 0,
+        "converter": "2.11.0",
+        "options": "--fmk=ONNX, no quantization or fp16 override",
+        "ms_sha256": "d506c9e587022daeb0a003114ebc573c25e487dae750882f1b70152e09d6e954",
+        "ms_bytes": 57371336
+      },
+      "ort_and_semantics_passed": true,
+      "export_checks": [
+        {
+          "kind": "original_C0_complete_MA",
+          "max_abs": 0.0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 0,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 1,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 2,
+          "passed": true
+        },
+        {
+          "kind": "original_SMR",
+          "layer": 3,
+          "passed": true
+        }
+      ]
+    }
+  }
+}
