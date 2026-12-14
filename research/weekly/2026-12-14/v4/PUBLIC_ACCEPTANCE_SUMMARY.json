@@ -1,0 +1,209 @@
+{
+  "schema": "weekly-report-v4-calibration-acceptance-v1",
+  "status": "PASS",
+  "mode": "headless",
+  "report_sha256": "f10bb0a4eb0cd66d55124e6e754733329dda2d2ce4535219917aef82000c04a4",
+  "report_bytes": 1396547,
+  "offline": true,
+  "slides": 7,
+  "screenshots": 7,
+  "passed": 44,
+  "skipped": 3,
+  "failed": 0,
+  "external_http_requests": 0,
+  "console_errors": 0,
+  "runtime_errors": 0,
+  "image_assets": 7,
+  "video_assets": 0,
+  "failures": [],
+  "checks": [
+    {
+      "name": "输入为存在的 HTML 文件",
+      "status": "PASS"
+    },
+    {
+      "name": "本机 Chrome 可用",
+      "status": "PASS"
+    },
+    {
+      "name": "最终 HTML 单独复制到空目录且哈希一致",
+      "status": "PASS"
+    },
+    {
+      "name": "断网 file:// 打开独立副本",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-01",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-02",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-03",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-04",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-05",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-06",
+      "status": "PASS"
+    },
+    {
+      "name": "1920x1080 / slide-07",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-01",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-02",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-03",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-04",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-05",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-06",
+      "status": "PASS"
+    },
+    {
+      "name": "1600x900 / slide-07",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-01",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-02",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-03",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-04",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-05",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-06",
+      "status": "PASS"
+    },
+    {
+      "name": "1280x720 / slide-07",
+      "status": "PASS"
+    },
+    {
+      "name": "保存全部页面 1600×900 截图",
+      "status": "PASS"
+    },
+    {
+      "name": "键盘 ArrowRight 翻页",
+      "status": "PASS"
+    },
+    {
+      "name": "键盘 ArrowLeft 翻页",
+      "status": "PASS"
+    },
+    {
+      "name": "键盘 End 跳转末页",
+      "status": "PASS"
+    },
+    {
+      "name": "键盘 Home 跳转首页",
+      "status": "PASS"
+    },
+    {
+      "name": "顶部章节导航与当前章节高亮",
+      "status": "PASS"
+    },
+    {
+      "name": "URL Hash 与 hashchange 定位",
+      "status": "PASS"
+    },
+    {
+      "name": "N 键逐页讲述稿",
+      "status": "PASS"
+    },
+    {
+      "name": "Esc 关闭讲述稿",
+      "status": "PASS"
+    },
+    {
+      "name": "全屏需使用 --headful 在真实窗口验收",
+      "status": "SKIP"
+    },
+    {
+      "name": "ECharts Tooltip 离线显示",
+      "status": "PASS"
+    },
+    {
+      "name": "全部内嵌图片可离线解码",
+      "status": "PASS"
+    },
+    {
+      "name": "点击真实图片打开大图",
+      "status": "PASS"
+    },
+    {
+      "name": "图像放大至 125%",
+      "status": "PASS"
+    },
+    {
+      "name": "图像缩小与缩放复位",
+      "status": "PASS"
+    },
+    {
+      "name": "Esc 关闭大图",
+      "status": "PASS"
+    },
+    {
+      "name": "视频加载、解码与实际播放（报告中无视频）",
+      "status": "SKIP"
+    },
+    {
+      "name": "第二版六视频专项交互（公开脱敏版无私有视频）",
+      "status": "SKIP"
+    },
+    {
+      "name": "直接以末页 Hash 打开独立文件",
+      "status": "PASS"
+    },
+    {
+      "name": "断网验收期间无 HTTP/HTTPS 请求",
+      "status": "PASS"
+    },
+    {
+      "name": "浏览器控制台与 JavaScript 异常为零",
+      "status": "PASS"
+    },
+    {
+      "name": "报告内资源与交互错误列表为零",
+      "status": "PASS"
+    }
+  ]
+}
