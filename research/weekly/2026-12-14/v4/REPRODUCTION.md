@@ -59,8 +59,8 @@ python make_final_artifacts.py
 
 ## 固定哈希
 
-- 公开HTML SHA-256：`915e66a2374b7c0c69bb92c2ebf8c128d5b3fc55639892e931161760bf330038`
-- 私有HTML SHA-256：`898a8d72c3ffef2e3417d7f1eca10950e53cde7d7c7443c8634af4f1e8c2f6ed`
+- 公开HTML SHA-256：`83ae60842ff043466e2249458daeb76d78ff1c77c7771e9247c86d2e91aed806`
+- 私有HTML SHA-256：`9647dba054beacdbbc7219fae350e7f3c37e4a4ee416abc5b0fe1eec242e020b`
 - 公开验收：142 PASS / 3 SKIP；私有验收：164 PASS / 1 SKIP。
 
 所有科研数据只读复用固定报告与既有真实媒体；本轮未运行科研实验。

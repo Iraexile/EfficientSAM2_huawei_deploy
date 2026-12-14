@@ -3,16 +3,18 @@
 ## 固定成品
 
 - 公开版：`EfficientSAM2_Weekly_Research_Report_2026-12-14_v4_final.html`
-  - bytes：1,567,614
-  - SHA-256：`915e66a2374b7c0c69bb92c2ebf8c128d5b3fc55639892e931161760bf330038`
+  - bytes：1,568,428
+  - SHA-256：`83ae60842ff043466e2249458daeb76d78ff1c77c7771e9247c86d2e91aed806`
 - 私有完整版仅保留在本地授权目录：
-  - bytes：176,197,716
-  - SHA-256：`898a8d72c3ffef2e3417d7f1eca10950e53cde7d7c7443c8634af4f1e8c2f6ed`
+  - bytes：176,198,530
+  - SHA-256：`9647dba054beacdbbc7219fae350e7f3c37e4a4ee416abc5b0fe1eec242e020b`
   - 432 个内嵌资产：418 帧、6 个独立视频、1 个合集、7 张科研图。
 
 ## 页面与视觉一致性
 
 - 共 38 页：26 页主线 + 12 页技术附录。
+- 主线按“空间发现→几何/Kernel边界→Query减量→联合真机收益→六视频质量”排列。
+- 79.4%、0.878、4096→2048、50%、17.91%、7.37% 与 0.060 pp 使用统一荧光黄高亮；P04/P17/P22/P23/P24 已实际读取截图检查，无挤压或遮挡。
 - 唯一视觉母版为固定校准 Commit `f5f8d96f637066196aa3400dbd77fad963551515`。
 - 保留 1600×900 画布、深灰卡片、灰阶对照、荧光黄绿重点、结论标题+lead、观察/解释/决策和来源行。
 - 校准 CAT、二维恢复、真机结果页与完整版对应页的并排实际渲染见 `FINAL_TEMPLATE_COMPARE_CAT.jpg`、`FINAL_TEMPLATE_COMPARE_RECON.jpg`、`FINAL_TEMPLATE_COMPARE_FINAL.jpg`。
