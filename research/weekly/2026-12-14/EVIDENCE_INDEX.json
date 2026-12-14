@@ -1,0 +1,123 @@
+[
+  {
+    "figure_id": "FIG-CAT-GEOMETRY",
+    "source_file": "CAT00/CAT00V",
+    "source_commit": "see EVIDENCE_SOURCES.json",
+    "sample_count": "Val30/61 objects; 14228 P0 events",
+    "metric": "components / Jaccard / row-run",
+    "unit": "count / ratio",
+    "aggregation": "aggregate over frozen events",
+    "evidence_type": "EVALUATED",
+    "scope": "historical fixed experiment; not a new experiment"
+  },
+  {
+    "figure_id": "FIG-CAT-LATENCY",
+    "source_file": "CAT01/CAT02AR",
+    "source_commit": "see EVIDENCE_SOURCES.json",
+    "sample_count": "12 cases; six repaired examples",
+    "metric": "relative latency vs dense",
+    "unit": "ratio",
+    "aggregation": "paired complete boundary",
+    "evidence_type": "MEASURED",
+    "scope": "historical fixed experiment; not a new experiment"
+  },
+  {
+    "figure_id": "FIG-KVR",
+    "source_file": "KVR011/CAT_TIR01",
+    "source_commit": "see EVIDENCE_SOURCES.json",
+    "sample_count": "six videos / three rounds",
+    "metric": "R1 gain / logical packing bytes",
+    "unit": "percent / MiB",
+    "aggregation": "per-video and paired rounds",
+    "evidence_type": "MEASURED+DERIVED",
+    "scope": "historical fixed experiment; not a new experiment"
+  },
+  {
+    "figure_id": "FIG-PROF",
+    "source_file": "MA_PROF01",
+    "source_commit": "see EVIDENCE_SOURCES.json",
+    "sample_count": "PC CPU FP32 four threads; four layers",
+    "metric": "module and QK+PV latency",
+    "unit": "ms / percent",
+    "aggregation": "instrumented replay",
+    "evidence_type": "MEASURED",
+    "scope": "historical fixed experiment; not a new experiment"
+  },
+  {
+    "figure_id": "FIG-CFA-K01",
+    "source_file": "CFA021/K01",
+    "source_commit": "see EVIDENCE_SOURCES.json",
+    "sample_count": "216 pairs; CPU/GPU host proxy",
+    "metric": "candidate vs dense latency",
+    "unit": "ms / percent",
+    "aggregation": "paired complete boundary",
+    "evidence_type": "MEASURED",
+    "scope": "historical fixed experiment; not a new experiment"
+  },
+  {
+    "figure_id": "FIG-QUERY",
+    "source_file": "RCR01-RCR05",
+    "source_commit": "see EVIDENCE_SOURCES.json",
+    "sample_count": "six videos object1; soapbox counterexample",
+    "metric": "J&F and actual Q shape",
+    "unit": "pp / rows",
+    "aggregation": "causal quality / static shape",
+    "evidence_type": "EVALUATED",
+    "scope": "historical fixed experiment; not a new experiment"
+  },
+  {
+    "figure_id": "FIG-RESTORE",
+    "source_file": "RCR06/RCR07",
+    "source_commit": "see EVIDENCE_SOURCES.json",
+    "sample_count": "49152 diagnostic rows; six videos object1",
+    "metric": "update error / J&F",
+    "unit": "relative / pp",
+    "aggregation": "two F7 states and full causal video",
+    "evidence_type": "EVALUATED",
+    "scope": "historical fixed experiment; not a new experiment"
+  },
+  {
+    "figure_id": "FIG-THEORY",
+    "source_file": "RCR08",
+    "source_commit": "see EVIDENCE_SOURCES.json",
+    "sample_count": "F7 four layers",
+    "metric": "Self QK+PV",
+    "unit": "GFLOPs",
+    "aggregation": "algebra only",
+    "evidence_type": "DERIVED",
+    "scope": "historical fixed experiment; not a new experiment"
+  },
+  {
+    "figure_id": "FIG-LATENCY",
+    "source_file": "RCR08",
+    "source_commit": "see EVIDENCE_SOURCES.json",
+    "sample_count": "16 jobs; 288 frames; four paired rounds",
+    "metric": "MA and native frame E2E",
+    "unit": "ms / percent",
+    "aggregation": "within-round ratio then mean",
+    "evidence_type": "MEASURED",
+    "scope": "historical fixed experiment; not a new experiment"
+  },
+  {
+    "figure_id": "FIG-QUALITY",
+    "source_file": "RCR08",
+    "source_commit": "see EVIDENCE_SOURCES.json",
+    "sample_count": "six videos object1; E on common three",
+    "metric": "J&F",
+    "unit": "percent / pp",
+    "aggregation": "equal-weight videos, exclude endpoints",
+    "evidence_type": "EVALUATED",
+    "scope": "historical fixed experiment; not a new experiment"
+  },
+  {
+    "figure_id": "FIG-VISUAL",
+    "source_file": "RCR08",
+    "source_commit": "see EVIDENCE_SOURCES.json",
+    "sample_count": "418 frames; six panels",
+    "metric": "actual predictions",
+    "unit": "image/video",
+    "aggregation": "offline aligned visualization",
+    "evidence_type": "MEASURED",
+    "scope": "historical fixed experiment; not a new experiment"
+  }
+]

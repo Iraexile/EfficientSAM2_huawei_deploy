@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "mode": "headless",
+  "report_sha256": "d43dcbeaa2ea1893e9412a00d0cd3382fa73e7bd57aa1ceee17f6e86d435f762",
+  "report_bytes": 53043,
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "offline": true,
+  "slides": 20,
+  "checks": 85,
+  "passed": 77,
+  "skipped": [
+    "全屏需使用 --headful 在真实窗口验收",
+    "ECharts Tooltip（报告中无可测试数据系列）",
+    "全部内嵌图片可离线解码",
+    "点击真实图片打开大图",
+    "图像放大至 125%",
+    "图像缩小与缩放复位",
+    "Esc 关闭大图",
+    "视频加载、解码与实际播放（报告中无视频）"
+  ],
+  "failures": [],
+  "httpRequests": 0,
+  "consoleErrors": 0,
+  "runtimeErrors": 0,
+  "resolutions": [
+    "1920x1080",
+    "1600x900",
+    "1280x720"
+  ],
+  "note": "Public build intentionally skips private image/video checks."
+}

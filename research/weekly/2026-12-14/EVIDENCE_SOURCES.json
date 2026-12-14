@@ -1,0 +1,256 @@
+[
+  {
+    "name": "P1",
+    "commit": "f90cda717d4eafdda9bf111e836a4f9cdbd51a59",
+    "path": "v3_practical_u50/REPRODUCTION.md",
+    "status": "VERIFIED",
+    "bytes": 43757,
+    "sha256": "284b2f9bab5dc1fce990b64bdc17da653c634a2b2fc41b6656b4c200bcd80624",
+    "source_file": "pc/structured_memory/v3_practical_u50/REPRODUCTION.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "B2",
+    "commit": "857f330d357904c57cf3583038458d156295e51d",
+    "path": "phase_d_mvp03_b_online/MVP03_B_ONLINE_PERFORMANCE_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 7231,
+    "sha256": "319deea7d1fd6d339bb665545a175cea2a7b6327e7aecc109e4d25466c53ce3e",
+    "source_file": "pc/structured_memory/phase_d_mvp03_b_online/MVP03_B_ONLINE_PERFORMANCE_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "CAT00",
+    "commit": "ef3b0755dd73475fe58a8f9646f7cbaa2aaedf7a",
+    "path": "cat00/CAT00_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 7145,
+    "sha256": "aa29072792e88a2c1651fc8f76b70639970819abc9483f019c0521da866dede2",
+    "source_file": "pc/structured_memory/cat00/CAT00_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "CAT00V",
+    "commit": "f1f5cd671b6a3a44475012f8526a0fc4a2d3bc3e",
+    "path": "cat00v/CAT00V_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 11617,
+    "sha256": "ad1694a14d6849fce2586982521c176ec2ecf507a1a0b01b5692ef74dc0e944f",
+    "source_file": "pc/structured_memory/cat00v/CAT00V_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "CAT01",
+    "commit": "7c21e3f48254ace07c2ecd93421335247fc52bbd",
+    "path": "cat01/CAT01_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 11150,
+    "sha256": "37420eee83e589377de34a58330eacbf34f3cc02a0d49ea51f517de4c1510fed",
+    "source_file": "pc/structured_memory/cat01/CAT01_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "CAT02A",
+    "commit": "983d0b77084267391f333430d119769f19ae452a",
+    "path": "cat02a/CAT02A_RESEARCH_REPORT.md",
+    "status": "UNVERIFIED_IDENTITY",
+    "error": "fatal: path 'pc/structured_memory/cat02a/CAT02A_RESEARCH_REPORT.md' does not exist in '983d0b77084267391f333430d119769f19ae452a'\n",
+    "note": "Issue-fixed old commit was not retrievable; CAT02AR report contains a conflicting commit spelling. Subsequent CAT02AR evidence is used instead.",
+    "source_file": "pc/structured_memory/cat02a/CAT02A_RESEARCH_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "CAT02AR",
+    "commit": "b2665580e7fbaf2daa53004fd75cf44d54e7be26",
+    "path": "cat02ar/CAT02AR_RESEARCH_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 13883,
+    "sha256": "5313c245f372aa6bc56b8f246f4879c12feff5d799f1afe54275277f0df723a0",
+    "source_file": "pc/structured_memory/cat02ar/CAT02AR_RESEARCH_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "KVR00",
+    "commit": "30c52f836c8e7267fca55d06081ff9773716f0f2",
+    "path": "kvr00_projection_reuse/KVR00_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 12953,
+    "sha256": "f86731f82ea7fb104a958f982f8299ae319b3725d09a32b4b2d46ba5dbd31291",
+    "source_file": "pc/structured_memory/kvr00_projection_reuse/KVR00_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "KVR01",
+    "commit": "300ff1a922b0216fd6fe70779713bac856a8e6c7",
+    "path": "kvr01_pc_reuse/KVR01_REPORT.md",
+    "status": "RECOVERED_CONTENTS_API",
+    "error": "fatal: path 'pc/structured_memory/kvr01_pc_reuse/KVR01_REPORT.md' does not exist in '300ff1a922b0216fd6fe70779713bac856a8e6c7'\n",
+    "bytes": 15696,
+    "sha256": "597f1256b08741f9eb6905340a69dfebe99c450f86c6e2daff6ef9a3c501779a",
+    "note": "Remote commit/tree exists but is not on a directly fetchable ref; report recovered through GitHub Contents API.",
+    "source_file": "pc/structured_memory/kvr01_pc_reuse/KVR01_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "KVR011",
+    "commit": "019639c7a761c401744405da93b1cbc85a312905",
+    "path": "kvr011_six_video/KVR011_REPORT.md",
+    "status": "RECOVERED_CONTENTS_API",
+    "error": "fatal: path 'pc/structured_memory/kvr011_six_video/KVR011_REPORT.md' does not exist in '019639c7a761c401744405da93b1cbc85a312905'\n",
+    "bytes": 23548,
+    "sha256": "aa46a902e2f28c9e69c3537f08954440f0e9cadf39eeb3ee5f50b58211f3fb40",
+    "note": "Remote commit/tree exists but is not on a directly fetchable ref; report recovered through GitHub Contents API.",
+    "source_file": "pc/structured_memory/kvr011_six_video/KVR011_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "CAT_TIR01",
+    "commit": "50efd174c3824ca6cb337c9212e39fa95842d2ae",
+    "path": "cat_tir01/CAT_TIR01_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 11211,
+    "sha256": "68b95bd262de75861ce4d41db7441c6033b9df50e3da3a650a33affa05c84375",
+    "source_file": "pc/structured_memory/cat_tir01/CAT_TIR01_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "MA_PROF01",
+    "commit": "45e582d4deda400733c8911b0212757e0fdd3b3f",
+    "path": "ma_prof01/MA_PROF01_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 13116,
+    "sha256": "21db3f3598d337284ed5e7aa035aad4d36593a4ceccb2f1a62ec2eed09c5c808",
+    "source_file": "pc/structured_memory/ma_prof01/MA_PROF01_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "CFA00",
+    "commit": "17fcb4191d091e67672b4cbf6384884b51f49824",
+    "path": "cfa00/CFA00_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 13410,
+    "sha256": "c2b4db5e664eb568cc3bd447c2ef76cf81c304bc2a0022c27aebf3aa07dae789",
+    "source_file": "pc/structured_memory/cfa00/CFA00_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "CFA01",
+    "commit": "d1a5e210bd2e3e9a5385e52eed0dac78c510745e",
+    "path": "cfa01/CFA01_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 13909,
+    "sha256": "a0efe2c0796bf6a895d66a5d1e3fa7cc1b731a046f4b5eac73dd2f2746918096",
+    "source_file": "pc/structured_memory/cfa01/CFA01_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "CFA02",
+    "commit": "56a9669d14858ee905df83f054c7dcf9e5eb782b",
+    "path": "cfa02/CFA02_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 7284,
+    "sha256": "040abd5dafa8c92c76381af36b5fb275225770724604f5da1924e5edc5c37ad5",
+    "source_file": "pc/structured_memory/cfa02/CFA02_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "CFA021",
+    "commit": "4af867abb440cb72a2cfca6596fe6b83d20edc10",
+    "path": "cfa021/CFA021_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 7678,
+    "sha256": "0bee6b8f243dff60310b0d531a4d3537ca357af59d64478d4d9dc94d4d8235df",
+    "source_file": "pc/structured_memory/cfa021/CFA021_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "K01",
+    "commit": "b1972e0c03d36185170b7b9ae236b9d523a0c791",
+    "path": "k01_dense_kernel/K01_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 9715,
+    "sha256": "22bdb9fab9cc91b3f351095113fe305f356e983f7ad79bcb2a47a0125d867b18",
+    "source_file": "pc/structured_memory/k01_dense_kernel/K01_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "RCR01",
+    "commit": "77b9211fe5e56f8df7f90bdbaccc9cc08d3bae15",
+    "path": "rcr01/RCR01_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 13944,
+    "sha256": "2d347b16e3f19fb4d126d1a59f37b44af37ca0609c0f1cea8e89e614ba195e25",
+    "source_file": "pc/structured_memory/rcr01/RCR01_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "RCR02",
+    "commit": "7ec040c59785d986908e8a875473b65256e7f497",
+    "path": "rcr02/RCR02_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 7147,
+    "sha256": "4ece437ece8831380c96a0eb4080f322913f7dcb72befdbef69f31dcfdc08f4e",
+    "source_file": "pc/structured_memory/rcr02/RCR02_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "RCR03",
+    "commit": "b84e45fac247d0ebbd5c271454320e222c4a3612",
+    "path": "rcr03/RCR03_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 8011,
+    "sha256": "0b722b791ef58490fe162ca6e1ccc2a91faf8c7b995bcbfc6a9f4db836e50756",
+    "source_file": "pc/structured_memory/rcr03/RCR03_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "RCR04",
+    "commit": "5cc17bbae26ede2259d5deb620e86b113a910d73",
+    "path": "rcr04/RCR04_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 17299,
+    "sha256": "938c00918b7e14f506616a0eb7db88a187f59d013d90d6dddba146e3ecc3f785",
+    "source_file": "pc/structured_memory/rcr04/RCR04_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "RCR05",
+    "commit": "45ff6e96763fa931acfff953462a0ffb4775c1de",
+    "path": "rcr05/RCR05_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 14557,
+    "sha256": "f0fde0df09a52d79b6000cba91eee64e338d7b7a1d93120cd5103c2c5ee1c29f",
+    "source_file": "pc/structured_memory/rcr05/RCR05_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "RCR06",
+    "commit": "8e9afb1f4b9d254329d4ded96454a404d7f94328",
+    "path": "rcr06/RCR06_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 19005,
+    "sha256": "b4abe24e13e26945ae31f3910aafd52dd8d4b28c34a6db2657ae79b44282db37",
+    "source_file": "pc/structured_memory/rcr06/RCR06_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "RCR07",
+    "commit": "03aaf9cd6330263904e025a7eece4b22172167bc",
+    "path": "rcr07/RCR07_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 15666,
+    "sha256": "15340d71d5f0615ce3b2d42213ca74513f5f7395f8844ab5f4e7cdec6d3adfae",
+    "source_file": "pc/structured_memory/rcr07/RCR07_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  },
+  {
+    "name": "RCR08",
+    "commit": "25c9d17c594b78e21eb7cf8d8b67d2fae19d2f91",
+    "path": "rcr08/RCR08_REPORT.md",
+    "status": "VERIFIED",
+    "bytes": 30594,
+    "sha256": "1416b7e696bf01e426e0507285d6725cbab2f944f37b783afa26b29a0244de80",
+    "source_file": "pc/structured_memory/rcr08/RCR08_REPORT.md",
+    "evidence_type": "FIXED_REPORT"
+  }
+]
