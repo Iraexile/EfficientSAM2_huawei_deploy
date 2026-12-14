@@ -1,0 +1,47 @@
+{
+  "schema": "weekly-report-v3-evidence-v1",
+  "storyboard_issue": 35,
+  "storyboard_comment": 7693482039,
+  "slides": 38,
+  "experiment_rerun": false,
+  "experimental_data_modified": false,
+  "private_media_uploaded": false,
+  "figures": [
+    {
+      "pages": [1, 2, 3, 4, 5],
+      "topic": "优化位置、张量边界与研究路线",
+      "source": "RCR08；CFA00；P1/B2；固定历史报告",
+      "evidence": "MEASURED / SCHEMATIC"
+    },
+    {
+      "pages": [6, 7, 8, 9, 10, 11, 12, 13],
+      "topic": "CAT 连通性、矩阵分区、Softmax 归并与规划",
+      "source": "CAT00 topology_events.csv；CAT00V representative PNG；CAT01A/B；CAT02AR fixed reports",
+      "evidence": "EVALUATED / MEASURED / SCHEMATIC"
+    },
+    {
+      "pages": [14, 15, 16, 17, 18],
+      "topic": "KVR、CAT-TIR 与 Direct SMR IDs",
+      "source": "KVR00/01/01.1；CAT-TIR01；MVP03B/04 fixed reports",
+      "evidence": "MEASURED / DERIVED / SCHEMATIC"
+    },
+    {
+      "pages": [19, 20, 21, 22, 23, 24],
+      "topic": "Profiling、CFA 与 Dense Kernel",
+      "source": "MA-PROF-01；CFA00/01 support_counterexamples.png；CFA02.1；K01 fixed report",
+      "evidence": "MEASURED / EVALUATED / SCHEMATIC"
+    },
+    {
+      "pages": [25, 26, 27, 28, 29, 30, 31, 32],
+      "topic": "规则 Query 减量、F/D/I 与二维恢复",
+      "source": "RCR01–07 fixed reports；RCR06 mechanism.json；quality summaries",
+      "evidence": "EVALUATED / MEASURED / DERIVED / SCHEMATIC"
+    },
+    {
+      "pages": [33, 34, 35, 36, 37, 38],
+      "topic": "最终四臂 Mate 80、质量与六视频交互",
+      "source": "RCR08 25c9d17c；formal timing and quality CSV；local existing MP4",
+      "evidence": "MEASURED / EVALUATED / DERIVED"
+    }
+  ]
+}
